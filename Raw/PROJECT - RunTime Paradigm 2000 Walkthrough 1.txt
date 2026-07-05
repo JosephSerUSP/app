@@ -1,0 +1,31 @@
+RunTime Paradigm 2000 Walkthrough 1.07 
+Genre: JRPG, Engine: RPG Maker 2000
+
+Intro:
+A small cutscene, featuring still images and text boxes, describes an ancient city and the mysterious labyrinth underneath. A group of eight adventurers is then presented, each invested in exploring the dangerous labyrinth, the only thing keeping this formerly glorious city alive.
+
+It is as follows:
+
+[Image: A grandiose yet ruined city can be seen from the height of a distant cliff] 
+'Tis Pocane, the ruined city, whose splendor has faded into the mists of time.
+
+[Image: A street that, despite the harsh sunlight, is dimly lit. Dilapidated houses decorate the streets, that are surprisingly lifelike.]
+Though now bereft of its former glory, its mysterious underground labyrinth continues to bring life to it. 
+
+[Image: A melancholic young maiden tends to her father, who seems at peace with his likely passing.]
+This uncannily idyllic city is protected by valiant adventurers, bravely facing the secrets of the mysterious labyrinth for the sake of the common good.
+
+[Image: An imposing figure stands atop a grand staircase, surrounded by a group of eight adventurers.]
+The brave adventurers have gathered here, each with their own motivations, to challenge the depths of the labyrinth and its secrets. 
+
+[The previous image slowly fades to black]
+Will they find glory in the darkness, or will the inky void swallow them whole?
+
+(Summary: The scene introduces an ancient and ruined city called Pocane, which has a mysterious labyrinth underneath it. The labyrinth is the only source of hope and adventure for the city, which is otherwise decaying and dying. A group of eight adventurers, each with their own reasons and goals, have come to explore the labyrinth and face its dangers. The scene ends with a cliffhanger, leaving the fate of the adventurers unknown.)
+
+-----------------------------------------
+
+Chapter 1: Abyss in Heart and Soul
+The innkeeper greets you with a surprised expression, that turns into a worried smile. “Oh, it’s you. What are you doing here? Don’t tell me you’re going to enter the labyrinth.” He explains that the labyrinth is a dangerous place, that changes every time someone enters it. “Some say it’s a treasure trove, others a death trap. But no one knows for sure what lies within, or why it changes. If anyone can figure it out, it’ll be a miracle.” As he offers you a room for the night, he adds in a serious tone, “Just be careful down there. You never know what you might run into. Or miss out on.” He looks at a framed picture on the wall, showing a young man with a mischievous expression. You notice a faint flicker of pain in his eyes, before he turns away and hands you the key. You know that his lover is in a coma after entering the labyrinth, and that he hasn’t given up on her. A strange sound echoes from below, as if something is shifting in the depths of the labyrinth.
+
+(Subtext: The innkeeper is secretly worried about his lover, who is in a coma after entering the labyrinth. He hopes that someone can find a way to wake him up, or at least see him again. He's unaware that the labyrinth is influenced by dreams, and that his lover’s dream is one of them. He is concerned about the character as his neighbor and friend, and warns him about the dangers of the labyrinth.)

@@ -1,0 +1,393 @@
+Resonate ~call out my angel~ is a free RPG created for the IGMC 2015.
+
+As three children wake up in the middle of a forest, they're met by a warm voice, telling them to raise a sprout.
+
+Inspired by 90's Square RPGs, namely Legend of Mana & SaGa Frontier, as well as a few of the old rpg maker games (Sunset over Imdahl and Wilfred the Hero) this game is both a throwback to said RPGs and a very, very personal short tale.
+
+Features:
+
+-> Beautiful watercolor graphics created by hand.
+
+-> Find spell cards, customize your characters behaviours in battle!
+
+-> A word light game, relying on ambience and short skits to tell the story.
+
+-> Beautiful soundtrack courtesy of Presence Of Music.
+
+This game is a freeware game, and not meant to be sold.
+
+The game is currently in Alpha stage, version 0.9.3. Version 1.0 is scheduled for late november, once the IGMC is over.
+
+Current version can be downloaded on RpgMaker.Net and GameJolt!
+
+All of the following text was written by third parties and not me, Jo, myself:
+
+Resonate:
+Resonate ~call out my angel~
+Sign in to edit
+Resonate ~call out my angel~Creator: JosephSeraph
+Release: 08/07/2015
+Genre: Fantasy RPG
+Gameplay Time: 1 hour (estimate)
+Status Complete
+Website: https://rpgmaker.net/games/7937/
+Download: https://rpgmaker.net/games/7937/downloads/7313/
+A short RPG created in mid-2015 for the second edition of the IGMC.
+Contents
+• 1Synopsis
+• 2Characters
+• 2.1Bell
+• 2.2Agni
+• 2.3Monche
+• 2.4Minor Characters
+• 3Locations
+• 3.1The Forest
+• 3.2Magic Kingdom
+• 3.3The Shadow Realm
+• 3.4The Ruins of Gargantua
+• 3.5???/Real World
+• 4Gameplay
+• 5Graphics
+• 6Music
+• 7Reception
+• 8Theme & Title
+• 9External links
+Synopsis
+As a desperate young adult cries to sleep, three young kids awake at a forest, lost. They follow the only lead they know: the voice of a fairy, who tells them they need to water a mystical tree.
+Characters
+Heavy spoilers ahead; author advises playing the game first.
+Bell
+A young, aloof girl. She is the first of the three children to appear on the game. The game's second segment is dedicated to her. She represents Fear of Trust. As she grows increasingly suspicious of her teammates, she almost considers leaving the party, but as the other 2 save her, she grows trusting of them.
+Agni
+A young, energic boy. He has met Monche before they met Bell, in the forest. The game's first segment is dedicated to him. He represents Emotional Instability. At first mad at the Magic Kingdom's inhabitants after overhearing a conversation, he channels his anger at the party for scolding him, leaving the party. He is later rescued, and feels sorry for his attitude.
+Monche
+A young demi-human, having met Agni before they met Bell. The game's last segment is dedicated to them. They represents Fear of Loneliness. They are forced into the last dungeon alone, as no one else can go through the hole on the wall. Scared and fearing being incapable of exploring the place alone, Monche winds up confronting and winning a gruesome entity, gaining the self confidence to do things alone.
+Minor Characters
+• Mystics: The people of the Magic Kingdom.
+• Shadows: The inhabitants of the Shadow Realm
+• Anna: The shopkeeper that lives in The Forest.
+Locations
+The Forest
+The central hub of the game, the Forest connects to the other areas, and is home to both Anna and The Tree.
+Magic Kingdom
+A mountaintop kingdom whose inhabitants are powerful magic wielders.
+The Shadow Realm
+A mysterious ream inhabited by Shadows. In reality it is located where the shadows of all Realms meet, and therefore is connected to other dimensions.
+The Ruins of Gargantua
+Ruins of an unknown society that connect to a cave system.
+???/Real World
+The location in the intro and outro, a vaguely futuristic city.
+Gameplay
+The game features standard RPG mechanics, with the addition that the characters' spell pool is based on their equipped Spell Cards, making careful management of equipments an important part of strategizing, and allowing for flexibility. Each character also posesses special natural skills that change after certain points in the story.
+Graphics
+All graphics with minor exceptions such as some icons were made by JosephSeraph.
+Music
+Music provided by Presence of Music and H-Mix.
+Reception
+The game currently holds a 4 star rating on RMN, based on four reviews.
+Theme & Title
+IGMC 2015's theme was Growth. The game approaches this theme through the obvious plot mechanic of growing the Tree, as well as in two other ways:
+The three children each "grow" through learning to cope with their childish traits, namely fear of trust, emotional instability and fear of loneliness.
+The person in the intro and outro is going through a hard time through life, moving from teenagerhood to adulthood and living without parents.
+External links
+The game's official page on RMN:
+☀https://rpgmaker.net/games/7937/
+
+Reviews:
+
+Resonate ~call out my review~
+• Roden
+• 08/29/2015 08:14 PM
+• 529 views
+?
+Resonate ~call out my angel~ is JosephSeraph's entry into the IGMC 2015, a game about growing a tree, growing a friendship, and growing an identity.
+
+Gameplay
+
+The gameplay in Resonate is very solid. You're given three characters to play around with, and can customize them with cards that give them magical abilities. The characters themselves each have unique traits though- Bell seems to be a very balanced character, Monche is a tank, and Agni has a high damage output both magically and physically. Monche is pretty much the best character in the game, IMO, as building on his tanking capabilities will make him nigh invincible in no time. Because of this, he took center stage in my view and kind of detracted from the other characters in battle. This isn't a flaw, just an observation of what could be a dominant strategy.
+
+Even though the combat is fun, it's pretty breezy, and oddly enough the regular enemies in the second zone are perhaps the hardest challenge you'll face in the game. The bosses, while strikingly beautiful, don't offer much besides a few dicey turns while you figure out the strategy to completely destroy them- once you've got it down, they can barely touch you. As a note, the final boss is a little dragged out- you basically can't lose the battle, so there's no reason for it to last as long as it does.
+
+The game is of course, very linear, and doesn't offer a lot of exploration- understandable given the time constraint of the IGMC and the phenomenal amount of work put into the maps that are already there. I was surprised at how smooth the movement in the game is, being made in RPG Maker and relying on 8-directional movement and painted backdrops- there was never an instance where I got stuck or couldn't walk where I wanted to.
+
+Worldbuilding (Setting, Atmosphere, Writing, and Characters)
+
+I can't comment much on the world or setting itself, because the game doesn't give you much. It seems to take place in a vague dreamworld, where the characters are one by one tested against their personal flaws in three segments. There's some subtext going on with Agni and the villagers in the plains, but the game never really explores it's world in any depth or explains anything that's happening outside of the main goal.
+
+Honestly, the writing, characters and worldbuilding are the weakest parts of the game. I'll admit that I played this over the course of about a month and thusly some of the story may have been lost on me, but even so, the characters seem really reactionary- their motivations sort of just pop up out of nowhere with no prior explanation, which really hinders the three segment story. Monche suffers the worst from this- the third level is his challenge, and just beforehand it's almost like he suddenly realizes that he needs to have a personal crisis and starts acting weird. It's really strange.
+
+The fact that the dialogue simply floats above the characters respective heads without signifying who's talking can sometimes be confusing as well, since they'll be standing close enough together that you can't really tell who's who. Combine this with the fact that the characters all speak very quickly in succession and with short, non-descript sentences, and it can make for a bit of a headache to understand.
+
+Aesthetics (Graphics and Music)
+
+(pictured: oh my gosh beautiful)
+
+This is where Resonate shines, as the above image no doubt shows. Anybody that knows Jo should know that he's a fantastic pixel artist and digital painter, so this is no surprise. The entire game uses painted backdrops reminiscent of Legend of Mana and the Squaresoft PS1 RPGs of yore, and by doing so it establishes an atmosphere and identity completely unique in the RPG Maker field.
+
+The music, although I don't know what the source is, is really nice- I found myself humming some of the tunes in my everyday life every now and then, which I don't think has ever happened with an RM title before. If nothing else, Resonate is worth playing simply for the audio-visual trip that it takes you on.
+
+Overall Thoughts
+
+Overall, Resonate is a nice, solid experience with fantastic art and music that's unfortunately brought down by weak and often confusing writing. I'd still recommend it however, and give it a totally average score.
+
+• Summary
+• Blog
+• Images
+• Reviews
+• Media
+• Downloads
+• Play Lists
+Battling Inner Demons! Literally
+• Kylaila
+• 08/17/2015 08:43 PM
+• 1074 views
+Rasonate ~ Call Out My Angels ~ is a short game about growing and battling your inner demons. It starts out in the "real world" and soon shifts into a fantasy world where a party of three makes their way to nurture a tree.
+
+You start out in frustration - and it is clear you are in for an emotional ride.
+
+We've been there.
+
+Three people trapped in a fantasy world, each with their respective "areas" and their emotional weaknesses.
+There is little said about the actual circumstances - the characters' past, the characters' detailed problems, none of it is mentioned - instead, it is shown how these insecurities form a life of their own and get into their way of life and their interactions. Why and how they developed these fears is never mentioned, and it is also plays only a minor part in how you need to deal with them. They exist is all.
+
+The fantasy world is a catharsis for the characters, each with their own hurdles and weaknesses. And the whole game gives a positive ending to dealing with your inner demons.
+
+Is that you talking or me?
+
+The downside to this is that the dialogue surrounding said problems, as well as the way of facing them is a little bit rough around the edges.
+The characters appear fairly one-dimensional in their respective world and focus too strongly on that one emotion, and while their fears are naturally heightened, they sometimes make little to no sense. I realize they each represent one shard of a specific fear, but it seems a little bit forced at times.
+Trying to split the group when the monsters are incredibly tough and everyone agrees it is a stupid thing to do .. seems just like a stupid thing to do. There would be different ways to express the intended sentiment, such as refusing to communicate or brooding over the environments ignoring the others.
+
+The weaknesses, too, are only superficially explored before they are suddenly cured completely and easily. The ending does not offer as easy a change, but the three characters' progression seems very unnatural.
+What is more natural is their forming a team and bonding over the dangers they face. It is sped up a lot as well, of course.
+
+The battles start out fairly easy and do get tough as you face ever stronger enemies, although your mage can soon blast through them. You recover mp/hp upon level up and the healing spell consumes surprisingly little mp which makes progression very straightforward and fun. (no turning back to restock or similar).
+The customization is limited to your accessories (not counting the two different armor or weapons you can get), which determine both stats and spells to use.
+Your characters also have innate special abilities using fury generated in battle.
+
+Also handy are the teleportationcrystal, which build a bridge between the dungeon and the shop. They allow for safe returns, restocking before a boss fight and look gorgeous.
+
+Speaking of gorgeous, the entire art of this game is simply that. Cute, aesthetically pleasing, and fitting their environments. The "real" world has a far more natural and darker palette, while the fantasy world is cute, bright - but also dark and warped, as the fears manifest themselves. Symbolism, go.
+The music is mild and beautiful as well, creating a wonderful atmosphere combined with the art (all maps are hand-drawn!)
+
+It may resonate deeply if you have faced any of these weaknesses in the past. Or if you are facing them in the present. It is a beautiful, emotional game.
+It may be rough around the edges, but well worth a play.
+• 
+
+2 captures
+28 Apr 2016 - 18 Jan 2021
+AprJANFeb18201620212022
+  
+ About this capture
+
+• Login
+• Register
+• Recover Password
+
+"Don't worry when your game is not recognized, but strive for it to be worthy of recognition." ~Lincoln
+• GAMES
+• Full Games List
+• Featured Games
+• New Games
+• Reviews
+• Media
+• Images
+• Blogs
+• Game Updates
+• DEVELOPMENT
+• Development Spotlights
+• Images Feedback Summary
+• Game Design Highlights
+• Tutorials
+• Articles
+• Scripts
+• Utilities / Plugins
+• Resources
+• Engines
+• Engine Bulletins
+• What is Makerscore?
+• EVENTS
+• Seasons of RMN IV is approaching!
+• Past Events
+• Achievements
+• Misaos
+• COMMUNITY
+• Forums
+• Post History
+• Chat
+• New to RMN?
+• STORE
+• Full Store List
+• RMN Music Pack (free)
+• Important
+• Misaos 2020 - Discussion Topic
+• 
+Resonate ~call out my angel~
+Download Now
+100.2 MB
+1758 downloads
+• 
+4 reviews
+Save to Dropbox
+• Add Review
+• Subscribe
+• Nominate
+• Submit Media
+• RSS
+?
+• Summary
+• Blog
+• Images
+• Reviews
+• Media
+• Downloads
+• Play Lists
+The Angel Told Me To Do This
+• Addit
+• 03/06/2016 12:17 AM
+• 2170 views
+?
+
+A Game Made By: JosephSeraph
+Created Using: RPG Maker VX Ace
+It's A: RPG Game
+That Roughly Takes Around: 2 Hours To Complete
+And It's A... COMPLETED GAME!!!
+
+* whoosh *
+
+Addit: “- What. The. Hell…!?!?!?”
+Angel: “…Fear not, Addit, for I have been sent from the heavens to deliver you a message...”
+Addit: “If it’s about that candle that I swiped from the 7-11 you can have it.”
+Angel: “No, I speak of a different message.”
+Addit: “…Oh.”
+Angel: “…Here.”
+
+Addit: “What…? What is this?”
+Angel: “You must review this game and give it a proper review, for that I shall reward thy good deed with my blessings.”
+Addit: "Ehh…but the title of it sounds incredibly cheesy…!”
+Angel: “- Just review the stupid game, okay?”
+Addit: “Pfft, fine… Not like I was busy, anyway.”
+Angel: “Good… I hope you have fun.” *vanishes*
+
+Addit: “Geez – what a drama queen!”
+
+So, I got a request from the outerworldly spirits to review and play this game for some odd reason... (Maybe I should lay off the drugs?)
+
+So to my and other people’s surprises (or not, depends on how you look at it), this month’s featured game chosen for March was none other than JosephSeraph’s acclaimed masterpiece, and one of the many, many entries in last year’s IGMC event, “Resonate ~ Call Out My Angel ~.” (- Yeah, I’ll call her out, all right…!)
+
+This game was quite a big dead indeed, as it ended up not only being nominated for several different Misao catagories back then in 2015, like “Best Atmosphere” and “Best Graphics & Artwork,” but it also did relativity well in the event and submitted JosephSeraph around here as not only that guy who can get shit done but also make it look quite visually spectacular as well. A good trait to have.
+
+So, embarrassingly enough, I haven’t actually played this game yet until just right now for the purpose of this review - I’m not sure exactly why…but I think it might be probably due to general laziness...or maybe it was the blasted title! (Yeah, that’s gotta be it.)
+
+Well, regardless of what it is – how ‘bout I rectify that finally and give this game the ol’ Addit tries and see if JosephSeraph has what it takes. (Or at least see what people have been talking about for the past little while…)
+
+The Story
+
+No one does.
+
+So upon starting the game, you’re soon then greeted to the sight of a hapless young woman living in an crummy ol’ apartment complex who’s depressed that she’s living on her own with no one around to comfort her and no one around to give her any guidance. As the young woman soon then falls asleep after crying herself to sleep, an angel then appears through the window and sprinkles some angel dust on her (I mean, I think that’s angel dust, lol) and then vanishes out the window. Who exactly this angel is that visits her is not really clear here, but I’m imagining that it’s either a dead relative or someone who’s passed away that’s knows her.
+
+Suddenly, the young woman, who’s gone through a bit of a hairstyle and clothing change since then (huh?), awakens in a strange meadow with a little shrub that soon calls out to her to “nurture this tree and then you may leave”. (…I’m not sorry for that joke.)
+
+The young woman, who’s named “Bell” here, soon then heads off north where she then runs into two mysterious strangers in a rather brash kid named “Agni” and a strange half-dog like creature simply known as “Monche” (yeah, I have the Munchies too, lol), and soon the trio then join up together to head on over to Anne’s shop to speak to her about possibly restoring this said tree that Bell talks about. When they arrive to Anne’s shop she mentions that the only way to restore the tree is sprinkling down something called “Miracle Water” that they can find by heading over eastwards. Bell decides to go, and so too does Angi and Monche, in a quest to restore The Tree. Only then will Bell be able to uncover her lost memories and return home once more.
+
+The story here is quite simple enough and the objective here is pretty much clear: go through the three different dungeons and find the three different parts of the Miracle Water in order to finish the game. There really isn’t anything else here in the traditional sort of sense, like a brooding antagonist or any significant world building at all, as all it is, is just a quest to return home and find one’s self. And for this type of game, I think it works just fine.
+
+There is some brief character interactions with some of the minor NPC’s that are in this game, like the townspeople in the Magic Kingdom, and between Bell, Agni and Monche themselves, but it’s incredibly minor and really isn’t anything that though-provoking. They do get into some arguments and question each other at times, but it wasn’t like I deeply cared about these characters that much or bothered with any of their squabbles, especially with Agni and Monche who nonchalantly show up and just join with no rhyme or reason or really any explanation about who they really are or where they come from. Are they other lost children sharing the same dream as Bell, or are they just naturally part of this world? None of that is really explained here at all and it bothers me a bit. Luckily, though, the objective is so clear and focused that it’s not too much of a big deal, especially considering how much time JosephSeraph got to work on this game for the IGMC event and all, so he gets a bit of a pass on this.
+
+The ending itself is pretty cute and ends off well enough, but part of me wishes that there was a lot more to this… It’s a shame, really, because the premise itself is good enough but the rest of the narrative could be so much better with some more additional aspects added to it. What exactly is this world that I’m in - a dream, a separate world? Is Agni and Monche just part of the dream or other kids sharing the same dream as Bell? Is there a type of government established here? Who rules this world? So many questions with so little answers that I felt that the whole world building aspect for this could have been even more greatly explored in detail. Still, it’s not so much of a big deal as it’s probably just me over-thinking about things.
+
+The Gameplay
+
+- Birds!
+…Delicious birds.
+
+Despite the story being on the more simplistic side of things, the gameplay side of things shares a similar approach with its overall story with a more in-depth focus on regards to how the game handles its different abilities and equipment that you find, which is a good thing and a bad thing in this example as you’ll soon see why.
+
+Battles are turn-based with a touch based encounter system that triggers if you run into an enemy on the field. Battles regard you and your enemies taking turns with one another and doing damage until one side has been defeated – simple enough, right?
+
+Well, where it gets more in-depth is in regards to how the game handles its abilities and equipment. For you see, abilities, such as spells, aren’t given to you simply by levelling up in the traditional sense - oh no - you have to find various spell cards, either in dungeons or shops, to be able to use various types of magic in this game. You can only equip up to six different spells at a time and every one of your characters can use it, so there’s no predetermined set of class (although some characters have better magic stats right off the bat than others) so anybody here can use pretty much anything here, as there are some pretty useful spells that you can find along the way. However, there are also various pieces of equipment and accessories, such as gear that prevent blindness or silence or increase your overall stats that share the same slots as your spell cards do so you need to be wary of how you set up your characters. Giving them too much junk or too many spells may render them useless in some areas.
+
+I do like the large pool of different equipment and spells being so generously handed out throughout the game but I feel that JosephSeraph may have overdone it a little here, as I had to de-equip, re-equip, and basically have to re-arrange everything as I received more stuff around the second and third dungeons of the game. I appreciate it, but going through all my equipment every new item that I pick up (which is quite often here) is a bit on the tedious side. Yeah, there’s an option to clear out all my equipment that I have on and just start all over again, but some items that increase your HP or MP get deducted when you do this, so it’s a bit of a pain. Luckily, though, I didn’t feel that a lot of the spells here or certain pieces of equipment were extremely beneficial in aiding me in fights, so it’s a little bit of problem, I guess.
+
+Another odd thing is that this game doesn’t have a full restore point, like an INN or something, to fully restore your health. This kind of irked me a little bit, because earlier on these enemies can kill you if you’re not careful enough, and things like revival and healing items are a bit expensive to afford at first, so having a full restore point would have been pretty helpful. Maybe having an rest option at Anne’s shop, since you can often transport back there at will at different times, would have been greatly beneficial. The good thing though is that you do have access to a healing spell that only cost 1 MP to use early on and everyone can use it that healing isn’t so bad that a full restore point is absolutely necessary for this game, but still…for completeness sake I would just add it in.
+
+As for the difficulty curve, though, the game is generally relativity easy with some monsters posing a bit of a problem in some later fights, but nothing too strenuous as long as you pay attention. I never really had any problems with any of the encounters here, except for one…
+
+The “Lich King” is the final boss that you’ll face as Monche in the third dungeon of the game. He begins the fight charging up himself before using something called “Solar Flare” which basically will completely annihilate Monche in one shot. Afterwards, you’ll get to fight him again with two abilities learned in that fight in “Stalwart” and “Health” to give you a bit of a fighting chance, supposedly. Stalwart basically eliminates 95% of the damage done to you in one attack, so his Solar Flare doesn’t do as much damage as before but it still hurts like a bitch. Okay, I guess I’m supposed to use Stalwart when he charges up and then just attack him to finish the fight off when I get a chance, right? Sounds easy, right?
+
+Well…the problem is that Stalwart only protects you once from his attacks and this b*tard likes to keep using it every chance that he gets, and you still need to heal yourself quite often, since it still hurts, and since these type of attacks are special attacks you still the TP points in order to use them, so you’ll probably end up dying a lot like I did through this fight. I thought I was doing something wrong at first or I wasn’t at a high enough level or something, but when I ended up dying again there was no game over screen at all or anything, only the fight would re-start again with no consequences like if nothing happened. (What the hell?)
+
+I tried the same tactics again only to have thing happen to me. I thought that eventually the Lich King would give me a break or something so I could heal myself and attack the ba*tard in order to be beat him but to no avail. (Is this a glitch?)
+
+I EVENTUALLY beat him because of something that I used called “Mars Laser” that I equipped on Monche that not only healed me but put Monche is a state of berserk mode increasing his overall attack power. When I did that, the Lich King would just keep on charging himself over and over again and I eventually manage to win the fight and kill him because he would keep charging and not use Solar Flare. I’m not sure if this whole fight was designed for you to figure out another tactic in order to beat him like this or maybe I screwed up, or something, in regards to the Stalwart tactics, but only having that ability only protect you once instead of two or three times made this fight more extremely difficult than it should have been.
+
+Now you may be thinking with all that said that I didn’t really enjoy the gameplay side of things or anything at all, that it left a lot to be desired, but the truth of the matter is, despite these issues, the game itself is actually quite fun when you get into it, and a lot of that stems from its customization and simple battle mechanics. The game didn’t need a major quirk in it in order to make it stand out as it just needed to do a good enough job with its pre-existing mechanics in order for it do well. It’s just a good traditional RPG that handled itself very well despite a few issues.
+
+The Soundtrack
+
+You said it!
+
+Seeing the game, and looking at what it’s trying to resemble like, I had a feeling about what type of music that I was going to hear in something like this, mainly new age and easy listening sort of stuff - and I wasn’t disappointed on that.
+
+The music is this game was done by “HMIX” and “Presence Of Music” which provides an almost serene sort of sound that resembles a lot of tunes used in games like Valkyrie Profile, Saga Frontier and even some of Tales Of games. The music used here is pretty tranquil with some ambience thrown in for good measure that I thought fit the game aesthetics and art style quite well that sounded overall pretty good. When I first heard the first dungeon’s field theme, “Dazzling Forest,” it took me back when I first played and experienced Chrono Cross for the first that I got the same sort of feeling to it while playing this. The tunes here really did a good job in enhancing the experience overall that really matched and fit with the world’s scope and delivered itself quite well. Although not every song here is as memorable as Dazzling Forest, there are a few good tracks in here as well that I would personally listen to outside of game.
+
+The sound effects here are also used very well in this game too, especially in regards to its ambience and its menu scrolling themes. The menu sounds and confirmation noises were definitely the best parts to me overall. And although this game uses some RTP sounds in regards to its sound direction, like battle animations and such, I really can’t complain that much. Overall, JosephSeraph did a good job with the musical and sound selections here.
+
+The Aesthetics
+
+“HEY GUYS - LOOK AT WHAT I CAN DO!!!”
+
+I’m sure for a lot of people who were initially interested and curious about this game that this was probably the first, main reason why I lot of people were fascinated with it: the water color styled graphics and backdrops. And, holy hell, I am impressed!
+
+The water color styled backdrops and sprites look like they were directly inspired from games on the Gameboy Advance and even the Secret Of Mana series as these backdrops look great and the sprites look just as fantastic as the artwork does. JosephSeraph did a good in emulating these types of art styles and delivered a great visual experience that made me feel like I was playing another entry into the Secret Of Mana games. And although the sprites themselves don’t animate as smoothly walking around and such as the sprites do in Secret Of Mana, I can still pass it off as a wonderful eye-catching experience that just enhanced it even more.
+
+If I had to complain about anything it would probably be that the some of the maps, with its visual style, are a bit odd to traverse through on the field, especially with the eight directional movement phase that it has going for it. There were a few times when certain pathways or doors look like I could pass right through it when I really, in reality, couldn’t and it was just simply there as part of the backdrop.
+
+There were also some parts of the maps, like one part in Anne’s shop, that I could clip against things like pots, barrels and rocks that I thought looked a little odd to see happen but it wasn’t extremely harmful in any way, just annoying. And the battle swirl effect for encounters, although looks pretty cool, seem to take a bit too long in order to initiate the fight themselves. Also the battle sprites didn’t seem to animate as well as they do more in-game. But other than that I thought that the game looked extremely great with a type of art style that I don’t see too often in games around here.
+
+The End Result
+
+This better be that stupid place where we fight Sephiroth again!
+
+Overall though, despite some complaints, Resonate ~ Call Out My Angel ~ was an enjoyable short game that really left me wanting a lot more towards the end. Despite its simplistic story and even general gameplay mechanics, the game does a good job in regards to how it handles itself in a being a relativity enjoyable experience. The art direction may be its saving grace and the thing that mainly stands out to some people, but I think the gameplay side of things I’ll remember a whole more in the grand of schemes for just being a good, solid traditional RPG. I’m hoping that maybe JosephSeraph decides to revisit this in the future, or make a sequel to this or something, because there’s so much more that I want to see and experience from this sort of world that it just can’t end after all this - it just can’t!
+
+Addit: “…How was that?”
+Angel: “Ehh…it was okay...”
+Addit: “…”
+
+OVERALL GRADE:
+4 / 5 - B ~ Pretty Darn Good!!!
+
+Game Review: Original writing, incredibly neat graphics, psychologically accurate, introspective. Nice submission!
+• Professor_Q
+• 11/21/2016 10:56 AM
+• 1269 views
+SPOILER WARNING: There are spoiler-y sections in this review which can be accessed by clicking on the "Show" button, but honestly, this game should not be spoiled for a first-time player. If that description fits you, play the game first! Honest, you'll thank me for it afterwards. Let's not mention my scurvy trick with the review title, shall we? =)
+
+Resonate ~call out my angel~ is that rarity: a short story in RPG format. This is hard to pull off in the absence of parody and fourth-wall breaking, as the RPG genre inherently lends itself to detailed, epic, novel-length tales and world-building. It speaks volumes for this game that though it can be finished in a little over an hour, it feels complete, and it tells a deep and coherent (short) story without sacrificing the gameplay element.
+
+Story: (5 out of 5)
+Resonate's story, like Wither's, is a puzzle in itself: finding out how the introductory sequence ties in to the rest of the game, and what the three short dungeons actually represent in terms of plot and character, is probably the most engrossing and challenging part of the game. While the author does spell it out in a helpful text document bundled with the game (which, like this review, you should not read before completing it), it's much more rewarding to figure things out for oneself, and to have that satisfying and emotionally resonant (see what I did there? ^_^) "Eureka!" moment when it all comes together at the very end. Yes, there are fantasy tropes in play - a World Tree (of sorts), dungeons, monsters and bosses - but these are at the service of the greater plot. Very well done, and an excellent example for those who aspire to integrate gameplay and story development as seamlessly as possible.
+
+Writing: (4 out of 5)
+While the writing style - terse, with short sentences and many things left implied rather than spelled out explicitly - works well within the context of the game, what is less easy to overlook are a number of minor spelling errors and grammatical infelicities. None of these are game-breaking in a true sense, however, and may arise from the fact that (I'm guessing here) English is probably a second language for the speaker. If I have a major criticism to make about the writing, it's the dialogue - at times, it comes off as awkward or simplistic, especially during the resolution of two of the three characters' story arcs. None of this, however, merits more than the deduction of a single point from the "Writing" score.
+
+Gameplay: (5 out of 5)
+The gameplay is very linear (as befits a short story): you have to visit three dungeons in a fixed order, face the challenges that lie therein, and retrieve "Miracle Water" in order to nurture a sapling and make it grow into a tall tree. While this is nothing special in itself, what makes the gameplay shine is the way in which equipment is handled - rather than equipping armour and learning skills as you level up, you can equip skills in the form of spell cards (similar to Last Scenario's spellcards, or even Chrono Cross' Elements minus the convoluted number crunching). This makes equipment selection and party balance an important part of your approach to battles, and means that you have to rely on strategy rather than brute force or spamming your most powerful attack. This comes to a fantastic climax during
+Show
+
+Artwork: (5+ out of 5)
+It is clear, right from the opening scenes, that artwork is the strong point of Resonate's developer. Paying homage to 32-bit games (I suspect Chrono Cross was one of them) as well as to the RPG Maker classic Sunset over Imdahl, it foregoes traditional tiles in favour of hand-drawn backgrounds and objects. Even if the rest of the game was mediocre, it would pass on the strength of its art alone. Exceptionally good work.
+
+Music: (4.5 out of 5)
+The music was good; it was neither too commonplace (the usual RTP or Final Fantasy tunes) or heavy-handed, and it fit the mood of the game well. While most of it was quite satisfactory, a special shout-out must go to the track that plays during the final boss fight, which is in a class of its own.
+
+Professor Q's Handy-Dandy Lecture: (Here Be Spoilers)
+Hide
+At its heart, Resonate succeeds because it carries a much-needed - and much-ignored - message for our times. If we view the entire plot from start to finish, the "gameplay" section is nothing but a metaphor for overcoming immature personality traits and behaviour patterns - impulsivity, paranoia and unhealthy dependency - and learning to mature and grow as a person in an often imperfect and frustrating world. At the beginning, the protagonist falls into a depressive stupor brought about by her inability to cope with the demands of everyday life (yes, I know it's not strictly a coma, but "coma" is a shorter and more impactful word than the boring technicality of "depressive stupor" or "dissociative stupor" - Q.), and it's only when she manages to change herself - and to recognize that there are people who care for him when things get difficult. What a wonderful lesson. In our days, when too many people increasingly rely on immature behaviours and defences to cope with the stresses of life, and are often content to submerge themselves in sub-culturally accepted paranoia, recklessness or dependency, such a message cannot come too soon. Bravo, bravo. I wish my own students displayed as much psychological insight as this game's developer does. Perhaps I just need to work harder on that "teaching" thing. ^_^
+
+In summary, Resonate is more than a game: it is a story, and an experience, and a life lesson. Play it. You'll learn something worth learning.
+
+Very highly recommended.

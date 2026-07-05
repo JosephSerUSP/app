@@ -1,0 +1,186 @@
+RECORDS IN BLUE 
+A significant project I dedicated an equally significant amount of time (and money!) into. Gorgeous, ambitious and ultimately frustrating - while I did think I succeeded in estabilishing and exploring many interesting themes, it felt frustrating and castrating to forfeit the exploration of, for example, my sexuality, and other more intimate themes like I do on my other projects. 
+
+
+
+
+CHARACTERS:
+1. Alma
+Notes: Sheltered, Willful, Regret, Identity, Reincarnation (Another Me...?) 
+Response to 3's flirt: Snarky, bites him back. 
+Insecure, Tough, Young, Decided
+
+2.
+Notes: Adoptee?, Orphan? Knight, Eastern, Toreign, Trained.
+Response to 3's flirt: *Dense, comically doesn't get it*
+Confident, Easygoing, Calm, Optimistic, Therapeutic, Klutzy
+
+3.
+Notes: Pilgrim, Shady, "Anti-Priestly", Mercenary, Lone Wolf, Smooth
+Flirty.
+Confident, Gruff, Playful, Dubious, Flirty, Obscure
+
+4. Shinta
+Notes: 
+Response to 3's flirt: Flustered, calls him out and very awkwardly rejects. Eventually, hilariously timidly flirts back. 
+Insecure, Neurotic, Gentle, Naive, Trusting, Atachable, depending, young
+
+
+
+THEMES:
+Thanatophobia: The fear of losing the people you love, the fear of Death.
+It can paralyze you, render you unable to proceed in your life, out of fear that the moment you turn away, Death will take everything from you.
+
+Yet death feeds on this fear. 
+
+How can we overcome it, and manage to live life despite the very real possibility of death? Of losing it all? Do you leave those whom you love to pursue your dreams? 
+
+
+
+Main Storyline
+
+Chapter 0 ~Epilogue~
+   -Alma is tasked by the Queen to investigate the island, and is sent with sorcerer Shinta and warrior Unnamed1.
+
+Chapter 1 ~Cold Mist~ 
+   -The party reaches the island after a long boat ride. What they find is an inhospitable wasteland; What was once a port district is now covered with vines. 
+    In these 50 years nature conquered what humans have abandoned.
+    The party fights their way through the devastated port town, noticing a faint glow by the distance.
+
+Chapter 2 ~Flickering light~
+    Learns about the city and about dungeons that appeared after the cataclysm.
+    Investigates the only known dungeon in T1 and clears it. The dungeon core room has plants in it. At this point the protagonist wouldn't pay them much attention.
+    Mercenaries come back and bring news of a mysterious person clearing dungeons in T2. The amount of monsters has been reduced after that.
+
+Chapter 3 ~Parallel Steps~ (i feel like the reaching of T2 is kind of too soon? but we have sidequests on Chapter 2 so that might not be the case)
+    Recruits a mercenary to lead the way to T2 and walk through P1.
+    Reaches T2 and the antagonist appears, although she doesn't interact with the player yet.
+    While investigating D2 the protagonist finds a lot of plants in the core room. This pattern can no longer be considered a coincidence so she has to find out what those plants are.
+    In T2 she asks what are those plants and learns more about the island lore. She is told about a person living in T3 who might be knowledgeable enough, but T3, once connected to T1 via land routes, is now isolated due to how dangerous the forest is.
+    After she clears D2 she hears that monsters further decreased in the forest around T2.
+    Can decide to clear D3 or to go back to T1. If she clears D3 she unlocks extra friendly locations close to T2, if she goes back to T1 to investigate those unexplored paths, the antagonist clears D3 after the protagonist clears all the dungeons in T1. Those friendly locations become available after that (D3 is an optional core dungeon).
+    Finds that those unexplored tunnels lead to another dungeon. Clearing that dungeon completely removes monsters from the surrounding, unlocking a previously sealed mine (which is the reason for having access to stronger weapons in the shop) and an existing route to T3.
+    At this point a new optional dungeon is unlocked, it is accessible from T1.
+
+Chapter 5 ~?????~ 
+    Reaches T3 and asks about plants and other dungeons being cleared. Apparently people in T3 know about the antagonist, although they don't exactly know who she is, and they know that she lives in a different, secluded place. However, if the protagonists investigates more, she finds out that one NPC might help her with the island mystery.
+    The NPC helps the protagonist clearing the mystery by performing a ritual involving cores. The ritual goal is to get rid of all monsters by using the power of the cores. To pick this ending the player has to bring cores to the NPC and have them destroyed to pour more energy into the ritual. As soon as the first core is destroyed the other ending will be locked.
+    Regardless of her choice, the location where the antagonist leaves is surrounded by dungeons. It doesn't matter if she decides to complete the side quest for the NPC or reach the antagonist, she has to clear those dungeons. Once those dungeons are cleared the new area is unlocked (the place where the antagonist lives).
+
+Chapter 6 ~?????~ 
+    If the player decides to avoid destroying the cores, a different ending can be unlocked. Those cores can be used by the antagonist to perform a different ritual that requires self-sacrifice, but that also seals both monsters and cores in a dimensional rift.
+    If the protagonist was able to reunite with the pure soul of the antagonist, when they meet, the two parts of the soul attract each other and they merge, triggering the merge ending.
+
+
+
+
+
+Characters concepts  (HEIRUKICHI)
+
+    HUNTER - Male
+    Hobby: Carving wood
+    Traits:
+        Kind
+        Overprotective
+        Illiterate (often rude because he doesn't know many words)
+
+    PHARMACIST - Female
+    Hobby: Playing the flute
+    Traits:
+        Polite
+        Absent-minded (she often focuses on playing the flute or thinking of possible mixtures, escaping reality)
+        Fearful
+
+    LUMBERJACK - Male
+    Hobby: Building things
+    Traits:
+        Hard-working
+        Loner
+        Xenophobic (since he is xenophobic he doesn't like working with other people, and since he doesn't want other people help he works very hard)
+
+    MINER - Male - Currently helping the blacksmith because the mine is unaccessible
+    Hobby: Blacksmithing
+    Traits:
+        Helpful
+        Stutters
+        Prone to raging (he cannot express himself with words so he often express himself with other strong emotions such as rage)
+
+    TAILOR - Female
+    Hobby: Hunting
+    Traits:
+        Quick-witted
+        Restless (being quick-witted her mind works very fast and it is hard for her to stop thinking)
+        Selfish and opportunist (she often helps the hunter in its hunt, but she often relies on him to be the vanguard and she only helps him so that she can take the better pelts for herself to create even better clothes)
+
+    INNKEEPER - Female
+    Hobby: Fighting, gore
+    Traits:
+        Friendly
+        Weird
+        Sadist (she is normally friendly with other people, but she cannot stand people who mess up her place. When that happens she turns in to a perfect sadist, torturing anyone who deserves it. This makes her one of the weirdest people in the whole town, loved and feared by everybody)
+
+    COOK - Male
+    Hobby: Painting
+    Traits:
+        Absent-minded
+        People-pleaser
+        Vulnerable (he tries to please everyone and is not very good at fending for himself. For this reason, people might take advantage of him. He seeks refuge in painting)
+
+    WAITRESS - Female
+    Hobbies: Throwing knives, Dancing
+    Traits:
+        direct1
+        practical
+        dry2
+
+A bit of a mercenary herself, she helps the cook take care of the pub on dates mercenaries are to arrive, quenching conflicts when they arise with her quick wit. She's always very busy however, and on days where mercenaries do not arrive she scouts the area and does other odd-jobs to guarantee the town's safety. She's very good friends with the cook, although is harsh on him quite frequently.?
+
+Notes
+1 I changed "down-to-earth" to "direct" because it literally means "friendly, reasonable and practical" or "practical and direct when dealing with people". Since she doesn't look particularly friendly2 and you already mentioned practical as the next trait, I thought that the most logical meaning for it direct basing my assumption on the description you provided. The other option was "reasonable" but it didn't look very fitting here. Please, tell me if I made a mistake.
+
+2 This is an adjective that is not used to describe people. You can use it as a metaphor for conversations between people where there is not much to talk about and the parties are not being very friendly to each other. Another option would be using it to describe a plain person. The description didn't help me very much here so I have to ask you to tell me which one is the right one.?
+
+
+JO 
+Concepts for the trio we've talked about. What I've come up with is a bit different than that you did, but I like a lot of the things that you wrote and will be concocting stuff together.
+But basically;
+
+-Innkeeper is a loud, hilda-esque woman who lost her only sister to the creatures a few years before the events of the game. She's kind and caring, but in a brash, brittle way. She has a coarse voice and a thunderous laugh, and is extremely good at making you feel right at home throughout the insanity. Despite being unrelated, she acts as a motherly figure for the cook, and more recently the waitress too.
+
+-Waitress is a charming, yet dead serious young woman. She's not originally from this village, but has settled here a few years ago (prior to the innkeeper's sister's death) for an unspecified reason / becoming endeared by the people she met there. She acts as a protector to the village, coordinating the village's supplies and dealing with mercenaries, as well as helping the cook with the Pub, as that's where most of the village's trouble happens when it (rarely, under her watch) does. She also is very good friends with the cook. She has a very smooth, stern voice, and speaks exquisitely well.
+
+-Cook is a rather dissociated young man. Not the best of speakers, he is also not very interested in people in general, although he is quite kind to those near him. He may fall within the autistic spectrum.
+Everyone in town, and everyone who visits town, falls in love with his dishes, which are the heart of every celebration within town. His favourite thnigs are cooking and painting, his house has a dedicated terrace for painting that was built with the waitress' and the mercenaries' help, so as to allow it being closed in case of an emergency. He was born to a single mother; his father not tending for him (perhaps a child of rape? I'm not sure I want to go there-; not with his character anyway, that should only be added if we're going to explore it meaningfully). His mother died protectiong the Innkeeper's sister in an expedition, as she was an extremely talented veteran mercenary.
+
+
+FREI:
+Frei is a kind and caring woman -- in a brash, brutish way. fun to be around, warm and friendly, she doesn't pull any punches when the situation calls for it either.
+She lost her sister in a failed expedition to a Dungeon, a few years prior to the events of the game.
+Deeply saddened by this, the sorrow was very alleviated through time, and the presence of the Cook and the Waitress, whom she takes care of, acting as a motherly figure
+Age: 56. Inspired by aunt Miriam.
+
+
+COOK:
+A skilled, but quite depressed young man. Not fond of people, he does his best to avoid unnecessary communication and spends most of his time by himself, working on his painting or his cooking. Almost everyone who tastes his cooking loves it, which makes it quite treasured amongst the villagers.
+His house has an old terrace dedicated for painting, where he likes to spend his time.
+He never met his father, his mother was a very skilled mercenary who died in a Dungeon expedition together with Frei's sister. Frei looked after him in afterwards.
+He has feelings for Shea, but doesn't know how to address or express them. She is entirely oblivious to it, as he himself is out of touch with his feelings.
+
+Age: 25
+
+FESTIVITIES
+Sometimes, in times of less scarcity or when a celebration or party is due, the cook prepares a warm feast for the whole town. Everyone loves it and very much looks forward to these rare opportunities.
+Food is, after all, essential to mental health, and he is very aware of how important it is, doing his best to feed his townmates -- even if his rather downbeat mindset and blocks get in the way.
+
+
+Shea: 
+Practical and dry, Shea has moved into the village sometime ago. She works both as a Waitress and a Mercenary, helping with the Tavern and dealing with the other Mercenaries when needed.
+She is especially vigilant of potential creature invasions, as a highly skilled fighter she is always standing watch while performing her other duties.
+She is good friends with the cook and Frei, although she can be somewhat mean to them -- especially the cook and his delusional, sensitive personality.
+Age: 19
+
+
+Eventually a spinoff title, called Records in White, was conceptualized. This was an attempt to take control over the narrative. The story precedes Records in Blue by 15 years and tells the story of Lydia, an apprentice witch (to her mother's chargrin). It features the same initial town as RiB, and many of the same NPCs, but in the past. 
+
+Notable characters include Talita, the witch that teaches Lydia her first tricks - Talita is a woman deep into her 60s, but that dresses in sultry cleavage, with a shapeful body (and weathered skin), twintails. She is visibly old, yet sexy all the same in a way that isn't coded as elderly. A challenge, a bit. 
+

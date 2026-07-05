@@ -1,0 +1,1071 @@
+PROJECT - Provolone: Chronological Narrative Transcript
+
+Reference Note: The overarching narrative flow, character relationships, and location map layout designs presented in this script are mapped and verified according to the architectural structure outlined in PROJECT - Provolone.txt.
+
+Cast of Characters
+
+Seraphine (Sephine): The protagonist. A young woman who wakes up with sudden amnesia, trying to navigate a pixelated world that feels strangely familiar.
+
+Lisa: Seraphine's high-energy, emotionally turbulent friend. She has a volatile relationship with her boyfriend, Will, and a tendency to leap into dramatic action.
+
+Will (Wilson): Lisa's boyfriend (and frequent ex). A quiet, soft-spoken boy who constantly runs away from home, gets kidnapped, or deals with his overbearing mother.
+
+Morgana: Seraphine's talking cat. Loyal, hungry, and easily saddened when left behind.
+
+Miss Welma (Wilma Kings): Will's incredibly wealthy, domineering mother. Famous for her questionable taste, bad cooking ("freezing witchcraft"), and her family's firm opposition to the chocolate trade.
+
+Marina Eargrave: Will's eccentric ex-girlfriend who lives at Marina Manor and employs vampire minions as security.
+
+Master Alex: A martial arts master who trades raw materials for stat upgrades.
+
+Prologue: Awakening
+
+(Sources: Map0024.txt, Map0011.txt, Map0045.txt)
+
+Bedroom Monologue
+
+The game opens inside Seraphine’s bedroom. The screen is blocky and retro.
+
+SERAPHINE
+"Uhhhnnnn..."
+..."...Uuuhhhnnnnnn...!!!"
+"Apfel..."
+"Strudel..."
+"Uhhnnn..."
+
+(System Message: This is a story made of Sadness and Smiles.)
+
+SERAPHINE
+"Where is my..."
+
+(System Message: A story with a bit of truth and a lot of glam)
+
+SERAPHINE
+"...Gun...?"
+
+(System Message: A story with a bit of lies and a lot of life.)
+
+SERAPHINE
+"Uwaaaaa... I dun wanna—"
+
+(System Message: And more than that, a real story, as real as a story can be.)
+
+SERAPHINE
+"—waaake uuuuuuuuuuuuuuup!"
+wtf
+pixels everywhere what
+oh jesus wtf WTF
+I BECAEM A CHICK
+OH GOD HELL NO AND WHERE AM I
+IS THIS REAL
+OR IS IT FANTA SEA
+This still looks like my bedroom tho.
+I guess I'll explore
+Maybe
+I think.
+
+Exploring the Room
+
+Seraphine inspects her surroundings.
+
+Mirror:
+SERAPHINE
+...I can see my reflection in the mirror.
+
+Bookshelf:
+SERAPHINE
+A book on art. Of one of my favorite artists, Yoshi taca la mano.
+
+Cat (Morgana):
+SERAPHINE
+I should give her her food!
+(Hands over cat food)
+
+MORGANA
+Meowwww! (Thanks! I'll have it later.)
+
+SERAPHINE
+~sigh~ Now, the memo.
+
+(System Message: [Acquired Will's Memo])
+
+Personal Crystal (PC) Menu:
+SERAPHINE
+A... Personal Crystal?
+
+[Choice]
+
+Artwork
+
+Music
+
+(If Music is selected)
+SYSTEM
+Please input a song number.
+(Entering invalid choice)
+SYSTEM
+invalid
+
+(OST Track-list Selection)
+
+Track 01: Main Theme of Provolone - [ Piano Lesson Edit ] - Composer: JosephSeraph | Time: 20s
+
+Track 02: Main Theme of Provolone - Composer: JosephSeraph | Time: 16s
+
+Track 03: Ghostly Creek - Composer: JosephSeraph | Time: 46s
+
+Track 04: It's Over... - [ Game Over ] - Composer: JosephSeraph | Time: 33s
+
+Track 05: Anxiety - Composer: JosephSeraph | Time: 1m43s
+
+Track 06: Tristezzia - [ Seraphine's small Aria ] - Composer: JosephSeraph | Time:23s
+
+Track 07: Fragile Strong Determination - Composer: JosephSeraph | Time: 1min
+
+Track 08: Desert Walz - Composer: JosephSeraph | Time: 36s
+
+Track 09: Clouds Abound - [ Theme of Eerie I ] - Composer: JosephSeraph | Time:46s
+
+Track 10: Main Theme of Provolone - [ Nostalgia ] - Composer: JosephSeraph | Time: 17s
+
+Track 11: Emotion in Silence - [ Theme of Loneliness ] - Composer: JosephSeraph | Time: 1m17s
+
+Track 12: Goblin Factory - Composer: JosephSeraph | Time: 2m17s
+
+Track 13: A Beautiful Smile - Composer: JosephSeraph | Time: ???
+
+Track 14: Sorcery - Composer: JosephSeraph | Time: ???
+
+(If unobtained track selected)
+SYSTEM
+You didn't unlock this song yet!
+
+Act I: The Rescue of Marina Manor
+
+Scene 1: An Urgent Quest
+
+(Sources: Map0011.txt, Map0045.txt)
+
+Lisa bursts into Seraphine's bedroom, full of high-strung energy.
+
+LISA
+Did anybody say "Will"? My beautiful, incredible, sexy and deep boyfriend?
+
+SERAPHINE
+(Thinking) (fuck.)
+
+LISA
+We need to rescue him, Seraphine. My best friend. I love you so much.
+
+SERAPHINE
+(Thinking) (Well... Fuck. That's all I can think)
+
+LISA
+Let's go, then! <3 Where is he, any idea?
+
+SERAPHINE
+I bet he's at Humaité. Let's try looking there! We need a bus, though, and those aren't cheap. Do you have 380 Gil?
+
+[Choice]
+
+Yes
+
+No
+
+(If Yes or No)
+LISA
+I'll pay for you anyways. I mean, you're my buddy Seraphine. I totally can pay for you.
+
+SERAPHINE
+Can't you just... Teleport us there?
+
+LISA
+Umm... I kinda don't want to kinda screw up. That spell is kinda complex, you know. Anyways it's just a flight there. Knowing miss Welma though it'll be VERY complicated. I guess he's safe and sound, so I'm a bit relieved...
+
+SERAPHINE
+Yeah you know, at least he's eating.
+
+LISA
+STAY AWAY FROM MY BOYFRIEND
+
+SERAPHINE
+Girl... Chill.
+
+LISA
+Uhh, whatever. I'll come with you to the aerodome. Also did you hear the Coliseum is open:? You can train there whenever you want!
+
+SERAPHINE
+That's kinda cool. Are there prizes and stuff? You know, I've never lost a drawing contest.
+
+LISA
+There sure is, miss ego. The coliseum is at São Vicente isle, you can cross the bridge by foot or take an aerobus.
+
+SERAPHINE
+Oh, fine.
+
+LISA
+BUT WILSON IS IN DANGER. LET US GO!
+
+SERAPHINE
+(Thinking) (Sigh she's so "full of energy"...)
+
+LISA
+Also Morgana i'm sorry, you're not coming. It's too dangerous! Stay home, be a good cat. I love you, 'kay?
+
+MORGANA
+Me... Meoww.... sob
+
+LISA
+Leavin'...!
+
+Scene 2: Santos Aerodome & Gonzaga Bus
+
+(Source: Map0005.txt)
+
+Seraphine meets Lisa at the Gonzaga terminal to book their tickets.
+
+LISA
+OH HELLO I MISSED YOU HOW COME YOU LET ME WAIT FOR SO LONG OH GOD I THOUGHT I WAS GONNA DIE YOU'RE HORRIBLE. I LOVE YOU.
+
+SERAPHINE
+(Thinking) ~sigh~ (Man, I think I'll become a Christian.) (Seriously)
+
+LISA
+LESTS GO HEMIGT DIE
+
+SERAPHINE
+Yayaya, go'head! Let us. Umm... I have one question, though.
+
+LISA
+Nan de kana desu you ni?
+
+SERAPHINE
+(what?) Why are gonna... Rescue a person that's safe and sound at home? I don't wanna discourage you, but...
+
+LISA
+Oh, you silly, you don't know his mom. She's worse than any dragon, mightier than any Norse God. And dumber than a door, but that's irrelevant.
+
+SERAPHINE
+I see... In such a case shan't we be more well prepared?
+
+LISA
+She won't hurt us! Let's go, follow me!
+
+They approach the ticket counter.
+
+LISA
+2 Passages for Humaita, please.
+
+TICKET VENDOR
+One second, missy. That'll be 760 GP.
+
+LISA
+F-fine, here it is... ...Seraphine, I really love you, that's why I'm paying for you <3
+
+An old woman with a dog stands nearby and butts into their conversation.
+
+OLD WOMAN
+Why will you take a bus? You look so rich, don't you have a car? Also are you pregnant?
+
+LISA
+Why you people ask such weird questions? I'm just a normal, poor girl.
+
+OLD WOMAN
+DON'T TREAT AN OLD WOMAN LIKE THAT!!! DO YOU WANT ME TO CALL THE COPS
+
+LISA
+I LIVE IN GONZAGA. I HAVE A POODLE AND HER HAIR IS BETTER THAN YOURS.
+
+OLD WOMAN
+WHAT DID YOU SAY
+
+SERAPHINE
+Let's just wait for the bus... ...Bitch.
+
+SYSTEM
+It came!
+
+Scene 3: World Map & Fields Tutorial
+
+(Sources: Map0001.txt, Map0063.txt)
+
+Seraphine and Lisa arrive on the Santos World Map.
+
+LISA
+pant pant pant
+
+SERAPHINE
+Why did you run like that? >:
+
+LISA
+For nothing. Why are you following me?
+
+SERAPHINE
+I dunny... Maybe we could, uh, walk?
+
+LISA
+Oh geez... Fine. Sao Vicente City Centre, here we go! Hey, tell me... ...Do you know about Fields, already?
+
+SERAPHINE
+No... What are they?
+
+LISA
+When you walk around in the World Map... ...You may find a Field. They appear randomly.
+
+SERAPHINE
+Hmm... I see... And what are they?
+
+LISA
+They're like random dungeons, items, etc. Pretty much what their name means... Fields. Most things about them are randomized. Also, most treasure chests and monsters refill after each visit. It's worth seeing!
+
+SERAPHINE
+COOOOOOOOOOOL I CAN GET LOTS OF COOL ITEMS
+
+LISA
+Talk about cool items! Many rare items can only be found via Fields! Actually, the very best weapons and, more importantly, the very best accessories can only be found in the fields! This is nice, considering that when a monster is gone in a dungeon, it's gone forever... ...And grinding in the Coliseum isn't cheap, at all.
+
+SERAPHINE
+You're so smart, errr—
+
+LISA
+Well, let's go!
+
+Scene 4: Inside Marina Manor
+
+(Sources: Map0003.txt, Map0028.txt)
+
+They approach the bridge leading to Marina Manor. Lisa is already waiting, posing as an "Unknown Voice" to Seraphine.
+
+LISA (UNKNOWN VOICE)
+Oh hi Sephine. Great timing. Ma bitch's been kidnapped. I'm going there to save him, wanna make some company?
+
+[Choice]
+
+Yes
+
+No
+
+LISA (UNKNOWN VOICE)
+Great, let's go then. He's trapped at Marina Manor, close to Canal 2. I'm sure you do, don't you?
+
+SERAPHINE
+(Thinking) (Something tells me, her name is Lisa and I know her... We're friends.)
+(Thinking) (HYEY MY MEMORY IS COMING BACK MAYBE? ORZ KAWAIIIII)
+
+(System Message: You are going to Marina Manor, a big manor close to the bridge to São Vicente.)
+
+They enter the manor. Security systems engage.
+
+SECURITY BOT
+...
+...Hostility nearby. Report madam Marina... Report madam Marina...
+...Begin termination program.
+
+Morgana suddenly slips into the dungeon behind them.
+
+MORGANA
+Meow! (I love you. <3)
+
+SERAPHINE
+I remember you now... My beautiful little Morgana! I hope you ate well.
+
+LISA
+She did, I gave her food. sigh poor cat...
+
+MORGANA
+purr
+
+Scene 5: Confronting the Vampire
+
+(Source: Map0026.txt)
+
+In the depths of Marina Manor, they confront the boss: a security vampire minion.
+
+LISA
+Where's Will?!?!
+
+VAMPIRE MINION
+Mwahahaha, prepare to be errad—
+
+LISA
+WHERE IS FUCKING WILL
+
+VAMPIRE MINION
+The time of your souls has ende—
+
+LISA
+I FUCKING ASKED WHERE THE FUCK IS WILL, FAGGOT
+
+VAMPIRE MINION
+Oh whatever, let's end this shall we.
+
+A fierce battle ensues. The vampire minion is defeated.
+
+MORGANA
+Meowowow! (We thrashed that homossexual vampire.)
+
+LISA
+where the fuck is he where the fuck is he where the fuck is he
+
+MORGANA
+Meow! (Look! There's a note.)
+
+LISA
+WHERE WHERE I CAN'T FIND IT
+
+Seraphine picks up the note.
+
+SERAPHINE
+"He's safe and sound, back at home. We dealed with Miss Welma, he went back on. Best of luck! ~ Marina Eargrave."
+
+LISA
+HE'S BACK AT THE HOUSE OF HIS PSYCHO MOTHER WHAT THE FUCK MARINA I HATE HER I HATE MARINA I HATE EMOTIONS I'M OVERFLOWING YOU TOO SERAPHINE YOU'RE HORRIBLE I HATE YOU I HATE YOU I HATE YOU I HATE THE WOOOOOOOOOOOORLD IT ALL SHOULD EEEEEEEND MWAHAHAHAHAHAHAHA. I'M LEAVING.
+
+Lisa storms off.
+
+SERAPHINE
+I remember her better, now. sigh At any rate I don't know this Will but I'm kinda worried too...
+
+MORGANA
+Meow, meomeow. (I'm hungry... )= )
+
+SERAPHINE
+Let's go home, I remember seeing a package of cat food there. I love you, Morgana.
+
+MORGANA
+Mewooooooooot!
+
+Act II: Secrets and Kidnappings (Again)
+
+Scene 1: Will's Secret Visit
+
+(Sources: Map0003.txt, Map0011.txt, Map0045.txt)
+
+Seraphine returns to her room to rest. A knock sounds. It is Will.
+
+WILL
+Hi, Seraphine.
+
+SERAPHINE
+Oh... Umm, hi there! What brings ye here?
+
+WILL
+Uhh... Lisa. We fought, yesterday... For the 1000th time.
+
+SERAPHINE
+I see. She's complicated, you know... ...Well, you sure do.
+
+WILL
+It's not only that. We fought and, well...
+
+SERAPHINE
+Well...?
+
+WILL
+We're single, now.
+
+SERAPHINE
+Oh...!
+
+WILL
+I... Should have expected. She... She said for I to get away from her friends...
+"You're horrible! You're a monster! You manipulating weirdo! Why did you do that to me? I know I'm not the first! And, you know what?! I know I'm not the last, either! Stay the hell away from my friends! You're gonna hurt no one, ya liar creepo! Ye be warned!"
+...I don't wanna get away from you. ):
+
+SERAPHINE
+...Neither do I...
+
+SERAPHINE
+(Thinking) (...Wait.. WHAT?)
+(Thinking) ( ... )
+(Thinking) ( ... )
+(Thinking) ( ... )
+
+WILL
+Why so silent? ...Do you want a hug?
+
+SERAPHINE
+OH COME ON! H-HEY WAIT!
+
+Lisa bursts in, interrupting the moment.
+
+LISA
+AMG WILL ARE YOU FINE
+
+WILL
+I want... To rest...
+
+LISA
+Oh, I see. You don't want my presence, then. You hate me. Just like everybody else. I know you have cheated on me. You're horrible, and I care so much about you! I care so much about you, so much!
+
+WILL
+...
+
+Lisa spots the music playing on Seraphine's Personal Crystal.
+
+LISA
+TAKE OFF THAT SONG NOW, SERAPHINE. THIS IS HORRIBLE.
+
+SERAPHINE
+...Okay.
+
+LISA
+So, where was I...? OH FUCK YOU! I HATE YOU!
+
+Suddenly, a surreal burst of wild laughter erupts.
+
+LISA / SYSTEM
+AHAHAHAHAHAHAHAHAHAHAHAHAHAHA
+AAAHHHH....
+HAHAHAHAHAHAHAHAHAHAHAHAHAHA!
+Ha...
+...Hahahahahaha
+...HAHAHAHAHAHA
+AHAHAHAHAHAHAHA
+...
+AEUHAEUHAUEHUAHEUAHEUAHEUAHEU
+UAHEUAHEUHAEUHAEUHAEUHAUEHAUH
+AUHEUAHEUAHEUAHEUAHEUAHEUAHE
+UAHEUAHEUAHEUAHEUAHEUAHEUAHE...
+
+WILL
+I gotta go home. It's late and my mama's gonna kill me. Well, see you, eventually...
+
+SERAPHINE
+Umm... ...I guess... (Blushing) (why the fuck I'm blushing? He's my bff's girlfriend... i mean, boyfriend)
+
+WILL
+Bye!
+
+SERAPHINE
+B-bye!
+
+SERAPHINE
+W-why am I feeling funny, I wonder...? It's like... I know the reason, but can't remember... Well, it's late, it's time to sleep.
+
+Scene 2: Welma's House of Horrors
+
+(Sources: Map0002.txt, Map0017.txt)
+
+The next day, Seraphine and Lisa go to check on Will at Welma's neighborhood.
+
+LISA
+Well... His house is in the middle of the quarter. It's the sole biggest, mansion-like house of the neighborhood. Let's go!
+
+WILL (from inside/recalled)
+I'm not annoying!
+
+LISA
+So ain't I.
+
+They stand outside the grand but tasteless mansion.
+
+SERAPHINE
+I wonder if there's anyone at home...?
+
+LISA
+Well, this is an RPG, isn't it?
+
+SERAPHINE
+Sure it is, I get what you mean! Nice idea.
+
+They step inside. It is completely quiet.
+
+LISA
+Seems like... ...Nobody's at home...? Odd... Let's check... His house is so awkward... His bedroom - it's retarded - "envisioned" by Miss Welma. Ahahahah.
+
+SERAPHINE
+I don't understand a person who has such a comfy bed, sleeping in the couch. Still, her couch is pretty soft anyways.
+
+LISA
+God, this place is strange.
+
+SERAPHINE
+Like one of Escher's paintings, yes?
+
+LISA
+Seriously, Miss Welma puts me off! Gee. WHERE... ARE... THEEEEEEEEEEEEEEEEEEEEY?!
+
+Lisa runs over to a desk and finds a note.
+
+LISA
+THEY DISAPPEARED! All I found was this note here!
+
+SERAPHINE
+(Reading note) "Dear Wilma, if you want your son back, we request 14.000GP. Come deal with us at the Mellow Forest, north of Humaita. We will be waiting. Come fast, your son's life is in danger. With our best regards, ~The Killers."
+So, he was kidnapped ONCE AGAIN? Oh, please!
+
+LISA
+Let me explain you appropriately... He was expelled from home. By his gruesome mother. He wanted to buy a chocolate dessert but she said he couldn't have it because his family was against the commerce of chocolate. He became enraged, which led to a fight in which he ran away, she screaming at him about how ridiculous he was for liking chocolate desserts, and that he was a shame to the family.
+
+SERAPHINE
+Yeah, but why did we have to attempt rescuing him at Marina Manor?
+
+LISA
+That girl, Marina, is his ex-girlfriend. And she's retarded and stupid. So, she was acting weird and some strange things started to happen. Soon after BAM, no news of him. Curiously enough I was so right she even left that Vampire Minion to attack us, ha.
+
+SERAPHINE
+I see... So that's it. Still, woosh, what a frailboy.
+
+LISA
+No wonder they call me a penniless man, ha.
+
+SERAPHINE
+(Thinking) (wtf) Ha. Let's go, then.
+
+LISA
+Right away! The entrance to the forest should be by the far right of the neighborhood.
+
+Scene 3: The Rescue at Mellow Forest
+
+(Source: Map0032.txt)
+
+They track the kidnappers down in the depths of the Mellow Forest.
+
+LISA
+WILL, THERE YOU ARE!
+
+KIDNAPPER
+So, are you his friends?
+
+LISA
+I'm his fantastically beautiful lo—
+
+KIDNAPPER
+The money? Where's the money, did you bring it?
+
+LISA
+NO! But we brung our feet TO KICK YOUR ASS!
+
+WILL
+Beware! They're .d.a.n.g....^
+Uhh... I think I'll... Pass out...
+
+LISA
+Oh!
+
+SERAPHINE
+Let me cast a healing sp—
+
+LISA
+LET'S HURRY BACK. HE'S WEAK. HE'LL DIE. WE ARE BE FAST.
+
+SERAPHINE
+...Right-o. And you really should train your English.
+
+LISA
+HOCUS POCUS! TRAVELLING FOCUS!
+
+A flash of teleportation light surrounds them.
+
+SERAPHINE
+HEEEY! DIDN'T YOU SAY YOU COULDN'T CAST TELEPORT MAGIC PROPERLY?!
+
+LISA
+He's hurt stop babbling or he will die.
+
+SERAPHINE
+fuck this, whatever.
+
+Scene 4: Soul Magic's Toll
+
+(Source: Map0062.txt)
+
+Following the frantic escape, they rest at Seraphine's house.
+
+SERAPHINE
+Seraphine... I'm fine... Don't worry...
+
+WILL
+Lisa....
+
+SERAPHINE
+The magic she held... ...That was powerful magic. Soul magic...
+
+WILL
+It is sorcery made with one's own life force, is it not...?
+
+SERAPHINE
+Precisely... Which means she went suicidal. I admit, I'm worried too...
+
+WILL
+We have to find a way to stop.
+
+SERAPHINE
+First, we need rest...
+
+WILL
+I'm going to take you home, then I'm heading mine. I'm gonna have a hard time explaining mommy of all these bruises...
+
+SERAPHINE
+(Thinking) (mommy.)
+
+WILL
+Thanks...
+
+SERAPHINE
+We should head home...
+
+Act III: The City Centre & The Shadow of Guarujá
+
+Scene 1: Exploring the City Centre
+
+(Source: Map0040.txt)
+
+Seraphine and Will meet in the City Centre after their recovery.
+
+WILL
+...Is this the place?
+
+SERAPHINE
+Hyeah!
+
+WILL
+Looks pretty cool, let's explore! Do you have anything in particular you want to show me?
+
+SERAPHINE
+You bet! The shops the screen just panned over! They're very unique, commerce in the city centre is wild and bustling!
+
+WILL
+Wooooooooooooooooo! I wonder what sort of preciousnesses we'll be able to buy...
+
+SERAPHINE
+Watch out, though. Some shops sell really bad stuff. Gotta have a keen eye! Although some stuff they sell is awkward, overall it's good to try! You, uhh... Look kinda pretty.
+
+WILL
+WHATEVER.
+
+SERAPHINE
+I heard they even sell books there. But anyways, books only teach some magic, others can only be gained naturally. Kiss me... ...Do you know this song? It's a cool song by Sixpence None the Richer.
+
+WILL
+I SEE IT MUST SOUND GOOD NOW. FUCK YOU.
+
+Scene 2: Dark Rumours of Guarujá
+
+(Source: Map0040.txt)
+
+Will pulls Seraphine aside near a local shop.
+
+WILL
+(I wonder if Will has anything interesting to show me still. This place is kinda boring.)
+Oh wow... I was talking to some people and I heard a very strange rumour...
+
+SERAPHINE
+Hm...?
+
+WILL
+A dark castle. Warped at the back of the isle of Guaruja... They say a witch is spreading chaos up there. It's close to the Morrinho area.
+
+SERAPHINE
+Oh...
+
+WILL
+I wonder... ...Could it be... ...Lisa?
+
+SERAPHINE
+Yes... She was really hurt. I could see it in her eyes... I just don't know where to stop, with the jokes...
+
+WILL
+That, and she's a complete wussy drama queen.
+
+SERAPHINE
+But, well, I'm her friend... And you are—
+
+WILL
+Were.
+
+SERAPHINE
+You were her boyfriend. You need to be more understanding, you know...?
+
+WILL
+Oh no, not you too.
+
+SERAPHINE
+She's complicated, but...
+
+WILL
+I can understand...
+
+SERAPHINE
+She's really dear to me. We've been through a lot. Through the smiles, and the tears... Well. I guess we should check it out, right?
+
+WILL
+...I guess.
+
+SERAPHINE
+...Right! Let's go...
+
+Act IV: The Mournful Castle
+
+Scene 1: The Encounter
+
+(Source: Map0052.txt)
+
+They reach the dark summit of Guarujá, finding Lisa inside the silent halls.
+
+LISA
+...Hello there. I missed you... ...Ha, ha, ha. How has it been? Are you... Having fun?
+
+WILL
+We're fine, Lisa. We're just worried about you. What's with the dark castle stuff anyways?
+
+LISA
+...Dark? It's not a dark castle... ...It's a mournful castle.
+
+WILL
+So... That's why you came? Because you're "worried"?
+
+SERAPHINE
+Yes, Lisa, that's exactly why we came. I see you're fine. So, farewell.
+
+WILL
+Farewell not! She's obviously not fine, can't you use a bit of sensibility? Lisa...
+
+LISA
+Leave? You think you can leave? What a joke. You will suffer. Suffer what I do everyday. You will feel my pain. You, and all of the world. I don't have family, I don't have friends. I don't have anyone I should care for. And in the end... Everyone is like that, is it not?
+
+WILL
+Oh!
+
+SERAPHINE
+You're... ...You're my friend, Lisa... ...Aren't you?
+
+LISA
+I- I'm sorry... Friend...? We're... Friends? Hahaha, what a JOKE!
+
+WILL
+Let's leave, please.
+
+LISA
+You're NOT leaving! Look... ...Look at my powers, now... ...Look at my magic...
+
+Scene 2: Demise
+
+(Source: Map0060.txt)
+
+Lisa channels her final, world-ending incantation.
+
+LISA
+Look.... ...Glance at the wonders of soul magick...
+
+WILL
+S-SOUL MAGICK?! Y-you... I... I didn't think it was possible! H-how do you still live?!
+
+SERAPHINE
+You should be more concerned with your lives, right now... Please Lisa, STOP!!!
+
+LISA
+N.O. E.S.C.A.P.E. ...It is time. For the world to meet its demise. We are all tired, aren't we...? Farewell...
+
+(System Narrative Output:)
+(and with this sorcery, this world is no more. The magic thread that once bound this world has broken and now nothing is left, except for the wandering souls and matter that were used for the forging of such a world.)
+
+(Seraphine is safe. Everyone. Drifting through the void in form of absolute nothingness...)
+
+The screen fades completely to black.
+
+SYSTEM
+The End.
+
+Appendix: Exploration Dialogue, Loot, and Side Areas
+
+Welma's Mansion Examinations
+
+(Source: Map0017.txt, Map0018.txt, Map0019.txt, Map0020.txt)
+
+Door: "A door of very bad taste... ...Okay i'll stop."
+
+Paintings: "Some paintings of very bad taste."
+
+Kitchen Food: "All manners of badly cooked food. At least her freezing witchcraft is half-decent."
+
+Pantry Books: "Expensive cooking books. She can't read, apparently."
+
+Childhood Portrait: "This seems like it's Will as a kid. Hahaha. Hahahahahahahaha."
+
+Workout Gear: "I train a lot."
+
+Computer: "An expensive Personal Crystal. Although this PC is expensive, it seems to work pretty bad."
+
+Table/Desk: "A table of very bad taste."
+
+Cupboard: "An empty cupbeard. I mean, cupboard."
+
+Wardrobe ugly wear: "Lots of ugly, unfashionable wear. Ironically, they all look expensive."
+
+Bedroom size: "The size of this bedroom... This is ridiculous."
+
+Bathwater: "Purified water for a crystal-clear bath."
+
+Rest check: "I believe I'd do best not to rest here."
+
+Wardrobe weapon: "'This would do best to be away from her.' Found a Long Sword."
+
+Unreachable Flasks: "Ugh, there are a few flasks back there but I can't reach it... ...Maybe someone else -- no, nonono. Let's forget that item rite there"
+
+World Map Restrictions
+
+(Sources: Map0001.txt, Map0002.txt, Map0006.txt)
+
+Santos Aerodome: "Santos Aerodome is off-limits."
+
+City Centre: "City centre is off-limits."
+
+Gonzaga: "Gonzaga is off-limits."
+
+Aristotle High: "Aristotle High is off-limits."
+
+Playaplaza: "Playaplaza is off-limits."
+
+Santos Ferry: "The ferry is broken..."
+
+Guaruja Ferry Route Dialogue:
+SERAPHINE
+To get to Guaruja, you need to take the ferry, in Santos. The monsters there are quite strong, however. Not to mention, with a dark castle and all...
+
+WILL
+I see...
+
+SERAPHINE
+We're gonna do fine! I'm here.
+
+WILL
+I'm sorry, but I have almost triple your Hp, if not more... So don't come with that.
+
+SERAPHINE
+FINE! Ugh.
+
+Key Items & Divine Offerings
+
+(Sources: Map0026.txt, Map0032.txt, Map0039.txt)
+Throughout the game, historical treasures can be collected and offered up to the gods.
+
+Collar of Anastasia: "You found the Collar of Anastasia! Do you want to offer it up to the gods? [Yes/No] -> You offered it up to the gods! Yay! / Fine, it's yours."
+
+Ernest's Pendant: "You found Ernest's Pendant! Do you want to offer it up to the gods? [Yes/No] -> You offered it up to the gods! Yay! / Fine, it's yours."
+
+Blade of Beasts: "You found the Blade of Beasts! Do you want to offer it up to the gods? [Yes/No] -> You offered it up to the gods! Yay! / Fine, it's yours."
+
+Theorgia's Earring: "You found Theorgia's Earring! Do you want to offer it up to the gods? [Yes/No] -> You offered it up to the gods! Yay! / Fine, it's yours."
+
+Bracelets of Chloe: "You found the Bracelets of Chloe! Do you want to offer them up to the gods? [Yes/No] -> You offered them up to the gods! Yay! / Fine, it's yours."
+
+Diadem of Celia: "You found the Diadem of Celia! Do you want to offer it up to the gods? [Yes/No] -> You offered it up to the gods! Yay! / Fine, it's yours."
+
+City Centre Shops & Pickpocketing Interactions
+
+(Source: Map0040.txt)
+
+Shop 1: "Welcome to my shop! You'll have no regrets! Tee hee. Aww... They're all 100% homemade!"
+
+Shop 2: "Welcome to my special Attack Item shop! These are very rare! Make a good use. You're not gonna see anyone else selling these!"
+
+Shop 3: "Welcome to my shop! I have some coooooooll stuff I found in my mama's bedroom! Lots of strange books. But they're cool! Awwwwww you're really gonna regret not buying that stuff! It's so awesome! And like, It's rare!"
+
+City Centre NPC Steling / Interaction:
+
+NPC 1 (Dreary wind): "Stole Prophet's Bracelet! I feel a dreary wind..."
+
+NPC 2 (Fun girl): "Hi loves, do you want some fun?" -> Will: "Heheheh, she's kinda... Pretty..." -> Seraphine: "NO, THANK YOU." (Stealing: "Stole 24 Gil! H-hey!") / "You don't have to be so rude."
+
+NPC 3 (Candy kid): "Lalala, I have candy, you can't have my caaaandy, lalalalala!" -> "You stole Rare Candy!" -> Kid: "YOU'RE HORRIBLE. I HATE YOU. I'M GONNA TELL MOMMY."
+
+NPC 4 (Funky wares): "Stole 132 Gil! Some of their wares are kinda funky but I like buying here."
+
+NPC 5 (Sneezer): "Aaahhhh.... ...CHOOOOOOOOOOO! Sorry... May God bless you." -> "Stole Holy Cross! May God bless you!"
+
+Local Shops & Quirky Characters
+
+Humaitá Shopkeepers (Source: Map0009.txt, Map0010.txt):
+"Welcome to my Armory / Relic shop. Please do come again! This isn't Gonzaga you know. You actually CAN afford to spend your penny here."
+
+The Talking Cactus (Source: Map0015.txt, Map0016.txt):
+"Herlo, I'm a talking cactus. Whaddaya want?" / "Me wants sell armor." / "I sell some thingies."
+
+Alex the Stats Master (Source: Map0042.txt):
+"I'm Alex... I see you are a fighter, Seraphine. Are you not from these lands? I reckon a strange energy... ...As if outwordly... ...Nonetheless, Seraphine. I am a Master. Bring me raw Materials and I'll aid you, even up your stats." / "Hmmm... Bring me something interesting, ok?"
+
+The RMVX Default Gags (Source: Map0049.txt):
+
+Default 1: "Hi there. I'm the gayest character of RMVX's defaults."
+
+Default 2: "I hate men, they're such pervs."
+
+Default 3: "Meow, do you want some purr-purr?"
+
+Default 4: "It's so sad to be all-alone... ...Do you wanna be my bride?"
+
+Default 5 & 6: "We approve gay marriage!"
+
+Coliseum Registration Desk
+
+(Source: Map0029.txt)
+
+COLISEUM RECEPTIONIST
+"Hello, do you want to enter in a tournament battle? You're currently ranking \v[04]. Price for participation is \v[01] GP."
+
+[Choice]
+
+Yes, I do.
+
+Absolutely not.
+
+(If Yes, choose Mode)
+
+[Choice]
+
+Latest ranking available
+
+Sequential Battle [BUGGED]
+
+Pick Manually
+
+Other
+
+COLISEUM RECEPTIONIST
+"Please take note that we ask an additional fee of 100 Gil per battle, in this mode. Do you still accept?"
+
+[Choice]
+
+Yes
+
+No
+
+(Selecting Number of Battles)
+COLISEUM RECEPTIONIST
+"Then please pick an amount of battles. Please don't pick more than you can pull off, I cannot assure your safety! This makes for a total of \v[09] GP."
+
+(If too poor)
+COLISEUM RECEPTIONIST
+"I'm sorry. It seems like you cannot afford it. You don't have the money to participate, sorry. But your ranking is \v[04] and the price is \v[01]."
+
+(Accepting details)
+COLISEUM RECEPTIONIST
+"Do you accept this price? [Yes/No] -> You will fight \v[09] battles. Please, pick the first battle ranking. ...Let the battles begin!"
+(Post-Victory)
+"You did a splendid job! Please, come back soon!"
+
+(Selecting Other/Locked Content)
+COLISEUM RECEPTIONIST
+"Currently there are no [OTHER] modes unlocked, nor are there ways to unlock them, in this demo. Sorry."
+
+Ability & Item Chest Manifest
+
+(Sources: Map0031.txt, Map0038.txt, Map0066.txt, Map0071.txt, Map0075.txt)
+
+Chest Trap (Mimic): "The chest is a Mimic! You found a Blackberry! / You found a Phoenix Down! / You found a Remedy! / You found Ambrosia! / You found Liquor! / You found Sand Walnut! / You found Wood Walnut! / You found an Elixir!"
+
+Dungeon Treasures (Joke Chest): "You found 9999999999 Gil. Joking, the max possible is 99.999... So you, uh, found a Raspberry. You found a Blueberry. You found Blueberryx5. You found Blackberryx2. You found Aquaberryx2. You found a Pearl. You found a Quartz. It's empty. jk. You found a Lapis. You found Eau de Toilette. You found Ambrosia. You found Wood Walnut."
+
+Abilities Unlocked:
+
+Lv.0 Peep: "You found the ability, Lv.0 Peep!"
+
+Spare Change: "You found the ability, Spare Change!"
+
+Sing: "You found the ability, Sing!"
+
+Blue Magic: "You found the ability, Blue Magic!"
+
+Health: "You found the ability, Health!"

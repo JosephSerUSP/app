@@ -1,0 +1,290 @@
+PROVOLONE 3: PRAY TO HEART
+
+[Note 1]
+Provolone is open to visitors. 
+Is this a prequel or a postquel? Don't know. 
+Far ahead in the future. Seraphine is praying somewhere far. 
+
+The player embodies this time not a vessel of myself as always but a vessel of themselves.
+As such, they're legitimately foreigners in this world.
+
+Like Ruins of Provolone, this is an exploration game. 
+It doesn't tell a particular story, but rather an observation of many a small story.
+
+While one was made for myself to look at things past, I think this one 
+might be made for someone else. But for myself too. 
+
+More importantly, it's a tool not only to look at myself but to look at the world.
+Yet still it is all unequivocally and sincerely me.
+
+[Note 2]
+In the end Fiel is a proxy of me just like Seraphine and the Mute Man. However, there is an attempt to create a more indirect and detached proxy to be able to provide a different viewpoint for the player. 
+Fiel is a constructed identity, in-game, although he is unaware of it. He's Seraphine. 
+
+In terms of it being an exploration game, it is nevertheless a JRPG at its core, but think one that rewards exploring through onirical environments rather than a linear storyline such as Provolone 1. In Pray to Provolone, you can roam and unfold several stories. 
+
+[Note 3]
+Fiel and Coeur's relationship should feel real. The world should feel initially cozy and draw you in. It's an exploratory game but it's a narrative, and one that wants the player's immersion and empathy. I want to steal the player's heart. Fiel's and Coeur's relationship should feel at least as substantial as Cloud's and Tifa's.
+
+[Note 4]
+Regardless of the ending, a meteor can be seen approaching The Planet. It represents that while we are alive, a new crisis is likely to bloom, and as such we need to cherish the moments of peace. Reminiscent of the fatality of the recurring Sin in FFX, and a reminder that, while God (the author) is still alive, Provolone 4 WILL exist. And Provolone 5, and so forth. To live is to process and understand. 
+But yeah. I think that's it. Pray to Provolone needs to have the peaceful, loving moments between Fiel and Coeur. It needs to feel idyllic a bit. Juno needs to feel like home. Coeur and Fiel need to feel like they've been friends for a while - even if neither has existed for long, although, perhaps they did. 
+The world needs to breathe, feel colorful. A bit pink. But green, yellow, blue. It needs to be sweet before it ends. And then begins anew. 
+I'm aware of the dichotomies at play here; Wanting this to be exploration driven but also feeling like making a linear plot; Wanting the player character to NOT be myself, to be a stranger to the world, then making Fiel, which is really just a possibility of an idealized younger me. Perhaps it is best that I let go of the intellectual drive for approachability and embrace what my unconscious is wanting me to do by presenting me with such characters as Fiel.
+
+
+[Note 5 ??/07/2025]
+ I make art so that it is seen. I write diaries so that my words don't die. I'm afraid of them being read sometimes, but that's how things are. 
+
+[Note 6 - 05/09/2025]
+Name changed to Provolone 3: Pray To Heart. Seems more commercial and a statement - I want it to be a Steam game so that's the right idea.
+
+[Note 7 - 07/09/2025]
+I was thinking at some point it would be good for the characters to "realize" (incorrectly) that they don't exist. This being a cutscene. It then cuts to a video of me acting as the characters and breaking character. Very End of Evangelion Komm Susser Tod scene-ish.
+
+[Note 8 - 18/09/2025]
+I think I want a flower watering minigame. Or a flower raising minigame or something. Maybe some spots allow you to water flowers. 
+It's also Seraphine's whole thing - her Aerith-like cottage is blooming with flowers. 
+This is because of this thing I told Flavio - I asked him whether he liked knowing that he was so loved that people (me) miss him when he's gone. He answered he doesn't like it, and rather prefers to be a ghost (a theme I also want to explore); "Being loved means I have responsibility. I don't like having responsibility" - to which I told him, jokingly, "you don't need to have responsibility with me! Wait, no. Jessica'd kick me in the face 3 times. Marco, 4. Pri, she'd shoot me with a Tiro Finale". - "But you", I told Flavio, "are like a beautiful flower blooming in my garden I feel I must water. They're rare."
+
+I was thinking about whether to add "limit breaks" but I find them kind of too much. It's a whole new type of command and the mechanic isn't even that interesting, at least not in this system. But FF6's "desperation attacks" seem minor and unintrusive enough to be worth a shot - skills that sometimes substitute normal attacks. 
+
+[Note 9 - 01/10/2025]
+A-Types have been introduced. They are summoned beings - A-Types means Archetypes - that the party can equip, whose power they can channel. They have their own stats, and through Compatibility they share part of those stats with the equipped character. 
+
+
+
+Some interesting ideas from ChatGPT: Little quip from characters during their action selection menu. The main menu, instead of showing a full portrait, could show the character sprite inhabiting their own little room. 
+
+Characters:
+Playable:
+>Fiel
+A young bard with a penchant for healing magic. Possessed by Seraphine.
+Game opening is from Fiel's mom's POV. She's finishing breakfast and calls him - "Fiel! Breakfast's ready!", and he comes rushing downstairs. That's when you control him. Fiel's mother is clearly some sort of machine or robot. She does seem to perform the role of a sweet, caring mother to a fault, however. Fiel's reality and self are manufactured, and his existence is one of if not the core of Seraphine's prayers. This is why his mother is robotic. 
+Commands: 
+!Fight 
+!Sing (heals HP to the party. Conditional extra effects. Very similar to Final Fantasy's Pray.) 
+!Magic (Initial spells: Aero, Blink, late spell: Holy Wind) (Wind magic can disarm some particular effects like smoke.)
+
+>Coeur / Based on real life Flavio, whom I may be able to call my best friend, whom I feel a strong physical attraction to which I would not dare call a crush as I do actually know him quite well, someone who has a deep shared history with me and the only friend I've truly cohabited with at 2 different points in my life - now and 12 years ago. He's happily engaged.
+Fiel's childhood friend. R-Series Type. Knocks on Fiel's door at the beginning of the game.
+At some point, Coeur, overtaken by his R-Series instinct, might succeed in murdering Seraphine, in a scene similar to the murder of Aerith Gainsborough on the hands of Sephiroth. Fiel is absent when visiting Seraphine - the player controls her instead. 
+Commands: 
+!Fight 
+!Flex (Heals HP & MP & buffs self's STR. 25% chance of follow up skill: Randomly affects one ally or foe; on foes it inflicts Charm, on Fiel it makes him blush and increases his Healing Power.), 
+!Magic (initial spells: Thunder, Blind, Silence).
+Passives: 
+Lionheart - Raises Critical damage. Hitting the button prompt at the correct time guarantees a critical hit.
+Spellblade - Casting spells buffs own's physical attacks with an after effect of that spell. EX. Fire = Follows up basic attacks with a weaker Fire, Cure = Follows up basic attacks with a weak Cure on the lowest HP party member. Requires pulling Lionheart off. 
+Nobunaga's Descendant - Raises STR when wielding a single weapon on both hands. Reference to Flavio's 'oda' surname. 
+
+>Frei [Blk Mage / Painter] / Based on real life Marco, a friend who's an university colleague and whom I do crush on and who supports me, despite or perhaps because of how weird I seem to him. He's happily engaged.
+A member of the Academy. Quite timid and sweet, he commands a keen sense of fashion.
+Commands: 
+!Fight
+!Sketch - Turns the enemy into a painting. The painting is a consumable item that usually replicates one enemy's skill.
+!Magic (initial spells: Fire, Osmose, Bio)
+
+>Lotti [White Knight] / Based on real life Francesco, a friend who's struggling with crippling depression and whom I feel attracted to, though it's mostly dealt with. He's happily engaged.
+A member of the Guild. Detached and initially distant, he's sweet and quite out there. Intensely depressive, which contrasts his often bright disposition and attire.
+!Fight
+!Shut Off (?) - In exchange for managing his debuffs, he skips a random amount of turns.
+!Magic (Cure, Swap, Erect[This game's version of Protect])
+Passives:
+Encroaching Shadow - something bad happens during battle. It keeps getting worse. Shut Off deals with it. What this is, mechanically, I'm yet unsure, but it's akin to how depression slowly creeps up. 
+
+>Lei [Ninja] / Based on real life Rayane, who is Flavio's girlfriend and someone I can't help but feel envious of.
+Coeur's girlfriend. Her equipment can't be changed. Only very rarely in the party.
+Commands: 
+!Fight 
+!Throw 
+!Ninjutsu (initial: Healing Pill, Suiton, Mirage)
+Nobunaga's Bethrothed - Raises AGI when dual wielding. Reference to Flavio's 'oda' surname.
+Pragmatic Mind - Immune to Charm. Raises INT at full HP.
+Muscle Memory - If performing the same action that she has performed last turn, she has a chance to instantly act again. The longer she does this, the higher the chance becomes. 
+
+>Edgar Crow [Time Mage / Summoner] / based on dearly belvoed real life Crowno / Victor, who used to call me best friend, whom I wrote a 20 page comic love letter to and who reciprocated then ghosted me, but is still "friends" with me somehow. He's happily engaged.
+Commands:
+!Fight
+!Call - Calls a random summon
+!Magic - (initial: Slow, Haste, Comet, Regen)
+
+NPC:
+>Queen Machina [ M-Series Type ]
+A protocol for running the underground kingdom. 
+Pallachia is an under layer to Sao Paulo, with a parallel government. In the heart of Pallachia is Queen Machina's throne - behind her throne a large robotic figure of ME looms, frozen in time, contrasting her presence. It is an actual, real 3D scan of me, grasping the platform in front of queen machina.
+Queen Machina being an M-Series echoes the apparent simplicity of my struggles in the eyes of my own Mother. Machina can't understand the nuance or the challenges that arise from the nature of things. 
+
+>Juno [ M-Series Type ]
+Fiel's Mother, a mechanical creation capable of idealized motherly love. She provides him with a gentle, nourishing environment when it is under her power. She is also very powerful in battle, but that never becomes relevant.
+Visual inspirations are Jenova Doll and the image of Mary.
+
+>Seraphine [Provolone]
+An isolated woman living in a secluded hut. Her prayers manifest the existence of Fiel - when visiting Seraphine's house, Fiel's forced out of the party. Her prayer also keeps Will and Lisa alive and well - unlike the state they were in in Ruins of Provolone - even though the objects they represent in my psyche no longer exist in real life in any appreciable manner - it has been over a decade since I've last seen Wilson and Elizandra. Moreover, her prayers do something else, even. Naturally, she is central to the game's narrative.
+Seraphine's death, if it happens, has deep implications to all that she manifests her prayers for. However, Seraphine is undying. It is only by the physical destruction of God that Seraphine may truly die. She will go on and will exist in Provolone 4, 5, 6. 
+
+>The Mute Man [Ruins of Provolone]
+A traveling bard. The protagonist of Ruins of Provolone.
+
+>Bell [Resonate]
+A teenager girl with blue hair. She's girly yet tomboyish, with long blue hair. Her arc in Resonate revolves around her deep mistrust of others, which she learns to overcome. Proxy of me?
+
+>Rose [Project ROSE]
+A student. Oldest Proxy of me.
+
+>Misery [Project ROSE]
+A student. Proxy of Nicoly/Ninnie, someone whom I haven't seen in at least 15 years.
+
+>Liza [Provolone] & Will [Provolone]
+They work in a memory-related facility, such as a museum. They recognize Seraphine in Fiel, but choose to say nothing of it. In the end, they're kept alive due to Seraphine's prayers.
+>Princess [Princess The King]
+Persona: A self-proclaimed royal, elegant and commanding. Wears a flowing gown and wields a ceremonial sword.
+Personality: Eccentric, composed, and authoritative, never breaking her royal persona. Internally, she is resourceful but bears mysterious complexities.
+She likes mirrors. 
+She NEVER breaks her royal persona, this must be emphasized. 
+Despite her Princess act, she avoids demanding respect through direct orders. For example, she would not demand someone to bow, but would merely pretend as if they were bowing. This, allied with Oswald’s part in the act, lends her credence.
+Princess’ construction of her own persona/reality is trans commentary. Made explicit by the existence of Adam.
+The princess's identity is not undone or proven “fake” by the story’s final act. She maintains it and that is part of her power. Typically, the hero “embraces who they truly are,” but here, performance is the truth.
+
+>Zophia [Princess The King]
+Design: Thick spiral glasses, short, wavy teal hair, black skin. Wears a puffy yellow jacket, a white dress and red shoes. 
+Personality: Analytical, nervous and socially awkward, but inquisitive and extremely bright. Autistic?
+Inspired by Yamazaki from Cardcaptor Sakura, Umino from Sailor Moon and Fuu from Magic Knight Rayearth.
+Bonds with Princess over their fujoshi antics.
+an “Become Princess” somehow, either as a joke or as a serious fixation. This is meant to have a dimension of commenting on how black characters are often relegated to deuteragonists or support characters. Zophia then does become the protagonist of all paths of the story at some point.
+
+>Lydia [Records in White]
+A curious girl. Black with spherical ponytails and a little white dress. She learns alchemy and witchcraft, to her parents' chargrin.
+
+>Sigrid [Heaven's Door]
+A blonde archer. She had no character in [Heaven's Door].
+
+>Monche [Resonate]
+A humanoid rabbit, approximately 145cm tall. He is kind, loving and deeply insecure of doing things by himself. His arc in [Resonate] touches on themes of learning to trust on oneself, people-pleasingness and becoming an adult.
+
+>Agni [Resonate]
+A young boy prone to bursts of anger. His arc in [Resonate] touches on themes of controlling and understanding his own emotions. Agni is a proxy to my brother, Arthur.
+
+>The Oracle
+She can be spotted several times throughout the game, 
+and offers advice and other things in exchange for Real. 
+
+>Coppins
+Tiny (20cm tall) Hymenopteran pixie-like beings that live in small city dwellings. Their homes are generally made within holes in old structures, or by applying cement and concrete-like substance to surfaces in remote or hard to reach places. Their reliance on modern, human-like architecture, as well as technology and labor embody post industrialism's anxieties and isolation.
+
+>Puru⭐ (Pri)
+A studious little pixie. Acts very inside the box. She works a boring but well paying corporate job and dreams of another life. 
+>Fura🔥 (Flavio)
+A studious little pixie. Acts very outside the box. He is a tinkerer and inventor, constantly figuring new ways and paths, yet still...-
+>Tifa💧 (Tiffany)
+A studious little pixie. Acts quite inside the box. She is an artist and yet struggles to make art and struggles with purpose and practicality. 
+
+>The Giber
+Unintelligible little beings that hold untold wisdom. They speak a language called Gibberish. Inspired by hearing someone describe a minority language as Gibberish, instead of recognizing it as its own complex vernacular.
+Fiel: "What's it trying to say?" (another character) "...It's Gibberish." "Gibberish?" "The language of the Giber."
+
+>Zellus 
+A fatherly/brotherly presence made manifest in some of Fiel's dreams. Proxy of my uncle, Zé Luiz. 
+
+>M-Series Type 
+M for Mother. Archetypal androids. They are a proxy for both my own mother and my own motherliness and care. They are usually purely mechanical and straightforward, lacking in complexity and nuance inherent to humanity. 
+
+>R-Series Type
+Organo-synth individuals. A literal army of proxies imbued with the power to break the world's Heart through lowering its guard. Their special power is to disarm barriers and gain privileged access to restricted areas.
+Most R-Series are proxies of my ex and crushes.
+
+If looked from a certain psychoanalytic lens, M and R series types could be seen as the Mother and the Father - a convenient archetypal pair. But, seen as I have no relationship to my own male guardian, the R-Series makes more sense as proxies of men relevant to my love life - and that is the way I design and create them.
+R and M-Series Types are relatively rare - R-Types often but not always profixying individuals I know in real life, and M-Series' embodying a very small aspect of my relationship with my own mother, the concept of motherhood, or my own maternal impulses. 
+
+>God
+Me, the one typing this. 
+Everything in this game exists out of my own creative act, intentionally or not. 
+
+Locations:
+
+>Underground -- Home of the internal. Residents of the Underground do rarely explore the surface, but it's inconvenient, laborious and exhausting.
+>Fiel's House
+Where the game opens as Juno prepares Fiel some breakfast. Where is it? The first thing Fiel does is visit Queen Machina. Perhaps it is in São Paulo underground? Mirroring Aerith's house with her surrogate mother.
+
+>Les Quartiers / 近所
+A Guild that works under the jurisdiction of Queen Machina. Fiel and Coeur first undertake some missions here, before they impress the guildmaster and are sent to Queen Machina. 
+It's where the bulk of the game's missions take place, but the Climax happens away from here. Perhaps Queen Machina is disabled for the second half of the game.
+
+>Underground Palace
+Queen Machina's seat. In the heart of the palace lies a frozen mechanical statue of God.
+
+>Metro
+A complex system of underground tunnels leading to different locations. Despite being underground, it is generally not accessed by the inhabitants of the Underground but by the people of the Surface world.
+An abandoned part of the metro houses Deathtrain, a dungeon and boss fight. 
+
+>??? -- Where the true unconscious lies.
+
+>Seraphine's House
+A cottage in a remote location, surrounded by flowers. Reminiscent of Aerith's House in FFVII. 
+
+>The Heart (temporary name)
+The core of the world of Provolone. A metaphysical nexus of the very center of the Author; Me; God's being. R-Series have an unconscious urge to come to this location. Seraphine's prayers provide effective but perhaps pernicious protection. 
+
+>Terra Somnus - The name of the underground world, where Fiel's from.
+
+>Surface -- home of the external and the other. Inhabitants of the surface are usually entirely unaware of the underground. Generally, locations in the Surface are proxies of real life locations. For instance, the entirety of Provolone took place in the Surface. Ruins of Provolone  takes place mostly underground, with the real world locations it has "sunk into" the unconscious world. 
+
+>The Night Sky
+"Are there other Worlds...? Other Gods...? There surely must be. I won't ever know."
+It's the echoes of these other worlds and gods that frot into the world of Provolone and give rise to everything. From proxies of others to the very act of self perception, the self wouldn't exist without the Other. 
+The Night Sky can almost exclusively be seen from the Surface alone. Its influence is from the outside in.
+
+>The City That Sleeps
+Cemetary. Hardly any quests or plot beats happen here, but several characters can be found here occasionally. Unhappy with the name.
+Home to three superbosses: 
+Zellus - Proxy of my late uncle. 
+Gildette - Proxy of my late grandmother. 
+Morgana - Proxy of my late cat. Named after the famed witch. 
+
+>University
+The grand academy, a fortress city. 
+
+>Libertas
+The Chinatown. A vibrant, diverse neighbourhood.
+
+>Train Graveyard 
+Related to the Metro system. More like FF6's death train than FF7's train graveyard.
+
+>Ancient Site
+An optional, extremely difficult dungeon. It can be slowly unlocked through the game, it's layers opening up as the game progresses - Revisiting it several times is recommended for all the powerful loot.
+In it lies remnants of long forgotten civilizations and people whose names have been lost to time.
+It is the burial site of the collective unconscious, where the primeval human resides within every soul - as such, every world, such as the world of Provolone, has a relatively similar Ancient Site - it is something that predates the worlds themselves. It is not a place of activity but a place of origin.
+Exists in a small desert island with not much else. 
+Ancient Site exists in the Upper world.
+
+>Yet To Name Village (Samarcand? FFX reference? Too on the nose maybe. )
+The other thing in the small desert island; A village severed from the outside world. Some residents are odd and say cryptic things; Others are people who were spirited away here and have no idea how to return home.
+They are physically unable to leave.
+
+>Sewers
+The first dungeon. It has several locked doors that can only be unlocked later; this MAY be the site of a randomly generated 100 floor dungeon that goes down. It's a place that can lead into the active unconscious. 
+Via [To The Heart]:
+The 100 floor dungeon. Largely inspired by Via Infinito on FFX-2. 
+Notes: 
+-Rooms are picked from a list of random rooms. This can repeat. We should implement a moderately sophisticated algorhithm to prevent too much room repeats: The last 3 room types should be blacklisted, and we should use some weights to push unused rooms into instantiating.
+-Enemy levels scale with Floor.
+-Treasure is mostly random.
+
+BOSSES:
+-Wererat (Sewers?)
+A commanding, tall ratman that controls hordes of rats. The first mission. 
+Based on a nightmare I had that I was SA'd by an enormous rat man repeatedly, which itself may have had something to do with the fact that I kept telling Flavio I wanted a pet rat. 
+
+-Deathtrain
+
+-Demon Wall (Ancient Site, 1st boss)
+The devilish wall that guards the entrance to Ancient Site. Ambushes the player.
+
+-Mimir
+The great sleeping giant
+
+THINGS
+>Ehg
+
+
+

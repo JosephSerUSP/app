@@ -1,0 +1,372 @@
+Ruins of Provolone - Immersive Script & Map Analysis
+
+Below is the objective transcript of the extracted game script, mapped to the technical events, asset swaps, and variable changes executed by the game engine, with raw coordinate and layer configurations omitted for readability.
+
+ACT I: THE GUEST ROOM (Internal Map Area)
+
+$$Engine Event: Player Initialization$$
+
+The player's movement is locked to an unskippable sequence, and their sprite sheet is set to Actors1.
+
+$$UI Event: Box Alignment$$
+
+The message box is centered and set to transparent.
+
+NPC1 (Face: "NPC1"): "..."
+
+$$Audio Event: Background Music$$
+
+The game plays "Bowie_Warzawa", likely a MIDI rendition of "Warszawa" by David Bowie.
+
+NPC1 (Screaming): "AH!!"
+
+NPC1 (Screaming): "AAAAAHHHH!!"
+
+$$UI & Sprite Event: Senses Overwhelmed$$
+
+A background container is displayed with NPC1 rendered as a black silhouette. Both elements are flagged to shake along with the screen.
+
+Narrator (No Face Graphic):
+"Your body screams uncontrollably. You're in shock. The senses are overwhelmed. You can't understand where you are."
+
+$$Visual Transition: Camera Shifting$$
+
+The background container fades slightly as NPC1's sprite transitions from a silhouette to full color.
+
+$$UI Event: Box Alignment$$
+
+The message box shifts to the bottom of the screen.
+
+???? 
+
+$$Seraphine$$
+
+ (Face: "NPC1"):
+"Awake, are you? Well, hello. It's been a while since I've last seen another visitor."
+
+$$UI Event: Box Alignment$$
+
+The message box aligns to the middle of the screen.
+
+Player: "Aaaa...AAaAaaAAAAAaaAA!!"
+
+$$Visual Transition & UI Alignment$$
+
+NPC1's sprite briefly resets to a silhouette before shifting back to full color. The message box resets to the bottom.
+
+???? 
+
+$$Seraphine$$
+
+ (Face: "NPC1"):
+"Calm down. Let's breathe. I know this is can be a bit hard. Here, do as I say:"
+"Inhale. No need to fill your lungs. Pay attention to your breathing. Ok?"
+"Now exhale. Slowly. I'll do it with you. Do it as slowly as you can."
+"F...f...f...f...f...f...f...f... f...f...f...f...f...f... f...f...f..."
+
+$$UI Event: Box Alignment$$
+
+All active picture elements are cleared. Message box centers to middle.
+
+Player: "F...f...f...f...f...f... f...f...f...f...f...f... f...f...f..."
+
+$$Visual Transition & UI Alignment$$
+
+NPC1's sprite is re-drawn and transitions to full color. Message box resets to the bottom.
+
+???? 
+
+$$Seraphine$$
+
+ (Face: "NPC1"):
+"Good job, you're doing great! You seem a bit better, already. Tell me, what is your name?"
+
+$$System Event: Character Registration$$
+
+All picture elements are cleared. Message box aligns to the middle. The engine opens the default name input prompt (@actor[1].inputName), suspending map actions.
+
+$$System Choice Box: Self-Identity$$
+
+Choice A: "Tell her your name"
+
+The dialogue utilizes engine pause tags to stagger the text feed rate:
+
+Player: "...A...AaAA!!..aAAaghhhaaaaa...Aaa..aa..."
+
+Choice B: "Remain silent"
+
+The dialogue renders consecutive pause tags with no text:
+
+Player: "......"
+
+$$Visual Transition & UI Alignment$$
+
+NPC1's sprite is drawn in full color. Message box resets to the bottom.
+
+???? 
+
+$$Seraphine$$
+
+ (Face: "NPC1"):
+"No, it's okay. I understand. I'm Seraphine. You're in my house."
+
+Seraphine:
+"Make yourself at home. I'll let you be. There's some clothes in that drawer over there. They're made to fit."
+
+ACT II: THE THRESHOLD TRANSITION
+
+$$UI Event: Box Alignment & Loop Label$$
+
+The screen is cleared of active pictures. Message box is set to middle, and Label 1 is registered to create an interaction loop.
+
+Player: "......"
+
+$$System Choice Box: Room Boundary$$
+
+Choice A: "Leave the room"
+
+The player's text box pauses, displaying breathing outputs:
+
+Player: "...F.Ffff.f.f.f."
+
+Player: "..."
+
+The background music fades out. The engine pauses, plays door-opening and door-closing sound effects, and executes a map transfer. The player is moved to Map 43 (@map[43]).
+
+Choice B: "..."
+
+Player: "..."
+
+The engine triggers a label jump, returning the player to the choice selection loop.
+
+ACT III: MAP 43 - THE LIVING AREA
+
+$$UI Event: Top Alignment$$
+
+NPC1's sprite is drawn in full color at the top of the screen. Message box options are set to the top alignment.
+
+Player (Face: "NPC1", Aligned Right): "...."
+
+$$Engine Event: NPC Pathing Sequence$$
+
+All pictures are cleared. Seraphine is assigned an unskippable movement route: passing through obstacles, turning, pausing, opening a door, walking across the room, and turning to face the player.
+
+$$UI & Visual Setup$$
+
+A picture box is loaded at the bottom of the screen. Message box is set to the bottom alignment.
+
+Seraphine (Face: "NPC1"):
+"Hi! I hope you're doing better. I know this whole ordeal's a bit much."
+
+$$Engine Event: NPC Sprite Rotation$$
+
+Seraphine turns to the right.
+
+Seraphine:
+"Been a while since I've had visitors, too. Especially in this vessel."
+
+$$Engine Event: NPC Sprite Rotation$$
+
+Seraphine faces up.
+
+Seraphine:
+"Well, glad to see you here! Make yourself at home."
+
+$$System Event: State Progression Variable$$
+
+Seraphine disables tile-bypassing. Screen elements are cleared. Global variable 1 is set to 1 (v[1] = 1), permanently locking the Guest Room map state. Seraphine's active event is cleared from this position.
+
+$$UI & Visual Setup$$
+
+The message box and NPC1 sprite are reloaded at the bottom of the screen.
+
+Seraphine:
+"Do you want something to drink? Water? Tea? Coffee?"
+"I can make some specialty drinks, too."
+
+ACT IV: THE GRAVEYARD OF MONUMENTS
+
+Monument Landmark: The Wax Sculpture
+
+An NPC sprite from the NPC2 sheet is rendered. Message box set to bottom.
+
+Wax sculpture (Face: "NPC1"): "...""..."
+
+$$UI & Narrative Transition$$
+
+Pictures are cleared. A thin narrative background strip is loaded at the center of the screen. Message box set to middle with no face graphic.
+
+Narrator:
+"You're not sure if it's really a sculpture. It's entirely immobile. No breathing."
+
+Wandering Soul: Burdened Woman
+
+An NPC sprite is displayed. Message box set to bottom.
+
+Burdened woman (Face: "NPC1"):
+"The silence here is unsettling... I'm not one to come to a place like this."
+"Today, though, it felt like the time. I hate being here by myself."
+
+$$Engine Event: Sprite Flip$$
+
+The NPC sprite is horizontally flipped. The player is presented with a standard cancel option box.
+
+Choice Menu
+
+Choice A: "..."
+
+Player: "..."
+
+Wandering Soul: Scent of Incense
+
+An NPC sprite from the NPC2 sheet is displayed. Message box set to bottom.
+
+Woman's scent reminds you of incense (Face: "NPC1"):
+"Monuments are odd, aren't they?"
+"Bricks, hardwork, emotions we put into them."
+"It's all bound to erode, but it's beautiful while it stands all the same."
+
+$$Engine Event: The Identity Shifter (Will Sequence)$$
+
+An NPC sprite is loaded at the bottom of the screen.
+
+Will (Face: "NPC1"):
+"Hi, Seraphine. Fancy seeing you here."
+
+$$Engine Event: Forced Player Asset Swap$$
+
+The engine forces the player to turn right. The player's sprite sheet is swapped to "Seraphine", and they are forced to spin around.
+
+Seraphine:
+"Yeah, I don't think so."
+
+$$Visual Transition$$
+
+The NPC sprite updates to face the player.
+
+Will:
+"Why so icy? Let your guard down for a second. So much time has passed."
+"To be fair, I don't really feel like myself."
+
+Seraphine:
+"...Same. I mean, as for you. You don't really feel like yourself. I wonder."
+
+$$Engine Event: Forced Player Asset Swap$$
+
+All active pictures are cleared. The player is forced to turn, and their sprite sheet is swapped to "Victor".
+
+Wandering Soul: Liza
+
+An NPC sprite is displayed. Message box set to bottom.
+
+Liza (Face: "NPC1"):
+"I'm sorry, have we met?"
+
+$$Engine Event: Forced Player Asset Swap$$
+
+The player is forced to turn, and their sprite sheet is swapped back to "Seraphine".
+
+Seraphine:
+"Look Liza, I—"
+
+$$Visual Transition$$
+
+Liza's dialogue is prefixed with an expression tag (\s[3]), indicating wide-eyed or glitched framing.
+
+Liza:
+"You know my name?"
+"Actually just leave me be."
+"I feel a bit hollowed out."
+
+$$Engine Event: Forced Player Asset Swap$$
+
+The player is forced to turn, and their sprite sheet is swapped back to "Victor".
+
+ACT V: THE MONUMENTS SPEAK
+
+The Cold Stone Slab
+
+A narrow narrative panel is loaded at the center of the screen. Message box aligned to middle with no face graphic.
+
+Narrator:
+"You sense a waning power dwelling from within the cold, damp stone slab."
+"Right now, it's just out of reach. But somehow, you can almost hear it sink into the depths."
+
+The Simplistic Statue
+
+A narrow narrative panel is loaded. Message box aligned to middle with no face graphic.
+
+Narrator:
+"You sense a curious warmth emanating from the stone. It's as if it's alive."
+"Alive in perpetual slumber. A simplistic statue, It cannot and will not respond."
+
+The Small Mound
+
+A narrow narrative panel is loaded. Message box aligned to middle with no face graphic.
+
+Narrator:
+"You see a small mound. A tremendous pain can be felt traveling down your neck."
+"You don't flinch. Perhaps however, you may want something to protect you from this monument."
+"There is nothing."
+
+Wandering Soul: Stern-looking woman
+
+An NPC sprite from the NPC2 sheet is displayed. Message box set to bottom.
+
+Stern-looking woman (Face: "NPC1"): "..."
+
+Wandering Soul: Green-haired man
+
+An NPC sprite from the NPC2 sheet is displayed. Message box set to bottom.
+
+Green-haired man (Face: "NPC1"): "..."
+
+ACT VI: THE ROAD TO VARIABLE 23
+
+Wandering Soul: Pensive Lady
+
+An NPC sprite from the NPC2 sheet is displayed. Message box set to bottom.
+
+Pensive lady (Face: "NPC1"):
+"You look... Different. Oh. I see."
+"It may be that you'll want to pay 
+
+$$Var23$$
+
+ a visit."
+
+$$System Event: State Progression Switch$$
+
+The engine turns Global Switch 122 ON (s[122].on), modifying world-state variables.
+
+Pensive lady:
+"I haven't visited 
+
+$$Var23$$
+
+ in a while. Maybe I should."
+
+$$Engine Event: Sprite Flip$$
+
+The NPC sprite is horizontally flipped.
+
+$$System Choice Box: The Solitary Journey$$
+
+Choice A: "Ask her to come along"
+
+Dialogue displays broken, stuttering character pacing dots:
+
+Player: "..aa.AAA. AAaaAAAA! Aa... Aaaaa... ...Aa.a...AAaaaAAaaa...AA!"
+
+The NPC sprite turns to face the player directly.
+
+Pensive lady:
+"Thank you for the offer, yet I will have to reject. It must be a solitary journey."
+
+The NPC sprite flips horizontally to face away once more.
+
+Player: "..."
+
+Choice B: "..."
+
+Player: "..."

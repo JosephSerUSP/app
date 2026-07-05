@@ -1,0 +1,2705 @@
+In Ruins of Provolone, you control an unnamed vessel.
+
+I'm gonna past some, but not all, of the game's dialogue. I'm struggling to extract it.
+
+
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .setBody "Actors1", 7
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .middle
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\s[15]..."
+
+@bgm.play "Bowie_Warzawa" .opt 0, 100, 100, 50
+
+@msg.show """AH!!"""
+
+@msg.show """AAAAAHHHH!!"""
+
+@msg.face "", 0, .left
+
+@msg.show "\c[3]Your body screams uncontrollably.
+
+\!You're in shock.\! The senses are overwhelmed.
+
+\!You can't understand where you are."
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 204 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 10
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 204 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]????
+
+\c[0]Awake, are you? Well, hello. 
+
+It's been a while since I've last
+
+another visitor."
+
+@pic[49..50].erase
+
+@msg.opt {
+
+    .trans
+
+    .middle
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.show "\C[1]You
+
+\c[0]Aaaa...AAaAaaAAAAAaaAA!!"
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 10
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]????
+
+\c[0]Calm down. Let's breathe. I know
+
+this is can be a bit hard. 
+
+Here, do as I say:"
+
+@msg.show "\C[1]????
+
+\c[0]Inhale. No need to fill your lungs.
+
+Pay attention to your breathing. Ok?"
+
+@msg.show "\C[1]????
+
+\c[0]Now exhale. Slowly. I'll do it 
+
+with you. Do it as slowly as you can."
+
+@msg.show "\C[1]????
+
+\c[0]F\.f\.f\.f\.f\.f\.f\.f....\.f\.f\.f\.f\.f\.f....
+
+\.f\.f\.f...."
+
+@pic[49..50].erase
+
+@msg.opt {
+
+    .trans
+
+    .middle
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.show "\C[1]You
+
+\c[0]F\.....f\.f\.f\...f\.f\.f\.f....\.f\.f\.f\.f\.f\.f....
+
+\.f\.f\.f...."
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 10
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]????
+
+\c[0]Good job, you're doing great! You 
+
+seem a bit better, already. Tell me, 
+
+what is your name?"
+
+@pic[49..50].erase
+
+@msg.opt {
+
+    .trans
+
+    .middle
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@actor[1].inputName
+
+@msg.choice {
+
+    .case "Tell her your name" {
+
+        @msg.show "\C[1]\n[1]\c[0]
+
+\..\..\..A\..\..AaAA!!\..aAAaghhhaaaaa\..\..
+
+Aaa\..aa..\.."
+
+        
+
+    }
+
+    .case "Remain silent" {
+
+        @msg.show "\C[1]\n[1]\c[0]
+
+\..\..\..\..\..\.."
+
+        
+
+    }
+
+    .cancel .ignore
+
+}
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 10
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]????
+
+\c[0]No, it's okay. I understand.
+
+I'm \n[2]. You're in my house."
+
+@msg.show "\C[1]\n[2]
+
+\c[0]Make yourself at home. I'll let you 
+
+be. There's some clothes in that drawer 
+
+over there. They're made to fit."
+
+@pic[49..50].erase
+
+@msg.opt {
+
+    .trans
+
+    .middle
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@label.set 1
+
+@msg.show "\C[1]\n[1]\c[0]
+
+\..\..\..\..\..\.."
+
+@msg.choice {
+
+    .case "Leave the room" {
+
+        @msg.show "\C[1]\n[1]\c[0]
+
+\..\..\..\..
+
+F\.Ffff.\.f.\.f.\.f."
+
+        @msg.show "\C[1]\n[1]
+
+\..\..\..\.."
+
+        @bgm.fadeout 5000
+
+        @wait 20
+
+        @se.play "Open1" .opt 100, 100, 50
+
+        @wait 50
+
+        @se.play "Close1" .opt 100, 100, 50
+
+        @map[43].setPlayerPos .pos 7, 5 .retain
+
+        
+
+    }
+
+    .case "..." {
+
+        @msg.show "\C[1]\n[1]\c[0]
+
+\..\..\..\.."
+
+        @label.jump 1
+
+        
+
+    }
+
+    .cancel 1
+
+}
+
+
+
+@comment "TOP MESSAGE"
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 36 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 288, 40 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 1
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 36 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 284, 40 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .top
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .right
+
+@msg.show "\C[1]\n[1]
+
+\c[0]\..\..\..\.."
+
+@pic[49..50].erase
+
+@ev[2].setAction .freq 8 .unskippable .act {
+
+    .beginThrough
+
+    .faceUp
+
+    .pause
+
+    .pause
+
+    .pause
+
+    .pause
+
+    .faceRight
+
+    .fixDir
+
+    .se "Open1", 100, 100, 50
+
+    .moveLeft
+
+    .unfixDir
+
+    .pause
+
+    .moveLeft
+
+    .moveLeft
+
+    .moveLeft
+
+    .moveLeft
+
+    .faceUp
+
+    .pause
+
+    .pause
+
+    .pause
+
+    .turnRight
+
+    .turnRight
+
+    .turnRight
+
+    .turnRight
+
+    .endThrough
+
+}
+
+@wait 25
+
+@comment "BOTTOM MESSAGE"
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 204 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 10
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 204 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]\n[2]
+
+\c[0]Hi!\. I hope you're doing better. 
+
+\.I know this whole ordeal's a bit much."
+
+@ev[2].setAction .freq 8 .unskippable .act {
+
+    .turnRight
+
+    .turnRight
+
+}
+
+@msg.show "\C[1]\n[2]
+
+\c[0]Been a while since I've had visitors,
+
+too. Especially in this vessel."
+
+@ev[2].setAction .freq 8 .unskippable .act {
+
+    .faceUp
+
+}
+
+@msg.show "\C[1]\n[2]
+
+\c[0]Well,\. glad to see you here!
+
+\.Make yourself at home."
+
+@ev[2].setAction .freq 8 .unskippable .act {
+
+    .faceUp
+
+    .endThrough
+
+}
+
+@pic[49..50].erase
+
+v[1] = 1
+
+@ev.erase
+
+@comment "BOTTOM MESSAGE"
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 204 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 10
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 204 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]\n[2]
+
+\c[0]Do you want something to drink? 
+
+Water? Tea? Coffee? "
+
+@msg.show "\C[1]\n[2]
+
+\c[0]I can make some specialty drinks,
+
+too."
+
+@pic[49..50].erase
+
+
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 204 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC2"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 8 .cell 3
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 204 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]Wax sculpture.
+
+\c[0]""..."""
+
+@pic[49..50].erase
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 120 .center
+
+    .size 400, 32    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 120 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .middle
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "", 0, .left
+
+@msg.show "
+
+You're not sure if it's really a sculpture.
+
+It's entirely immobile. No breathing."
+
+@pic[49..50].erase
+
+
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 204 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 6
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 204 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]Burdened woman
+
+\c[0]The silence here is unsettling\..\..\..
+
+I'm not one to come to a place like 
+
+this."
+
+@msg.show "\C[1]Burdened woman
+
+\c[0]Today,\. though,\. it felt like the time.
+
+I hate being here by myself."
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .hrev 
+
+    .grid 4, 4 .cell 1
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .hrev 
+
+}
+
+@msg.choice {
+
+    .case "..." {
+
+        @msg.show "\C[1]\n[1]
+
+\c[0]\..\..\.."
+
+        
+
+    }
+
+    .cancel 1
+
+}
+
+@pic[49..50].erase
+
+
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 204 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC2"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 8 .cell 6
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 204 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]Woman's scent reminds you of incense
+
+\c[0]Monuments are odd,\. aren't they?"
+
+@msg.show "\C[1]Woman's scent reminds you of incense
+
+\c[0]Bricks, hardwork, emotions we put 
+
+into them."
+
+@msg.show "\C[1]Woman's scent reminds you of incense
+
+\c[0]It's all bound to erode, but it's
+
+beautiful while it stands all the same."
+
+@pic[49..50].erase
+
+
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 204 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 8
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 204 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]Will
+
+\c[0]Hi,\. \n[2].\.
+
+Fancy seeing you here. "
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@wait 1
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .setBody "Seraphine", 0
+
+}
+
+@wait 0
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@wait 1
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@wait 1
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 10
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.show "\C[1]\n[2]
+
+\c[0]Yeah,\. I don't think so."
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 8
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.show "\C[1]Will
+
+\c[0]Why so icy?\. Let your guard down for
+
+a second. So much time has passed."
+
+@msg.show "\C[1]Will
+
+\c[0]To be fair,\. I don't really feel 
+
+like myself."
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 10
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.show "\C[1]\n[2]
+
+\c[0]\..\..\.Same. \.I mean,\. as for you.
+
+\.You don't really feel like yourself. 
+
+\.I wonder."
+
+@pic[49..50].erase
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@wait 1
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .setBody "Victor", 0
+
+}
+
+@wait 0
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@wait 1
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@wait 1
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 204 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 9
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 204 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]Liza
+
+\c[0]I'm sorry,\. have we met?"
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@wait 1
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .setBody "Seraphine", 0
+
+}
+
+@wait 0
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@wait 1
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@wait 1
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 10
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.show "\C[1]\n[2]
+
+\c[0]Look Liza, I-"
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 4 .cell 9
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.show "\C[1]Liza
+
+\c[0]\s[3]You know my na:a?"
+
+@msg.show "\C[1]Liza
+
+\c[0]\s[3]A\.AA\.AA\.CtuAlly j\.USt leav\.E me be."
+
+@msg.show "\C[1]Liza
+
+\c[0]\s[3]I \.feE\.el a bit holl\.OW\.ED ou\.T."
+
+@pic[49..50].erase
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@wait 1
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .setBody "Victor", 0
+
+}
+
+@wait 0
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@wait 1
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+@wait 1
+
+@ev.setAction .player .freq 8 .unskippable .act {
+
+    .turnRight
+
+}
+
+
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 120 .center
+
+    .size 400, 32    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 120 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@msg.face "", 0, .left
+
+@msg.opt {
+
+    .trans
+
+    .middle
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.show "
+
+You sense a waning power dwelling from within the
+
+cold, damp stone slab."
+
+@msg.show "
+
+Right now, it's just out of reach. But somehow, 
+
+you can almost hear it sink into the depths."
+
+@pic[49..50].erase
+
+
+
+
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 120 .center
+
+    .size 400, 32    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 120 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@msg.face "", 0, .left
+
+@msg.opt {
+
+    .trans
+
+    .middle
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.show "
+
+You sense a curious warmth emanating from the 
+
+stone. It's as if it's alive."
+
+@msg.show "
+
+Alive in perpetual slumber. A simplistic statue,
+
+It cannot and will not respond."
+
+@pic[49..50].erase
+
+
+
+
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 120 .center
+
+    .size 400, 32    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 120 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@msg.face "", 0, .left
+
+@msg.opt {
+
+    .trans
+
+    .middle
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.show "
+
+You see a small mound.\. A tremendous pain
+
+can be felt traveling down your neck. "
+
+@msg.show "
+
+You don't flinch.\. Perhaps however, you may want 
+
+something to protect you from this monument."
+
+@msg.show "
+
+There is nothing."
+
+@pic[49..50].erase
+
+
+
+
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 204 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC2"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 8 .cell 18
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 204 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]Stern-looking woman
+
+\c[0]..."
+
+@pic[49..50].erase
+
+
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 204 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC2"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 8 .cell 29
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 204 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]Green-haired man
+
+\c[0]..."
+
+@pic[49..50].erase
+
+
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 204 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC2"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 8 .cell 26
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 204 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]Pensive lady
+
+\c[0]You look\..\..\.. Different. 
+
+\.Oh.\.I see. "
+
+@msg.show "\C[1]Pensive lady
+
+\c[0]It may be that you'll want to pay 
+
+\C[2]\n[23]\C[0] a visit. "
+
+s[122].on
+
+@pic[49..50].erase
+
+
+
+
+
+@pic[49].strpic {
+
+    ""
+
+    .pos 160, 204 .center
+
+    .size 400, 64    .chromakey 1
+
+    .scale2 100, 0
+
+    .trans 50
+
+    .rgbs 100, 100, 100, 100
+
+    .font "", 11
+
+    .spacing 0, 0
+
+    .skin "Background" .stretch
+
+    .mapLayer 8
+
+    .affectedByShake
+
+}
+
+@pic[50].show {
+
+    "NPC2"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .grid 4, 8 .cell 26
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[49].move {
+
+    .pos 160, 204 .center
+
+    .scale 100
+
+    .trans 20
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .multi
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+}
+
+@msg.opt {
+
+    .trans
+
+    .bottom
+
+    .size 0, 0
+
+    .font "", 0
+
+}
+
+@msg.face "NPC1", 15, .left
+
+@msg.show "\C[1]Pensive lady
+
+\c[0]I haven't visited \c[2]\n[23]\c[0]
+
+in a while. Maybe I should. "
+
+@pic[50].show {
+
+    "NPC1"
+
+    .pos 32, 200 .center
+
+    .chromakey 1
+
+    .scale 100
+
+    .trans 100
+
+    .rgbs 0, 0, 0, 100
+
+    .hrev 
+
+    .grid 4, 4 .cell 1
+
+    .mapLayer 9
+
+    .affectedByShake
+
+}
+
+@pic[50].move {
+
+    .pos 36, 200 .center
+
+    .scale 100
+
+    .trans 0
+
+    .time 2
+
+    .rgbs 100, 100, 100, 100
+
+    .hrev 
+
+}
+
+@msg.choice {
+
+    .case "Ask her to come along" {
+
+        @msg.show "\C[1]\n[1]
+
+\c[0]..\..aa\.AAA.\. AAaaAAAA!\. Aa\..\..\.. \.Aaaaa\..\..
+
+\..\..\..Aa\..a\..\..\..\..AAaaaAAaaa\..\..\..\..AA!"
+
+        @pic[50].show {
+
+            "NPC2"
+
+            .pos 32, 200 .center
+
+            .chromakey 1
+
+            .scale 100
+
+            .trans 100
+
+            .rgbs 0, 0, 0, 100
+
+            .grid 4, 8 .cell 26
+
+            .mapLayer 9
+
+            .affectedByShake
+
+        }
+
+        @pic[50].move {
+
+            .pos 36, 200 .center
+
+            .scale 100
+
+            .trans 0
+
+            .time 2
+
+            .rgbs 100, 100, 100, 100
+
+        }
+
+        @msg.show "\C[1]Pensive lady
+
+\c[0]Thank you for the offer, 
+
+yet I will have to reject. 
+
+It must be a solitary journey."
+
+        @pic[50].show {
+
+            "NPC1"
+
+            .pos 32, 200 .center
+
+            .chromakey 1
+
+            .scale 100
+
+            .trans 100
+
+            .rgbs 0, 0, 0, 100
+
+            .hrev 
+
+            .grid 4, 4 .cell 1
+
+            .mapLayer 9
+
+            .affectedByShake
+
+        }
+
+        @pic[50].move {
+
+            .pos 36, 200 .center
+
+            .scale 100
+
+            .trans 0
+
+            .time 2
+
+            .rgbs 100, 100, 100, 100
+
+            .hrev 
+
+        }
+
+        @msg.show "\C[1]\n[1]
+
+\c[0]\..\..\.."
+
+        
+
+    }
+
+    .case "..." {
+
+        @msg.show "\C[1]\n[1]
+
+\c[0]\..\..\.."
+
+        
+
+    }
+
+    .cancel 1
+
+}
+
+@pic[49..50].erase

@@ -1,0 +1,207 @@
+COMMON EVENT 1:
+
+@bgm.play "rmn_midi_080" .opt 0, 100, 100, 50
+@msg.opt {
+    .trans
+    .bottom
+    .size 0, 0
+    .font "", 0
+}
+@label.set 1
+@msg.show "I gaze upon the mirror and see a reflection of myself.
+The image before me looks like...:"
+@msg.inputNum .digit 2 .dst v[11]
+v[11] = v[11] < 1 ? 18 : v[11]
+v[11] = v[11] > 18 ? 1 : v[11]
+@pic[1].show {
+    "Bust001" .repl 3 v[11]
+    .pos 160, 120 .center
+    .chromakey 0
+    .scale 100
+    .trans 50
+    .rgbs 100, 100, 100, 100
+    .mapLayer 7
+    .eraseWhenTransfer
+    .affectedByFlash
+    .affectedByShake
+}
+@msg.show "Is this truly me that I see before myself?"
+@msg.choice {
+    .case "\>Yes\<" {
+        
+    }
+    .case "\>No\<" {
+        @label.jump 1
+        
+    }
+    .cancel 1
+}
+@msg.show "Generally speaking, people usually perceive me..."
+@msg.choice {
+    .case "...As a man." {
+        
+    }
+    .case "...As a woman." {
+        
+    }
+    .case "...As myself, I am my own gender." {
+        
+    }
+    .cancel .ignore
+}
+@msg.show "When compared to my peers, my height is considered to be...:"
+@msg.choice {
+    .case "...A bit shorter than the average." {
+        
+    }
+    .case "...About average." {
+        
+    }
+    .case "...I'm a bit taller than my peers." {
+        
+    }
+    .cancel .ignore
+}
+@msg.show "I come from a family..."
+@msg.choice {
+    .case "...Of the Trade, Privilege of Class." {
+        
+    }
+    .case "...Of the Workers, Trials of the Land." {
+        
+    }
+    .case "...Of the Deceased, Burden of Ignorance." {
+        
+    }
+    .case "...Of the Crown, Blessing of God." {
+        
+    }
+    .cancel .ignore
+}
+@msg.show "The name that was bestowed upon me is as such..."
+@actor[1].inputName
+@pic[1].move {
+    .pos 160, 120 .center
+    .scale 100
+    .trans 100
+    .time 5 .wait
+    .rgbs 100, 100, 100, 100
+}
+@msg.show "I see. "
+@pic[1].show {
+    "Bust002"
+    .pos 160, 120 .center
+    .chromakey 0
+    .scale 100
+    .trans 100
+    .rgbs 100, 100, 100, 100
+    .mapLayer 7
+    .eraseWhenTransfer
+    .affectedByFlash
+    .affectedByShake
+}
+@pic[1].move {
+    .pos 160, 120 .center
+    .scale 100
+    .trans 50
+    .time 5
+    .rgbs 100, 100, 100, 100
+}
+@msg.opt {
+    .trans
+    .top
+    .size 0, 0
+    .font "", 0
+}
+@msg.show "So,
+People perceive me as a Man,
+My height is about Average,
+I come from a family of the Deceased,
+"
+@msg.opt {
+    .trans
+    .middle
+    .size 0, 0
+    .font "", 0
+}
+@msg.show "and carry the burden of Ignorance.
+name that was bestowed upon me is Jo.
+And it seems there's no choice at all,
+in the end."
+@msg.opt {
+    .trans
+    .bottom
+    .size 0, 0
+    .font "", 0
+}
+@msg.show "Things are as they are.
+Well, class will start soon, I should get going."
+@pic[1].move {
+    .pos 160, 120 .center
+    .scale 100
+    .trans 100
+    .time 5 .wait
+    .rgbs 100, 100, 100, 100
+}
+@map[3].setPlayerPos .pos 9, 7 .retain
+
+
+COMMON EVENT 2:
+@bgm.play "rmn_midi_144" .opt 0, 100, 100, 50
+@msg.choice {
+    .case "Centre of Plastic Arts" {
+        v[21] = 1
+        
+    }
+    .case "Dining Centre" {
+        v[21] = 2
+        
+    }
+    .cancel .ignore
+}
+@pic[1].show {
+    "bg001" .repl 1 v[21]
+    .pos 160, 120 .center
+    .chromakey 0
+    .scale 50
+    .trans 100
+    .rgbs 100, 100, 100, 100
+    .mapLayer 7
+    .eraseWhenTransfer
+    .affectedByFlash
+    .affectedByShake
+}
+@pic[1].move {
+    .pos 160, 120 .center
+    .scale 50
+    .trans 50
+    .time 5 .wait
+    .rgbs 100, 100, 100, 100
+}
+@if v[21] == 1 {
+    @msg.show "It's relatively quiet. 
+You see no one around, but you can hear conversation from 
+inside the halls."
+    @call .cev 3
+    
+}
+@if v[21] == 2 {
+    @msg.show "Surprisingly, there's no one around.
+You have a quiet meal all by yourself."
+    @call .cev 3
+    
+}
+
+
+
+
+COMMON EVENT 3:
+v[22] = rnd(0, 15)
+@msg.face "Chara1", v[22], .left
+v[22] += 1
+@if v[22] == 1 {
+    
+}
+@msg.show "\n[\v[22]]
+""Oh, hello."""
+
