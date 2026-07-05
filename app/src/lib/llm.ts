@@ -116,6 +116,13 @@ const TEMPLATE_GUIDES: Record<string, string> = {
 - Lead paragraph (no header): who they are and their relationship to the author.
 - "## Connection to the Work": how they've influenced or appeared in the author's projects.
 - "## Notes": a catch-all for anything else.`,
+
+  project: `This is a PROJECT article — one of the author's own games/works as a whole. Structure:
+- Lead paragraph (no header): what the project is, 2-4 sentences.
+- "## Gameplay and Mechanics": core systems, genre, how it plays.
+- "## Narrative and Themes": story, setting, thematic throughlines.
+- "## Reception": external reviews, critiques, or audience reactions to the project (e.g. from a review site, forum, or other outside commentary), cited by whoever wrote them (e.g. "A review by [name] on [site] praised..."). Summarize their point briefly and neutrally — do not adopt a reviewer's opinion as the article's own voice, and do not create a separate character or real-person page for a reviewer/commenter unless they're independently notable to the author's life (a collaborator, friend, etc.) — an external critic is a citation on THIS page, not an entity of their own. Omit this section entirely if no reception material exists.
+- "## Notes": a catch-all for anything else.`,
 };
 
 function TVTROPES_GUIDE(): string {
@@ -273,11 +280,30 @@ const EXTRACTION_SCHEMA = {
 // Blue") — a suggestion for the common case of a document dedicated to one project, not an
 // instruction; the model must still disregard it for anything the content itself contradicts
 // (a chronology/retrospective discussing many projects' history is exactly that case).
+// Windowing splits a long file into independent chunks, so a signal that identifies WHAT a
+// passage is (e.g. a pasted review's site chrome, byline, view count) can end up in a different
+// window than the passage it explains — leaving that other window with no way to tell in-fiction
+// content apart from pasted external commentary. This cheap pre-pass reads the WHOLE file once,
+// on the lighter model, and produces a short note carried into every window's extraction prompt
+// so that context isn't lost to a chunk boundary. Only worth running when a file is actually being
+// windowed (single-window files already see their whole content in one extraction call).
+export async function summarizeDocumentComposition(sourceFileName: string, fullText: string): Promise<string> {
+  const model = client().getGenerativeModel({ model: LIGHT_MODEL });
+  const prompt = `Skim the following document (from a game developer's raw notes) and write a short (2-4 sentence) note on its COMPOSITION — not its content in detail, just what KINDS of material it mixes together and roughly where. In particular call out: does it stay one consistent kind of writing throughout (e.g. all script, all prose lore), or does it shift partway through into something structurally different — a pasted-in review, forum post, chat log, or other outside commentary (recognizable by things like site navigation menus, login prompts, view/download counts, a byline next to a date)? If so, roughly where does that shift happen (start/middle/end/interspersed) and who appears to be the outside author, if identifiable? This note will be given to another pass that only sees one piece of this document at a time, to help it recognize things it wouldn't otherwise have context for.
+
+Document: ${sourceFileName}
+"""
+${fullText}
+"""`;
+  return (await generateTextWithRetry(model, prompt)).trim();
+}
+
 export async function extractEntities(
   sourceFileName: string,
   text: string,
   windowLabel?: string,
-  projectHint?: string
+  projectHint?: string,
+  documentNote?: string
 ): Promise<ExtractionResult> {
   const model = client().getGenerativeModel({
     model: MODEL,
@@ -287,7 +313,13 @@ export async function extractEntities(
     },
   });
 
-  const prompt = `You are extracting structured knowledge for a creative "second brain" that tracks a game developer/artist's work across multiple projects. The following document may be messy: a mix of raw game-engine scripts, prose lore, and design notes.
+  const prompt = `You are extracting structured knowledge for a creative "second brain" that tracks a game developer/artist's work across multiple projects. The following document may be messy: a mix of raw game-engine scripts, prose lore, design notes, and content pasted in from elsewhere (e.g. a review copied from a game site, a forum post, a chat log, an old blog entry). These different kinds of content can appear back-to-back in the same file with no clean separator, so stay alert to a shift in register or source partway through the document — don't assume the whole file is one uniform kind of material just because it started that way.
+
+Watch for structural/formatting fingerprints of pasted-in external content: website navigation chrome or menu items, "Login/Register", download/view counts, "X reviews", a byline sitting next to a date and view count, forum signature blocks, etc. When you spot this, the surrounding prose is very likely someone else's writing about the author's work (a review, comment, critique) rather than in-fiction material — treat first-person opinions, dialogue-like framing devices, or dramatized narration within that block as that person's own writerly style for their review, NOT as an in-fiction character or scene from the game itself. A name appearing in such a block is the reviewer, even if the review is written in an unusual voice (e.g. as a mock dialogue or in-character bit) — don't confuse the reviewer's stylistic choice with the game's actual cast or script.
+
+A reviewer/commenter identified this way is a CITATION on the project they're reviewing, not an entity of their own — do not create a 'character' or 'real-person' entry for them. Instead, fold their reception into the relevant 'project' entity's summary. Only give an external commentator their own 'real-person' entry if they're independently established as part of the author's life elsewhere in the document (a collaborator, friend, etc.), not merely for having reviewed the work.
+
+Above all, your job is to preserve everything genuinely present in the source document — never let a template or category get in the way of capturing a real detail. If something doesn't fit neatly into an existing entity's expected shape (e.g. a fact that doesn't match any current section of its article, or a whole category of information — like who said what about a project — that the usual structure wasn't built around), don't drop it or force it to disappear into a vague generality. Say it plainly in the summary, and it's fine for the article this becomes to grow a new section, or for you to flag it as its own entity, if that's genuinely what's needed to keep the information intact. Losing a real, specific detail is always worse than an article that's a little longer or a little less tidy than the template suggests.
 
 Source file: ${sourceFileName}${
     windowLabel
@@ -296,6 +328,10 @@ Source file: ${sourceFileName}${
   }${
     projectHint
       ? `\nThe filename suggests this document may be primarily about the project "${projectHint}" — if the content confirms an entity genuinely belongs there, you can state that project with confidence. But do NOT assume every entity mentioned belongs to it: a chronology, retrospective, or lore-history document can be filed under one project's name while actually discussing many projects' history, in which case a character mentioned only as backstory/lineage does NOT belong to "${projectHint}" — leave projects empty for those instead of defaulting to the filename's project.`
+      : ""
+  }${
+    documentNote
+      ? `\nA quick skim of this document's FULL contents (before it was split into windows for extraction) found: ${documentNote}\nUse this to recognize material in THIS excerpt that you otherwise wouldn't have context for — e.g. if the whole-document skim identified a pasted review/outside-commentary section, and this excerpt falls within or near that region, treat it accordingly even if this excerpt alone doesn't repeat the identifying signals (nav chrome, byline, etc.).`
       : ""
   }
 

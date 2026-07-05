@@ -118,6 +118,48 @@ function LinkedEntries({ links, allPages, onSelect }: { links: EntityLink[]; all
   );
 }
 
+// Splits an article's body into its lead (everything before the first "## " heading) and one
+// entry per top-level ("## ", not "### ") section, so each section can be rendered under its own
+// collapsible <details> — nested "### " subheadings stay inside their parent section's body.
+function splitMarkdownSections(md: string): { lead: string; sections: { heading: string; body: string }[] } {
+  const lines = md.split("\n");
+  const lead: string[] = [];
+  const sections: { heading: string; body: string[] }[] = [];
+  let current: { heading: string; body: string[] } | null = null;
+  for (const line of lines) {
+    const m = line.match(/^##\s+(.*)/);
+    if (m) {
+      if (current) sections.push(current);
+      current = { heading: m[1].trim(), body: [] };
+    } else if (current) {
+      current.body.push(line);
+    } else {
+      lead.push(line);
+    }
+  }
+  if (current) sections.push(current);
+  return { lead: lead.join("\n"), sections: sections.map((s) => ({ heading: s.heading, body: s.body.join("\n") })) };
+}
+
+function SectionedArticle({ content }: { content: string }) {
+  const { lead, sections } = useMemo(() => splitMarkdownSections(content), [content]);
+  if (sections.length === 0) return <ReactMarkdown>{content}</ReactMarkdown>;
+  return (
+    <>
+      {lead.trim() && <ReactMarkdown>{lead}</ReactMarkdown>}
+      {sections.map((s, i) => (
+        <details key={i} open className="group mt-4">
+          <summary className="cursor-pointer select-none list-none flex items-center gap-1.5 text-xl font-semibold mt-8 mb-2">
+            <span className="transition-transform group-open:rotate-90 text-sm text-zinc-400 dark:text-zinc-500">▶</span>
+            {s.heading}
+          </summary>
+          <ReactMarkdown>{s.body}</ReactMarkdown>
+        </details>
+      ))}
+    </>
+  );
+}
+
 function ChangelogPanel({ entries }: { entries: ChangelogEntry[] }) {
   if (entries.length === 0) return null;
   return (
@@ -431,6 +473,22 @@ export function WikiView({
   const [mergeTarget, setMergeTarget] = useState("");
   const [previewingMerge, setPreviewingMerge] = useState(false);
   const [tidying, setTidying] = useState(false);
+  // Persisted like the chat settings — a standing layout preference, not per-session state.
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  useEffect(() => {
+    try {
+      setSidebarCollapsed(localStorage.getItem("sb-wiki-sidebar-collapsed") === "1");
+    } catch {}
+  }, []);
+  function toggleSidebar() {
+    setSidebarCollapsed((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem("sb-wiki-sidebar-collapsed", next ? "1" : "0");
+      } catch {}
+      return next;
+    });
+  }
 
   useEffect(() => {
     setEditing(false);
@@ -615,57 +673,78 @@ export function WikiView({
 
   return (
     <>
-      <aside className="w-80 shrink-0 border-r border-zinc-200 dark:border-zinc-800 overflow-y-auto relative">
-        <div className="sticky top-0 z-10 bg-white dark:bg-zinc-950 border-b border-zinc-200 dark:border-zinc-800 shadow-sm">
-          <div className="p-2 flex gap-2">
-            <input
-              value={search}
-              onChange={(e) => setSearch(e.target.value)}
-              placeholder="Search entries or tags…"
-              aria-label="Search entries"
-              className="flex-1 text-xs rounded border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 px-2 py-1"
-            />
-            <button
-              onClick={toggleCollapseAll}
-              title={allCollapsed ? "Expand all" : "Collapse all"}
-              className="shrink-0 text-xs rounded border border-zinc-300 dark:border-zinc-700 px-2 py-1 hover:bg-zinc-100 dark:hover:bg-zinc-900"
-            >
-              {allCollapsed ? "⤢" : "⤡"}
-            </button>
-          </div>
-          <div className="px-2 pb-2">
-            <select value={projectFilter} onChange={(e) => setProjectFilter(e.target.value)} className={`w-full text-xs ${SELECT_CLASS}`}>
-              <option value="all">All projects</option>
-              {allProjects.map((proj) => (
-                <option key={proj} value={proj}>
-                  {proj}
-                </option>
-              ))}
-            </select>
-          </div>
-        </div>
-
-        {pages.length === 0 && <p className="p-3 text-sm text-zinc-500">No pages yet. Run ingestion.</p>}
-        {pages.length > 0 && filtered.length === 0 && <p className="p-3 text-sm text-zinc-500">No entries match.</p>}
-
-        {orderedTypes(ownGrouped).map((type) => renderGroup(type, ownGrouped[type], type))}
-
-        {other.length > 0 && (
-          <details
-            open={!collapsedGroups.has("other-supergroup")}
-            onToggle={(e) => toggleGroup("other-supergroup", (e.target as HTMLDetailsElement).open)}
-            className="group border-t-2 border-zinc-200 dark:border-zinc-800"
+      {sidebarCollapsed ? (
+        <div className="w-8 shrink-0 border-r border-zinc-200 dark:border-zinc-800 flex justify-center pt-2">
+          <button
+            onClick={toggleSidebar}
+            title="Expand sidebar"
+            aria-label="Expand sidebar"
+            className="text-xs rounded border border-zinc-300 dark:border-zinc-700 px-1 py-1 hover:bg-zinc-100 dark:hover:bg-zinc-900"
           >
-            <summary className="cursor-pointer select-none list-none flex items-center justify-between px-3 py-2 bg-zinc-100 dark:bg-zinc-900 hover:bg-zinc-200 dark:hover:bg-zinc-800">
-              <span className="text-xs font-bold uppercase tracking-wide text-zinc-600 dark:text-zinc-300">
-                Real People / Inspiration <span className="text-zinc-400">({other.length})</span>
-              </span>
-              <span className="text-zinc-400 transition-transform group-open:rotate-90">▶</span>
-            </summary>
-            <div>{orderedTypes(otherGrouped).map((type) => renderGroup(type, otherGrouped[type], `other:${type}`))}</div>
-          </details>
-        )}
-      </aside>
+            ▶
+          </button>
+        </div>
+      ) : (
+        <aside className="w-80 shrink-0 border-r border-zinc-200 dark:border-zinc-800 overflow-y-auto relative">
+          <div className="sticky top-0 z-10 bg-white dark:bg-zinc-950 border-b border-zinc-200 dark:border-zinc-800 shadow-sm">
+            <div className="p-2 flex gap-2">
+              <button
+                onClick={toggleSidebar}
+                title="Collapse sidebar"
+                aria-label="Collapse sidebar"
+                className="shrink-0 text-xs rounded border border-zinc-300 dark:border-zinc-700 px-2 py-1 hover:bg-zinc-100 dark:hover:bg-zinc-900"
+              >
+                ◀
+              </button>
+              <input
+                value={search}
+                onChange={(e) => setSearch(e.target.value)}
+                placeholder="Search entries or tags…"
+                aria-label="Search entries"
+                className="flex-1 text-xs rounded border border-zinc-300 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-zinc-900 dark:text-zinc-100 px-2 py-1"
+              />
+              <button
+                onClick={toggleCollapseAll}
+                title={allCollapsed ? "Expand all" : "Collapse all"}
+                className="shrink-0 text-xs rounded border border-zinc-300 dark:border-zinc-700 px-2 py-1 hover:bg-zinc-100 dark:hover:bg-zinc-900"
+              >
+                {allCollapsed ? "⤢" : "⤡"}
+              </button>
+            </div>
+            <div className="px-2 pb-2">
+              <select value={projectFilter} onChange={(e) => setProjectFilter(e.target.value)} className={`w-full text-xs ${SELECT_CLASS}`}>
+                <option value="all">All projects</option>
+                {allProjects.map((proj) => (
+                  <option key={proj} value={proj}>
+                    {proj}
+                  </option>
+                ))}
+              </select>
+            </div>
+          </div>
+
+          {pages.length === 0 && <p className="p-3 text-sm text-zinc-500">No pages yet. Run ingestion.</p>}
+          {pages.length > 0 && filtered.length === 0 && <p className="p-3 text-sm text-zinc-500">No entries match.</p>}
+
+          {orderedTypes(ownGrouped).map((type) => renderGroup(type, ownGrouped[type], type))}
+
+          {other.length > 0 && (
+            <details
+              open={!collapsedGroups.has("other-supergroup")}
+              onToggle={(e) => toggleGroup("other-supergroup", (e.target as HTMLDetailsElement).open)}
+              className="group border-t-2 border-zinc-200 dark:border-zinc-800"
+            >
+              <summary className="cursor-pointer select-none list-none flex items-center justify-between px-3 py-2 bg-zinc-100 dark:bg-zinc-900 hover:bg-zinc-200 dark:hover:bg-zinc-800">
+                <span className="text-xs font-bold uppercase tracking-wide text-zinc-600 dark:text-zinc-300">
+                  Real People / Inspiration <span className="text-zinc-400">({other.length})</span>
+                </span>
+                <span className="text-zinc-400 transition-transform group-open:rotate-90">▶</span>
+              </summary>
+              <div>{orderedTypes(otherGrouped).map((type) => renderGroup(type, otherGrouped[type], `other:${type}`))}</div>
+            </details>
+          )}
+        </aside>
+      )}
 
       <main className="flex-1 overflow-y-auto p-8">
         {selectedPage ? (
@@ -757,8 +836,8 @@ export function WikiView({
                   </div>
                 )}
               </div>
-              <article className="prose dark:prose-invert max-w-none">
-                <ReactMarkdown>{stripLeadingTitle(selectedPage.content, selectedPage.title)}</ReactMarkdown>
+              <article className="prose dark:prose-invert max-w-none [&_details>summary::-webkit-details-marker]:hidden">
+                <SectionedArticle content={stripLeadingTitle(selectedPage.content, selectedPage.title)} />
               </article>
               <LinkedEntries links={selectedPage.links ?? []} allPages={pages} onSelect={setSelectedPage} />
               <ChangelogPanel entries={selectedPage.changelog ?? []} />

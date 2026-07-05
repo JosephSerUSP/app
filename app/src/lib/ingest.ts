@@ -21,7 +21,7 @@ import {
 } from "./db";
 import { chunkText } from "./chunking";
 import { embedText } from "./embeddings";
-import { extractEntities, ExtractedEntity, reclassifyEntities, rewriteArticle, consolidateCandidates, runContinuityCheck } from "./llm";
+import { extractEntities, ExtractedEntity, reclassifyEntities, rewriteArticle, consolidateCandidates, runContinuityCheck, summarizeDocumentComposition } from "./llm";
 import { pageFilePath, readPage, writePage, appendChangelog, PageFrontmatter, listPageFiles, pagesDir } from "./pages";
 import { findRelatedEntities } from "./related";
 
@@ -188,12 +188,20 @@ export async function runIngestion(onLog?: (e: IngestLogEntry) => void): Promise
       // retrospective that discusses many projects' history rather than being "about" one of them.
       const projectHint = deriveProjectFromFilename(rel);
 
+      // Only worth the extra call when the file is actually split into multiple independent
+      // extraction passes — a single-window file already sees its whole content at once.
+      let documentNote: string | undefined;
+      if (windows.length > 1) {
+        emit({ file: rel, status: "skimming", detail: fileProgress, phase: "extract", current: fileIdx + 1, total: files.length });
+        documentNote = await summarizeDocumentComposition(rel, text);
+      }
+
       for (const [winIdx, windowText] of windows.entries()) {
         const windowLabel = windows.length > 1 ? `${winIdx + 1}/${windows.length}` : undefined;
         const detail = windowLabel ? `${fileProgress}, section ${windowLabel}` : fileProgress;
         emit({ file: rel, status: "extracting", detail, phase: "extract", current: fileIdx + 1, total: files.length });
 
-        const extraction = await extractEntities(rel, windowText, windowLabel, projectHint);
+        const extraction = await extractEntities(rel, windowText, windowLabel, projectHint, documentNote);
 
         // sourceFile stays the plain filename (never the window label) — the consolidation and
         // write phases dedup/attribute by this field, and per-window labels would otherwise

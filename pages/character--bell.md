@@ -8,6 +8,7 @@ projects:
   - Resonate
   - Resonate ~ Call Out My Angel ~
   - Resonate ~Call Out My Angel~
+  - Resonate ~call out my angel~
 tags:
   - trust-issues
   - growth-arc
@@ -21,6 +22,8 @@ tags:
   - balanced-stats
   - psychological-allegory
   - multiplicity-of-self
+  - lost-memories
+  - amnesiac
 links:
   - target: Agni
     relation: PART_OF_FACET_TRIO
@@ -35,6 +38,7 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: major
+subtype: null
 changelog:
   - date: '2026-07-04T21:20:59.872Z'
     source: >-
@@ -44,26 +48,34 @@ changelog:
     note: >-
       Added appearance in "Resonate ~Call Out My Angel~" from Strangely_You —
       Creative Chronology_1.docx.
+  - date: '2026-07-05T21:13:51.275Z'
+    source: PROJECT - Resonate.txt
+    note: >-
+      Integrated the specific narrative details regarding Bell's role as the
+      protagonist who must nurture a tree and collect 'Miracle Water' into the
+      'Resonate ~call out my angel~' subsection.
+  - date: '2026-07-05T21:27:40.579Z'
+    source: PROJECT - Resonate.txt
+    note: >-
+      Added appearance in "Resonate ~ Call Out My Angel ~" from PROJECT -
+      Resonate.txt.
+  - date: '2026-07-05T21:30:59.540Z'
+    source: PROJECT - Resonate.txt
+    note: >-
+      Integrated character background details from the project description into
+      the lead and appearances section.
 createdAt: '2026-07-04T21:20:58.244Z'
-updatedAt: '2026-07-04T21:20:58.244Z'
+updatedAt: '2026-07-05T21:30:55.613Z'
 ---
-Bell is a teenage girl with blue hair who serves as one of the three main protagonists in the Resonate project. She is characterized by her dual nature, balancing both girly and tomboyish traits, and acts as a central figure representing internal conflict. Rather than being an individual person, she functions as a component of a multi-faceted identity structure. 
+Bell is a young woman with blue hair who serves as one of the three main protagonists in the Resonate project. Characterized by her dual nature, she balances girly and tomboyish traits while functioning as a component of a multi-faceted identity structure representing the soul's internal conflict. As an author proxy, she embodies the struggle of the self within the broader framework of the Resonate project.
 
 ## Appearances
 
-### Resonate
-Bell is a primary focus of the game's second segment and represents the fear of trust. Initially aloof and deeply suspicious of her teammates, her character arc centers on overcoming this ingrained mistrust and learning to rely on others after they save her.
+### Resonate ~call out my angel~
+In this project, Bell acts as the primary protagonist. Initially a young woman living alone in an apartment, she is visited by an angel in her sleep and transported to a fantasy dream world. To recover her lost memories and return home, she must nurture a mystical tree and collect parts of 'Miracle Water.' Within the broader narrative, she represents the 'Fear of Trust,' and her arc centers on her growing suspicion of her teammates—including Agni and Monche—which almost leads her to leave the party before she learns to overcome her guarded nature and value her companions after they save her.
 
 ## Personality
-Bell is described as an aloof and guarded individual who struggles with a deep-seated mistrust of others. Her journey is defined by the necessity of moving past this suspicion to forge connections with her peers.
+Bell is described as an aloof and guarded individual who struggles with a deep-seated mistrust of others. Her journey is defined by the necessity of moving past this suspicion to forge meaningful connections with her peers.
 
 ## Design Notes
 Bell is identified as a proxy for the author. She represents a part of the internal conflict of the self within the broader framework of the Resonate project.
-
-### Resonate ~ Call Out My Angel ~
-
-The protagonist of Resonate. Initially a depressed woman living alone, she is visited by an angel in her sleep and awakens in a fantasy world. She must nurture a tree and collect 'Miracle Water' to recover her lost memories and return home.
-
-### Resonate ~Call Out My Angel~
-
-One of the three children/avatars in Resonate, representing the 'Fear of Trust.' Her arc involves suspicion and eventual restoration of trust.
