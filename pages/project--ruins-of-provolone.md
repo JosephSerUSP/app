@@ -1,0 +1,85 @@
+---
+id: 37df9706-3bcd-43e6-901a-734712b530ae
+type: project
+title: Ruins of Provolone
+aliases:
+  - Provolone
+  - P1
+  - Provolone 2
+  - P2
+projects:
+  - Ruins of Provolone
+tags:
+  - surrealism
+  - identity-crisis
+  - interactive-fiction
+  - liminal-space
+  - atmospheric
+  - mystery
+  - surreal
+  - rpg
+  - visual-novel
+  - indie-game
+  - internet-culture
+  - queer-affirming
+  - meta-commentary
+  - grief
+  - walking-sim
+  - trauma-integration
+  - rpg-maker-2003
+  - demo
+  - cosmology
+  - abandoned-project
+links:
+  - target: Victor
+    relation: FEATURES
+  - target: Seraphine
+    relation: FEATURES
+  - target: The Church
+    relation: FEATURES_LOCATION
+  - target: The Sewers
+    relation: FEATURES_LOCATION
+  - target: Seraphine
+    relation: FEATURES_CHARACTER
+  - target: Morgana
+    relation: FEATURES_CHARACTER
+sources:
+  - PROJECT - Ruins of Provolone (AI Reorganized).txt
+  - PROJECT - Ruins of Provolone.txt
+  - Strangely_You — Creative Chronology_1.docx
+status: unverified
+confidence: 60
+canonicity: own-work
+role: null
+subtype: null
+changelog:
+  - date: '2026-07-05T21:54:14.476Z'
+    source: >-
+      PROJECT - Ruins of Provolone (AI Reorganized).txt, PROJECT - Ruins of
+      Provolone.txt
+    note: >-
+      Integrated new mechanical and narrative details regarding the protagonist,
+      dialogue-based branching, and atmospheric systems.
+  - date: '2026-07-05T22:05:23.808Z'
+    source: Strangely_You — Creative Chronology_1.docx
+    note: >-
+      Integrated historical context, reception details, and narrative themes
+      regarding the project's development as a vessel for the creator's grief.
+createdAt: '2026-07-05T21:54:12.604Z'
+updatedAt: '2026-07-05T22:05:20.466Z'
+---
+# Ruins of Provolone
+
+Ruins of Provolone is a walking sim-adjacent JRPG released in 2023, functioning as a project that explores the creator's personal grief. Originally conceived as an incomplete demo for the 'Boulevard of Broken 2k3 Dreams' event, the game utilizes a soul-bound cosmology where the world and its inhabitants share a single, collective existence. As part of the Provolone series, it acts as a vessel for processing the loss of family members and pets, bridging the gap between surrealist narrative and raw, personal history.
+
+## Gameplay and Mechanics
+Built in RPG Maker 2003, the game features 3D-rendered environments alongside expressive, painterly portraits. Players navigate the world using a specialized engine script designed for dynamic dialogue, intricate state-tracking, and advanced sprite swapping. The experience is primarily focused on environmental interaction rather than traditional narrative consequences, with breathing mechanics and dialogue choices influencing world states and character relationships. The project is notable for its 'internet-brained' humor contrasted against its stalled development, which was hindered by a catastrophic data loss of the game's maps.
+
+## Narrative and Themes
+The game centers on the protagonist—a vessel suffering from sensory overload and amnesia—navigating a series of psychic ruins. The narrative, set to the tone of David Bowie’s 'Warszawa', follows the protagonist as they wake in a house under the care of Seraphine, a recurring figure who serves as a metaphysical anchor. Through encounters with entities like the Pensive Lady and the 'Burdened Woman', the game explores themes of world destruction, shifting identity, and the heavy burden of interpersonal trauma. By manifesting personal loss into spectral geography, the game forces the player to cross thresholds between reality and the uncanny.
+
+## Reception
+Reception to the project has been polarized. A 2019 review by 'TheRpgmakerAddict' characterized the experience as an impactful 'so bad it's so good' title, specifically highlighting its emotional ending. While some players have found the project substantively thin or boring, others—including the creator's own professor—have reported a profound, enduring emotional connection to the game’s representations of monuments and memory.
+
+## Notes
+The project remains an intentionally incomplete, stalled endeavor. It serves as a container for the creator's cosmological concepts and is deeply linked to the real-life experiences of the author, with the creator appearing in two roles: the Vessel and Seraphine.

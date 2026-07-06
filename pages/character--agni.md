@@ -1,32 +1,29 @@
 ---
-id: 6d6175eb-cbc1-42e3-ae0d-710f3e415bf8
+id: c22ba58a-1c38-4b95-93fd-cc2d06dbac95
 type: character
 title: Agni
 aliases: []
 projects:
   - Resonate
-  - Resonate ~ Call Out My Angel ~
-  - Resonate ~Call Out My Angel~
-  - Resonate ~call out my angel~
+  - Resonate ∼Call Out My Angel∼
 tags:
+  - short-tempered
   - emotional-regulation
   - proxy
+  - anger-management
   - emotional-instability
   - party-member
-  - companion
-  - mystery
-  - high-damage
-  - psychological-allegory
-  - multiplicity-of-self
+  - mysterious
+  - fragmented-self
 links:
   - target: Arthur
-    relation: PROXY_OF
+    relation: PROXY_FOR
+  - target: Arthur
+    relation: BASED_ON
   - target: Bell
-    relation: TRAVELS_WITH
-  - target: Bell
-    relation: PART_OF_FACET_TRIO
+    relation: FACET_OF_SAME_SELF
   - target: Monche
-    relation: PART_OF_FACET_TRIO
+    relation: FACET_OF_SAME_SELF
 sources:
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone 3 -Pray to Heart-.txt
@@ -38,41 +35,30 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
-  - date: '2026-07-04T21:20:54.368Z'
+  - date: '2026-07-05T21:52:41.041Z'
     source: >-
       PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to
-      Heart-.txt, PROJECT - Resonate.txt, Strangely_You — Creative
-      Chronology_1.docx
+      Heart-.txt, PROJECT - Resonate.txt
     note: >-
-      Added appearance in "Resonate ~Call Out My Angel~" from Strangely_You —
-      Creative Chronology_1.docx.
-  - date: '2026-07-05T21:13:53.309Z'
-    source: PROJECT - Resonate.txt
+      Created from PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray
+      to Heart-.txt, PROJECT - Resonate.txt.
+  - date: '2026-07-05T22:05:32.294Z'
+    source: Strangely_You — Creative Chronology_1.docx
     note: >-
-      Integrated new project details regarding Agni's role in the Resonate
-      project and streamlined the project subsections for better readability.
-  - date: '2026-07-05T21:31:01.278Z'
-    source: PROJECT - Resonate.txt
-    note: >-
-      Added appearance in "Resonate ~call out my angel~" from PROJECT -
-      Resonate.txt.
-createdAt: '2026-07-04T21:20:51.573Z'
-updatedAt: '2026-07-05T21:30:59.610Z'
+      Integrated information clarifying that Agni acts as a structural facet of
+      a single psyche rather than an independent individual in Resonate.
+createdAt: '2026-07-05T21:52:39.360Z'
+updatedAt: '2026-07-05T22:05:30.269Z'
 ---
-Agni is one of the three main protagonists of the Resonate project, where he serves as a narrative facet representing the internal conflict of the self. A young and energetic boy, his character arc is defined by his struggle with volatile emotional instability. He is a key embodiment of the project's exploration of personal growth and emotional struggle.
+Agni is a young, hot-tempered boy who serves as a character proxy for the author's brother, Arthur. Throughout his various appearances, his narrative arc focuses on emotional regulation, self-understanding, and managing bursts of anger. Within the cosmology of the creator's projects, he functions as a structural element of a larger, conflicted psyche.
 
 ## Appearances
 
-### Resonate Agni is a central figure who joins the party after meeting Monche in the forest. His journey in the dream world is marked by a deep-seated anger toward the inhabitants of the Magic Kingdom, which eventually leads to a dispute and his temporary abandonment of the party. After being rescued, he displays genuine remorse, marking a pivotal moment of growth in his character arc.
+### Resonate ∼Call Out My Angel∼
+Agni is a brash, energetic, and mysterious child who joins Bell on her quest in a fantasy world. Rather than a distinct individual, he is one of three children in the project who represents a facet of a single interior, acting as a structural element of the protagonist's psyche. His origins and motives remain largely unexplained throughout the game. During the journey, he meets Monche in the forest before encountering Bell. His arc involves significant conflict with the party regarding the inhabitants of the Magic Kingdom and his own outbursts, ultimately leading to a moment of regret and reconciliation.
 
 ## Personality
-
-Agni is prone to sudden, explosive bouts of anger. His character development throughout his appearances focuses on the emotional growth required to understand and regulate his temperament.
+Agni is characterized by his hot-tempered, brash, and energetic nature. He struggles with sudden bursts of anger and is deeply involved in a process of learning to regulate his emotions and understand his own internal state and temperament.
 
 ## Design Notes
-
-Agni serves as a narrative proxy for the author's brother, Arthur. He represents one of the three central facets of the internal landscape within the Resonate project, specifically embodying 'Emotional Instability.'
-
-### Resonate ~call out my angel~
-
-A brash young character who joins Bell on her quest to restore the tree. Little is known about his origins or motivations for joining the group.
+Agni serves as a narrative proxy for the author's brother, Arthur. He is designed to represent the concept of 'Emotional Instability.' As one of the three children in Resonate, he represents a specific facet of a unified interior consciousness.

@@ -83,6 +83,7 @@ export function TopBar({
 
       <nav className="flex gap-1 bg-zinc-100 dark:bg-zinc-900 rounded-lg p-1" aria-label="Main views">
         {tab("chat", "Chat")}
+        {tab("capture", "Capture")}
         {tab("review", "Review", pendingCount)}
         {tab("wiki", "Wiki")}
       </nav>

@@ -1,82 +1,123 @@
 ---
-id: f11bbdb0-4725-42b9-a449-cb7b413c6e1e
+id: 01850de3-2919-4b9f-b380-fc257f5ef371
 type: character
-title: Liza
+title: Lisa
 aliases:
   - Lisa
+  - Elizandra
+  - Liza
 projects:
   - Pray to Provolone
   - Provolone
   - Ruins of Provolone
+  - Strangely You
   - The City That Sleeps
 tags:
-  - memory
-  - secret-keeper
-  - employee
-  - hollow
-  - wandering-soul
+  - memory-worker
+  - high-energy
+  - dramatic
+  - volatile
+  - antagonist
+  - unstable
+  - soul-magic
+  - melancholy
   - distressed
-  - estranged
-  - bluff-specialist
+  - identity-crisis
+  - best-friend
+  - hollow-echo
+  - manipulative
+  - friend
+  - witch
+  - antagonist-potential
+  - isolation
+  - nihilism
+  - magic-user
+  - tragic-figure
+  - self-destructive
   - fan-favorite
-  - grieving
   - echo
-  - legacy-character
-  - diminishing-existence
-  - tragic-antagonist
-  - echo-character
+  - ghostly
+  - frottage
+  - soul-memory
 links:
-  - target: Seraphine
-    relation: SUSTAINED_BY
   - target: Will
-    relation: COLLEAGUE
+    relation: PARTNER
   - target: Seraphine
-    relation: UNSETTLED_BY
+    relation: FRIEND
+  - target: Will
+    relation: EX-PARTNER
+  - target: Seraphine
+    relation: FRIEND_OF
+  - target: Will
+    relation: FORMER_PARTNER
   - target: Seraphine
     relation: CONFLICTS_WITH
+  - target: Seraphine
+    relation: best-friend
+  - target: Will
+    relation: conflicted-relationship
+  - target: Will
+    relation: ASSOCIATED_WITH
 sources:
   - PROJECT - Pray to Provolone.txt
-  - PROJECT - Provolone 3 -Pray to Heart-.txt
+  - PROJECT - Provolone (AI Reorganized).txt
   - PROJECT - Ruins of Provolone (AI Reorganized).txt
   - PROJECT - Ruins of Provolone.txt
-  - Strangely_You — Creative Chronology_1.docx
   - Strangely_You — Game Design Document.docx
+  - PROJECT - Provolone.txt
+  - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
-role: minor
+role: major
+subtype: null
 changelog:
-  - date: '2026-07-04T21:21:05.300Z'
+  - date: '2026-07-05T21:52:53.265Z'
     source: >-
-      PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to
-      Heart-.txt, PROJECT - Ruins of Provolone (AI Reorganized).txt, PROJECT -
-      Ruins of Provolone.txt, Strangely_You — Creative Chronology_1.docx,
-      Strangely_You — Game Design Document.docx
+      PROJECT - Pray to Provolone.txt, PROJECT - Provolone (AI Reorganized).txt,
+      PROJECT - Ruins of Provolone (AI Reorganized).txt, PROJECT - Ruins of
+      Provolone.txt
     note: >-
-      Added appearance in "(unspecified project — needs review)" from
-      Strangely_You — Game Design Document.docx.
-createdAt: '2026-07-04T21:21:04.027Z'
-updatedAt: '2026-07-04T21:21:04.027Z'
+      Added appearance in "Ruins of Provolone" from PROJECT - Ruins of Provolone
+      (AI Reorganized).txt, PROJECT - Ruins of Provolone.txt.
+  - date: '2026-07-05T21:56:44.341Z'
+    source: Strangely_You — Game Design Document.docx
+    note: >-
+      Added appearance in "Strangely You" from Strangely_You — Game Design
+      Document.docx.
+  - date: '2026-07-05T22:04:20.538Z'
+    source: 'PROJECT - Provolone.txt, Strangely_You — Creative Chronology_1.docx'
+    note: >-
+      Added appearance in "The City That Sleeps" from Strangely_You — Creative
+      Chronology_1.docx.
+createdAt: '2026-07-05T21:52:51.961Z'
+updatedAt: '2026-07-05T22:04:14.887Z'
 ---
-Liza is an employee at a memory-related facility. She is notable for her encounter with Seraphine within Fiel, where she recognizes the visitor but chooses to remain silent, ultimately surviving due to Seraphine's prayers.
+Lisa is a volatile and complex character who appears throughout the Provolone series. Often struggling with deep feelings of isolation, jealousy, and nihilism, she occupies a central role in the narrative, frequently drawing others into her intense interpersonal conflicts and high-stakes magical confrontations. She maintains a fractured but significant relationship with the rest of the cast, particularly Seraphine, who often serves as a focal point for her emotional instability.
 
 ## Appearances
 
 ### Pray to Provolone
-Liza works at a facility focused on memory. During the events of the project, she encounters Seraphine within Fiel; despite recognizing her, she keeps her knowledge to herself and is eventually kept alive through Seraphine's prayers.
+Lisa works in a memory-related facility alongside Will. Within this narrative, she recognizes Seraphine within Fiel but chooses not to speak of it. Her survival is contingent upon Seraphine's prayers.
 
 ### Provolone
-
-(from PROJECT - Provolone 3 -Pray to Heart-.txt) An employee at a memory-related facility. She recognizes Seraphine in Fiel but chooses to remain silent. Her life is sustained by Seraphine's prayers. (from Strangely_You — Creative Chronology_1.docx) A party member in Provolone noted by reviewers for her strength via the 'Bluff' skill. She is cited as a standout favorite among the cast.
+Lisa is a high-energy, volatile friend to Seraphine, often dragging her into dramatic rescue missions. Her behavior is characterized by Will as complicated and manipulative, with the protagonist often becoming a target of her intense, sometimes misplaced protective instincts. She resides in what she describes as a 'mournful castle' near the Mohrinho area, where rumors identify her as a witch spreading chaos. Despite a deeply antagonistic stance in certain magical confrontations—where she rejects friendship and expresses a desire to destroy the world—she is still considered a friend by other members of the cast. In gameplay, she is a party member who specializes in the Bluff skill and was noted by reviewers as a standout favorite.
 
 ### Ruins of Provolone
+As a wandering soul encountered in the graveyard, she appears as a hollowed-out shell of her former self, having disintegrated after the destruction of her world. When the protagonist (appearing as Seraphine) approaches her, she fails to recognize her former friend and reacts with distress at the mention of her own name.
 
-(from PROJECT - Ruins of Provolone (AI Reorganized).txt) A wandering soul found within the Graveyard of Monuments. She appears startled and suspicious when addressed by name, describing herself as feeling 'hollowed out.' Her interactions with Seraphine (and the protagonist shifting into the Seraphine sprite) suggest deep-seated unease. (from PROJECT - Ruins of Provolone.txt) A woman who seems to be an acquaintance or former associate of the protagonist. She is initially confused by the protagonist's presence, asking if they have met, but becomes distressed and defensive when the protagonist uses her name, eventually asking to be left alone and remarking that she feels 'hollowed out.' (from Strangely_You — Creative Chronology_1.docx) An echo of a character from the earlier Provolone series found in the graveyard in Ruins of Provolone. She is a shell of her former self, failing to recognize Seraphine and expressing a feeling of being hollowed out, representing the decay of fictional imprints when the creator moves past the original emotional context.
+### Strangely You
+A recurring character who appears as Seraphine's best friend in P1 and as a hollow echo in P2. In P1, she descends into a dark narrative arc involving a harrowing spiral of laughter and disintegration that culminates in the destruction of the world. Her status and inclusion in Strangely You are currently unknown.
+
+## Personality
+Lisa is intensely emotional, impulsive, and prone to manic 'CAPS LOCK' energy, oscillating between intense love and genuine emotional pain. She struggles with perceived rejection and loneliness, which often manifests as a nihilistic worldview. Her interactions with others, including Will, his mother Miss Welma, and his ex-girlfriend Marina, are consistently strained and volatile.
+
+## Abilities & Mechanics
+Lisa possesses dangerous knowledge of 'soul magic,' a suicidal form of sorcery fueled by the user's life force. In Provolone, she is also characterized by her proficiency in the Bluff skill.
+
+## Design Notes
+Lisa is based on the real-life person Elizandra. She serves as a tragic figure whose soul magic is fundamentally self-destructive, mirroring her unstable emotional state.
 
 ### The City That Sleeps
 
-A character in 'The City That Sleeps'. She is formed from the residue of soul contact, but her texture has dimmed because the contact has gone unrefreshed.
-
-### (unspecified project — needs review)
-
-Originally Seraphine's best friend in P1, where her character arc involved a descent into darkness and a desire to destroy the world to end pain. In P2 (The City That Sleeps), she appears as a hollowed 'echo'. Her status in Strangely You is currently unknown, though she would be introduced as a new character if included.
+A character whose presence is formed from the residue of contact between souls. Her texture has dimmed due to a lack of refreshed contact, a state shared with Will.

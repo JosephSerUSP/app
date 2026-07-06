@@ -1,0 +1,56 @@
+---
+id: 94c5f0a0-d2a5-4da9-8596-406b0cc3f58b
+type: theme
+title: Frottage of the Soul
+aliases:
+  - Frottage
+  - Frottage of the Soul
+projects:
+  - Strangely You
+  - Provolone Series
+tags:
+  - identity-formation
+  - metaphor
+  - interpersonal-connection
+  - cosmology
+  - manifestation
+  - memory-texture
+  - metaphysics
+  - soul-theory
+links:
+  - target: Silent Hill 2
+    relation: INSPIRED_BY
+sources:
+  - Strangely_You — Game Design Document.docx
+  - Strangely_You — Creative Chronology_1.docx
+status: unverified
+confidence: 60
+canonicity: own-work
+role: null
+subtype: philosophical-question
+changelog:
+  - date: '2026-07-05T21:56:41.573Z'
+    source: Strangely_You — Game Design Document.docx
+    note: >-
+      Integrated new design documentation regarding the 'frottage made flesh'
+      mechanic and its role in externalizing internal emotional states.
+  - date: '2026-07-05T22:06:48.834Z'
+    source: Strangely_You — Creative Chronology_1.docx
+    note: >-
+      Integrated new cosmological details regarding the fading of textures and
+      the nature of characters as records of contact.
+createdAt: '2026-07-05T21:56:39.493Z'
+updatedAt: '2026-07-05T22:06:46.724Z'
+---
+# Frottage of the Soul
+
+Frottage of the Soul is a central cosmological theory and core design concept throughout the Provolone series. Rather than independent entities, characters within this cosmology are defined as "textures"—the sedimented records of contact left behind by the physical or emotional interaction between souls. Much like a pencil rubbing transfers the texture of a coin onto paper, the self is an accumulation of imprints left by others. A critical consequence of this existence is that these textures are not static; if the contact between souls remains unrefreshed, these textures will fade, reflecting the impermanence of identity in a world where the self is merely an accumulation of emotional residue.
+
+Beyond identity, the concept functions as a mechanism of "frottage made flesh." It represents the practice of taking abstract internal states—such as grief, guilt, and longing—and shaping them into physical or psychological forms. By giving these intangible experiences a body, Frottage of the Soul serves as an external manifestation of a character's interiority, rendering the soul’s textures into tangible reality.
+
+## Examples
+
+* **Provolone Series**: The concept is utilized both as a psychological framework for character development and as a literalized mechanic where memories and experiences are molded into physical manifestations of the characters' internal states.
+
+## Notes
+The concept bridges the gap between metaphor and literal cosmology, framing the human experience as a process of constant impression and physicalized emotional residue.

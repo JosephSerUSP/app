@@ -1,44 +1,49 @@
 ---
-id: aee64eae-10e6-4211-b7ca-c03d81cbf263
+id: 6bed0236-2e46-4526-8344-62534d0f98d1
 type: project
 title: Princess The King
 aliases: []
-projects:
-  - Princess The King
+projects: []
 tags:
+  - horror
   - rpg-maker-2003
-  - horror-jrpg
-  - political-subtext
-  - cancelled
+  - cancelled-project
+  - political-thematic
   - node-based
   - turn-based
-  - resource-management
+  - rpg-maker-homage
   - psx-aesthetic
-  - visual-style
 links:
-  - target: Seraphine
-    relation: INCLUDES_VERSION_OF
+  - target: Princess
+    relation: FEATURES_CHARACTER
+  - target: Oswald
+    relation: FEATURES_CHARACTER
+  - target: Sophia
+    relation: FEATURES_CHARACTER
+  - target: Devil Lord
+    relation: FEATURES_CHARACTER
 sources:
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: null
 changelog:
-  - date: '2026-07-04T21:23:57.145Z'
+  - date: '2026-07-05T22:05:58.808Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: >-
-      Integrated gameplay mechanics, aesthetic descriptions, and thematic focus
-      details derived from the Strangely_You Creative Chronology.
-createdAt: '2026-07-04T21:23:55.341Z'
-updatedAt: '2026-07-04T21:23:55.341Z'
+      Integrated detailed gameplay mechanics and stylistic descriptions from
+      Creative Chronology_1 into the main body.
+createdAt: '2026-07-05T22:05:56.962Z'
+updatedAt: '2026-07-05T22:05:56.962Z'
 ---
 # Princess The King
 
-Princess The King is a node-based horror JRPG developed in RPG Maker 2003, serving as a love letter to the engine through the deconstruction of its tropes and aesthetics. The project, which has faced cancellation or an indefinite hiatus, explores themes of societal collapse and performative identity. Gameplay utilizes a resource-focused combat system centered on 'Rules' set by the protagonist, while the world map features keyword-based traversal. Visually, the game employs pre-rendered, PSX-inspired aesthetics crafted from repurposed RPG Maker 2003 assets.
+Princess The King is an atmospheric, political horror JRPG built in RPG Maker 2003 that serves as a love letter to the engine, deconstructing its tropes and aesthetics. Currently cancelled or on indefinite hiatus, the project is a node-based experience featuring a protagonist who maintains an elaborate royal persona while navigating a crumbling, decayed world. While it shares certain conceptual motifs with the Provolone series, such as the 'Adam' figure, it maintains a distinct and more guarded narrative register.
 
-While distinct from the Provolone series, Princess The King functions as a parallel work with a heavier political focus. It shares specific cosmological terminology with the broader creator mythos, including the concepts of 'Adam' and a refracted, guarded iteration of the character Seraphine. The title is also noted for its specific dungeon corridor aesthetic, which adopts a restrained, non-lurid approach to horror.
+## Gameplay and Mechanics
+The gameplay revolves around a turn-based 'Rule' system that allows the protagonist to alter battlefield conditions. The project is heavily inspired by the limitations and style of RPG Maker 2003, utilizing re-mapped RTP assets and MIDI-arranged soundtracks processed with PSX-style reverb to cultivate a moody, shadow-heavy aesthetic.
 
-## Notes
-
-Princess The King is often referenced in the context of the creator's larger body of work for its aesthetic influence on subsequent, non-lurid horror projects.
+## Narrative and Themes
+The story follows Oswald and Princess as they navigate a series of tragic events, including a hostile takeover by 'The Order' and an eventual confrontation with the 'Devil Lord'. The narrative is defined by its focus on decaying environments and the tension between the protagonist's royal persona and the harsh reality of their surroundings.

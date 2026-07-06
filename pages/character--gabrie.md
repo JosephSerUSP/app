@@ -1,5 +1,5 @@
 ---
-id: 5fad8375-e8fc-44cb-bfaa-ee6f2e1c5dec
+id: 6646a06b-2c3e-4ef3-b246-478120c144f2
 type: character
 title: Gabrie
 aliases: []
@@ -7,34 +7,36 @@ projects:
   - Project Underground
   - Strangely You
 tags:
-  - companion
-  - mystery-figure
   - warrior
+  - mysterious
+  - mystery
+  - party-member
 links:
-  - target: Lazarus
-    relation: PARTY_MEMBER
+  - target: Wanedhu
+    relation: DISAPPEARED_FROM
 sources:
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: major
+subtype: null
 changelog:
-  - date: '2026-07-04T21:24:11.630Z'
+  - date: '2026-07-05T22:06:17.262Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: >-
       Added appearance in "Strangely You" from Strangely_You — Creative
       Chronology_1.docx.
-createdAt: '2026-07-04T21:24:10.399Z'
-updatedAt: '2026-07-04T21:24:10.399Z'
+createdAt: '2026-07-05T22:06:15.846Z'
+updatedAt: '2026-07-05T22:06:15.846Z'
 ---
-Gabrie is a mysterious warrior encountered within the Labyrinth. Although she was missing for three years according to the town's timeline, she experienced only a few days of time during her absence. She is characterized by her tan skin and blonde hair.
+Gabrie is a mysterious warrior and the third member of the Project Underground team. She is a tan woman with dyed blonde hair who famously went missing from her town for three years, although her personal experience of that time lasted only a few days.
 
 ## Appearances
 
 ### Project Underground
-Gabrie appears as a warrior discovered in the Labyrinth. Despite being missing for three years, she returned having only experienced a few days, suggesting a strange temporal discrepancy in her time away.
+Gabrie serves as the third party member of the team. Her central narrative arc involves her sudden disappearance from the town for three years, a duration she experienced as only a few days.
 
 ### Strangely You
 
-A mysterious warrior encountered in the Labyrinth. She is a tan woman with dyed blonde hair who returns to town after supposedly descending three years prior, though she experienced the time as only a few days. She serves as the third party member.
+A mysterious warrior encountered by Lazarus and Machina within the Labyrinth. She is a tan woman with dyed blonde hair. Her presence is a mystery as she claims to have only been away for a few days despite three years passing in town.

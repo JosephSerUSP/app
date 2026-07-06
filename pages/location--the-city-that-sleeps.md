@@ -1,5 +1,5 @@
 ---
-id: 6ee9b3e7-505c-46d9-b260-b3ee77311f5e
+id: 63249c0a-563c-4263-ab7d-9abc1624f7b3
 type: location
 title: The City That Sleeps
 aliases:
@@ -7,7 +7,8 @@ aliases:
 projects:
   - Ruins of Provolone
 tags:
-  - setting
+  - city
+  - hub-area
 links: []
 sources:
   - Strangely_You — Creative Chronology_1.docx
@@ -15,24 +16,27 @@ status: flagged
 confidence: 40
 canonicity: own-work
 role: null
+subtype: settlement
 changelog:
-  - date: '2026-07-04T21:23:54.289Z'
+  - date: '2026-07-05T22:05:55.783Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
-createdAt: '2026-07-04T21:23:53.058Z'
-updatedAt: '2026-07-04T21:23:53.058Z'
+createdAt: '2026-07-05T22:05:54.267Z'
+updatedAt: '2026-07-05T22:05:54.267Z'
 ---
 # The City That Sleeps
 
-The City That Sleeps is a prominent destination situated within the Provolone universe. It serves as a sanctuary dedicated to reflection and solitude for those who visit.
+The City That Sleeps is a location situated within the Ruins of Provolone. It serves as a distinct destination for travelers exploring the area.
 
 ## Description
-Characterized by its tranquil environment, the location provides an atmosphere conducive to introspection, offering a quiet escape from the wider Provolone setting.
+
+The City That Sleeps is characterized by its presence within the broader Ruins of Provolone. It maintains a specific atmosphere consistent with its surroundings.
 
 ## Appearances
 
-### Provolone
-The City That Sleeps serves as a key narrative location within the primary Provolone universe projects.
+### Ruins of Provolone
+This location appears as a primary setting within the Ruins of Provolone project.
 
 ## Notes
-Although the location is explicitly titled 'The City That Sleeps' within the narrative, the internal engine variables identify this destination under the designation 'Var23'.
+
+The name 'Var23' is an internal variable designation used within the game's code; it is not a piece of in-universe lore or a cosmological mystery.

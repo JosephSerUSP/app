@@ -1,69 +1,62 @@
 ---
-id: e7a45729-c1ef-43d7-b9a5-2ed3dfb3cb3a
+id: aaef3a66-f73c-4d1f-8cca-4512225abffa
 type: character
 title: Morgana
-aliases: []
+aliases:
+  - cat
 projects:
   - Provolone
-  - Provolone 3 -Pray to Heart-
-  - Strangely You
   - Ruins of Provolone
 tags:
-  - animal-companion
-  - talking-pet
   - companion
+  - animal-sidekick
   - pet
-  - proxy
-  - superboss
+  - sentient-animal
+  - non-human
+  - non-human-companion
   - party-member
-  - deceased
+  - motif
+  - grief-symbol
 links:
   - target: Seraphine
-    relation: COMPANION_OF
+    relation: OWNER
   - target: Seraphine
-    relation: OWNED_BY
+    relation: COMPANION
+  - target: Seraphine
+    relation: pet
 sources:
   - PROJECT - Provolone (AI Reorganized).txt
-  - PROJECT - Provolone 3 -Pray to Heart-.txt
   - PROJECT - Provolone.txt
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
-role: major
+role: minor
+subtype: null
 changelog:
-  - date: '2026-07-04T21:21:36.574Z'
-    source: >-
-      PROJECT - Provolone (AI Reorganized).txt, PROJECT - Provolone 3 -Pray to
-      Heart-.txt, PROJECT - Provolone.txt, Strangely_You — Creative
-      Chronology_1.docx
+  - date: '2026-07-05T21:53:12.962Z'
+    source: PROJECT - Provolone (AI Reorganized).txt
+    note: Created from PROJECT - Provolone (AI Reorganized).txt.
+  - date: '2026-07-05T22:04:34.738Z'
+    source: 'PROJECT - Provolone.txt, Strangely_You — Creative Chronology_1.docx'
     note: >-
       Added appearance in "Ruins of Provolone" from Strangely_You — Creative
       Chronology_1.docx.
-createdAt: '2026-07-04T21:21:34.755Z'
-updatedAt: '2026-07-04T21:21:34.755Z'
+createdAt: '2026-07-05T21:53:11.491Z'
+updatedAt: '2026-07-05T22:04:32.718Z'
 ---
-Morgana is a feline companion and pet belonging to Seraphine who serves as an emotional anchor throughout her journey. Although she is occasionally left behind for her own safety during particularly perilous missions, she remains a deeply loved member of the protagonist's inner circle. Her identity has been noted with some ambiguity in early source materials, oscillating between being a cat and a poodle, though she is most consistently identified as a feline.
+# Morgana
+
+Morgana is a feline companion who acts as a source of emotional grounding for Seraphine and her allies throughout their shared adventures. She exhibits distinct human-like emotions and is known for her deep loyalty, often expressing her needs and affection vocally. While she is a dedicated companion, her attachment to the party makes her prone to sadness when she is excluded from dangerous missions.
 
 ## Appearances
 
 ### Provolone
-In Provolone, Morgana travels with the protagonist and is treated with great affection. She is a playable party member, identifiable via her portrait on the save-slot load screen. While she often accompanies the group, there are moments where she must be left behind to keep her safe from dangerous mission environments.
+Morgana appears as a beautiful cat and serves as a playable party member, a role confirmed by her presence in the game's save-slot portraits. Throughout the narrative, she provides essential emotional support during the characters' chaotic search for Will. Despite her desire to participate, she is often explicitly told to remain behind during missions deemed too dangerous by the protagonists, a situation that consistently leaves her visibly saddened.
 
 ## Personality
-Morgana is described as a loyal and affectionate companion. She is prone to hunger and displays significant distress when excluded from the group's adventures.
-
-## Abilities & Mechanics
-Beyond her role as a companion, Morgana possesses basic communication abilities that allow her to interact with Seraphine.
-
-### Provolone 3 -Pray to Heart-
-
-A superboss found in The City That Sleeps. Proxy for the author's late cat.
-
-### Strangely You
-
-Seraphine's cat and a playable party member who reads notes and communicates via italicized meows with translations. She provides a grounded, emotional anchor for Seraphine throughout the journey.
+Morgana possesses a highly expressive temperament characterized by human-like emotions. She is deeply loyal to her companions and relies on them for care, frequently communicating her hunger and affection through meows. She is sensitive to her environment and is particularly vocal about her distress when she is excluded from the party's journeys.
 
 ### Ruins of Provolone
 
-A character whose grave is visited in 'Ruins of Provolone'. The description of her grave site served as an emotional catalyst for the professor who played the game.
+(from Strangely_You — Creative Chronology_1.docx) Seraphine's cat and a playable party member. Morgana communicates through italicized 'Meows' accompanied by parenthetical translations. She is highly intelligent, capable of reading notes and understanding complex social dynamics. Her presence serves as a constant emotional anchor, and she features a poignant farewell scene when Seraphine leaves her behind. (from Strangely_You — Creative Chronology_1.docx) A deceased character represented by a grave in the Provolone series. Her grave site serves as a profound emotional anchor for players, having triggered a life-altering emotional response in the creator's professor.

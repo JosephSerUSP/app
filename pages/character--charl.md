@@ -1,34 +1,31 @@
 ---
-id: f03c5d9b-9509-4fd5-aeb1-ccded994f154
+id: f79c2e9d-c24a-4140-91fc-db085bb56ab5
 type: character
 title: Charl
 aliases: []
 projects:
   - Strangely You
 tags:
-  - townsperson
-  - caregiver
-links:
-  - target: Lazarus
-    relation: CAREGIVER
+  - support-character
+links: []
 sources:
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
-role: npc
+role: minor
+subtype: null
 changelog:
-  - date: '2026-07-04T21:24:12.928Z'
+  - date: '2026-07-05T22:06:19.896Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
-createdAt: '2026-07-04T21:24:11.667Z'
-updatedAt: '2026-07-04T21:24:11.667Z'
+createdAt: '2026-07-05T22:06:18.885Z'
+updatedAt: '2026-07-05T22:06:18.885Z'
 ---
-Charl is a reliable young man residing in Wanedhu who wears a signature teal suit. He plays a pivotal role in the discovery of Lazarus, acting as the first person to encounter and tend to him upon his arrival at the Labyrinth's gate.
-
-Home: Wanedhu
+Charl is a reliable young man known for his teal suit. He is the first person to discover and care for Lazarus upon the latter's arrival.
 
 ## Appearances
 
 ### Strangely You
-Charl is introduced as a reliable individual living in Wanedhu. He is instrumental in the early narrative as the first person to find Lazarus, providing him with care and support after the latter arrives at the gate of the Labyrinth.
+
+In this project, Charl serves as the individual who first discovers Lazarus upon his arrival, subsequently taking on the role of his caregiver.

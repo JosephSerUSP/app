@@ -1,18 +1,24 @@
 ---
-id: bdf0aaa9-da7c-4def-9d6f-ef025d2207d4
+id: ccda180e-ec74-48ad-8c9a-55fff31d47c8
 type: project
 title: Records in Blue
 aliases:
   - RiB
-projects: []
+projects:
+  - Records in Blue
 tags:
-  - thanatophobia
   - dungeon-crawler
   - narrative-heavy
-  - rpg
-  - narrative-driven
-  - commercial-constraint
-links: []
+  - thanatophobia
+  - multiple-endings
+  - indie-rpg
+  - commercial-failure
+  - cancelled
+links:
+  - target: Thanatophobia
+    relation: SERVES_THEME
+  - target: Heirukichi
+    relation: COLLABORATOR
 sources:
   - PROJECT - Records in Blue.txt
   - Strangely_You — Creative Chronology_1.docx
@@ -20,24 +26,31 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: null
 changelog:
-  - date: '2026-07-04T21:22:23.647Z'
-    source: 'PROJECT - Records in Blue.txt, Strangely_You — Creative Chronology_1.docx'
+  - date: '2026-07-05T21:53:34.159Z'
+    source: PROJECT - Records in Blue.txt
     note: >-
-      Expanded the entry to include the project's status as a cancelled
-      commercial JRPG and clarified its core themes, character focus, and
-      development struggles.
-createdAt: '2026-07-04T21:22:21.798Z'
-updatedAt: '2026-07-04T21:22:21.798Z'
+      Integrated new information regarding the project's focus on village life,
+      community, and festive themes to better balance the existing narrative
+      description.
+  - date: '2026-07-05T22:05:39.756Z'
+    source: Strangely_You — Creative Chronology_1.docx
+    note: >-
+      Integrated information about the project's cancellation, its status as a
+      commercial JRPG, and the impact of creative restrictions on the developer.
+createdAt: '2026-07-05T21:53:32.263Z'
+updatedAt: '2026-07-05T22:05:37.895Z'
 ---
 # Records in Blue
 
-Records in Blue was an ambitious, cancelled commercial JRPG project that served as a significant focal point in the developer's creative chronology. The game featured a narrative centered on three core characters—Cook, Frei, and Shea—navigating a town setting while grappling with themes of community, resource scarcity, and the lingering impact of past expeditions.
+Records in Blue is an ambitious, cancelled commercial JRPG centered on the life of a village and its inhabitants. The project served as an exploration of themes including festivity, death, and loneliness, tasking players with managing community life while navigating personal struggles within a dangerous world.
 
-## Development and Themes
+## Gameplay and Mechanics
+The gameplay experience combined exploration-based dungeon core mechanics with monster management. Players were required to balance the needs and development of the village alongside expeditions into dangerous ruins, navigating multi-path narrative endings that involved the ultimate resolution of a looming cataclysm.
 
-Beyond its core narrative, the project was intended to explore complex existential themes, including thanatophobia, death, and identity. The game design featured an island exploration component involving dungeons and competing ritual outcomes. However, the development process was hampered by external commercial constraints, which ultimately forced the creator to abandon plans to incorporate more intimate explorations of themes such as sexuality. This limitation was a source of profound frustration for the developer, contributing to the project's eventual cancellation.
+## Narrative and Themes
+Set on a mysterious island, the narrative focused on a cataclysmic history and the importance of community and the festive spirit. Although the developer considered the work a success in terms of thematic depth, the project was ultimately curtailed by commercial constraints. These limitations forced the removal of intimate themes regarding sexuality and identity, a creative restriction that led to significant personal exhaustion for the author.
 
 ## Notes
-
-Records in Blue remains a notable example of the creative friction between the developer's personal thematic goals and the realities of commercial game production.
+The project remains a significant point of reflection for the author regarding the balance between ambitious world-building and the inclusion of intimate, personal themes. It stands as an example of the tension between commercial development and the creator's desire for personal expression, a struggle addressed more directly in later projects such as the Provolone series.

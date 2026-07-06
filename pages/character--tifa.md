@@ -1,40 +1,32 @@
 ---
-id: d3569ac7-e75d-4a16-aa7e-f5bcb8755fcd
+id: 7c74dd63-4819-4954-94dd-ff80fad876eb
 type: character
 title: Tifa
 aliases:
   - Tiffany
 projects:
   - Pray to Provolone
-  - Provolone 3 -Pray to Heart-
 tags:
-  - artist
-  - creative-struggle
   - pixie
+  - artist
 links: []
 sources:
   - PROJECT - Pray to Provolone.txt
-  - PROJECT - Provolone 3 -Pray to Heart-.txt
 status: unverified
 confidence: 60
 canonicity: own-work
-role: npc
+role: minor
+subtype: null
 changelog:
-  - date: '2026-07-04T21:21:20.969Z'
-    source: 'PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to Heart-.txt'
-    note: >-
-      Added appearance in "Provolone 3 -Pray to Heart-" from PROJECT - Provolone
-      3 -Pray to Heart-.txt.
-createdAt: '2026-07-04T21:21:12.689Z'
-updatedAt: '2026-07-04T21:21:12.689Z'
+  - date: '2026-07-05T21:52:59.725Z'
+    source: PROJECT - Pray to Provolone.txt
+    note: Created from PROJECT - Pray to Provolone.txt.
+createdAt: '2026-07-05T21:52:58.555Z'
+updatedAt: '2026-07-05T21:52:58.555Z'
 ---
-Tifa is a studious Coppins pixie who identifies as an artist. Her journey is defined by a struggle with creative block, a search for purpose, and the tension between her artistic inclinations and practicality.
+Tifa is a studious Hymenopteran pixie and artist who struggles with finding purpose and practicality in her craft. She is known for acting 'inside the box.'
 
 ## Appearances
 
 ### Pray to Provolone
-In this project, Tifa is portrayed as someone who acts 'inside the box', reflecting her difficulties with artistic expression and the pressures of her daily life.
-
-### Provolone 3 -Pray to Heart-
-
-A studious, 'inside the box' pixie who is an artist struggling with practical concerns and creative purpose.
+In this project, Tifa is depicted as a studious Hymenopteran pixie who is an artist, navigating the challenges of balancing her creative pursuits with a practical outlook on life.

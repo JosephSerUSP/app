@@ -1,62 +1,67 @@
 ---
-id: 1664560f-5e09-4305-be96-352ade041644
+id: cd75a613-39b2-4a32-8783-1c61e5b1785f
 type: character
 title: Maria
-aliases: []
+aliases:
+  - scholar
 projects:
   - Silencio
   - Strangely You
 tags:
-  - scholar
-  - religious
   - secretive
-  - magic-user
+  - scholar
+  - arcane-magic
+  - grief
   - manifestation
-  - memory
-  - projection
-  - inspiration
   - psychological-projection
+  - archetype
+  - scientist
 links:
-  - target: The Creature
-    relation: INSPIRED_BY
+  - target: Ayaka
+    relation: ANTITHETICAL_TO
+  - target: Silent Hill 2
+    relation: FEATURED_IN
   - target: Frottage
-    relation: INSPIRED_BY
+    relation: ILLUSTRATES_THEME
 sources:
   - PROJECT - Silencio.txt
-  - Strangely_You — Creative Chronology_1.docx
   - Strangely_You — Game Design Document.docx
+  - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
-role: major
+role: npc
+subtype: null
 changelog:
-  - date: '2026-07-04T21:23:28.305Z'
-    source: >-
-      PROJECT - Silencio.txt, Strangely_You — Creative Chronology_1.docx,
-      Strangely_You — Game Design Document.docx
+  - date: '2026-07-05T21:54:35.148Z'
+    source: PROJECT - Silencio.txt
+    note: Created from PROJECT - Silencio.txt.
+  - date: '2026-07-05T21:56:50.212Z'
+    source: Strangely_You — Game Design Document.docx
     note: >-
       Added appearance in "(unspecified project — needs review)" from
       Strangely_You — Game Design Document.docx.
-createdAt: '2026-07-04T21:23:26.759Z'
-updatedAt: '2026-07-04T21:23:26.759Z'
+  - date: '2026-07-05T22:06:22.082Z'
+    source: Strangely_You — Creative Chronology_1.docx
+    note: >-
+      Added appearance in "Strangely You" from Strangely_You — Creative
+      Chronology_1.docx.
+createdAt: '2026-07-05T21:54:33.914Z'
+updatedAt: '2026-07-05T22:06:22.082Z'
 ---
-Maria is a religious scholar who has recently relocated to the town of Silencio, where she resides within the local library. She is characterized by a deep obsession with arcane and apocryphal scriptures, though her research is fraught with peril as she unknowingly serves the very deity she seeks to protect others from.
+Maria is a religious scholar who has relocated to the town to work in the local library. She is deeply invested in devouring arcane scriptures and apocryphal texts, often acting as a secretive and scholarly counterpart to Ayaka.
+
+Occupation: Librarian
 
 ## Appearances
 
 ### Silencio
-In Silencio, Maria is introduced as a secretive scholar who keeps her findings hidden. While she possesses significant magical proficiency, her fixation on forbidden knowledge leaves her increasingly vulnerable to being consumed by the very darkness she studies.
-
-## Personality
-She is deeply secretive, maintaining a guarded nature regarding her research. Her singular focus on forbidden texts drives her actions, leading to a precarious existence where she inadvertently aids the malevolent forces she believes she is countering.
-
-## Abilities & Mechanics
-Maria possesses significant magical proficiency, which she utilizes to further her research into arcane and apocryphal scriptures.
-
-### Strangely You
-
-The keeper of the Laboratory in the settlement of Wanedhu.
+In Silencio, Maria works in the local library while conducting secretive research into arcane and apocryphal texts. Though she believes her prayers are intended to protect humanity, she is unaware that they are actually directed toward the very deity she seeks to guard against.
 
 ### (unspecified project — needs review)
 
-(from Strangely_You — Game Design Document.docx) From Silent Hill 2. An echo of James's impression of Mary, representing 'frottage made flesh'—a physical manifestation of the protagonist's grief, guilt, and longing. (from Strangely_You — Game Design Document.docx) A character from Silent Hill 2 described as an echo of James Sunderland's impression of Mary; she is described as 'frottage made flesh' and serves as the primary inspiration for how characters in the Provolone series exist.
+(from Strangely_You — Game Design Document.docx) An echo of James Sunderland's impressions of Mary, representing the texture of his grief, guilt, and longing given form. She is cited as a primary example of how the author conceptualizes the 'fleshed-out' nature of entities within the Provolone series, serving as a touchstone for how the author manages character existence as a byproduct of the protagonist's psyche. (from Strangely_You — Game Design Document.docx) An echo of James Sunderland's perception of Mary. She serves as a thematic archetype for the 'Provolone' series; she is considered 'frottage made flesh', representing the physical embodiment of the protagonist's grief, guilt, and longing.
+
+### Strangely You
+
+The individual in charge of the Laboratory within Wanedhu.

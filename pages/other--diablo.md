@@ -1,12 +1,12 @@
 ---
-id: f74f08b5-4099-4c38-a5c7-d31d4f9d2fae
+id: 8b69939c-1f15-41a1-b364-eff270ede545
 type: other
 title: Diablo
 aliases:
   - Tristram
 projects: []
 tags:
-  - hub-town
+  - hub-design
   - town-evolution
 links: []
 sources:
@@ -15,15 +15,22 @@ status: unverified
 confidence: 60
 canonicity: inspiration
 role: null
+subtype: null
 changelog:
-  - date: '2026-07-04T21:24:46.598Z'
+  - date: '2026-07-05T22:07:02.693Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
-createdAt: '2026-07-04T21:24:45.558Z'
-updatedAt: '2026-07-04T21:24:45.558Z'
+createdAt: '2026-07-05T22:07:00.976Z'
+updatedAt: '2026-07-05T22:07:00.976Z'
 ---
-## Overview
-Diablo is a seminal PC game developed by Blizzard. It serves as the foundational model for the author's hub town philosophy, defined by the concepts of ephemeral safety and a town that evolves through player interaction.
+# Diablo
+
+Released in 1996 for the PC, Diablo is a seminal title by Blizzard Entertainment. The game is highly regarded for its distinctive hub-town design, which functions as a central anchor for the player's progression.
+
+## Influence on Game Design
+
+Diablo serves as the primary inspiration for the author's approach to designing hub locations. Key characteristics of this influence include the establishment of ephemeral safety, the integration of a dense cast of recurring characters, and a town environment that dynamically evolves based on the player's repeated visits throughout the campaign.
 
 ## Notes
-The game remains a primary influence on the author's approach to designing central hubs within immersive environments.
+
+The game's mechanics regarding environmental progression and character interaction continue to be a foundational reference point for the author's world-building philosophy.

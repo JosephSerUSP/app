@@ -1,88 +1,89 @@
 ---
-id: 5f6064da-3103-4a04-99eb-3f89876b426a
+id: 0af902b0-4d43-456c-b8c5-e3be15a74714
 type: character
 title: Fiel
-aliases: []
+aliases:
+  - Seraphine at 16
 projects:
   - Pray to Provolone
   - Provolone 3 -Pray to Heart-
-  - Provolone 3
   - Strangely You
+  - Provolone 3
 tags:
-  - protagonist
   - bard
-  - artificial-being
-  - healing-magic
-  - dreamer
   - healer
+  - constructed-identity
+  - protagonist
   - proxy
-  - reincarnation
-  - identity-crisis
+  - found-family
+  - creator-soul
   - lineage
+  - reincarnation
 links:
-  - target: Seraphine
-    relation: POSSESSED_BY
-  - target: Juno
-    relation: CHILD_OF
   - target: Coeur
     relation: FRIEND_OF
-  - target: Seraphine
-    relation: CREATED_BY
+  - target: Juno
+    relation: MOTHER_OF
   - target: Seraphine
     relation: MANIFESTED_BY
+  - target: Juno
+    relation: RAISED_BY
   - target: Coeur
     relation: CHILDHOOD_FRIEND
-  - target: Juno
-    relation: SON_OF
   - target: Seraphine
-    relation: REINCARNATION_OF
+    relation: CREATED_BY
+  - target: Fate
+    relation: POTENTIAL_SAME_ENTITY
+  - target: Seraphine
+    relation: RELATIONSHIP_CENTRAL
+  - target: Seraphine
+    relation: REINCARNATION
   - target: Coeur
     relation: FRIEND
-  - target: Seraphine
-    relation: PROTOTYPE_OF
-  - target: Fate
-    relation: POTENTIAL_OVERLAP
 sources:
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone 3 -Pray to Heart-.txt
-  - Strangely_You — Creative Chronology_1.docx
   - Strangely_You — Game Design Document.docx
-status: confirmed
-confidence: 100
+  - Strangely_You — Creative Chronology_1.docx
+status: unverified
+confidence: 60
 canonicity: own-work
 role: protagonist
+subtype: null
 changelog:
-  - date: '2026-07-04T21:20:34.466Z'
-    source: >-
-      PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to
-      Heart-.txt, Strangely_You — Creative Chronology_1.docx, Strangely_You —
-      Game Design Document.docx
+  - date: '2026-07-05T21:52:25.035Z'
+    source: 'PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to Heart-.txt'
     note: >-
-      Added appearance in "Strangely You" from Strangely_You — Creative
-      Chronology_1.docx, Strangely_You — Game Design Document.docx.
-  - date: '2026-07-05T05:07:13.011Z'
-    source: Interview
+      Added appearance in "Provolone 3 -Pray to Heart-" from PROJECT - Provolone
+      3 -Pray to Heart-.txt.
+  - date: '2026-07-05T21:56:44.248Z'
+    source: Strangely_You — Game Design Document.docx
     note: >-
-      Clarified that Fiel's nature is intentionally ambiguous and fluid rather
-      than having a single fixed origin story.
-createdAt: '2026-07-04T21:20:28.362Z'
-updatedAt: '2026-07-05T05:07:13.011Z'
+      Added appearance in "Strangely You" from Strangely_You — Game Design
+      Document.docx.
+  - date: '2026-07-05T22:06:44.126Z'
+    source: Strangely_You — Creative Chronology_1.docx
+    note: >-
+      Integrated character details from Provolone 3 documentation, including
+      Fiel's age, physical description, and his status as a re-embodiment of
+      Seraphine.
+createdAt: '2026-07-05T21:52:23.693Z'
+updatedAt: '2026-07-05T22:06:41.571Z'
 ---
-Fiel is the protagonist of the Provolone series, a young bard and healing magic user whose existence is characterized by inherent ambiguity. Rather than having a single fixed origin, Fiel functions as a fluid proxy shaped by the prayers of those around him, particularly Seraphine. His nature is intentionally undefined, serving as a vessel for existential yearning and the external projections of his creators.
+Fiel is a young bard and a constructed identity who serves as the player's primary vessel in the world of the Provolone series. Unaware of his own manufactured nature, his existence is intrinsically tied to Seraphine's prayers. He is a recurring figure in the creator's mythology, often exploring themes of identity, memory, and the nature of the self. Age: 16.
 
 ## Appearances
 
-### Pray to Provolone
-Fiel lives in a house mirroring the one inhabited by Aerith in Final Fantasy VII. Managed by his robotic mother, Juno, Fiel is initially unaware of his artificial nature. Throughout the game, he experiences manifestations of Zellus in his dreams, which are vital to unraveling the mystery of Pallachia, eventually revealing him as a construct powered by Seraphine’s prayers.
+### Pray to Provolone In Pray to Provolone, Fiel functions as the primary player character. Throughout the narrative, he navigates his journey while remaining oblivious to the fact that he is a constructed being rather than a naturally born individual. His emotional bond with Coeur serves as one of the game's core narrative pillars.
 
-### Provolone 3 -Pray to Heart-
-In this iteration, Fiel is a 16-year-old bard who serves as the player's primary avatar. He is a lithe, androgynous figure who exists as a manifestation of Seraphine’s attempt to escape the trauma of her existence. He lives with his mother, Juno, and shares a deep, meaningful relationship with his childhood friend Coeur.
+### Provolone 3 -Pray to Heart- In this cancelled project, Fiel is introduced as a 16-year-old bard and the central protagonist. He is depicted as a lithe, androgynous figure who originates from the underground world of Terra Somnus. Unbeknownst to him, he is a re-embodiment of Seraphine, manifested through her prayers. His journey involves navigating the guild system, the mysteries of the surface, and his relationships with figures such as Queen Machina and his robotic mother figure, Juno.
+
+### Strangely You Fiel serves as a core character in the Provolone mythology, representing a fragment of the creator-soul. His relationship with Seraphine and Fate is central to the project's thematic framework. There is an ongoing development question regarding whether Fiel and Fate are distinct entities or part of a lineage where one version evolves into another.
 
 ## Abilities & Mechanics
-Fiel is proficient in healing magic and functions as a bard.
+
+Fiel specializes in the use of healing magic. He serves as a narrative proxy for the author, often acting as a vessel for the player's interactions with the game world.
 
 ## Design Notes
-Fiel serves as an idealized younger version of the author, functioning as a proxy for Seraphine's prayers and existential yearning. His shifting identity reflects his role as a fluid character meant to be shaped by those praying for his manifestation rather than a static entity with a singular history.
 
-### Strangely You
-(from Strangely_You — Creative Chronology_1.docx) The 16-year-old protagonist of the cancelled/retrofitted Provolone 3 project. (from Strangely_You — Game Design Document.docx) A recurring character in the Provolone Series narrative lineage, described as Seraphine at age 16. Her status as a distinct entity versus a prototype for Fate is currently being evaluated.
+Originally conceived for a tabletop campaign that never occurred, Fiel was later integrated into the Provolone series as a recurring vessel for the author's metaphysical explorations. His androgynous design and manufactured nature reinforce the series' focus on identity and the manifestation of the creator's inner psyche.

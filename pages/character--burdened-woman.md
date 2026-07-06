@@ -1,35 +1,34 @@
 ---
-id: 49224c00-7ed0-456f-94e4-8186a0de2b57
+id: 95a4e713-4fd5-4f89-a930-33af7bde1d24
 type: character
-title: Burdened woman
-aliases:
-  - NPC1
+title: Burdened Woman
+aliases: []
 projects:
   - Ruins of Provolone
 tags:
-  - mentor-figure
-  - host
-  - melancholy
-  - philosopher
+  - npc
+  - visitor
+  - reflective
 links:
   - target: Unnamed Vessel
-    relation: GUIDES
+    relation: INTERACTS_WITH
 sources:
   - PROJECT - Ruins of Provolone.txt
 status: unverified
 confidence: 60
 canonicity: own-work
-role: major
+role: minor
+subtype: null
 changelog:
-  - date: '2026-07-04T21:23:13.109Z'
+  - date: '2026-07-05T21:54:21.746Z'
     source: PROJECT - Ruins of Provolone.txt
     note: Created from PROJECT - Ruins of Provolone.txt.
-createdAt: '2026-07-04T21:23:11.444Z'
-updatedAt: '2026-07-04T21:23:11.444Z'
+createdAt: '2026-07-05T21:54:20.248Z'
+updatedAt: '2026-07-05T21:54:20.248Z'
 ---
-The Burdened woman is a mysterious character who serves as the primary NPC providing exposition and assistance during the early scenes of the protagonist's journey. Residing in the house where the protagonist first wakes up, she is a nurturing presence who guides them through recovery after their initial shock. Despite her supportive role, she harbors a deep sense of unease regarding her environment.
+The Burdened Woman is a recurring character encountered by the protagonist in a house. She is characterized by a reflective nature and a distinct unease regarding the silence of her surroundings, often seeking company to alleviate her discomfort. She is not a frequent visitor to the locations where she is found, instead acting as a temporary presence within desolate environments.
 
 ## Appearances
 
 ### Ruins of Provolone
-In this project, the woman is a pivotal figure who encounters the protagonist in a house where they regain consciousness. She guides the protagonist through breathing exercises to manage their shock and provides crucial assistance during early gameplay. Throughout her time in this location, she frequently expresses discomfort with the heavy silence and dislikes being alone in the area. She also reflects on the nature of monuments, observing that while human creations are bound to erode, they retain a temporary, inherent beauty.
+In this project, the Burdened Woman appears as an NPC who visits a desolate location. She expresses significant unease at being alone and speaks reflectively about the nature of monuments, noting that they remain beautiful despite their inevitable erosion.

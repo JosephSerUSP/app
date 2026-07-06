@@ -1,22 +1,22 @@
 ---
-id: 948eac16-e26f-46ca-b8c6-bb7d1c284af7
+id: 21cb4e52-9fd1-4cf0-a64a-6ef6d76b8c43
 type: character
 title: Zophia
 aliases: []
 projects:
-  - Princess The King
   - Pray to Provolone
+  - Princess The King
 tags:
   - strategist
-  - support
-  - intellectual
+  - item-specialist
+  - autistic-coded
   - protagonist
-  - socially-awkward
+  - representation
 links:
   - target: Princess
-    relation: ALLY_OF
-  - target: Princess
     relation: ALLIED_WITH
+  - target: Princess
+    relation: ALLY
 sources:
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone 3 -Pray to Heart-.txt
@@ -24,31 +24,32 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: major
+subtype: null
 changelog:
-  - date: '2026-07-04T21:20:46.935Z'
+  - date: '2026-07-05T21:52:33.953Z'
     source: 'PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to Heart-.txt'
     note: >-
-      Added appearance in "Pray to Provolone" from PROJECT - Pray to
-      Provolone.txt.
-createdAt: '2026-07-04T21:20:44.996Z'
-updatedAt: '2026-07-04T21:20:44.996Z'
+      Added appearance in "Princess The King" from PROJECT - Pray to
+      Provolone.txt, PROJECT - Provolone 3 -Pray to Heart-.txt.
+createdAt: '2026-07-05T21:52:32.590Z'
+updatedAt: '2026-07-05T21:52:32.590Z'
 ---
-Zophia is a highly intelligent strategist and item specialist who begins as a supporting character before eventually evolving into a protagonist. She is characterized by her analytical mind, social anxiety, and distinct teal hair and thick spiral glasses. Through her development, she serves as a thematic vehicle for exploring the role of deuteragonists and the representation of Black characters in fiction.
+Zophia is a highly intelligent, analytical strategist and item specialist who serves as the moral compass for her adventuring party. She is a black character whose narrative arc explores themes of visibility within fiction. Additionally, she is known for keeping a demonic pet parrot named Geraldo.
 
 ## Appearances
 
-### Princess The King
-In her initial appearance, Zophia serves as a strategist and item specialist. As the narrative progresses, she bonds with the titular Princess over shared fujoshi antics, eventually transitioning into a central protagonist role.
+### Pray to Provolone
+In this project, Zophia serves as the party's strategist and item specialist, acting as their moral compass while navigating her role as a black character in the story.
 
 ## Personality
-Zophia is defined by her analytical nature, high intelligence, and social anxiety. She is often nervous in social settings but deeply dedicated to her strategic goals.
+Zophia is socially awkward and possesses a deep personal interest in fujoshi subculture.
 
 ## Abilities & Mechanics
-She acts as an item specialist within the narrative framework.
+She functions as an analytical strategist and item specialist for her party.
 
-## Design Notes
-Zophia serves as a medium for commentary regarding the relegation of Black characters to supporting roles in media, as well as broader discussions on the function of deuteragonists in fiction.
+## Notes
+She is the owner of a demonic pet parrot named Geraldo.
 
-### Pray to Provolone
+### Princess The King
 
-A strategist and item specialist from 'Princess The King'. She is characterized by her high intelligence, social anxiety, and analytical mind. She serves as a thematic vehicle for discussing representation and the role of deuteragonists in fiction.
+(from PROJECT - Pray to Provolone.txt) A highly intelligent, analytical strategist and item specialist who acts as the moral compass for her party. She is socially awkward and deeply interested in fujoshi subculture, and her character arc touches on themes of visibility, particularly regarding her role as a black character in fiction. She possesses a demonic pet parrot named Geraldo. (from PROJECT - Provolone 3 -Pray to Heart-.txt) An analytical, bright, and socially awkward character with a distinct visual design of thick spiral glasses and teal hair. She bonds with Princess over shared interests and eventually becomes the protagonist across all paths of the story, serving as commentary on the under-utilization of black characters as protagonists.

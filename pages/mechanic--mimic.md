@@ -1,9 +1,8 @@
 ---
-id: 5233c534-8254-47a4-a2a8-346b02677a34
+id: 38edb38c-d268-4ddd-a9d2-6797d096b8b6
 type: mechanic
 title: Mimic
-aliases:
-  - Chest Trap
+aliases: []
 projects:
   - Provolone
 tags:
@@ -11,28 +10,17 @@ tags:
   - trap
 links: []
 sources:
-  - PROJECT - Provolone (AI Reorganized).txt
   - PROJECT - Provolone.txt
 status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: combat
 changelog:
-  - date: '2026-07-04T21:21:49.864Z'
-    source: 'PROJECT - Provolone (AI Reorganized).txt, PROJECT - Provolone.txt'
-    note: >-
-      Expanded the definition of the mimic to reflect its role as a common RPG
-      trap-enemy based on information from PROJECT - Provolone.
-createdAt: '2026-07-04T21:21:48.450Z'
-updatedAt: '2026-07-04T21:21:48.450Z'
+  - date: '2026-07-05T22:05:00.768Z'
+    source: PROJECT - Provolone.txt
+    note: Tidied up article structure.
+createdAt: '2026-07-05T22:04:59.348Z'
+updatedAt: '2026-07-05T22:04:59.348Z'
 ---
-# Mimic
-
-A mimic is a common RPG trap-enemy disguised as a treasure chest found in dungeons and maps. These creatures function as hidden hazards that reveal their true nature only upon player interaction; however, defeating a mimic typically yields valuable rewards, such as Elixirs or Phoenix Downs.
-
-## Examples
-
-* **PROJECT - Provolone**: The mimic serves as a standard trap encounter within dungeons, challenging players to remain vigilant while looting before rewarding them for their victory.
-
-## Notes
-The mimic archetype is a staple of dungeon-crawling design, utilizing the player's expectation of reward to trigger an ambush.
+A mimic is a classic trap-style enemy that disguises itself as a treasure chest to surprise players upon interaction. By appearing as a stationary, rewarding object, the mimic forces players to remain cautious even when they believe they have successfully reached a loot-filled objective. While the concept is a staple of dungeon-crawling media, it serves as a quintessential example of subversive design meant to subvert the expectation of safety in treasure rooms.

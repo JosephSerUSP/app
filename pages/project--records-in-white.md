@@ -1,32 +1,44 @@
 ---
-id: 09f326a3-450f-44c8-9af1-be8616b1828a
+id: f56746c2-d26a-434e-88e6-48c89bf115dd
 type: project
 title: Records in White
-aliases: []
-projects: []
+aliases:
+  - RiW
+projects:
+  - Records in White
 tags:
-  - prequel
   - spinoff
+  - prequel
+  - visual-experiment
 links:
   - target: Records in Blue
     relation: PREQUEL_TO
 sources:
   - PROJECT - Records in Blue.txt
+  - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: null
 changelog:
-  - date: '2026-07-04T21:22:46.886Z'
+  - date: '2026-07-05T21:53:46.309Z'
     source: PROJECT - Records in Blue.txt
     note: Tidied up article structure.
-createdAt: '2026-07-04T21:22:45.785Z'
-updatedAt: '2026-07-04T21:22:45.785Z'
+  - date: '2026-07-05T22:05:46.796Z'
+    source: Strangely_You — Creative Chronology_1.docx
+    note: >-
+      Integrated information regarding the game's setting, its relationship to
+      Records in Blue, and its specific visual presentation style.
+createdAt: '2026-07-05T21:53:45.257Z'
+updatedAt: '2026-07-05T22:05:45.284Z'
 ---
-## Overview
+# Records in White
 
-Records in White is a spinoff prequel title to the game Records in Blue. Set 15 years prior to the events of the original title, the story focuses on the life of an apprentice witch.
+Records in White is a spinoff prequel title to the series, set 15 years before the events of Records in Blue. The story centers on the journey of an apprentice witch navigating a world filled with familiar locations from the original title, albeit presented in a different aesthetic register.
 
-## Development
+## Gameplay and Mechanics
+The game features a unique visual approach that experiments with deliberate distortion. By stretching native 320x240 assets to fit a 16:9 widescreen aspect ratio, the title creates a distinct look that contrasts with its predecessor.
 
-The title utilizes assets from its predecessor, specifically reusing the same town setting and various NPC assets from Records in Blue.
+## Narrative and Themes
+The narrative follows an apprentice witch as she explores the familiar town locations featured in Records in Blue, providing players with a look at the history of the world 15 years prior to the events of the original game.

@@ -1,52 +1,30 @@
 ---
-id: a3c878c6-672a-4fe6-aeb4-55d9f514864e
+id: 1ced32df-5393-43e2-bdac-aef69fd14fdb
 type: character
-title: Anne
+title: Anna
 aliases: []
 projects:
   - Resonate
-  - Resonate ~ Call Out My Angel ~
 tags:
-  - vendor
-  - npc
   - merchant
-  - utility-npc
-  - mentor-figure
+  - npc
 links: []
 sources:
   - PROJECT - Resonate.txt
 status: unverified
 confidence: 60
 canonicity: own-work
-role: minor
+role: npc
 subtype: null
 changelog:
-  - date: '2026-07-04T21:22:56.505Z'
+  - date: '2026-07-05T21:53:49.740Z'
     source: PROJECT - Resonate.txt
-    note: >-
-      Added appearance in "Resonate ~ Call Out My Angel ~" from PROJECT -
-      Resonate.txt.
-  - date: '2026-07-05T21:14:05.840Z'
-    source: PROJECT - Resonate.txt
-    note: >-
-      Integrated developer commentary regarding the shop's function as a
-      potential restore point into the Resonate ~ Call Out My Angel ~ appearance
-      section.
-createdAt: '2026-07-04T21:22:54.557Z'
-updatedAt: '2026-07-05T21:14:02.833Z'
+    note: Created from PROJECT - Resonate.txt.
+createdAt: '2026-07-05T21:53:48.795Z'
+updatedAt: '2026-07-05T21:53:48.795Z'
 ---
-# Anna
-
-Anna is a shopkeeper who resides within The Forest. As a minor character, she provides essential support and information to the protagonists throughout their journey.
-
-Occupation: Shopkeeper
+Anna is a shopkeeper who resides within The Forest, the central hub area of the game Resonate.
 
 ## Appearances
 
-### Resonate
-
-Anna serves as a shopkeeper encountered by the party during their travels through The Forest. She provides the protagonists with crucial information regarding the restoration of the tree and the specific location of the Miracle Water needed for their quest.
-
-### Resonate ~ Call Out My Angel ~
-
-In this project, Anna maintains her role as a shopkeeper, operating a storefront that the player can transport to at will. Given its utility as a frequent destination, it has been noted by the author that the shop would have been an ideal location for a full HP/MP restore point.
+### ResonateAnna serves as a shopkeeper located in The Forest, which functions as the central hub area for the game.

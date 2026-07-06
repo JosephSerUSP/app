@@ -1,47 +1,51 @@
 ---
-id: 845141ad-ce91-45f7-80d9-ae190c8b38dd
+id: 8c1d45d0-fafe-4d42-ac61-d2c78d6e0b68
 type: character
 title: Rose
-aliases: []
+aliases:
+  - the creator's first self-expy
 projects:
   - Project ROSE
 tags:
-  - student
   - proxy
-  - self-expy
-  - aspirational-self
+  - self-insert
+  - aspirational-toughness
+  - femininity
 links:
   - target: Seraphine
-    relation: EVOLVED_INTO
+    relation: DEVELOPMENTAL_PREDECESSOR
+  - target: Yumeko
+    relation: SUCCESSOR
 sources:
   - PROJECT - Pray to Provolone.txt
-  - PROJECT - Provolone 3 -Pray to Heart-.txt
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
-role: minor
+role: protagonist
+subtype: null
 changelog:
-  - date: '2026-07-04T21:21:01.227Z'
-    source: >-
-      PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to
-      Heart-.txt, Strangely_You — Creative Chronology_1.docx
+  - date: '2026-07-05T21:52:50.903Z'
+    source: PROJECT - Pray to Provolone.txt
+    note: Created from PROJECT - Pray to Provolone.txt.
+  - date: '2026-07-05T22:05:09.788Z'
+    source: Strangely_You — Creative Chronology_1.docx
     note: >-
-      Created from PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray
-      to Heart-.txt, Strangely_You — Creative Chronology_1.docx.
-createdAt: '2026-07-04T21:20:59.953Z'
-updatedAt: '2026-07-04T21:20:59.953Z'
+      Integrated physical descriptions, character personality traits, and
+      thematic design context regarding Rose's role as the author's first
+      self-expy.
+createdAt: '2026-07-05T21:52:49.951Z'
+updatedAt: '2026-07-05T22:05:07.684Z'
 ---
-Rose is the creator's first self-expy and serves as the oldest proxy for the author. She marks the starting point of a protagonist lineage that tracks a transition from toughness to embraced softness.
+Rose is a student character who serves as the creator's first self-expy and serves as the oldest proxy for the author. She is a central figure in the author's creative history, representing an aspirational, hardened self that the creator once desired to be.
 
 ## Appearances
 
-### Project ROSE Rose appears as a student character.
+### Project ROSE
+Rose appears in this project as the central protagonist. Her development arc, which parallels those of characters like Yumeko and Seraphine, reflects the author's shifting relationship with femininity. Within the narrative, she is often contrasted with the softer, 'sacred' identity represented by later characters like Seraphine.
 
 ## Personality
-
-Rose is characterized by a harsh, no-nonsense personality. She represents an aspirational version of the creator from a time when they loathed being 'soft.'
+Rose is characterized by a harsh, no-nonsense temperament that reflects her role as a hardened, aspirational proxy for the author.
 
 ## Design Notes
-
-The character is depicted as short, thin, and pink-haired. She was designed to reflect the creator's past desire to embody toughness.
+Rose is physically defined by her pink hair, short stature, and thin build. She stands in direct contrast to the softer, 'sacred' identity of later characters in the author's body of work, marking a specific stage in the author's personal and creative evolution.

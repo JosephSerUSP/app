@@ -1,5 +1,5 @@
 ---
-id: c04e5de9-58ec-4046-a52a-c7f9284f0d7f
+id: 12703ea5-8581-480f-8763-ec920e5c8a85
 type: character
 title: Devil Lord
 aliases: []
@@ -7,7 +7,7 @@ projects:
   - Princess The King
 tags:
   - antagonist
-  - boss
+  - deceptive-form
 links: []
 sources:
   - Strangely_You — Creative Chronology_1.docx
@@ -15,11 +15,17 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: major
+subtype: null
 changelog:
-  - date: '2026-07-04T21:24:06.405Z'
+  - date: '2026-07-05T22:06:11.447Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
-createdAt: '2026-07-04T21:24:05.387Z'
-updatedAt: '2026-07-04T21:24:05.387Z'
+createdAt: '2026-07-05T22:06:10.177Z'
+updatedAt: '2026-07-05T22:06:10.177Z'
 ---
-The Devil Lord is a detached entity and the primary antagonist of the series Princess The King. He is served by the organization known as The Order and possesses a dual nature, manifesting both as an unassuming blonde child and a towering, monstrous true form.
+The Devil Lord is the main antagonist of the game Princess The King. He serves as a meta-homage to both Shin Megami Tensei's Lucifer and standard RPG Maker antagonist tropes.
+
+## Appearances
+
+### Princess The King
+In this title, the Devil Lord manifests in two distinct forms: a deceptively small blonde child, whom the player interacts with as an NPC early in the game, and a massive, inhuman monster.

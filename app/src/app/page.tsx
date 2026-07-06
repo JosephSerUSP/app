@@ -5,6 +5,7 @@ import type { ChatMessage, ChatSettings, ChatSource, FocusedEntity, Page, View }
 import { DEFAULT_CHAT_SETTINGS } from "@/components/types";
 import { TopBar } from "@/components/TopBar";
 import { ChatView, ThinkingState } from "@/components/ChatView";
+import { CaptureView } from "@/components/CaptureView";
 import { ReviewView } from "@/components/ReviewView";
 import { WikiView } from "@/components/WikiView";
 import { OperationPanel } from "@/components/OperationPanel";
@@ -202,6 +203,20 @@ export default function Home() {
     });
   }
 
+  function runCapture(name: string, url: string, body?: unknown) {
+    op.run(
+      name,
+      url,
+      (e) => {
+        if (e.status === "done") {
+          refreshPages();
+          refreshRemainingCount();
+        }
+      },
+      body
+    );
+  }
+
   function runReset() {
     setSelectedPage(null);
     op.run(
@@ -253,6 +268,8 @@ export default function Home() {
             setSettings={setChatSettings}
             onOpenSource={openSource}
           />
+        ) : view === "capture" ? (
+          <CaptureView running={op.running} events={op.events} onRun={runCapture} onGoToReview={() => setView("review")} />
         ) : view === "review" ? (
           <ReviewView
             pages={pages}

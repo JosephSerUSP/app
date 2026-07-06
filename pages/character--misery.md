@@ -1,45 +1,46 @@
 ---
-id: 34e230f1-addf-488b-9ec5-21f7a8fa0124
+id: a5aab9a1-b806-4b51-a92f-f090fc5898c1
 type: character
 title: Misery
 aliases: []
 projects:
   - Project ROSE
 tags:
-  - student
   - proxy
   - friend
   - trio
 links:
-  - target: Nicoly/Ninnie
-    relation: PROXY_OF
-  - target: Nicoly
-    relation: BASED_ON
+  - target: Rose
+    relation: FRIEND_OF
+  - target: Melody
+    relation: TEAMMATE
 sources:
   - PROJECT - Pray to Provolone.txt
-  - PROJECT - Provolone 3 -Pray to Heart-.txt
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: minor
+subtype: null
 changelog:
-  - date: '2026-07-04T21:21:02.694Z'
-    source: >-
-      PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to
-      Heart-.txt, Strangely_You — Creative Chronology_1.docx
+  - date: '2026-07-05T21:52:51.944Z'
+    source: PROJECT - Pray to Provolone.txt
+    note: Created from PROJECT - Pray to Provolone.txt.
+  - date: '2026-07-05T22:05:12.961Z'
+    source: Strangely_You — Creative Chronology_1.docx
     note: >-
-      Created from PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray
-      to Heart-.txt, Strangely_You — Creative Chronology_1.docx.
-createdAt: '2026-07-04T21:21:01.262Z'
-updatedAt: '2026-07-04T21:21:01.262Z'
+      Expanded the Project ROSE section to include details on Misery's role as a
+      friend of Rose and her function within a trio, while streamlining the
+      background information.
+createdAt: '2026-07-05T21:52:50.917Z'
+updatedAt: '2026-07-05T22:05:11.457Z'
 ---
-Misery is a student character who serves as a proxy for Nicoly, an individual from the author's past whom they have not seen in over fifteen years. She functions as a core member of the main trio within Project ROSE.
+Misery is a character who serves as a narrative proxy for Nicoly, an acquaintance the author has not seen in over 15 years. Within her fictional roles, she often acts as a contrasting presence to more harsh or aggressive figures.
 
 ## Appearances
 
 ### Project ROSE
-Misery is identified as a member of the trio through the game's location-select menu. Her role centers on her function as a character proxy, with her presence tied specifically to her bedroom location.
+In Project ROSE, Misery is established as one of Rose's friends, identifiable by her location in the game's menu. She is a member of a central trio that functions similarly to the Powerpuff Girls, serving as a softer, contrasting element to Rose's harsh personality.
 
 ## Design Notes
-Misery is based on a real-life friend of the creator named Nicoly. Her character design is anchored to her bedroom, which serves as a significant element of her identity within the narrative.
+Misery is partially based on a real-life friend of the creator named Nicoly/Ninnie, whom the author has not seen in over 15 years.

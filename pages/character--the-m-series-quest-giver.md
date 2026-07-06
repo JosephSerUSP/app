@@ -1,0 +1,42 @@
+---
+id: 8a3bef32-cc50-4ec6-bddf-e40714f368f9
+type: character
+title: M-Series
+aliases: []
+projects:
+  - Strangely You
+tags:
+  - npc
+  - quest-giver
+  - mother-archetype
+links: []
+sources:
+  - Strangely_You — Game Design Document.docx
+  - Strangely_You — Creative Chronology_1.docx
+status: unverified
+confidence: 60
+canonicity: own-work
+role: minor
+subtype: null
+changelog:
+  - date: '2026-07-05T21:56:45.755Z'
+    source: Strangely_You — Game Design Document.docx
+    note: Created from Strangely_You — Game Design Document.docx.
+  - date: '2026-07-05T22:06:50.651Z'
+    source: Strangely_You — Creative Chronology_1.docx
+    note: >-
+      Expanded the description of the M-Series to include their role as a
+      reflection of the creator's relationship with their mother and added a
+      Design Notes section.
+createdAt: '2026-07-05T21:56:44.606Z'
+updatedAt: '2026-07-05T22:06:48.957Z'
+---
+The M-Series is a collective of motherly, robotic, and good-willed entities that serve as a thematic exploration of the creator's relationship with their mother. While the series encompasses multiple units, one specific M-Series quest giver resides within the Lily Palace, where she fulfills a quest-giving role for players. Her specific name and individual backstory currently remain to be determined.
+
+## Appearances
+
+### Strangely You
+The M-Series Quest Giver serves as an inhabitant of the Lily Palace, where she fulfills the role of a quest giver.
+
+## Design Notes
+The M-Series was created as a commentary on the creator's personal relationship with their mother, manifesting as a group of benevolent, maternal, and robotic figures.

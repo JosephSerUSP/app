@@ -1,5 +1,5 @@
 ---
-id: f3aebc55-9598-43a0-964b-93268b33e8be
+id: 175ed394-4972-4fc7-8a48-f2184d18029a
 type: character
 title: Ayaka
 aliases:
@@ -8,36 +8,37 @@ projects:
   - Silencio
 tags:
   - assassin
-  - performer
-  - self-destructive
   - hidden-agenda
+  - self-destructive
+  - foiled-by-marco
 links:
   - target: Marco
-    relation: FOIL
+    relation: CONFLICTS_WITH
   - target: Eve
-    relation: PREDATORY_INTEREST
+    relation: PREYS_UPON
 sources:
   - PROJECT - Silencio.txt
 status: unverified
 confidence: 60
 canonicity: own-work
 role: major
+subtype: null
 changelog:
-  - date: '2026-07-04T21:23:25.165Z'
+  - date: '2026-07-05T21:54:32.534Z'
     source: PROJECT - Silencio.txt
     note: Created from PROJECT - Silencio.txt.
-createdAt: '2026-07-04T21:23:23.363Z'
-updatedAt: '2026-07-04T21:23:23.363Z'
+createdAt: '2026-07-05T21:54:30.863Z'
+updatedAt: '2026-07-05T21:54:30.863Z'
 ---
-Ayaka is a wandering dancer whose radiant, artistic performances conceal her true identity as a lethal assassin. Driven by a desire for a life beyond her violent nature, she balances a calculated, observant exterior with a complex internal struggle against self-destructive urges. Though she maintains a flirtatious facade, her performance is recognized as a strategic mask even by those as perceptive as Marco.
+Ayaka is a wandering dancer and secret assassin whose charismatic and radiant exterior masks a cold, lethal intent. Sent to the remote town of Silencio on a specific mission, she navigates a complex struggle between her devotion to her art and a self-destructive, lethal instinct she refers to as 'Thanatos.'
 
 ## Appearances
 
 ### Silencio
-In this story, Ayaka arrives in town with a hidden agenda. Her presence is characterized by her dual nature as a performer and a killer, where her dance serves as both an art form and a weapon used for her own survival.
+In Silencio, Ayaka functions as an enigmatic stranger who uses dance as both a weapon and a cover for her underlying mission. Her presence is characterized by a dichotomy between the playfulness she projects to the townspeople and the colder, calculated nature of her assignment.
 
 ## Personality
-Ayaka is observant, flirtatious, and highly calculated. Internally, she grapples with deep-seated, self-destructive urges tied to her nature as a killer, despite her desperate yearning for a life beyond death.
+Ayaka is highly observant and possesses an intuitive ability to perceive the hidden depths in others. Beneath her charming facade, she battles an internal conflict defined by 'Thanatos,' a self-destructive instinct that contradicts her identity as an artist.
 
 ## Abilities & Mechanics
-Her dance serves as her primary, lethal weapon, which she uses as a means of survival.
+She utilizes dance as a primary weapon, integrating her lethal combat capabilities into her performance style.

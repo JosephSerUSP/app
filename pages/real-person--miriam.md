@@ -1,36 +1,42 @@
 ---
-id: cc8c0336-f41e-4d22-b388-472a9a4d9dec
+id: e17b6198-d297-4f75-857d-7e2039dec4c1
 type: real-person
 title: Miriam
 aliases:
   - Aunt Miriam
-projects: []
+projects:
+  - Records in Blue
 tags:
-  - inspiration
-  - family-member
+  - family
 links:
-  - target: Innkeeper
-    relation: INSPIRED_BY
   - target: Frei
-    relation: INSPIRED
+    relation: INSPIRES
+  - target: Frei
+    relation: INSPIRATION_FOR
 sources:
   - PROJECT - Records in Blue.txt
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
-canonicity: inspiration
+canonicity: own-work
 role: null
+subtype: null
 changelog:
-  - date: '2026-07-04T21:22:44.508Z'
-    source: 'PROJECT - Records in Blue.txt, Strangely_You — Creative Chronology_1.docx'
+  - date: '2026-07-05T21:53:45.248Z'
+    source: PROJECT - Records in Blue.txt
+    note: Created from PROJECT - Records in Blue.txt.
+  - date: '2026-07-05T22:05:45.253Z'
+    source: Strangely_You — Creative Chronology_1.docx
     note: >-
-      Created from PROJECT - Records in Blue.txt, Strangely_You — Creative
+      Added appearance in "Records in Blue" from Strangely_You — Creative
       Chronology_1.docx.
-createdAt: '2026-07-04T21:22:43.395Z'
-updatedAt: '2026-07-04T21:22:43.395Z'
+createdAt: '2026-07-05T21:53:44.054Z'
+updatedAt: '2026-07-05T22:05:45.253Z'
 ---
-Miriam is the author's aunt.
+Miriam is the author's aunt. She served as a character inspiration for the figure of Frei in the work Records in Blue.
 
-## Connection to the Work
+## Appearances
 
-Miriam served as the primary inspiration for the character Frei, also known as the Innkeeper, in the project Records in Blue. Her influence specifically informed the character's personality and demeanor.
+### Records in Blue
+
+The creator's aunt, serving as the inspiration for the NPC Frei in Records in Blue.

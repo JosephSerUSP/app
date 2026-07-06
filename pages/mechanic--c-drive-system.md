@@ -1,5 +1,5 @@
 ---
-id: 5701caa5-5fe8-4325-975b-151ee607fd2d
+id: 5e2e3839-a330-454c-87db-4da5423308a0
 type: mechanic
 title: C-Drive System
 aliases:
@@ -7,10 +7,10 @@ aliases:
 projects:
   - Strangely You
 tags:
-  - turn-based
-  - resource-management
-  - strategic-customization
-  - strategic-combat
+  - combat
+  - progression
+  - customization
+  - core-loop
 links: []
 sources:
   - Strangely_You — Creative Chronology_1.docx
@@ -18,13 +18,15 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: combat
 changelog:
-  - date: '2026-07-04T21:24:29.582Z'
+  - date: '2026-07-05T22:06:35.086Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: >-
-      Integrated character-driven narrative elements into the description of the
-      C-Drive System mechanic.
-createdAt: '2026-07-04T21:24:28.492Z'
-updatedAt: '2026-07-04T21:24:28.492Z'
+      Expanded the definition of the C-Drive System to include specific
+      mechanics like slot allocation, resource management, and examples of
+      action types from Strangely You.
+createdAt: '2026-07-05T22:06:33.706Z'
+updatedAt: '2026-07-05T22:06:33.706Z'
 ---
-The C-Drive System is the core turn-based combat mechanic in Strangely You. Actions are determined by equipping C-Drives into slots, with a tiered stamina cost system spanning five levels. Beyond acting as a primary strategic layer for party management, the system also serves as a method for delivering character-specific storytelling throughout the game.
+The C-Drive System is the turn-based combat framework for Strangely You, in which all character actions are dictated by 'C-Drives' equipped into slots across five levels. As these drives increase in level, their corresponding Stamina costs rise, necessitating careful management of party resources. Players must engage with the system's strategic depth by assigning specific abilities to characters and slots, balancing default combat options like Punch with essential situational tools such as Phoenix for party recovery.

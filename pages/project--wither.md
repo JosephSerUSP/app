@@ -1,11 +1,11 @@
 ---
-id: efdf42b2-e894-43aa-bf44-818a24d4302d
+id: 7f639f68-45fb-4867-985b-1bd8da5b918e
 type: project
 title: Wither
 aliases: []
 projects: []
 tags:
-  - narrative-design
+  - narrative-puzzle
 links:
   - target: Resonate ~Call Out My Angel~
     relation: COMPARED_TO
@@ -17,21 +17,14 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
-  - date: '2026-07-05T21:14:15.763Z'
+  - date: '2026-07-05T21:54:06.735Z'
     source: PROJECT - Resonate.txt
     note: Tidied up article structure.
-  - date: '2026-07-05T21:31:18.688Z'
-    source: PROJECT - Resonate.txt
-    note: >-
-      Integrated contextual information regarding Wither's status as a previous
-      project and its role as a comparative benchmark for Resonate.
-createdAt: '2026-07-05T21:14:14.695Z'
-updatedAt: '2026-07-05T21:31:17.176Z'
+createdAt: '2026-07-05T21:54:05.562Z'
+updatedAt: '2026-07-05T21:54:05.562Z'
 ---
-Wither is a creative project by the author that serves as an early exploration of puzzle-like storytelling mechanics. It is frequently cited as a precursor to the design principles later refined in Resonate.
-
-## Reception Reviewers often highlight Wither as a point of comparison when discussing the narrative structure of Resonate, noting how the earlier project established the foundation for the latter's puzzle-based approach to storytelling.
+Wither is a creative project authored by the developer, serving as an established work in their portfolio. It is frequently cited as a foundational point of comparison for the complex, puzzle-like narrative structure later explored in the game Resonate.
 
 ## Notes
 
-Wither serves as a historical comparison point for understanding the narrative design evolution of the author's body of work.
+Wither remains a key reference point for understanding the evolution of the author's approach to interactive storytelling and narrative design.

@@ -1,11 +1,12 @@
 ---
-id: d3fc866b-3f36-4f20-b81e-c48e7bad6a38
+id: edaadcb5-bb0c-4196-a85f-693cf664f569
 type: location
 title: Santos Aerodome
 aliases: []
-projects: []
+projects:
+  - Provolone
 tags:
-  - fast-travel
+  - travel-hub
 links: []
 sources:
   - PROJECT - Provolone.txt
@@ -13,25 +14,23 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: landmark
 changelog:
-  - date: '2026-07-04T21:22:18.786Z'
+  - date: '2026-07-05T22:04:56.785Z'
     source: PROJECT - Provolone.txt
     note: Tidied up article structure.
-createdAt: '2026-07-04T21:22:17.472Z'
-updatedAt: '2026-07-04T21:22:17.472Z'
+createdAt: '2026-07-05T22:04:55.585Z'
+updatedAt: '2026-07-05T22:04:55.585Z'
 ---
-The Santos Aerodome is a transit location that serves as a travel hub for travelers. Access to the facility is granted strictly through the purchase of a valid ticket.
+The Santos Aerodome is a transport hub located within the game world. Players can access this facility by purchasing a ticket to facilitate travel to and from the location.
 
 ## Description
-
-The aerodome functions as a standard transit station designed to facilitate the movement of passengers. It provides the necessary infrastructure and services for individuals to board transport upon proof of purchase.
+As a central transit point, the aerodome serves as the primary gateway for players navigating the game world. It is designed to function as an efficient logistical nexus for those looking to move between different areas of the map.
 
 ## Appearances
 
-### General
-
-The location serves as a functional transit point within the local transportation network.
+### Game World
+The Santos Aerodome is a featured travel location accessible to players throughout the base game.
 
 ## Notes
-
-Entry to the Santos Aerodome requires a ticket at all times.
+Access to the aerodome is contingent upon the player purchasing a valid travel ticket.

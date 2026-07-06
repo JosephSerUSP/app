@@ -1,60 +1,90 @@
 ---
-id: 6d9db5a8-c3e2-4670-bc44-c65e26116b55
+id: 63febd98-2f38-4560-aef1-23ee56e51962
 type: project
 title: Strangely You
 aliases:
-  - P1
   - SY
+  - Strangely-you-stuck-point
 projects:
   - Strangely You
 tags:
-  - rpg-maker
-  - metaphysical-tragedy
+  - meta-narrative
+  - cosmological-exploration
+  - dual-format
+  - soul-world
+  - frottage-of-the-soul
+  - cosmology
+  - creature-raising
+  - self-awareness
+  - intimacy
+  - self-aware
+  - soul-as-world
+  - conscious-authorship
+  - aesthetic-dissonance
+  - series-anchor
   - jrpg
   - turn-based
-  - cosmology
-  - c-drive-system
-  - game-project
+  - cosmic-horror
+  - scifi
+  - rpg
+  - multimedia
   - raising-sim
-  - design-philosophy
-  - meta-narrative
-  - soul-imprint
-  - identity-crisis
-  - found-family
-  - self-awareness
-  - conscious-authorship
-  - soul-cosmology
+  - vampire-theme
+  - exploration
+  - narrative-heavy
 links:
   - target: Provolone Series
     relation: PART_OF
+  - target: Seraphine
+    relation: FEATURES_CHARACTER
+  - target: Fate
+    relation: FEATURES_CHARACTER
+  - target: The Creature
+    relation: FEATURED_IN
+  - target: Silent Hill 2
+    relation: INSPIRED_BY
+  - target: Phau
+    relation: FEATURES
+  - target: Neeno
+    relation: FEATURES
+  - target: C-Drive System
+    relation: CORE_MECHANIC
 sources:
-  - Strangely_You — Creative Chronology_1.docx
   - Strangely_You — Game Design Document.docx
-status: unverified
-confidence: 60
+  - Strangely_You — Creative Chronology_1.docx
+  - Capture - strangely-you-stuck-point - 2026-07-05T22-19-08-909Z.txt
+status: flagged
+confidence: 40
 canonicity: own-work
 role: null
+subtype: null
 changelog:
-  - date: '2026-07-04T21:23:42.584Z'
-    source: >-
-      Strangely_You — Creative Chronology_1.docx, Strangely_You — Game Design
-      Document.docx
+  - date: '2026-07-05T21:56:37.490Z'
+    source: Strangely_You — Game Design Document.docx
     note: >-
-      Integrated comprehensive design and narrative details from the Game Design
-      Document and Creative Chronology, reframing the project as a two-part
-      entry in the Provolone Series.
-createdAt: '2026-07-04T21:23:39.793Z'
-updatedAt: '2026-07-04T21:23:39.793Z'
+      Integrated technical and thematic details from the project's game design
+      document, including its soul-architecture cosmology and self-aware
+      narrative structure.
+  - date: '2026-07-05T22:05:18.906Z'
+    source: Strangely_You — Creative Chronology_1.docx
+    note: >-
+      Integrated new development details, including the C-Drive mechanic, the
+      vampire-servant system, and the project's role as a successor to themes
+      and content from the cancelled Provolone 3.
+  - date: '2026-07-05T22:19:20.574Z'
+    source: Capture - strangely-you-stuck-point - 2026-07-05T22-19-08-909Z.txt
+    note: >-
+      Integrated information regarding the protagonist Phau and the Caela
+      vessels into the narrative section.
+createdAt: '2026-07-05T21:56:35.246Z'
+updatedAt: '2026-07-05T22:19:18.310Z'
 ---
 # Strangely You
 
-Strangely You is a two-part multimedia project and the fourth entry in the creator's Provolone Series. It consists of an RPG Maker MZ JRPG and a GB Studio raising simulator, serving as both an artist's statement and a meta-commentary on the creator's past work.
+Strangely You is an ongoing, dual-component project that serves as the culmination of the creator's cosmological framework, integrating and expanding upon the Provolone series. The project functions as both a game and an artist's statement, consisting of a turn-based JRPG developed in RPG Maker MZ and a separate Game Boy Color (GBC)-style creature-raising simulator built in GB Studio. It acts as a distinct rendering of the creator's soul-architecture, absorbing thematic and narrative elements previously slated for the cancelled Provolone 3.
 
 ## Gameplay and Mechanics
-The project explores the design philosophy of systems-tight, scope-conscious RPGs applied across different genre registers. The RPG component features a turn-based combat system centered on the unique "C-Drive" mechanic. In contrast, the GB Studio portion functions as a raising simulator, serving as a material counterpart to the narrative of the main RPG.
+The project employs a deliberate aesthetic tension, layering pixel-art sprites over 3D-modeled and painterly backgrounds. The JRPG component features a turn-based combat system centered on the 'C-Drive' mechanic, focusing on systemic interaction and the legibility of the world. In contrast, the GBC component functions as a raising simulator featuring a vampire-servant mechanic, adhering to a philosophy of intentional, system-tight scope and atmospheric, understated darkness. Both components are structurally linked, designed to explore how the player's contact shapes the texture of the game world.
 
 ## Narrative and Themes
-The RPG follows Phau, a young Esper who crash-lands on a mysterious planet and traverses a series of artificial "Caela" vessels, eventually confronting "The Creator" at a lunar colony. The narrative arc is internal-to-cosmological, dealing with themes of identity, authorship, and the multiplicity of self. The story centers on a cosmology where the world itself is aware of its own existence as a project and where souls are treated as physical constructs. Through these concepts, the game explores how personal crises manifest as cosmological events, the intersection of privilege and destiny, and how identity is shaped by external contact.
-
-## Notes
-The project distinguishes itself from the author's previous works through the protagonist's conscious, intentional creation of their own psychic environment and its exploration of frottage-based soul cosmology.
+Strangely You explores the 'Frottage of the Soul'—the concept that identity and reality are formed by the textural residue of interpersonal contacts. The narrative follows a protagonist named Phau as they navigate through strange, isolated locations known as Caela vessels, mirroring the project's exploration of a cosmic setting and the creator's own identity. The story examines personal crisis manifesting as public spectacle, as well as the tension between individual agency and the grotesque weight of preordained roles. Positing the game world as a living soul, the project examines the relationship between home and identity, marking a shift toward self-aware creation where the world becomes conscious of its existence as an authored, subjective construct.

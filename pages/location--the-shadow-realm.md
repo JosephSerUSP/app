@@ -1,0 +1,39 @@
+---
+id: bb0a890d-62cd-4ec7-a2d4-f282bff81707
+type: location
+title: The Shadow Realm
+aliases: []
+projects:
+  - Resonate
+tags:
+  - otherworldly
+  - interdimensional
+links: []
+sources:
+  - PROJECT - Resonate.txt
+status: unverified
+confidence: 60
+canonicity: own-work
+role: null
+subtype: region
+changelog:
+  - date: '2026-07-05T21:53:54.277Z'
+    source: PROJECT - Resonate.txt
+    note: Tidied up article structure.
+createdAt: '2026-07-05T21:53:52.499Z'
+updatedAt: '2026-07-05T21:53:52.499Z'
+---
+# The Shadow Realm
+
+The Shadow Realm is a mysterious, extradimensional domain that serves as the nexus point where the shadows of all other realms converge. By bridging these disparate worlds, it acts as a unique hub of connectivity across the multiverse.
+
+## Description
+The realm is defined by its nebulous nature, existing in the liminal spaces between realities. Because it consists of the collective shadows of every world, the environment is shifting and elusive, acting as a gateway for travel and metaphysical interaction between distinct planes of existence.
+
+## Appearances
+
+### General Lore
+The Shadow Realm is consistently cited as the primary access point for entities or travelers attempting to navigate between different dimensions using shadow-based phenomena.
+
+## Notes
+This location is fundamentally tethered to the existence of all other realms, as it cannot exist without the light sources that cast the shadows composing its landscape.

@@ -1,11 +1,11 @@
 ---
-id: 29da69be-5d30-4fa5-83e8-bc8c73d37a9f
+id: 52fea39e-9e7a-4403-9b23-924917ced40a
 type: character
 title: Rinoa Heartilly
 aliases: []
 projects: []
 tags:
-  - visual-inspiration
+  - visual-reference
 links:
   - target: Seraphine
     relation: INSPIRED_BY
@@ -15,19 +15,20 @@ status: unverified
 confidence: 60
 canonicity: inspiration
 role: null
+subtype: null
 changelog:
-  - date: '2026-07-04T21:23:38.378Z'
+  - date: '2026-07-05T22:05:20.403Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
-createdAt: '2026-07-04T21:23:37.401Z'
-updatedAt: '2026-07-04T21:23:37.401Z'
+createdAt: '2026-07-05T22:05:18.998Z'
+updatedAt: '2026-07-05T22:05:18.998Z'
 ---
-Rinoa Heartilly is a character from Final Fantasy VIII. Within the context of the creator's projects, she is cited as the ultimate source of Seraphine's design lineage.
+Rinoa Heartilly is a character from the video game Final Fantasy VIII. She serves as a primary visual inspiration for the RTP stock character that eventually became the basis for Seraphine's design.
 
 ## Appearances
 
-### Final Fantasy VIII Rinoa Heartilly is a primary character in Final Fantasy VIII.
+### Final Fantasy VIII
+As the original source material, she appears as a central character in this title.
 
 ## Design Notes
-
-Rinoa Heartilly serves as the foundational design inspiration for the character Seraphine.
+Rinoa's design served as the primary visual inspiration for the RTP stock character, which later became the foundation for the design of the character Seraphine.

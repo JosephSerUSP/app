@@ -1,44 +1,47 @@
 ---
-id: e4422256-56ba-4034-a72d-9222b78e06b0
+id: 6d91578b-6488-4969-8b54-193860b0d245
 type: character
 title: Yuna
 aliases: []
 projects: []
 tags:
-  - visual-inspiration
   - inspiration
-  - formative-model
+  - visual-reference
 links:
+  - target: Seraphine
+    relation: INSPIRED_BY
   - target: Will
     relation: INSPIRED_BY
-  - target: Seraphine
-    relation: INSPIRES
-  - target: Seraphine
-    relation: INSPIRED_BY
 sources:
-  - Strangely_You — Creative Chronology_1.docx
   - Strangely_You — Game Design Document.docx
+  - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: inspiration
-role: npc
+role: minor
+subtype: null
 changelog:
-  - date: '2026-07-04T21:23:39.759Z'
-    source: >-
-      Strangely_You — Creative Chronology_1.docx, Strangely_You — Game Design
-      Document.docx
+  - date: '2026-07-05T21:56:42.940Z'
+    source: Strangely_You — Game Design Document.docx
+    note: Created from Strangely_You — Game Design Document.docx.
+  - date: '2026-07-05T22:05:20.430Z'
+    source: Strangely_You — Creative Chronology_1.docx
     note: >-
-      Created from Strangely_You — Creative Chronology_1.docx, Strangely_You —
-      Game Design Document.docx.
-createdAt: '2026-07-04T21:23:38.399Z'
-updatedAt: '2026-07-04T21:23:38.399Z'
+      Added appearance in "(unspecified project — needs review)" from
+      Strangely_You — Creative Chronology_1.docx.
+createdAt: '2026-07-05T21:56:41.667Z'
+updatedAt: '2026-07-05T22:05:20.430Z'
 ---
-Yuna is a character from the Final Fantasy series, most notably appearing in Final Fantasy X. She serves as a significant narrative and thematic touchstone for the creator's own works.
+Yuna is a prominent character from the Final Fantasy X series. She is recognized for her significant influence on the development of other iconic characters within the gaming medium.
 
 ## Appearances
 
-### Strangely You Yuna serves as a foundational influence on the development of the Seraphine archetype. Her visual design, specifically her staff, was directly referenced in the design of Will's weapon.
+### Final Fantasy X Series
+In the Final Fantasy X series, Yuna serves as a central protagonist whose journey and narrative arc anchor the series' exploration of fate and duty.
 
 ## Design Notes
+Alongside Aerith, Yuna served as a foundational model for the archetype of the character Seraphine.
 
-Yuna is a primary inspiration for the Seraphine archetype. Within the creator's personal creative history, she is cited as a formative model of selfhood and a significant influence on the development of the Seraphine character concept.
+### (unspecified project — needs review)
+
+A character from Final Fantasy X whose staff design was directly referenced for Will's weapon in 'Ruins of Provolone'.

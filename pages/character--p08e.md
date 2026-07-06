@@ -1,18 +1,16 @@
 ---
-id: de5ccc64-3ffb-4da3-a2a0-8b714c8be539
+id: c112edcd-9c59-4fc2-a267-a3641eb510c6
 type: character
 title: P08e
 aliases: []
 projects:
   - Strangely You
 tags:
-  - robotic-companion
-  - fixed-stats
-  - companion
-  - support
+  - robotic
+  - tutorial-companion
+  - early-companion
+  - tech-user
 links:
-  - target: Phau
-    relation: SERVES
   - target: Phau
     relation: COMPANION
 sources:
@@ -21,19 +19,20 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: minor
+subtype: null
 changelog:
-  - date: '2026-07-04T21:24:28.460Z'
+  - date: '2026-07-05T22:06:40.225Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
-createdAt: '2026-07-04T21:24:27.097Z'
-updatedAt: '2026-07-04T21:24:27.097Z'
+createdAt: '2026-07-05T22:06:38.543Z'
+updatedAt: '2026-07-05T22:06:38.543Z'
 ---
-P08e is an analytical robotic assistant associated with Phau and her crashed ship, the Marion. Encountered shortly after Phau's awakening, he serves as a temporary companion and assistant during the initial stages of her journey.
+P08e is an analytical robotic assistant residing on the ship Marion. It acts as a guide to Phau shortly after she awakens in the crashed ship and serves as a vital source of information regarding the Nameless Planet.
 
 ## Appearances
 
 ### Strangely You
-P08e joins the party temporarily as a fixed-level unit to assist Phau during the first dungeon. He is associated with the T4-Rocket C-Drive, which he is equipped with upon his introduction.
+P08e appears as a fixed-level temporary companion during the early stages of the game. It is the first character encountered by Phau upon waking on the ship, providing essential data to the player as they navigate the game's opening.
 
 ## Abilities & Mechanics
-P08e is defined by his strong initial statistics, making him a powerful unit for early-game encounters.
+P08e begins the game equipped with the T4-Rocket C-Drive. This is a powerful damage-dealing ability that becomes accessible to other characters later in the game.

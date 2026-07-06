@@ -1,32 +1,30 @@
 ---
-id: f55c8ab7-e0dd-4a08-894f-48252ad3751a
+id: c1b79338-5e74-4f66-90c9-70129bfdc97a
 type: character
 title: Princess
 aliases: []
 projects:
-  - Princess The King
   - Pray to Provolone
+  - Princess The King
 tags:
-  - royal
-  - performance
-  - eccentric
+  - royal-persona
   - trans-commentary
-  - performer
-  - persona
-  - companion
+  - rule-manipulator
+  - identity-crisis
+  - performance-as-truth
   - protagonist
-  - tactical
-  - performative
-  - fragile
+  - guarded-personality
+  - persona-driven
+  - flexible-playstyle
 links:
   - target: Zophia
-    relation: ALLY_OF
-  - target: Oswald
-    relation: COMPANION
-  - target: Sophia
-    relation: COMPANION
+    relation: ALLIED_WITH
+  - target: Zophia
+    relation: ALLY
   - target: Seraphine
-    relation: THEMATIC_MIRROR
+    relation: COMPARISON
+  - target: Oswald
+    relation: BONDED_WITH
 sources:
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone 3 -Pray to Heart-.txt
@@ -34,34 +32,38 @@ sources:
 status: unverified
 confidence: 60
 canonicity: own-work
-role: major
+role: protagonist
+subtype: null
 changelog:
-  - date: '2026-07-04T21:20:44.847Z'
-    source: >-
-      PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to
-      Heart-.txt, Strangely_You — Creative Chronology_1.docx
+  - date: '2026-07-05T21:52:32.506Z'
+    source: 'PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to Heart-.txt'
     note: >-
-      Added appearance in "Pray to Provolone" from PROJECT - Pray to
-      Provolone.txt.
-createdAt: '2026-07-04T21:20:42.756Z'
-updatedAt: '2026-07-04T21:20:42.756Z'
+      Added appearance in "Princess The King" from PROJECT - Pray to
+      Provolone.txt, PROJECT - Provolone 3 -Pray to Heart-.txt.
+  - date: '2026-07-05T22:06:01.563Z'
+    source: Strangely_You — Creative Chronology_1.docx
+    note: >-
+      Integrated details from 'Strangely_You — Creative Chronology_1.docx'
+      regarding Princess's role, personality, and thematic connection to
+      Seraphine in Princess The King.
+createdAt: '2026-07-05T21:52:30.930Z'
+updatedAt: '2026-07-05T22:05:58.867Z'
 ---
-Princess is a character from the project 'Princess The King' who styles herself as a self-proclaimed royal. She is elegant, eccentric, and authoritative, using an unwavering persona of royalty as a powerful tool for identity performance. As the protagonist of her project, she navigates tragic events with a composed, commanding presence while serving as a resourceful companion to Oswald.
+Princess is a self-proclaimed royal who operates through a strict, unchanging royal persona that functions as a reality-defining performance. Her character serves as a significant commentary on identity and the trans experience, often exploring the idea that her performative persona is a fundamental truth rather than a facade. She is a recurring figure in the creator's works, often acting as a commanding presence in complex narrative environments.
 
 ## Appearances
 
+### Pray to Provolone
+In this project, Princess acts as a primary character wielding the Dragon Soul and an antique ceremonial sword. Her role involves navigating her royal persona within the narrative framework, often alongside her ally Zophia, with whom she develops a notable bond.
+
 ### Princess The King
-Princess serves as the protagonist of this project. She is portrayed as a mysterious and resourceful individual who remains unfazed by tragic events. Throughout the story, she acts as a companion to Oswald and demonstrates the unique capability to resist possession through the strength of her royal persona, ultimately allowing her to seal the Devil Lord.
+As the protagonist of the cancelled node-based JRPG, Princess is a central, commanding figure who remains elegant and authoritative even in the face of the tragic events that plague the game's survivors. Within this setting, she maintains a detached, guarded persona and exhibits a resourcefulness that contrasts with her external performative rigidity. Her existence is described as being 'present but othered' in relation to the entity Seraphine, acting as a refracted version of that character viewed through a more mysterious lens.
 
 ## Personality
-Princess maintains an unwavering, rigid persona of royalty that masks her internal resourcefulness. She is described as elegant, eccentric, and commanding, consistently projecting authority even in dire circumstances. Her commitment to this identity serves as a form of truth and a means of coping with the world around her.
+Princess maintains a rigorous persona of elegance and authority at all times, which acts as a foundational element of her identity and worldview. While she is externally poised and commanding, she is internally resourceful, guarded, and remains largely unfazed by external tragedies or surrounding chaos.
 
 ## Abilities & Mechanics
-In combat, Princess utilizes a unique 'Rule' system to manipulate the battlefield. This tactical approach favors agility and control over raw health, reflecting her strategic nature and commitment to her royal persona, which she uses as both a power source and a defensive mechanism against external threats.
+Princess wields the Dragon Soul and an antique ceremonial sword in combat. Her playstyle is characterized by high flexibility, utilizing a 'Rules' system to manipulate battlefield penalties and advantages, effectively influencing the combat environment through the weight of her presence.
 
 ## Design Notes
-Princess is a character ported from the project 'Princess The King'. Her design and persona are intended to function as commentary on identity performance, specifically regarding the nuances of trans identity.
-
-### Pray to Provolone
-
-A character ported from the project 'Princess The King'. She is a self-proclaimed royal who uses a 'Rule' system in combat. She is defined by her unwavering commitment to her royal persona, which serves as a form of power and commentary on identity performance.
+Her character design is intended to serve as a commentary on identity and the trans experience, framing her performance as a form of 'truth.' In the context of her appearance in Princess The King, she serves as a thematic echo of the author's other character, Seraphine, though she is specifically presented as a 'refracted' reflection that replaces sincere vulnerability with a guarded, performative lens.

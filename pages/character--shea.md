@@ -1,0 +1,43 @@
+---
+id: a6935ebe-f876-4a61-9a3c-16261c14dd59
+type: character
+title: Shea
+aliases:
+  - Waitress
+projects:
+  - Records in Blue
+tags:
+  - mercenary
+  - waitress
+  - vigilant
+  - pragmatic
+links:
+  - target: Cook
+    relation: FRIEND_OF
+sources:
+  - PROJECT - Records in Blue.txt
+status: unverified
+confidence: 60
+canonicity: own-work
+role: major
+subtype: null
+changelog:
+  - date: '2026-07-05T21:53:44.017Z'
+    source: PROJECT - Records in Blue.txt
+    note: Created from PROJECT - Records in Blue.txt.
+createdAt: '2026-07-05T21:53:42.617Z'
+updatedAt: '2026-07-05T21:53:42.617Z'
+---
+Shea is a 19-year-old mercenary and local tavern waitress known for her practical, dry-witted demeanor. She is highly vigilant regarding creature invasions and skilled in combat. Age: 19. Occupation: Waitress, Mercenary.
+
+## Appearances
+
+### Records in Blue In this appearance, Shea serves as both a waitress at the local tavern and a mercenary. She is friends with the Cook and Frei, though she can be mean-spirited toward the Cook's sensitive personality.
+
+## Personality
+
+Shea is characterized by her dry wit and pragmatism. While she is a capable ally, she can be mean-spirited, particularly in her interactions with the Cook's sensitive personality.
+
+## Abilities & Mechanics
+
+Shea is highly skilled in combat and remains constantly vigilant regarding creature invasions.

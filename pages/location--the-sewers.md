@@ -1,0 +1,42 @@
+---
+id: 7632e43a-be79-4a72-952d-f289eee95dc2
+type: location
+title: The Sewers
+aliases: []
+projects:
+  - Ruins of Provolone
+tags:
+  - hidden-exploration
+  - non-linear-traversal
+links: []
+sources:
+  - Strangely_You — Creative Chronology_1.docx
+status: unverified
+confidence: 60
+canonicity: own-work
+role: null
+subtype: dungeon
+changelog:
+  - date: '2026-07-05T22:06:08.487Z'
+    source: Strangely_You — Creative Chronology_1.docx
+    note: Tidied up article structure.
+createdAt: '2026-07-05T22:06:06.936Z'
+updatedAt: '2026-07-05T22:06:06.936Z'
+---
+# The Sewers
+
+The Sewers are a subterranean network of connective infrastructure located beneath the Provolone game world. This location serves as an alternative to the game's keyword-unlock system, providing hidden paths and spatial connections throughout the environment. In a metaphorical sense, the network mirrors the unconscious mind existing beneath a waking surface.
+
+## Description
+
+The infrastructure consists of a complex maze of tunnels that span the depths of the game world, allowing players to navigate between regions without relying on traditional unlock requirements. 
+
+## Appearances
+
+### Provolone
+
+The Sewers appear in Provolone as a foundational element of the world's geography and traversal mechanics.
+
+## Notes
+
+The architecture of the tunnels is designed to function as a thematic and functional parallel to the subconscious, contrasting with the primary, surface-level traversal systems.

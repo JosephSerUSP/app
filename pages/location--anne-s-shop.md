@@ -1,13 +1,12 @@
 ---
-id: 95c657e1-9572-433d-acee-d5469a1c008f
+id: 65153ab4-d511-4141-9299-79f2324d55c7
 type: location
 title: Anne's Shop
 aliases: []
 projects:
   - Resonate ~ Call Out My Angel ~
 tags:
-  - hub
-  - commerce
+  - hub-area
 links: []
 sources:
   - PROJECT - Resonate.txt
@@ -17,21 +16,23 @@ canonicity: own-work
 role: null
 subtype: settlement
 changelog:
-  - date: '2026-07-05T21:31:17.143Z'
+  - date: '2026-07-05T21:54:04.442Z'
     source: PROJECT - Resonate.txt
     note: Tidied up article structure.
-createdAt: '2026-07-05T21:31:15.768Z'
-updatedAt: '2026-07-05T21:31:15.768Z'
+createdAt: '2026-07-05T21:54:02.961Z'
+updatedAt: '2026-07-05T21:54:02.961Z'
 ---
-Anne's Shop is a notable location in the game serving as a primary hub for commerce and item acquisition. It functions as a key destination for players looking to manage their inventory and purchase essential supplies.
+# Anne's Shop
+
+Anne's Shop is a hub-like location situated in Resonate that players can transport to at will. It functions primarily as a central base of operations for the player throughout their journey.
 
 ## Description
-The shop serves as a functional trade center within the game world, providing players with necessary services for resource management.
+The shop serves as a convenient commercial center where players can purchase various items and gear. Despite its utility as a home base, the location lacks a feature for full HP or MP recovery.
 
 ## Appearances
 
-### Main Game
-The shop is a persistent location featured throughout the game's core experience, facilitating standard transactional gameplay.
+### Resonate
+Anne's Shop appears in Resonate as an accessible hub for item and equipment management.
 
 ## Notes
-The location is frequently cited by the community as a potential site for a full-party recovery mechanic, though such a feature is currently missing from the game.
+Players often note the absence of a dedicated HP/MP recovery feature at this location.

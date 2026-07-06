@@ -1,5 +1,5 @@
 ---
-id: b94f1f2f-f001-434c-9785-0d6c840d5c8d
+id: 60f50e9a-318e-438e-867a-6e9eb7bd2267
 type: character
 title: Lazarus
 aliases: []
@@ -9,34 +9,31 @@ projects:
 tags:
   - protagonist
   - silent-protagonist
-  - dungeon-delver
-links:
-  - target: Wanedhu
-    relation: OPERATES_FROM
-  - target: Gabrie
-    relation: PARTY_MEMBER
+  - amnesiac
+links: []
 sources:
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: protagonist
+subtype: null
 changelog:
-  - date: '2026-07-04T21:24:09.104Z'
+  - date: '2026-07-05T22:06:14.388Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: >-
       Added appearance in "Strangely You" from Strangely_You — Creative
       Chronology_1.docx.
-createdAt: '2026-07-04T21:24:08.034Z'
-updatedAt: '2026-07-04T21:24:08.034Z'
+createdAt: '2026-07-05T22:06:13.183Z'
+updatedAt: '2026-07-05T22:06:13.183Z'
 ---
-Lazarus is a blue-haired man who serves as the silent protagonist of Project Underground. He resides in the region of Wanedhu, where he is noted for his distinct appearance featuring magical tattoos and a prosthetic metal arm.
+Lazarus is a handsome, blue-haired young man characterized by his magicked tattoos and a prosthetic metal right arm. He serves as the silent protagonist and primary player avatar throughout the labyrinth of Wanedhu in the project Project Underground.
 
 ## Appearances
 
 ### Project Underground
-Lazarus acts as the silent protagonist of the project, navigating the world of Wanedhu with his unique physical enhancements.
+Lazarus acts as the player's primary avatar, navigating the labyrinth of Wanedhu as a silent protagonist.
 
 ### Strangely You
 
-The protagonist of the Labyrinth-dungeon-crawler core of Strangely You. He is found and tended to by Charl and Daniel upon his arrival, and his journey involves descending into the Labyrinth under the town of Wanedhu. His narrative arc is tied to the mystery of the Labyrinth and the unexplained disappearance of Gabrie.
+The protagonist of the project, found by Charl and Daniel and brought into the town of Wanedhu. He awakens to the mystery of his arrival and serves as the player character exploring the Labyrinth.

@@ -68,7 +68,7 @@ export type InterviewAnswerPlan = {
 };
 export type FocusedEntity = { id: string; title: string };
 
-export type View = "chat" | "review" | "wiki";
+export type View = "chat" | "capture" | "review" | "wiki";
 
 export type ChatSettings = {
   proactivity: number;

@@ -1,27 +1,43 @@
 ---
-id: f234829e-ff1f-472f-9f0d-af7efd336fc7
+id: e303378a-f8a4-452d-899a-823bd928136e
 type: character
-title: Sephiroth
+title: Aerith Gainsborough
 aliases: []
 projects: []
 tags:
   - external-reference
-links: []
+  - inspiration
+  - archetype
+links:
+  - target: Seraphine
+    relation: INSPIRED_BY
 sources:
   - PROJECT - Resonate.txt
+  - Strangely_You — Game Design Document.docx
 status: unverified
 confidence: 60
-canonicity: non-canon-reference
-role: npc
+canonicity: inspiration
+role: minor
+subtype: null
 changelog:
-  - date: '2026-07-04T21:23:04.938Z'
+  - date: '2026-07-05T21:54:09.317Z'
     source: PROJECT - Resonate.txt
     note: Created from PROJECT - Resonate.txt.
-createdAt: '2026-07-04T21:23:03.741Z'
-updatedAt: '2026-07-04T21:23:03.741Z'
+  - date: '2026-07-05T21:56:41.634Z'
+    source: Strangely_You — Game Design Document.docx
+    note: >-
+      Added appearance in "(unspecified project — needs review)" from
+      Strangely_You — Game Design Document.docx.
+createdAt: '2026-07-05T21:54:08.174Z'
+updatedAt: '2026-07-05T21:56:41.634Z'
 ---
-Sephiroth is a major antagonist within the Final Fantasy VII series. He is frequently referenced in discussions regarding character tropes and genre expectations within the medium.
+Sephiroth is a character from the Final Fantasy franchise. He is recognized as a notable figure within the series, occasionally appearing in critical discussions regarding the implementation of traditional role-playing game tropes.
 
 ## Appearances
 
-### Final Fantasy VII Sephiroth serves as a primary antagonist throughout the narrative of the Final Fantasy VII series, playing a central role in the conflict and the exploration of the story's established genre tropes.
+### Unspecified Project
+Sephiroth is mentioned by a reviewer in a dismissive context regarding the game's perceived lack of generic RPG tropes.
+
+### (unspecified project — needs review)
+
+A character from the Final Fantasy VII series who served as a formative influence on the creation of Seraphine. She is recognized as a model of sacred selfhood.

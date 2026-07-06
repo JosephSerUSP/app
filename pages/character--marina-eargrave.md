@@ -1,24 +1,28 @@
 ---
-id: dc65c7ad-83f7-43d5-9ff6-bcde6720a7ee
+id: 95af62a0-043c-411d-8485-5ce514a7d2b3
 type: character
-title: Marina Eargrave
+title: Marina
 aliases: []
 projects:
   - Provolone
-  - Strangely You
+  - Ruins of Provolone
 tags:
   - eccentric
-  - security-specialist
+  - rival
   - ex-girlfriend
+  - troublemaker
+  - antagonistic
+  - mysterious
   - antagonist
-  - informant
 links:
+  - target: Will
+    relation: EX-GIRLFRIEND
   - target: Will
     relation: EX_PARTNER_OF
   - target: Will
-    relation: EX_GIRLFRIEND_OF
+    relation: INVOLVED_WITH
   - target: Will
-    relation: PROVIDES_INFO_ON
+    relation: ex-girlfriend
 sources:
   - PROJECT - Provolone (AI Reorganized).txt
   - PROJECT - Provolone.txt
@@ -27,26 +31,28 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: minor
+subtype: null
 changelog:
-  - date: '2026-07-04T21:21:40.093Z'
-    source: >-
-      PROJECT - Provolone (AI Reorganized).txt, PROJECT - Provolone.txt,
-      Strangely_You — Creative Chronology_1.docx
+  - date: '2026-07-05T21:53:15.694Z'
+    source: PROJECT - Provolone (AI Reorganized).txt
+    note: Created from PROJECT - Provolone (AI Reorganized).txt.
+  - date: '2026-07-05T22:04:40.602Z'
+    source: 'PROJECT - Provolone.txt, Strangely_You — Creative Chronology_1.docx'
     note: >-
-      Added appearance in "Strangely You" from Strangely_You — Creative
+      Added appearance in "Ruins of Provolone" from Strangely_You — Creative
       Chronology_1.docx.
-createdAt: '2026-07-04T21:21:38.675Z'
-updatedAt: '2026-07-04T21:21:38.675Z'
+createdAt: '2026-07-05T21:53:14.358Z'
+updatedAt: '2026-07-05T22:04:39.127Z'
 ---
-Marina Eargrave is the eccentric ex-girlfriend of Will who resides at Marina Manor. She is a controversial figure known to track Will's location and status, acting as a source of information regarding his whereabouts.
+Marina Eargrave is an eccentric woman best known for her turbulent history as Will's ex-girlfriend. She is a figure of significant notoriety, often associated with strange occurrences and the mysterious disappearance of her former partner. Marina resides at her namesake estate, Marina Manor, where she maintains an unconventional security arrangement involving the use of vampire minions.
 
 Home: Marina Manor
 
 ## Appearances
 
 ### Provolone
-In this project, Marina serves as a point of contact for information regarding Will, having authored a note confirming his safety and his return to his mother's house. Her involvement and presence at the manor are met with intense hostility and hatred by the protagonist. She is associated with various strange events occurring at her property, and she maintains a security force consisting of vampire minions, one of which was deployed to attack the protagonist's party. She is often described by others as being unintelligent.
+In Provolone, Marina plays a central role in the social drama surrounding the disappearance of Will. Her erratic behavior and association with vampire minions have made her a target of intense scrutiny, with many other characters expressing strong negative emotions toward her. She operates primarily out of Marina Manor, which she keeps under guard by her supernatural attendants.
 
-### Strangely You
+### Ruins of Provolone
 
-Will's eccentric ex-girlfriend who operates Marina Manor with the assistance of vampire minions. She is responsible for 'kidnapping' Will in a misunderstanding of social boundaries.
+Will's eccentric ex-girlfriend who operates Marina Manor. She employs vampire minions for security and is responsible for the 'kidnapping' of Will, which serves as a catalyst for the early game's rescue mission.

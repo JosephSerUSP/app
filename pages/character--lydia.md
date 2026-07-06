@@ -1,42 +1,56 @@
 ---
-id: 7aa65adb-ce94-4718-b31c-f3b032c69168
+id: dee2876f-4118-49f9-8906-0e4ebdccfd63
 type: character
 title: Lydia
 aliases:
-  - The Apprentice Witch
+  - Lydia
+  - Talita
 projects:
   - Records in White
 tags:
+  - witch
+  - alchemist
+  - apprentice
   - magic-user
-  - rebellious
+  - mentor-figure
   - protagonist
-  - witch-in-training
-  - apprentice-witch
 links:
   - target: Talita
-    relation: LEARNED_FROM
+    relation: MENTORED_BY
+  - target: Lydia
+    relation: MENTORS
 sources:
-  - PROJECT - Provolone 3 -Pray to Heart-.txt
+  - PROJECT - Pray to Provolone.txt
   - PROJECT - Records in Blue.txt
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
-role: minor
+role: protagonist
+subtype: null
 changelog:
-  - date: '2026-07-04T21:21:52.034Z'
-    source: >-
-      PROJECT - Provolone 3 -Pray to Heart-.txt, PROJECT - Records in Blue.txt,
-      Strangely_You — Creative Chronology_1.docx
+  - date: '2026-07-05T21:52:35.770Z'
+    source: 'PROJECT - Pray to Provolone.txt, PROJECT - Records in Blue.txt'
     note: >-
-      Created from PROJECT - Provolone 3 -Pray to Heart-.txt, PROJECT - Records
-      in Blue.txt, Strangely_You — Creative Chronology_1.docx.
-createdAt: '2026-07-04T21:21:50.986Z'
-updatedAt: '2026-07-04T21:21:50.986Z'
+      Created from PROJECT - Pray to Provolone.txt, PROJECT - Records in
+      Blue.txt.
+  - date: '2026-07-05T22:05:48.393Z'
+    source: Strangely_You — Creative Chronology_1.docx
+    note: >-
+      Refined the lead and Records in White section to better reflect the
+      character's role as described in the Creative Chronology documentation.
+createdAt: '2026-07-05T21:52:34.096Z'
+updatedAt: '2026-07-05T22:05:46.833Z'
 ---
-Lydia is an apprentice witch who actively pursues alchemy and witchcraft despite the disapproval of her parents. She serves as the protagonist of the spinoff title Records in White.
+Lydia is a curious young girl and apprentice witch who serves as the protagonist of the prequel spinoff title, Records in White. She actively pursues the study of alchemy and magic under the guidance of the witch Talita, a path she takes despite the disapproval of her mother.
 
 ## Appearances
 
 ### Records in White
-Lydia is the protagonist of this title. Her journey is defined by her dedication to her magical pursuits, which remains a primary point of contention with her mother.
+Lydia is the central protagonist of this title, where she works to hone her craft under the mentorship of Talita while struggling against her mother's opposition to her magical ambitions.
+
+## Abilities & Mechanics
+Lydia is an aspiring witch who begins by learning her first magic tricks under the tutelage of Talita.
+
+## Notes
+Talita is a witch in her 60s who teaches Lydia; she is characterized by an aesthetic contrast, possessing a weathered, aged body while dressing in a 'sultry' fashion with twintails to avoid standard elderly coding tropes.

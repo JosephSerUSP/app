@@ -1,32 +1,42 @@
 ---
-id: 98e7da7d-e16c-40ea-8d9a-de42e29d5b6b
+id: 36100409-0a5a-429b-984a-92c68359e84b
 type: character
 title: Eve
-aliases: []
+aliases:
+  - witch
 projects:
   - Silencio
 tags:
-  - witch
-  - naive
-  - supernatural-origin
-  - unconscious-power
-links: []
+  - otherworldly
+  - unaware-of-nature
+  - spirit
+  - lucky
+links:
+  - target: Ayaka
+    relation: TARGETED_BY
 sources:
   - PROJECT - Silencio.txt
 status: unverified
 confidence: 60
 canonicity: own-work
 role: major
+subtype: null
 changelog:
-  - date: '2026-07-04T21:23:30.802Z'
+  - date: '2026-07-05T21:54:38.022Z'
     source: PROJECT - Silencio.txt
     note: Created from PROJECT - Silencio.txt.
-createdAt: '2026-07-04T21:23:29.639Z'
-updatedAt: '2026-07-04T21:23:29.639Z'
+createdAt: '2026-07-05T21:54:36.720Z'
+updatedAt: '2026-07-05T21:54:36.720Z'
 ---
-Eve is an otherworldly spirit tethered to a human vessel who resides on the island plagued by supernatural incidents. Though she acts as a witch with an insatiable, childlike curiosity, she remains remarkably oblivious to her own true nature. Her uncanny survival rate and constant tendency to stumble into trouble suggest a protection that goes beyond simple luck.
+Eve is a young woman who is actually an otherworldly spirit occupying a human vessel. Though currently unaware of her true origins or nature, she is fundamentally tied to the mysterious incident plaguing her island. 
 
 ## Appearances
 
 ### Silencio
-Eve is a central figure in the supernatural incidents plaguing the island, serving as a witch whose curiosity often leads her into dangerous situations.
+In Silencio, Eve serves as a central figure caught in the island's mysterious incident. Throughout the story, she is portrayed as a curious and wonder-filled individual who is navigating her circumstances while remaining oblivious to her true identity.
+
+## Personality
+She demonstrates a ravenous, childlike hunger for knowledge and maintains a curious, wonder-filled outlook on the world.
+
+## Abilities & Mechanics
+Eve possesses an uncanny form of luck that protects her from bizarre accidents.

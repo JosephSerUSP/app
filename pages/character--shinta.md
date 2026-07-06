@@ -1,14 +1,15 @@
 ---
-id: 7b1a937d-373c-4e73-a6b0-42659c71fba6
+id: 42254046-cb85-4225-aca4-11518adb9f8f
 type: character
 title: Shinta
 aliases: []
 projects:
   - Records in Blue
 tags:
-  - sorcerer
+  - magic-user
   - neurotic
-  - naive
+  - naivety
+  - party-member
 links: []
 sources:
   - PROJECT - Records in Blue.txt
@@ -17,21 +18,25 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: major
+subtype: null
 changelog:
-  - date: '2026-07-04T21:22:27.502Z'
-    source: 'PROJECT - Records in Blue.txt, Strangely_You — Creative Chronology_1.docx'
+  - date: '2026-07-05T21:53:37.039Z'
+    source: PROJECT - Records in Blue.txt
+    note: Created from PROJECT - Records in Blue.txt.
+  - date: '2026-07-05T22:05:42.863Z'
+    source: Strangely_You — Creative Chronology_1.docx
     note: >-
-      Created from PROJECT - Records in Blue.txt, Strangely_You — Creative
-      Chronology_1.docx.
-createdAt: '2026-07-04T21:22:26.125Z'
-updatedAt: '2026-07-04T21:22:26.125Z'
+      Integrated character details regarding Shinta's personality and romantic
+      dynamic into the Records in Blue section.
+createdAt: '2026-07-05T21:53:35.636Z'
+updatedAt: '2026-07-05T22:05:41.395Z'
 ---
-Shinta is a sorcerer who serves as a member of the party investigating the island in the project Records in Blue. He is a young character noted for his neurotic and gentle disposition. 
+Shinta is a sorcerer who serves as a member of Alma's party during her mission to the island in Records in Blue. Throughout their journey, he plays an integral role as a companion, evolving from his initial insecurities to form meaningful connections with his fellow travelers.
 
 ## Appearances
 
 ### Records in Blue
-Shinta is a member of the party investigating the island. Within the story, he shares an awkward, flustered romantic dynamic with the group's mercenary, eventually reciprocating the mercenary's flirting in a timid manner.
+Shinta joins Alma on her mission to the island as a young, gentle member of the party. As the narrative progresses, he navigates his insecurities while developing a timid romantic dynamic with the group's mercenary.
 
 ## Personality
-Shinta is characterized as neurotic, gentle, naive, and trusting. He is notably insecure and easily flustered, particularly in his interactions with the party's mercenary.
+Shinta is characterized as insecure, neurotic, gentle, and naive. Though initially reserved, he becomes more comfortable and expressive as he grows closer to his companions.

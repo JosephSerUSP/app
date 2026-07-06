@@ -1,11 +1,9 @@
 ---
-id: 94d30f30-5037-4982-ae72-85f0c4c6a9f5
+id: f6a6dd66-f0db-4e17-9815-15b63fece346
 type: character
 title: Will
 aliases:
   - Wilson
-  - childhood-will
-  - son
 projects:
   - Pray to Provolone
   - Provolone
@@ -13,137 +11,132 @@ projects:
   - Strangely You
   - The City That Sleeps
 tags:
-  - memory
-  - secret-keeper
-  - love-interest
-  - frequent-victim
-  - reluctant-victim
-  - protagonist
-  - dry-wit
-  - employee
-  - romantic-interest
-  - manipulative
-  - missing-person
-  - kidnapped
-  - family-conflict
-  - plot-device
-  - rescue-target
-  - npc
+  - memory-worker
+  - passive
   - damsel-in-distress
-  - romantic-complication
-  - antagonist-adjacent
-  - fragmented-identity
-  - acquaintance
-  - identity-crisis
-  - elemental-mage
+  - romantic-interest
+  - vulnerable
   - party-member
-  - romantically-linked
+  - blunt-personality
+  - lost-identity
+  - recurring-acquaintance
+  - melancholy
+  - diminished-echo
+  - antagonistic
+  - manipulative
+  - heartbroken
+  - love-interest
+  - kidnapped
+  - family-drama
+  - missing-person
+  - plot-device
+  - npc
+  - relational-conflict
+  - elemental-mage
+  - reluctant-companion
   - magic-user
-  - meta-aware
-  - grieving
+  - meta-commentary
   - echo
-  - legacy-character
-  - diminishing-existence
-  - side-character
-  - echo-character
+  - ghostly
+  - frottage
+  - soul-memory
 links:
   - target: Lisa
-    relation: PARTNER_OF
+    relation: PARTNER
   - target: Miss Welma
-    relation: SON_OF
-  - target: Lisa
-    relation: EX-BOYFRIEND
+    relation: MOTHER
   - target: Seraphine
-    relation: LOVE_INTEREST
+    relation: COMPANION
+  - target: Lisa
+    relation: EX-PARTNER
   - target: Welma
-    relation: SON
+    relation: MOTHER
   - target: Seraphine
     relation: TRAVELS_WITH
   - target: Seraphine
-    relation: SUSTAINED_BY
+    relation: KNOWS
   - target: Liza
-    relation: COLLEAGUE
+    relation: BOYFRIEND_OF
   - target: Lisa
-    relation: CONFLICTS_WITH
+    relation: FORMER_PARTNER
   - target: Seraphine
     relation: ACQUAINTANCE
   - target: Seraphine
-    relation: PARTNER_OF
+    relation: PARTNER
+  - target: Welma
+    relation: SON_OF
   - target: Marina
-    relation: EX_BOYFRIEND_OF
+    relation: EX_PARTNER_OF
   - target: Marina Eargrave
-    relation: MENTIONED_BY
-  - target: Miss Welma
-    relation: CAPTURED_BY
+    relation: ASSOCIATED_WITH
   - target: Seraphine
-    relation: KNOWN_BY
-  - target: Seraphine
-    relation: KNOWS
+    relation: RESCUED_BY
   - target: Lisa
-    relation: ROMANTIC_PARTNER
+    relation: partner
   - target: Yuna
     relation: INSPIRED_BY
-  - target: Seraphine
-    relation: INTERACTS_WITH
+  - target: Liza
+    relation: ASSOCIATED_WITH
 sources:
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone (AI Reorganized).txt
-  - PROJECT - Provolone 3 -Pray to Heart-.txt
-  - PROJECT - Provolone.txt
   - PROJECT - Ruins of Provolone (AI Reorganized).txt
   - PROJECT - Ruins of Provolone.txt
-  - Strangely_You — Creative Chronology_1.docx
   - Strangely_You — Game Design Document.docx
+  - PROJECT - Provolone.txt
+  - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
-role: minor
+role: major
+subtype: null
 changelog:
-  - date: '2026-07-04T21:21:06.684Z'
+  - date: '2026-07-05T21:52:54.913Z'
     source: >-
       PROJECT - Pray to Provolone.txt, PROJECT - Provolone (AI Reorganized).txt,
-      PROJECT - Provolone 3 -Pray to Heart-.txt, PROJECT - Provolone.txt,
       PROJECT - Ruins of Provolone (AI Reorganized).txt, PROJECT - Ruins of
-      Provolone.txt, Strangely_You — Creative Chronology_1.docx, Strangely_You —
-      Game Design Document.docx
+      Provolone.txt
     note: >-
-      Added appearance in "(unspecified project — needs review)" from
-      Strangely_You — Game Design Document.docx.
-createdAt: '2026-07-04T21:21:05.443Z'
-updatedAt: '2026-07-04T21:21:05.443Z'
+      Added appearance in "Ruins of Provolone" from PROJECT - Ruins of Provolone
+      (AI Reorganized).txt, PROJECT - Ruins of Provolone.txt.
+  - date: '2026-07-05T21:56:44.447Z'
+    source: Strangely_You — Game Design Document.docx
+    note: >-
+      Added appearance in "Strangely You" from Strangely_You — Game Design
+      Document.docx.
+  - date: '2026-07-05T22:04:27.776Z'
+    source: 'PROJECT - Provolone.txt, Strangely_You — Creative Chronology_1.docx'
+    note: >-
+      Added appearance in "The City That Sleeps" from Strangely_You — Creative
+      Chronology_1.docx.
+createdAt: '2026-07-05T21:52:53.367Z'
+updatedAt: '2026-07-05T22:04:20.703Z'
 ---
-# Will
-
-Will is an individual who works as an employee at a memory-related facility. He is a character who appears in the project Pray to Provolone.
-
-Occupation: Employee at a memory-related facility
+Will is a recurring character across the Provolone series, frequently appearing as an acquaintance or romantic interest to Seraphine. He is defined by his complex interpersonal relationships, his struggles with familial expectations, and his status as a recurring central figure whose well-being often drives the narrative stakes of the projects he inhabits.
 
 ## Appearances
 
 ### Pray to Provolone
-
-Will serves as an employee at a memory-related facility. During the story, he recognizes Seraphine while within Fiel, though he chooses to remain silent regarding this realization. Ultimately, his life is spared through the prayers of Seraphine.
-
-## Design Notes
-
-Will is based on a real person from the author's past.
+In this project, Will serves as a worker at a memory-related facility. During the events of the narrative, he encounters Seraphine in the form of Fiel; although he identifies her true identity, he opts not to speak of this recognition. His ongoing survival is shown to be contingent upon the prayers offered by Seraphine.
 
 ### Provolone
-
-(from PROJECT - Provolone (AI Reorganized).txt) Lisa's boyfriend, described as quiet and soft-spoken. He is frequently at the center of conflict due to his overbearing mother and his tendency to deal with kidnappings or run away from home. (from PROJECT - Provolone (AI Reorganized).txt) A soft-spoken, conflict-averse young man who is the primary object of Lisa's obsessive focus. He is consistently caught between his past relationship with Lisa and his burgeoning feelings for Seraphine. He is frequently kidnapped or caught in domestic conflicts orchestrated by his mother, Welma, and others. (from PROJECT - Provolone (AI Reorganized).txt) The likely protagonist of Provolone. He is noted for having significantly higher HP than Seraphine and possesses a blunt, dry sense of humor. He engages in training, explores various mansions, and displays a slightly cynical perspective. There is a portrait of him as a child found within a mansion, implying a connection to that location's history. (from PROJECT - Provolone 3 -Pray to Heart-.txt) An employee at a memory-related facility. He recognizes Seraphine in Fiel but remains silent. His existence is preserved by Seraphine's prayers. (from PROJECT - Provolone.txt) An acquaintance who interacts with Seraphine and Lisa. He is recently single after a messy breakup with Lisa. He expresses a desire to reconnect or reconcile, despite the harsh words exchanged during their separation. (from PROJECT - Provolone.txt) A character who has gone missing, described by the narrator as a boyfriend who is 'beautiful, incredible, sexy and deep.' His disappearance is a primary catalyst for the journey. There is some ambiguity in the text regarding his relationships, with accusations of cheating and general interpersonal conflict. (from PROJECT - Provolone.txt) A character who was expelled from his home by his mother, Miss Welma, following a conflict over his desire for chocolate desserts, which the family apparently opposes. He was kidnapped by 'The Killers' and held for ransom at the Mellow Forest, an event that seems to be a recurring struggle for him, as noted by his companions. (from PROJECT - Provolone.txt) A character whose safety and location drive the primary conflict of the narrative. He is sought after by multiple parties, including those who seem to be his friends and a hostile individual looking for him, and is eventually rescued in a weakened state. (from PROJECT - Provolone.txt) A character mentioned by the protagonist or their companion as someone they wonder if they have anything interesting to show, implying a potential merchant or quest-related NPC. (from PROJECT - Provolone.txt) A character caught in a complicated emotional situation. He is described as a boyfriend to someone in Seraphine's circle and is currently in danger at Humaitá, necessitating a rescue mission. He struggles with his relationship, specifically being accused of cheating and being forced to deal with high-stress dramatic confrontations. (from Strangely_You — Creative Chronology_1.docx) A party member in Provolone who specializes in elemental magic. He is noted for a self-aware moment where he warns the player about useless market items.
+Will is a central character often serving as the primary objective of rescue missions, particularly when he is located in Humaita. He is the son of the wealthy Miss Welma, a background that complicates his life through intense family conflict and pressures. His social life is marked by turmoil, including a messy breakup with his former partner, Lisa, who has accused him of manipulation, and a past relationship with Marina. Despite his contentious standing, he maintains an awkward, semi-romantic dynamic with Seraphine. Frequently referred to as a 'frailboy,' he is often depicted as vulnerable and in need of protection, though he also acts as a companion who introduces the protagonist to various urban locations. In some contexts, he acts as a confident and pragmatic party member who claims combat superiority over Seraphine, highlighting a complex and often contradictory personality.
 
 ### Ruins of Provolone
-
-(from PROJECT - Ruins of Provolone (AI Reorganized).txt) An acquaintance of Seraphine who appears in the Graveyard of Monuments. He displays a familiar, somewhat intrusive personality, attempting to get Seraphine to 'let her guard down.' Like the protagonist, he expresses a lack of internal stability, stating he doesn't feel like himself. (from PROJECT - Ruins of Provolone.txt) An acquaintance of the protagonist who appears in the same location. He attempts to initiate conversation and asks the protagonist to 'let their guard down,' noting that much time has passed since they last met. He expresses a sense of depersonalization, stating he doesn't feel like himself, a sentiment the protagonist echoes. (from Strangely_You — Creative Chronology_1.docx) A wandering soul encountered at the graveyard in Ruins of Provolone. He is an echo of a decade-old character from the Provolone series, now diminished and struggling with a sense of identity, indicating that he is an 'unrefreshed' frottage imprint.
+Encountered as a wandering soul in the Graveyard of Monuments, Will appears as a diminished and confused echo of his counterparts from earlier games. He addresses Seraphine directly, noting that he does not feel like himself—a state of existential instability reflecting the 'frottage' cosmology, where characters lose their texture without fresh contact from the creator. His tone is conversational yet melancholic.
 
 ### Strangely You
+Will serves as Lisa's boyfriend, though he appears as a diminished echo in later stages. He is characterized as sweet, gullible, and oddly flirtatious with Seraphine. While he remains self-aware of the failings in his relationship with Lisa, he is notably un-reformed.
 
-Lisa's boyfriend and a playable party member. He is described as gentle, self-deprecating, and self-aware about his own failings. His design features a staff that acts as a direct visual citation of Yuna's staff from Final Fantasy X.
+## Personality
+Will is often portrayed as soft-spoken, quiet, and occasionally manipulative, with a penchant for lying. He appears weary of his volatile relationship dynamics and is frequently caught between his emotional vulnerability and a desire to act with confidence. He is described by others as 'frail' and 'gullible,' yet he maintains a persistent, if awkward, closeness with Seraphine. He is also noted to be gentle, dry, and self-deprecating.
+
+## Abilities & Mechanics
+In Provolone, Will serves as a party member and acts as the primary source of elemental magic for the team. He is known for breaking the fourth wall, providing meta-commentary to the player, including warnings about the utility of certain items.
+
+## Design Notes
+Will is based on the real-life person Wilson. His character design in later iterations features a staff that serves as a direct visual citation of Yuna's staff from Final Fantasy X.
 
 ### The City That Sleeps
 
-A character in 'The City That Sleeps'. Like Liza, he is a manifestation of soul-residue whose texture has faded due to lack of fresh soul-contact.
-
-### (unspecified project — needs review)
-
-Liza's boyfriend, characterized as sweet and gullible. In P1, he exhibits flirtatious behavior toward Seraphine. Like Liza, he appears in P2 as a diminished echo. His status in Strangely You is unknown.
+A character formed from soul contact. Like Liza, his textural presence in the world has dimmed due to infrequent contact.

@@ -1,39 +1,42 @@
 ---
-id: ebfe73a0-7d62-4b7b-a265-db1215e5b8d8
+id: 938819eb-29bf-45e1-9018-87380566a633
 type: location
 title: Santos Municipal Theatre
 aliases: []
-projects: []
+projects:
+  - Provolone
 tags:
-  - utility-hub
-links: []
+  - merchant
+  - soundtrack-hub
+links:
+  - target: JosephSeraph
+    relation: FEATURED_ARTIST
 sources:
   - PROJECT - Provolone.txt
 status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: building
 changelog:
-  - date: '2026-07-04T21:22:17.447Z'
+  - date: '2026-07-05T22:04:59.321Z'
     source: PROJECT - Provolone.txt
     note: Tidied up article structure.
-createdAt: '2026-07-04T21:22:16.055Z'
-updatedAt: '2026-07-04T21:22:16.055Z'
+createdAt: '2026-07-05T22:04:57.862Z'
+updatedAt: '2026-07-05T22:04:57.862Z'
 ---
-# Santos Municipal Theatre
-
-The Santos Municipal Theatre is a venue located in the city of Santos. It serves as a specific point of interest where players can purchase the game's original soundtrack.
+The Santos Municipal Theatre is a public venue located in the city of Santos. While the building is currently not hosting any events, it remains accessible to players as a functional location within the game.
 
 ## Description
 
-The theatre is a prominent cultural venue within the city. It is currently noted as having no active events scheduled.
+As a prominent public venue, the theatre stands as an architectural landmark in Santos. Although the venue is presently inactive regarding performances, its interior remains open for public access.
 
 ## Appearances
 
-### Original Game
+### Game
 
-The Santos Municipal Theatre appears as a functional location where the player can acquire the official game soundtrack.
+In the game, the Santos Municipal Theatre serves as the primary location where players can purchase the official original soundtrack, which was composed by JosephSeraph.
 
 ## Notes
 
-The venue is currently inactive, with no events taking place at this time.
+The theatre is currently closed for live events.

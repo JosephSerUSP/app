@@ -1,39 +1,39 @@
 ---
-id: 2eb790a9-452f-4b18-8c4c-e94f8a8275da
+id: 1104c0c2-d008-4c93-aa09-c9912d4219bb
 type: project
 title: Project Underground
 aliases: []
-projects:
-  - Project Underground
+projects: []
 tags:
   - dungeon-crawler
   - cancelled
-  - hub-town
-  - design-philosophy
-links: []
+links:
+  - target: Lazarus
+    relation: FEATURES_CHARACTER
+  - target: Machina
+    relation: FEATURES_CHARACTER
+  - target: Gabrie
+    relation: FEATURES_CHARACTER
 sources:
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: null
 changelog:
-  - date: '2026-07-04T21:24:08.003Z'
+  - date: '2026-07-05T22:06:13.140Z'
     source: Strangely_You — Creative Chronology_1.docx
-    note: >-
-      Integrated details regarding the hub town Wanedhu and its thematic design
-      philosophy into the main project description.
-createdAt: '2026-07-04T21:24:06.420Z'
-updatedAt: '2026-07-04T21:24:06.420Z'
+    note: Tidied up article structure.
+createdAt: '2026-07-05T22:06:11.480Z'
+updatedAt: '2026-07-05T22:06:11.480Z'
 ---
 # Project Underground
 
-Project Underground is a cancelled or abandoned JRPG dungeon crawler that focuses on a town-and-labyrinth gameplay loop. The project drew heavy inspiration from titles such as Diablo and Shin Megami Tensei.
+Project Underground is a cancelled or dormant JRPG dungeon crawler that draws inspiration from seminal titles such as Shin Megami Tensei, Wizardry, and Diablo. It is defined by a distinct world-design philosophy known as 'Safety in Dread.'
 
-## Gameplay and Setting
+## Gameplay and Mechanics
+The core gameplay loop of Project Underground revolves around a town-and-labyrinth structure. Players manage their progress from the central settlement of Wanedhu before venturing into a mysterious dungeon environment to engage in classic dungeon-crawling exploration.
 
-Central to the game's design was Wanedhu, a hub town constructed around the philosophy of ephemeral safety. The setting featured a dense, recurring cast of characters designed to emphasize the transient nature of the world, providing a focal point for players between excursions into the project's labyrinths.
-
-## Notes
-
-The project remains a largely unreleased concept, serving as an exploration of atmospheric storytelling within the dungeon crawler genre.
+## Narrative and Themes
+The game's narrative centers on a trio of protagonists—Lazarus, Machina, and Gabrie—as they navigate the depths of the labyrinth. The overarching atmosphere is guided by the 'Safety in Dread' philosophy, which informs the project's thematic tone and world-building.

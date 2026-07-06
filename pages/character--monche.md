@@ -1,37 +1,30 @@
 ---
-id: 981160d5-5b00-4e63-920c-dcb1d2d43e5d
+id: 51171055-0274-4a49-89c0-366e2fc4b155
 type: character
 title: Monche
 aliases: []
 projects:
   - Resonate
   - Resonate ~ Call Out My Angel ~
-  - Resonate ~Call Out My Angel~
-  - Resonate ~call out my angel~
+  - Resonate ∼Call Out My Angel∼
 tags:
+  - humanoid-rabbit
   - insecure
-  - growth-arc
-  - self-discovery
+  - growing-up
+  - coming-of-age
+  - insecurity
   - fear-of-loneliness
-  - demi-human
   - party-member
-  - companion
-  - non-human
-  - protagonist
-  - player-avatar
   - tank
-  - psychological-allegory
-  - multiplicity-of-self
-  - versatile-magic-user
+  - mysterious
+  - protagonist
+  - self-sufficiency
+  - fragmented-self
 links:
   - target: Bell
-    relation: TRAVELS_WITH
-  - target: Bell
-    relation: PART_OF_FACET_TRIO
+    relation: FACET_OF_SAME_SELF
   - target: Agni
-    relation: PART_OF_FACET_TRIO
-  - target: Lich King
-    relation: CONFLICTS_WITH
+    relation: FACET_OF_SAME_SELF
 sources:
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone 3 -Pray to Heart-.txt
@@ -43,40 +36,39 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
-  - date: '2026-07-04T21:20:51.477Z'
+  - date: '2026-07-05T21:52:39.270Z'
     source: >-
       PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to
-      Heart-.txt, PROJECT - Resonate.txt, Strangely_You — Creative
-      Chronology_1.docx
-    note: >-
-      Added appearance in "Resonate ~Call Out My Angel~" from Strangely_You —
-      Creative Chronology_1.docx.
-  - date: '2026-07-05T21:13:55.380Z'
-    source: PROJECT - Resonate.txt
+      Heart-.txt, PROJECT - Resonate.txt
     note: >-
       Added appearance in "Resonate ~ Call Out My Angel ~" from PROJECT -
       Resonate.txt.
-  - date: '2026-07-05T21:31:05.871Z'
-    source: PROJECT - Resonate.txt
+  - date: '2026-07-05T22:05:35.110Z'
+    source: Strangely_You — Creative Chronology_1.docx
     note: >-
-      Integrated detailed gameplay mechanics and character role information for
-      'Resonate ~ Call Out My Angel ~' into the Appearances and Abilities &
-      Mechanics sections.
-createdAt: '2026-07-04T21:20:49.467Z'
-updatedAt: '2026-07-05T21:31:01.346Z'
+      Integrated new narrative context regarding Monche's role as a facet of a
+      fragmented psyche in Resonate and refined the personality and mechanics
+      sections.
+createdAt: '2026-07-05T21:52:36.898Z'
+updatedAt: '2026-07-05T22:05:32.372Z'
 ---
-Monche is a young humanoid rabbit measuring approximately 145cm in height who serves as one of the three central protagonists in the Resonate project. Within the narrative, he functions as a physical representation of the protagonist's internal soul-world, specifically embodying the fear of loneliness. Throughout his journey, he undergoes significant development, transitioning from a state of deep insecurity and people-pleasing to one of self-trust and independence.
+# Monche
+
+Monche is a demi-human character typically depicted as a humanoid rabbit or, in some instances, a strange half-dog creature. Standing at approximately 145cm tall, he is defined by a kind and loving nature, tempered by significant insecurity and a persistent desire to please others. Within the creator's 'soul-as-world' cosmology, he is often used to explore themes of personal growth, the struggle for independence, and the transition into adulthood.
 
 ## Appearances
 
-### Resonate
-Monche is a central figure in the project, acting as a facet of the soul-world alongside Bell and Agni. As a young demi-human who represents the 'fear of loneliness,' he joins Bell on her quest to restore the tree and seek Miracle Water. His true nature as a potential dream construct or separate entity remains a mystery. Due to physical size constraints, Monche is eventually forced to navigate a dungeon alone, leading to a pivotal confrontation with the Lich King. This solo delve acts as a catalyst for his character arc, forcing him to confront a gruesome entity and overcome his fears to gain self-confidence.
+### Pray to Provolone / Provolone 3 -Pray to Heart-
+In these projects, Monche's story explores the difficulty of developing independence and transitioning into adulthood. His character arc focuses on overcoming people-pleasing tendencies and learning self-reliance.
 
-### Resonate ~ Call Out My Angel ~
-In this iteration, Monche serves as the primary player character. He explores various dungeons and stands as the focal point for all combat mechanics. His progression is dictated by the player's management of equipment and spell cards rather than inherent class statistics. During the third dungeon, he must engage in a challenging boss battle against the Lich King, utilizing tactical abilities such as 'Stalwart' and 'Mars Laser' to succeed.
+### Resonate ~Call Out My Angel~
+Monche is one of three children in Resonate who represent facets of a single, fragmented interior. As the embodiment of the 'Fear of Loneliness,' he participates in the drama of an interior in conflict alongside other manifest facets like Bell and Agni. During the final segment of the project, he is forced to explore a dungeon alone due to his small physical size, leading to a confrontation that helps him build self-confidence and arrive at self-sufficiency.
 
 ## Personality
-Monche is characterized by a kind and loving demeanor, though he is heavily defined by his struggles with insecurity and a tendency to prioritize people-pleasing over his own needs. His development throughout his story centers on the process of maturing and learning to value his own judgment.
+Monche is characterized by a kind and loving nature, tempered by significant insecurity and a strong desire for approval from those around him. He struggles with a tendency to prioritize pleasing others over his own needs, a core conflict he works to overcome throughout his narrative arcs.
 
 ## Abilities & Mechanics
-Monche relies on versatile gear and magic, with his combat utility determined by equippable spell cards and equipment management. Key tactical maneuvers include 'Stalwart' and 'Mars Laser,' which are essential for navigating high-difficulty encounters like the battle against the Lich King.
+In Resonate, Monche functions as a tank-oriented character. His gameplay involves navigating dungeon challenges that emphasize his growth toward self-sufficiency.
+
+## Notes
+There are conflicting accounts of Monche's species, with source materials describing him alternatively as a humanoid rabbit and a strange half-dog creature. Like Agni, his true nature and origins outside of his role as an interior facet remain unexplored in most projects.

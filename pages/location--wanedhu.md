@@ -1,40 +1,44 @@
 ---
-id: c1d27531-ba68-48a6-8c33-a22be21cb307
+id: 76ef7661-15dc-4ee6-843b-f67a820ea2d0
 type: location
 title: Wanedhu
 aliases: []
 projects:
+  - Project Underground
   - Strangely You
 tags:
+  - hub
+  - settlement
   - hub-town
-  - dungeon-entrance
-links:
-  - target: Labyrinth
-    relation: SITS_ABOVE
+  - safety-in-dread
+links: []
 sources:
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: settlement
 changelog:
-  - date: '2026-07-04T21:24:19.775Z'
+  - date: '2026-07-05T22:06:18.852Z'
     source: Strangely_You — Creative Chronology_1.docx
-    note: Tidied up article structure.
-createdAt: '2026-07-04T21:24:18.213Z'
-updatedAt: '2026-07-04T21:24:18.213Z'
+    note: >-
+      Integrated the detail regarding the settlement's atmosphere of pervasive
+      dread.
+createdAt: '2026-07-05T22:06:17.295Z'
+updatedAt: '2026-07-05T22:06:17.295Z'
 ---
 # Wanedhu
 
-Wanedhu is a small settlement that serves as the central hub for the game. Built upon the site of an old research station, the location acts as a focal point for players during their journey.
+Wanedhu is the primary setting for Project Underground, serving as the central hub area for the game. The settlement is built upon the ruins of an old research station and is situated directly above a sprawling, dangerous labyrinth.
 
 ## Description
-Modeled after Tristram from Diablo, the settlement is characterized by a pervasive sense of dread. It is populated by a dense, recurring cast of NPCs that contribute to the town's atmosphere.
+Modeled after the town of Tristram from Diablo, the settlement is defined by its role as a base of operations for the player. The location is characterized by an atmosphere of pervasive dread, reflecting the danger of the labyrinth that lies beneath it.
 
 ## Appearances
 
-### Core Game
-Wanedhu functions as the primary central hub for all player activities and interactions within the game world.
+### Project Underground
+As the core hub for Project Underground, Wanedhu provides a safe, if unsettling, reprieve for players as they prepare to explore the depths below.
 
 ## Notes
-The settlement's design and thematic elements are heavily inspired by classic dark fantasy hubs.
+None.

@@ -1,12 +1,12 @@
 ---
-id: 62f5e8eb-767c-44fc-b3db-b5bfccc4313e
+id: bd9a72ee-592f-4e00-97c3-054db374b557
 type: location
 title: Dining Centre
 aliases: []
 projects:
   - Please Don't Cry
 tags:
-  - setting
+  - school-facility
 links: []
 sources:
   - PROJECT - Please Don't Cry.txt
@@ -14,24 +14,24 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: building
 changelog:
-  - date: '2026-07-04T21:20:25.630Z'
+  - date: '2026-07-05T21:52:20.759Z'
     source: PROJECT - Please Don't Cry.txt
     note: Tidied up article structure.
-createdAt: '2026-07-04T21:20:17.384Z'
-updatedAt: '2026-07-04T21:20:17.384Z'
+createdAt: '2026-07-05T21:52:19.376Z'
+updatedAt: '2026-07-05T21:52:19.376Z'
 ---
-# Dining Centre
-
-The Dining Centre is a campus or institutional cafeteria that serves as a primary setting for the protagonist. It is frequently depicted as a place of isolation where the main character eats their meals alone.
+The Dining Centre is a location within the setting that serves as a quiet, solitary space for the protagonist to eat. It offers a refuge from the outside world, allowing for a meal in complete peace.
 
 ## Description
-The facility is characterized by its quiet and desolate atmosphere. It is often portrayed as being completely deserted, emphasizing the protagonist's sense of solitude within the institution.
+
+The Dining Centre is characterized by its tranquil atmosphere, specifically designed to accommodate individuals seeking isolation during their meal times. It serves as a functional, low-key space focused on providing the protagonist with a private dining experience.
 
 ## Appearances
 
-### General
-This location appears in the protagonist's recurring routines as the primary site for their meals.
+### Original Project The protagonist visits this location to consume meals in solitude.
 
 ## Notes
-The centre functions primarily as a narrative device to highlight the protagonist's social withdrawal and isolated status.
+
+This location is primarily defined by its utility as a setting for solitary reflection.

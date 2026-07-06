@@ -1,25 +1,20 @@
 ---
-id: 0c03ff75-8271-4c74-a8eb-4b071f2f1726
+id: ed6a1b97-0267-4451-979f-69b37a18c460
 type: mechanic
 title: Fields
 aliases:
-  - Random Dungeons
   - Field
 projects:
   - Provolone
 tags:
   - randomization
   - grinding
-  - loot-system
+  - exploration
   - randomized-content
-  - random-generation
-  - dungeon-mechanic
-  - dungeon-crawling
-  - loot-grinding
-  - replayability
-links:
-  - target: Coliseum
-    relation: CONFLICTS_WITH
+  - progression
+  - dungeon-delving
+  - loot-acquisition
+links: []
 sources:
   - PROJECT - Provolone (AI Reorganized).txt
   - PROJECT - Provolone.txt
@@ -27,18 +22,21 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: core-loop
 changelog:
-  - date: '2026-07-04T21:21:43.179Z'
-    source: 'PROJECT - Provolone (AI Reorganized).txt, PROJECT - Provolone.txt'
+  - date: '2026-07-05T21:53:16.882Z'
+    source: PROJECT - Provolone (AI Reorganized).txt
+    note: Tidied up article structure.
+  - date: '2026-07-05T22:04:29.256Z'
+    source: PROJECT - Provolone.txt
     note: >-
-      Expanded the definition of Fields to include procedural generation, their
-      specific role as a source for endgame equipment, and their utility as a
-      grinding alternative to the Coliseum.
-createdAt: '2026-07-04T21:21:41.595Z'
-updatedAt: '2026-07-04T21:21:41.595Z'
+      Integrated technical details regarding the utility of Fields for gear
+      farming and their procedural nature as defined in Project Provolone.
+createdAt: '2026-07-05T21:53:15.713Z'
+updatedAt: '2026-07-05T22:04:27.967Z'
 ---
-Fields are procedurally generated dungeons or areas encountered on the World Map in Provolone. Unlike traditional dungeons, Fields feature randomized layouts, enemy encounters, and treasure chests that respawn upon every visit, making them a primary source for high-tier equipment, weapons, and accessories otherwise unavailable in the game. Because their contents replenish, they serve as a critical mechanic for late-game grinding and resource acquisition, offering an efficient alternative to the Coliseum.
+Fields are randomized gameplay zones found on the World Map that function as repeatable mini-dungeons. They serve as a primary source for high-tier weapons and the game's best accessories, providing a necessary alternative to the finite resources found in standard dungeons. Each Field features procedurally generated layouts, monsters, and treasure chests that refresh after every visit, making these areas essential for farming gear.
 
-## Examples
+## Notes
 
-* **Provolone**: These randomized encounters function as the main method for players to obtain the best gear in the game by repeatedly clearing and resetting the dungeons.
+Fields are the game's core repeatable content loop, designed to allow for continuous character progression through monster respawning and chest replenishment.

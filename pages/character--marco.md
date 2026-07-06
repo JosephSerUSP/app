@@ -1,34 +1,36 @@
 ---
-id: 5b40d683-0ba6-47f8-9382-006e1bdfa78d
+id: e2750a7b-a49e-4e00-aefb-f9e38b941088
 type: character
 title: Marco
-aliases: []
+aliases:
+  - bard
 projects:
   - Silencio
 tags:
+  - protector
+  - hidden-trauma
+  - charismatic
   - bard
-  - vigilant
-  - trauma-survivor
-  - secret-keeper
 links:
   - target: Ayaka
-    relation: FOIL
+    relation: CAMARADERIE
 sources:
   - PROJECT - Silencio.txt
 status: unverified
 confidence: 60
 canonicity: own-work
 role: major
+subtype: null
 changelog:
-  - date: '2026-07-04T21:23:29.609Z'
+  - date: '2026-07-05T21:54:36.689Z'
     source: PROJECT - Silencio.txt
     note: Created from PROJECT - Silencio.txt.
-createdAt: '2026-07-04T21:23:28.393Z'
-updatedAt: '2026-07-04T21:23:28.393Z'
+createdAt: '2026-07-05T21:54:35.175Z'
+updatedAt: '2026-07-05T21:54:35.175Z'
 ---
-Marco is a bard who returns to his hometown after a decades-long absence. While he presents himself as a carefree, flirtatious, and warm individual, this persona serves to mask a hyper-vigilant mindset stemming from a traumatic incident in his teenage years.
+Marco is a charismatic, pansexual traveling bard who has returned to his hometown after decades of absence. He utilizes a carefree and flirtatious demeanor to mask his hyper-vigilance and a secret, vast knowledge of a traumatic incident that occurred in the town when he was a teenager. Upon his return, his primary goal is to prevent that past tragedy from repeating itself.
 
 ## Appearances
 
 ### Silencio
-Marco's return to town is a calculated effort to prevent the recurrence of the traumatic event he survived during his youth. Throughout the narrative, he remains a complex figure who uses his charm to deflect scrutiny while maintaining a constant, watchful eye on his surroundings.
+In Silencio, Marco returns to his hometown after an absence of several decades. He navigates a complex camaraderie with Ayaka, recognizing her hidden nature while maintaining their public dynamic as fellow artists.

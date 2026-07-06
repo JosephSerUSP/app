@@ -1,41 +1,35 @@
 ---
-id: 0e8ac36f-f6e7-4d6b-a395-d78af9dad2c8
+id: cfc26b10-1461-4d47-b567-956e52ffdabd
 type: character
 title: Fura
 aliases:
   - Flavio
 projects:
   - Pray to Provolone
-  - Provolone 3 -Pray to Heart-
 tags:
-  - inventor
-  - curious
   - pixie
+  - inventor
 links: []
 sources:
   - PROJECT - Pray to Provolone.txt
-  - PROJECT - Provolone 3 -Pray to Heart-.txt
 status: unverified
 confidence: 60
 canonicity: own-work
-role: npc
+role: minor
+subtype: null
 changelog:
-  - date: '2026-07-04T21:21:12.659Z'
-    source: 'PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to Heart-.txt'
-    note: >-
-      Added appearance in "Provolone 3 -Pray to Heart-" from PROJECT - Provolone
-      3 -Pray to Heart-.txt.
-createdAt: '2026-07-04T21:21:11.526Z'
-updatedAt: '2026-07-04T21:21:11.526Z'
+  - date: '2026-07-05T21:52:58.533Z'
+    source: PROJECT - Pray to Provolone.txt
+    note: Created from PROJECT - Pray to Provolone.txt.
+createdAt: '2026-07-05T21:52:57.330Z'
+updatedAt: '2026-07-05T21:52:57.330Z'
 ---
-Fura is a Coppins pixie who is known for being studious, inventive, and a dedicated tinkerer. He approaches life by acting outside the box and constantly seeks new paths and methods in his work.
+# Fura
+
+Fura is a studious Hymenopteran pixie who works as an inventor and tinkerer. He is known for his creative approach to problem-solving, which is often described as acting "outside the box."
 
 ## Appearances
 
 ### Pray to Provolone
 
-Fura appears as a character within this project, serving as an inventor who utilizes his unique mindset to explore unconventional solutions.
-
-### Provolone 3 -Pray to Heart-
-
-A studious 'outside the box' pixie who works as a tinkerer and inventor, constantly seeking new paths.
+Fura appears as a studious tinkerer and inventor who utilizes his unique mindset to approach tasks in unconventional ways.

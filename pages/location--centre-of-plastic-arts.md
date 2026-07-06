@@ -1,12 +1,12 @@
 ---
-id: 346836e3-c282-4a98-89fb-34c486eb1016
+id: 26587f38-e7f1-4710-a8e8-c147aa809c9e
 type: location
 title: Centre of Plastic Arts
 aliases: []
 projects:
   - Please Don't Cry
 tags:
-  - setting
+  - school-facility
 links: []
 sources:
   - PROJECT - Please Don't Cry.txt
@@ -14,21 +14,24 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: building
 changelog:
-  - date: '2026-07-04T21:20:17.358Z'
+  - date: '2026-07-05T21:52:19.348Z'
     source: PROJECT - Please Don't Cry.txt
     note: Tidied up article structure.
-createdAt: '2026-07-04T21:20:16.162Z'
-updatedAt: '2026-07-04T21:20:16.162Z'
+createdAt: '2026-07-05T21:52:18.020Z'
+updatedAt: '2026-07-05T21:52:18.020Z'
 ---
-# Centre of Plastic Arts
-
-The Centre of Plastic Arts is an educational and artistic facility that serves as the location where Jo attends classes. It functions as a hub for artistic instruction and creative development.
+The Centre of Plastic Arts is a location situated within the game world. It serves as a quiet space where players can listen to conversations taking place inside its halls.
 
 ## Description
-The facility is characterized by its quiet, echoing halls. Throughout the building, one can often hear the distant, muffled sound of conversation drifting from other rooms.
+
+The Centre of Plastic Arts is characterized by its tranquil atmosphere. Its primary feature is the interior space, which allows the protagonist to overhear dialogue from those within.
 
 ## Appearances
 
-### Jo's Journey
-The Centre of Plastic Arts is prominently featured as the primary site of Jo's artistic education.
+### Base Game The Centre of Plastic Arts appears as a location where the protagonist can hear conversation from inside the halls.
+
+## Notes
+
+This location is primarily defined by the auditory information accessible to the protagonist.

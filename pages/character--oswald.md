@@ -1,40 +1,45 @@
 ---
-id: 9b579d03-e0dd-42f2-bb66-55996a088ce3
+id: 766fa749-3ecc-40c5-af10-1ee5e452e6a4
 type: character
 title: Oswald
 aliases: []
 projects:
   - Princess The King
 tags:
-  - survivor
-  - possession-arc
-  - tank
-  - loyal
+  - protagonist
+  - struggling-hero
   - bodyguard
+  - tank
+  - loyal-companion
 links:
   - target: Princess
-    relation: COMPANION
-  - target: Princess
-    relation: BODYGUARD
+    relation: PROTECTS
 sources:
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: protagonist
+subtype: null
 changelog:
-  - date: '2026-07-04T21:23:58.776Z'
+  - date: '2026-07-05T22:06:03.210Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
-createdAt: '2026-07-04T21:23:57.201Z'
-updatedAt: '2026-07-04T21:23:57.201Z'
+createdAt: '2026-07-05T22:06:01.670Z'
+updatedAt: '2026-07-05T22:06:01.670Z'
 ---
-Oswald is a primary character in 'Princess The King' who serves as a loyal bodyguard to the Princess. He is a stoic, bara-inspired figure who balances his professional duties with a dry sense of humor. Throughout the narrative, he navigates internal conflict and the risk of possession by the Devil Lord as he aids the Princess in confronting the game's central antagonist.
+Oswald is a main character in Princess The King who serves as the loyal bodyguard and second-in-command to the Princess. Deeply affected by the tragic events at Pasanadu, he occupies a central role in the narrative and acts as a focal point for the game's multiple endings.
 
 ## Appearances
 
-### Princess The KingOswald meets the Princess prior to the game's start and survives a tragic event at Pasanadu alongside her. Throughout the story, he remains a dedicated protector who is fully aware of the Princess's manufactured persona, yet he consciously chooses to support her.
+### Princess The King
+Oswald acts as the Princess's protector and second-in-command. Throughout the narrative, he fights to resist possession by the antagonist, the Devil Lord. He is a key figure in determining the game's various outcomes.
 
-## PersonalityOswald is characterized by his stoic nature and dry sense of humor, acting as a steady, reliable presence for the Princess.
+## Personality
+Oswald is characterized by a stoic, dry-humored demeanor. He is deeply devoted to the Princess and willingly supports her royal facade, recognizing it as a necessary performance.
 
-## Abilities & MechanicsAs a tank and melee fighter, Oswald possesses the highest HP and attack power within the party.
+## Abilities & Mechanics
+In combat, Oswald functions as a tank-oriented melee fighter who possesses high HP and ATK statistics.
+
+## Design Notes
+Oswald is designed with a bara aesthetic, portrayed as physically imposing and scarred.

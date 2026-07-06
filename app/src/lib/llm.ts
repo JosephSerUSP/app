@@ -16,21 +16,44 @@ function isTransientLLMError(err: unknown): boolean {
   );
 }
 
+// Specifically a rate/quota limit (as opposed to a 5xx/network blip) — this is the case where
+// retrying the SAME model is pointless and switching to a model with more headroom helps instead.
+function isRateLimitError(err: unknown): boolean {
+  const msg = String((err as any)?.message ?? err).toLowerCase();
+  return ["429", "rate limit", "quota", "resource_exhausted", "resource has been exhausted"].some((s) => msg.includes(s));
+}
+
+type FallbackSpec = { model: string; generationConfig?: any };
+
 const RETRY_ATTEMPTS = 3;
 
 function backoffDelay(attempt: number): Promise<void> {
   return new Promise((r) => setTimeout(r, 600 * 2 ** attempt + Math.random() * 300));
 }
 
-async function generateTextWithRetry(model: ReturnType<GoogleGenerativeAI["getGenerativeModel"]>, prompt: string): Promise<string> {
+// `fallback` lets a call switch to a model with more headroom after hitting a rate/quota limit,
+// rather than burning all retry attempts against a model that's already saturated (relevant for
+// the lighter model, which has a much smaller TPM budget than the main one).
+async function generateTextWithRetry(
+  model: ReturnType<GoogleGenerativeAI["getGenerativeModel"]>,
+  prompt: string,
+  fallback?: FallbackSpec
+): Promise<string> {
   let lastErr: unknown;
+  let current = model;
+  let switched = false;
   for (let i = 0; i < RETRY_ATTEMPTS; i++) {
     if (i > 0) await backoffDelay(i - 1);
     try {
-      const result = await model.generateContent(prompt);
+      const result = await current.generateContent(prompt);
       return result.response.text();
     } catch (err) {
       lastErr = err;
+      if (fallback && !switched && isRateLimitError(err)) {
+        current = client().getGenerativeModel({ model: fallback.model, generationConfig: fallback.generationConfig });
+        switched = true;
+        continue;
+      }
       if (!isTransientLLMError(err)) throw err;
     }
   }
@@ -40,16 +63,27 @@ async function generateTextWithRetry(model: ReturnType<GoogleGenerativeAI["getGe
 // Structured-output calls also retry on malformed JSON — the schema mode is reliable but not
 // perfect, and one re-roll usually fixes it. Throws on final failure so callers surface a real
 // error instead of silently proceeding with empty/stale data.
-async function generateJsonWithRetry<T>(model: ReturnType<GoogleGenerativeAI["getGenerativeModel"]>, prompt: string): Promise<T> {
+async function generateJsonWithRetry<T>(
+  model: ReturnType<GoogleGenerativeAI["getGenerativeModel"]>,
+  prompt: string,
+  fallback?: FallbackSpec
+): Promise<T> {
   let lastErr: unknown;
+  let current = model;
+  let switched = false;
   for (let i = 0; i < RETRY_ATTEMPTS; i++) {
     if (i > 0) await backoffDelay(i - 1);
     let raw: string;
     try {
-      const result = await model.generateContent(prompt);
+      const result = await current.generateContent(prompt);
       raw = result.response.text();
     } catch (err) {
       lastErr = err;
+      if (fallback && !switched && isRateLimitError(err)) {
+        current = client().getGenerativeModel({ model: fallback.model, generationConfig: fallback.generationConfig });
+        switched = true;
+        continue;
+      }
       if (!isTransientLLMError(err)) throw err;
       continue;
     }
@@ -67,6 +101,10 @@ const MODEL = "gemini-3.1-flash-lite";
 // pre-write duplicate detection) — never used for the substantive rewrite/extraction calls,
 // which need the more reliable structured-output behavior of the main model.
 const LIGHT_MODEL = "gemma-4-26b-a4b-it";
+// Gemma's TPM budget is much smaller than the main model's — when a light-model call gets rate
+// limited, retrying the same model just burns attempts against a still-saturated quota. Fall back
+// to a model with a much larger TPM ceiling instead of throttling ingestion speed to fit under it.
+const LIGHT_MODEL_FALLBACK = "gemini-2.5-flash-lite";
 
 // Safety net for when the model collapses markdown structure into a run-on paragraph
 // (headings/bullets need to start on their own line, with blank lines around them, to render at all).
@@ -96,7 +134,7 @@ const TEMPLATE_GUIDES: Record<string, string> = {
   character: `This is a CHARACTER article. Structure it like this (only include a section if you actually have content for it — never invent facts to fill a gap):
 - Lead paragraph (no header): who they are, 2-4 sentences.
 - Optional short inline facts right after the lead — Home / Affiliation / Occupation / Age — only ones concretely known, one line each. Omit entirely if unknown; don't guess.
-- "## Appearances": one "### <Project>" subsection per project they appear in, describing their role/arc specifically in that project. Preserve existing subsections for projects not being updated right now.
+- "## Appearances": one "### <Project>" subsection per project they appear in, describing their role/arc specifically in that project. Order these subsections chronologically by the projects' own release/development order (not extraction order or alphabetically) whenever that order is known or inferable (e.g. a stated year, or one project being an explicit sequel/successor to another) — a sequel's subsection goes after its predecessor's. If the relative order genuinely isn't knowable, leave the existing order alone rather than guessing. Preserve existing subsections for projects not being updated right now.
 - "## Personality": their temperament, worldview, how they relate to others — only if the source material actually describes this.
 - "## Abilities & Mechanics": signature gameplay mechanics, powers, or narrative abilities tied to them.
 - "## Design Notes": real-world creative context — inspirations, naming/etymology, why they were designed this way, connections to the author's own life or other media.
@@ -105,7 +143,7 @@ const TEMPLATE_GUIDES: Record<string, string> = {
   location: `This is a LOCATION article. Structure:
 - Lead paragraph (no header): what/where this place is, 2-4 sentences.
 - "## Description": atmosphere, geography, notable features.
-- "## Appearances": one "### <Project>" subsection per project it appears in. Preserve existing subsections for projects not being updated right now.
+- "## Appearances": one "### <Project>" subsection per project it appears in, ordered chronologically by the projects' own release/development order (not extraction order or alphabetically) whenever that order is known or inferable — a sequel's subsection goes after its predecessor's. If the order genuinely isn't knowable, leave the existing order alone rather than guessing. Preserve existing subsections for projects not being updated right now.
 - "## Notes": a catch-all for anything else.`,
 
   mechanic: TVTROPES_GUIDE(),
@@ -295,7 +333,7 @@ Document: ${sourceFileName}
 """
 ${fullText}
 """`;
-  return (await generateTextWithRetry(model, prompt)).trim();
+  return (await generateTextWithRetry(model, prompt, { model: LIGHT_MODEL_FALLBACK })).trim();
 }
 
 export async function extractEntities(
@@ -327,7 +365,7 @@ Source file: ${sourceFileName}${
       : ""
   }${
     projectHint
-      ? `\nThe filename suggests this document may be primarily about the project "${projectHint}" — if the content confirms an entity genuinely belongs there, you can state that project with confidence. But do NOT assume every entity mentioned belongs to it: a chronology, retrospective, or lore-history document can be filed under one project's name while actually discussing many projects' history, in which case a character mentioned only as backstory/lineage does NOT belong to "${projectHint}" — leave projects empty for those instead of defaulting to the filename's project.`
+      ? `\nThe filename suggests this document may be primarily about the project "${projectHint}" — but this is only a weak, defeasible hint, not a fact. A document named after one project very often surveys many others too (a chronology, retrospective, or cross-project lore-history), and the text itself is always the authority on which project something actually belongs to, never the filename. Watch especially for the document explicitly saying two things are UNRELATED or NOT part of the same continuity (e.g. "X is not a [series] entry", "not narratively continuous with Y", "two unrelated projects") — when the text says two projects are distinct, that overrides the filename-derived hint completely, even for entities discussed at length or in vivid detail right next to material that IS about "${projectHint}". A character can only be credited to "${projectHint}" if the text itself places them there — being physically near a mention of "${projectHint}" in the document, or appearing in a document named after it, is not evidence of that on its own.`
       : ""
   }${
     documentNote
@@ -1005,7 +1043,10 @@ export async function runContinuityCheck(entities: ContinuityInput[]): Promise<C
 Entries:
 ${listing}`;
 
-  const parsed = await generateJsonWithRetry<{ results: { id: string; issues: string[] }[] }>(model, prompt);
+  const parsed = await generateJsonWithRetry<{ results: { id: string; issues: string[] }[] }>(model, prompt, {
+    model: LIGHT_MODEL_FALLBACK,
+    generationConfig: { responseMimeType: "application/json", responseSchema: CONTINUITY_SCHEMA as any },
+  });
   const out: ContinuityIssue[] = [];
   for (const r of parsed.results) {
     for (const issue of r.issues) out.push({ id: r.id, issue });

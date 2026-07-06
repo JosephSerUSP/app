@@ -1,41 +1,42 @@
 ---
-id: e24d4d9f-f56c-4bbf-8d4f-12d3a053c6c4
+id: 53445fbb-b9e9-4b56-929f-df595353f888
 type: character
 title: Sophia
 aliases: []
 projects:
   - Princess The King
 tags:
-  - survivor
-  - support
+  - party-member
   - strategist
   - item-specialist
+  - intelligent
 links: []
 sources:
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
-role: minor
+role: major
+subtype: null
 changelog:
-  - date: '2026-07-04T21:24:00.307Z'
+  - date: '2026-07-05T22:06:04.749Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
-createdAt: '2026-07-04T21:23:58.821Z'
-updatedAt: '2026-07-04T21:23:58.821Z'
+createdAt: '2026-07-05T22:06:03.256Z'
+updatedAt: '2026-07-05T22:06:03.256Z'
 ---
-Sophia is a survivor who joins Oswald and Princess after the events at Pasanadu, eventually fleeing with them before their base is overtaken by The Order. She acts as the strategist for the group, characterized by her analytical mind and social awkwardness.
+Sophia is a character who appears as a survivor and party member in Princess The King. She serves as a vital member of the group, joining Princess and Oswald following the initial tragic events of the game.
 
 ## Appearances
 
 ### Princess The King
-Sophia is encountered by Oswald and Princess following the incident at Pasanadu. She joins their party and provides crucial tactical support as they attempt to escape before the base is overrun by The Order.
+In this title, Sophia joins the party after the opening tragedy. She acts as both a strategist and a moral compass for the group during their journey.
 
 ## Personality
-Sophia is defined by a highly analytical nature that is often tempered by her social awkwardness.
+Sophia is characterized as extremely intelligent, though she is also notably socially awkward and nervous in her interactions.
 
 ## Abilities & Mechanics
-Sophia functions as the party's item specialist, possessing high magic stats. Her signature ability allows her to take instant turns based on her use of items.
+Sophia functions as the party's item specialist with high magic stats. She possesses a unique passive ability called 'Pocket Time,' which occasionally grants her extra turns after she uses an item.
 
-## Notes
-Sophia is visually distinguished by her thick, spiral-patterned glasses.
+## Design Notes
+Her character design is distinguished by her thick, spiral glasses.

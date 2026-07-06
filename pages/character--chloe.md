@@ -1,12 +1,12 @@
 ---
-id: d7233b05-5a52-4458-816a-6a3fbae642a1
+id: 60d98b8a-35c1-4c02-9746-dd17435f5ff2
 type: character
 title: Chloe
 aliases: []
 projects:
   - Provolone
 tags:
-  - deity-or-historical-figure
+  - legendary-figure
 links: []
 sources:
   - PROJECT - Provolone.txt
@@ -14,15 +14,16 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: npc
+subtype: null
 changelog:
-  - date: '2026-07-04T21:22:11.489Z'
+  - date: '2026-07-05T22:04:50.369Z'
     source: PROJECT - Provolone.txt
     note: Created from PROJECT - Provolone.txt.
-createdAt: '2026-07-04T21:22:10.459Z'
-updatedAt: '2026-07-04T21:22:10.459Z'
+createdAt: '2026-07-05T22:04:49.170Z'
+updatedAt: '2026-07-05T22:04:49.170Z'
 ---
-Chloe is an entity known for her association with the 'Bracelets of Chloe,' a specific item that can be discovered by the player. Within the game, these bracelets can be offered to the gods.
+Chloe is an individual whose name is associated with a rare item found within the game world. This artifact, known as the 'Bracelets of Chloe,' can be offered to the gods.
 
 ## Appearances
 
-### Provolone Chloe is linked to the 'Bracelets of Chloe,' an item found during the player's journey in Provolone that serves as a potential offering to the gods.
+### Provolone In Provolone, Chloe is referenced through the existence of the 'Bracelets of Chloe,' a rare item players can discover and offer to the deities of the game world.

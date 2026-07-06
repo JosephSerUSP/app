@@ -1,48 +1,59 @@
 ---
-id: b8cf1f57-5639-4755-a973-495915900e25
+id: 59a97fe1-5604-4c0e-98bd-6b7d4ca5c0eb
 type: character
 title: Fate
 aliases: []
 projects:
-  - Provolone Series
   - Strangely You
 tags:
-  - distributed-identity
   - protagonist
-  - creator-fragment
-  - undefined-identity
+  - fragmented-identity
+  - creator-soul
+  - undefined-arc
+  - multiplicity-of-self
+  - meta-narrative
 links:
   - target: Seraphine
     relation: LINEAGE_CONNECTION
   - target: Fiel
     relation: LINEAGE_CONNECTION
+  - target: Fiel
+    relation: POTENTIAL_SAME_ENTITY
   - target: Seraphine
     relation: RELATIONSHIP_UNRESOLVED
 sources:
-  - Strangely_You — Creative Chronology_1.docx
   - Strangely_You — Game Design Document.docx
+  - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: major
+subtype: null
 changelog:
-  - date: '2026-07-04T21:24:33.459Z'
-    source: >-
-      Strangely_You — Creative Chronology_1.docx, Strangely_You — Game Design
-      Document.docx
+  - date: '2026-07-05T21:56:39.443Z'
+    source: Strangely_You — Game Design Document.docx
+    note: Created from Strangely_You — Game Design Document.docx.
+  - date: '2026-07-05T22:06:48.908Z'
+    source: Strangely_You — Creative Chronology_1.docx
     note: >-
-      Added appearance in "Strangely You" from Strangely_You — Game Design
-      Document.docx.
-createdAt: '2026-07-04T21:24:32.425Z'
-updatedAt: '2026-07-04T21:24:32.425Z'
+      Added appearance in "(unspecified project — needs review)" from
+      Strangely_You — Creative Chronology_1.docx.
+createdAt: '2026-07-05T21:56:37.824Z'
+updatedAt: '2026-07-05T22:06:48.907Z'
 ---
-Fate is a character who may literally embody the concept of distributed identity as a fragment or layer of the creator-soul. Their nature suggests an existence tied to the philosophical and structural foundations of identity within the narrative.
+Fate is the central protagonist of the project Strangely You and serves as the focal point to which all elements of the cosmology connect. Described as a 'live wire' and a fragment of the creator's own soul, their specific gender, appearance, and narrative arc remain currently undefined.
 
 ## Appearances
 
-### Provolone Series
-Fate appears as a potential character who serves as a manifestation of distributed identity, functioning as a fragment or layer of the creator-soul.
-
 ### Strangely You
+Fate acts as the primary protagonist and the central anchor for the project's cosmology. A primary developmental focus involves determining how their role relates to the existing lineage of Seraphine and Fiel, specifically whether they act as a continuation, a parallel, or a contrast to those previous figures.
 
-(from Strangely_You — Game Design Document.docx) The protagonist of Strangely You, currently defined as a fragment or layer of the creator-soul. Their gender, appearance, and specific arc are currently in flux, as is their exact relationship to the existing lineage of Seraphine and Fiel. (from Strangely_You — Game Design Document.docx) The primary protagonist of Strangely You, described as a 'fragment or layer of the creator-soul.' Their nature, gender, appearance, and narrative arc remain early in definition. They represent a 'live wire' around which the project's cosmology is constructed. Their connection to Seraphine and the Fiel lineage is a key open development question.
+## Personality
+Fate is characterized as a 'live wire,' reflecting their status as a fragment of the creator-soul.
+
+## Design Notes
+Fate was conceived as a fragment or layer of the creator's own soul, directly linking the character to the creator's personal identity.
+
+### (unspecified project — needs review)
+
+A potential entity that may embody the 'Multiplicity of Self' theme, serving as a fragment or layer of the creator-soul.

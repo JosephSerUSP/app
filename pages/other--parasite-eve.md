@@ -1,12 +1,12 @@
 ---
-id: d460dd07-914c-4c76-bc14-295c4d3cf501
+id: 56893313-9bd0-4a08-82fb-038b15bb7f06
 type: other
 title: Parasite Eve
 aliases: []
 projects: []
 tags:
-  - civic-dread
-  - horror-influence
+  - horror
+  - atmospheric-reference
 links: []
 sources:
   - Strangely_You — Creative Chronology_1.docx
@@ -14,21 +14,18 @@ status: unverified
 confidence: 60
 canonicity: inspiration
 role: null
+subtype: null
 changelog:
-  - date: '2026-07-04T21:24:45.532Z'
+  - date: '2026-07-05T22:07:00.955Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
-createdAt: '2026-07-04T21:24:44.345Z'
-updatedAt: '2026-07-04T21:24:44.345Z'
+createdAt: '2026-07-05T22:06:59.504Z'
+updatedAt: '2026-07-05T22:06:59.504Z'
 ---
 # Parasite Eve
 
-Parasite Eve is a PlayStation 1 title developed by Squaresoft. 
+Parasite Eve is a 1998 survival horror role-playing game developed and published by Squaresoft for the PlayStation. 
 
 ## Influence
 
-The game is frequently cited as a major influence on the author's work. Its impact is primarily observed in the author's approach to the atmosphere of civic dread and the strategic utilization of real-world spaces within narrative settings.
-
-## Notes
-
-Parasite Eve remains a foundational reference point for the stylistic and thematic elements present in the author's broader body of work.
+The title is a major influence on the author's work, who specifically admires the game's sense of civic dread. The developer’s ability to transform familiar real-world settings into dangerous, surreal spaces while maintaining a delicate balance between horror and personal intimacy remains a hallmark of the experience.

@@ -1,48 +1,45 @@
 ---
-id: 63430e45-c753-476e-904a-c420283582be
+id: fd445f4b-01c0-4f02-9f4d-6b9dcc026537
 type: mechanic
-title: Frottage
-aliases:
-  - Frottage Cosmology
+title: Frottage of the Soul
+aliases: []
 projects:
-  - Diary
-  - Ruins of Provolone
   - Strangely You
+  - The City That Sleeps
 tags:
-  - thematic-motif
-  - psychological-mechanic
-  - soul-architecture
+  - intimacy
+  - design-philosophy
+  - phenomenology
+  - narrative-device
+  - soul-memory
 links:
-  - target: Silent Hill 2
-    relation: INSPIRED_BY
+  - target: Strangely You
+    relation: SERVES_THEME
 sources:
-  - Strangely_You — Creative Chronology_1.docx
   - Strangely_You — Game Design Document.docx
+  - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: narrative-device
 changelog:
-  - date: '2026-07-04T21:23:52.999Z'
-    source: >-
-      Strangely_You — Creative Chronology_1.docx, Strangely_You — Game Design
-      Document.docx
+  - date: '2026-07-05T21:56:50.170Z'
+    source: Strangely_You — Game Design Document.docx
+    note: Tidied up article structure.
+  - date: '2026-07-05T22:06:55.462Z'
+    source: Strangely_You — Creative Chronology_1.docx
     note: >-
-      Expanded the definition of Frottage to include its cosmological
-      significance regarding grief, inherited memory, and the physical
-      manifestation of internal states.
-createdAt: '2026-07-04T21:23:50.689Z'
-updatedAt: '2026-07-04T21:23:50.689Z'
+      Integrated the definition of characters as 'textures' and clarified the
+      mechanical necessity of contact to maintain a character's existence.
+createdAt: '2026-07-05T21:56:48.554Z'
+updatedAt: '2026-07-05T22:06:53.658Z'
 ---
-# Frottage
-
-Frottage is a core cosmological and mechanical framework in the author's work, representing the projection of a creator's grief, guilt, and longings onto a body or environment to make internal states "flesh." It functions by imprinting real-world people and emotional states into game worlds as characters, effectively bridging the gap between internal psyche and external manifestation. The concept is deeply concerned with the distinction between true and inherited soul texture and the weight of collective memory. Operationally, it functions on a spectrum of "fictional distance," ranging from the stylized representations found in early Provolone titles to the raw, unmediated imprints characteristic of the Diary project.
+Frottage of the Soul is the central cosmological theory and design philosophy governing the Provolone series, positing that identity is a transient collection of textures created by soul-to-soul contact. As a narrative and mechanical framework, it suggests that characters are not biological entities but rather the 'textures' or impressions left behind when souls interact. These impressions define a character's existence and internal state; if contact is not maintained or refreshed, the character's texture dims, physically manifesting the loss of connection. Within the project, this serves as the primary metaphor for intimacy, exploring the lasting imprint left by the player's relationship with the creature through repeated contact or intentional absence.
 
 ## Examples
 
-* **Provolone**: Utilizes stylized versions of real-world figures to examine emotional states through a layer of abstraction and artistic distance.
-
-* **Diary project**: Features raw, unmediated imprints of the creator's internal psyche, serving as a direct manifestation of grief and guilt within the game world.
+* **Provolone**: The theory functions as both a framework for character development and a literal mechanic where abstract internal states are manifested as physical reality through soul-to-soul contact.
 
 ## Notes
-The mechanism serves as a primary tool for exploring how personal history and inherited collective memory can be physically externalized within a ludic space.
+The metaphor of Frottage is foundational to the project's exploration of intimacy and the lingering, transformative effects of shared physical space.

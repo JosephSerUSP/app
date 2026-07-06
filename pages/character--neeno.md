@@ -1,46 +1,40 @@
 ---
-id: 9f40d189-0fe3-4fff-974b-1766d3bb1716
+id: 2797f05c-ec77-4595-935a-73cad2dd2b4e
 type: character
 title: Neeno
 aliases: []
 projects:
   - Strangely You
 tags:
-  - spoiled-heiress
+  - growth
   - reluctant-hero
-  - transformation
-  - thematic-mirror
-  - self-discovery
-links:
-  - target: Strangely You
-    relation: USED_IN
-  - target: Fate
-    relation: THEMATIC_PARALLEL
+  - high-agility
+  - thematic-rhyme
+  - home-limitations
+links: []
 sources:
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: major
+subtype: null
 changelog:
-  - date: '2026-07-04T21:24:27.044Z'
+  - date: '2026-07-05T22:06:33.659Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
-createdAt: '2026-07-04T21:24:25.410Z'
-updatedAt: '2026-07-04T21:24:25.410Z'
+createdAt: '2026-07-05T22:06:31.983Z'
+updatedAt: '2026-07-05T22:06:31.983Z'
 ---
-Neeno is a 19-year-old heiress and the 'Maiden' of Brasail. Despite her wealthy upbringing, she is forced into a transformative, grotesque role she desperately seeks to avoid.
+Neeno is a 19-year-old Winged heiress who finds herself unwillingly selected to serve as the Maiden, a role that transforms her into a gargantuan, immobile, and grotesque protector of the planet. Her narrative arc serves as a meditation on the themes of privilege and the crushing weight of predestined duties.
 
 Age: 19
-Occupation: Maiden of Brasail
 
 ## Appearances
 
 ### Strangely You
-Neeno is a protagonist whose arc centers on her struggle against being defined by external forces. She begins the story as a character shaped by her noble background, but her journey involves confronting a role that physically and symbolically transforms her. Her narrative trajectory parallels themes found in the Provolone Series, reflecting the concept of a self immobilized by expectations.
-
-## Personality
-Neeno is characterized by her noble upbringing, social naivety, and rebellious nature.
+In this project, Neeno begins as a frail, spoiled, and rebellious character before eventually growing into a high-agility powerhouse. Her arc focuses on her transition from a sheltered life to fulfilling her grim, planet-saving destiny.
 
 ## Abilities & Mechanics
-Mechanically, Neeno begins with extremely low HP but eventually develops into a high-AGI powerhouse capable of delivering devastating critical hits and magic damage. Her signature ability, Sky Dive, serves as a reflection of her narrative arc; while her power is physically limited and safe when she is at home, it becomes dangerous and unrestrained once she is away.
+
+Neeno’s signature move is 'Sky Dive,' which is discovered at her home. The move is mechanically weaker and safer when used indoors, but becomes unrestrained and potentially harmful to her when performed outdoors. This mechanic reflects her thematic role as a person limited by her home environment, whose true and dangerous power only manifests when she departs.

@@ -1,13 +1,15 @@
 ---
-id: a0881e3e-2e7e-4b7f-bdec-2f7a189f00eb
+id: 69d51ce1-1e8e-4c72-8919-d7a3799417eb
 type: mechanic
 title: Vampire Servant System
-aliases: []
+aliases:
+  - NPC vampire conversion
 projects:
   - Strangely You
 tags:
-  - combat-system
-  - minion-management
+  - combat
+  - minion-mechanic
+  - servitude
 links: []
 sources:
   - Strangely_You — Creative Chronology_1.docx
@@ -15,13 +17,12 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: combat
 changelog:
-  - date: '2026-07-04T21:24:42.972Z'
+  - date: '2026-07-05T22:06:58.104Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
-createdAt: '2026-07-04T21:24:41.940Z'
-updatedAt: '2026-07-04T21:24:41.940Z'
+createdAt: '2026-07-05T22:06:57.129Z'
+updatedAt: '2026-07-05T22:06:57.129Z'
 ---
-# Vampire Servant System
-
-In the game Strangely You, the Vampire Servant System is a core gameplay mechanic that allows the protagonist to convert NPCs into vampire servants. Once converted, these thralls fight on behalf of the player throughout the game.
+The Vampire Servant System is a core gameplay mechanic centered on the protagonist's ability to transform NPCs into loyal vampire thralls. These converted servants serve as active combatants, fighting against opposing vampires on the protagonist's behalf.

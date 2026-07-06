@@ -1,16 +1,14 @@
 ---
-id: 73438cce-10b1-4065-8f26-5ae7cdac5c72
+id: 0c5fcd49-db20-4568-9f58-03629f6ce341
 type: character
 title: Alma
-aliases:
-  - Another Me
+aliases: []
 projects:
   - Records in Blue
 tags:
-  - reincarnation
-  - insecure
+  - protagonist
   - identity-crisis
-  - reincarnation-theme
+  - reincarnation
 links: []
 sources:
   - PROJECT - Records in Blue.txt
@@ -18,22 +16,26 @@ sources:
 status: unverified
 confidence: 60
 canonicity: own-work
-role: major
+role: protagonist
+subtype: null
 changelog:
-  - date: '2026-07-04T21:22:25.023Z'
-    source: 'PROJECT - Records in Blue.txt, Strangely_You — Creative Chronology_1.docx'
+  - date: '2026-07-05T21:53:35.607Z'
+    source: PROJECT - Records in Blue.txt
+    note: Created from PROJECT - Records in Blue.txt.
+  - date: '2026-07-05T22:05:41.354Z'
+    source: Strangely_You — Creative Chronology_1.docx
     note: >-
-      Created from PROJECT - Records in Blue.txt, Strangely_You — Creative
-      Chronology_1.docx.
-createdAt: '2026-07-04T21:22:23.695Z'
-updatedAt: '2026-07-04T21:22:23.695Z'
+      Integrated character details from Creative Chronology_1 regarding Alma's
+      snarky personality and her role in Records in Blue.
+createdAt: '2026-07-05T21:53:34.204Z'
+updatedAt: '2026-07-05T22:05:39.856Z'
 ---
-Alma is the protagonist of the project Records in Blue. A sheltered and willful character, she is a member of the central investigative party sent by the Queen.
+Alma is a sheltered and willful protagonist who serves the Queen. Tasked with investigating a mysterious island, her journey leads her to uncover the truth behind local dungeons and a confrontation with a powerful antagonist. Her story serves as an exploration of identity and potential reincarnation.
 
 ## Appearances
 
 ### Records in Blue
-Alma serves as the primary protagonist of the project. Her arc is defined by a search for her own identity and is heavily influenced by themes of reincarnation.
+In this title, Alma acts as the primary protagonist sent by the Queen to investigate an island. Accompanied by the sorcerer Shinta, she navigates the mystery of the dungeons and faces an antagonist while grappling with her own sense of self and the nature of her existence.
 
 ## Personality
-Alma possesses a multifaceted personality described as snarky, insecure, and decided. She is often driven by a sense of regret.
+Alma is defined by a complex combination of insecurity and a snarky, willful temperament. She often hides her inner doubts behind a sharp tongue as she navigates her role in the Queen's service.

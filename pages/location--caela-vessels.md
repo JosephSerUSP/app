@@ -1,38 +1,51 @@
 ---
-id: 91a58828-82ea-4fe7-814e-272a4488916e
+id: 35a72353-4c39-4dba-a6cc-f9a5fc2ba09e
 type: location
-title: Caela Vessels
+title: Caela vessel
 aliases:
-  - O'Neill Cylinders
+  - Caela Kimorgis
+  - Caela Sephira
+  - Caela Titania
+  - Caela Kimura
 projects:
   - Strangely You
 tags:
+  - scifi
   - world-design
-  - sci-fi
+  - hub
+  - travel-point
 links: []
 sources:
   - Strangely_You — Creative Chronology_1.docx
+  - Capture - strangely-you-stuck-point - 2026-07-05T22-19-08-909Z.txt
 status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: landmark
 changelog:
-  - date: '2026-07-04T21:24:32.375Z'
+  - date: '2026-07-05T22:06:36.669Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
-createdAt: '2026-07-04T21:24:30.575Z'
-updatedAt: '2026-07-04T21:24:30.575Z'
+  - date: '2026-07-05T22:19:22.414Z'
+    source: Capture - strangely-you-stuck-point - 2026-07-05T22-19-08-909Z.txt
+    note: >-
+      Integrated information regarding the recurring nature of the Caela Vessels
+      in Phau's journey and the confirmation of multiple vessels.
+createdAt: '2026-07-05T22:06:35.110Z'
+updatedAt: '2026-07-05T22:19:20.691Z'
 ---
-Caela Vessels are massive, artificial, planetary-scale ships that function as the primary settings for the game's world map. These colossal structures drift through space, serving as independent, globe-spanning environments that house diverse populations and histories.
+# Caela Vessels
+
+The Caela Vessels are a series of massive O'Neill Cylinders that serve as the primary overworld maps for the game. As a recurring type of location visited by the protagonist Phau throughout their journey, these colossal rotating structures house diverse environments and societies, ranging from bustling urban centers to desolate, abandoned ruins. Narrative records specifically identify the existence of at least a second vessel within this series.
 
 ## Description
-
-The Vessels are characterized by their immense, self-contained ecosystems and varied states of habitation. Notable examples include the Caela Kimorgis, which serves as Phau's home, and the Caela Kimura, a vibrant hub for an artist community. Others remain in varying states of functionality or decay, such as the ancient and ruined Caela Sephira, or the Caela Titania, which is currently unmanned and still under construction.
+The vessels vary significantly in their current state and habitation. Some, such as Kimorgis and Kimura, are heavily populated metropolitan hubs. Others, like Sephira, are characterized by dimly lit, abandoned corridors, while Titania remains in a nascent, unfinished state of construction.
 
 ## Appearances
 
-### The Game The Caela Vessels serve as the core map locations for the game, with players traversing these planetary-scale ships to advance the narrative and explore different cultural or technological environments.
+### The Game
+The Caela Vessels function as the core overworld maps explored throughout the game's progression, representing key waypoints in Phau's journey.
 
 ## Notes
-
-The Vessels are distinct in their artificial nature, distinguishing them from naturally occurring planets within the game's setting.
+These structures utilize O'Neill Cylinder physics to provide habitable gravity and atmosphere for their populations.

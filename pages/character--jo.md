@@ -1,16 +1,16 @@
 ---
-id: 090b815a-4bb9-4fb5-85ce-ec47061b3fe6
+id: 8dce9c38-92ad-4a96-8c44-b4b2bfd99022
 type: character
 title: Jo
 aliases:
   - the protagonist
-  - the vessel
+  - the player
 projects:
   - Please Don't Cry
 tags:
-  - protagonist
   - identity-crisis
-  - solitude
+  - student
+  - self-reflection
 links: []
 sources:
   - PROJECT - Please Don't Cry.txt
@@ -18,16 +18,19 @@ status: unverified
 confidence: 60
 canonicity: own-work
 role: protagonist
+subtype: null
 changelog:
-  - date: '2026-07-04T21:20:13.489Z'
+  - date: '2026-07-05T21:52:15.687Z'
     source: PROJECT - Please Don't Cry.txt
     note: Created from PROJECT - Please Don't Cry.txt.
-createdAt: '2026-07-04T21:20:12.036Z'
-updatedAt: '2026-07-04T21:20:12.036Z'
+createdAt: '2026-07-05T21:52:13.944Z'
+updatedAt: '2026-07-05T21:52:13.944Z'
 ---
-Jo is the player character in the story "Please Don't Cry," whose identity is shaped by the player's choices regarding name, gender, height, and social background at the beginning of the narrative. Despite the customization options available, the story suggests a sense of predestination, implying that there is no true choice in their ultimate fate. As a student, Jo is often portrayed in solitary environments, frequently seen navigating quiet hallways or eating alone.
+Jo is the player-controlled protagonist of 'Please Don't Cry'. As a student living with a profound sense of inevitability regarding their identity and circumstances, Jo often remarks that there is 'no choice at all' in the end before departing for class.
+
+Occupation: Student
 
 ## Appearances
 
 ### Please Don't Cry
-Jo serves as the protagonist of the story. Throughout the narrative, they attend classes and navigate their academic environment while frequently experiencing moments of isolation.
+At the start of the game, the player navigates a character creation sequence to define Jo's perceived gender, height, and familial background, specifically choosing between 'Family of the Deceased' or 'Burden of Ignorance'.

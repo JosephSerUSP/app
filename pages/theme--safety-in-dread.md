@@ -1,30 +1,38 @@
 ---
-id: fd822753-e83d-444a-aacb-fe693631b0d9
+id: b1874c2d-c1c5-4e74-9ec0-57e31350f224
 type: theme
 title: Safety in Dread
-aliases: []
+aliases:
+  - Ephemeral Safety
 projects:
-  - Strangely You
+  - Provolone Series
+  - Princess The King
+  - Project Underground
 tags:
   - design-philosophy
-  - tonal-reference
+  - cozy-horror
+  - hub-design
 links:
+  - target: Tristram
+    relation: INSPIRED_BY
   - target: Dawn of the Dead
     relation: INSPIRED_BY
 sources:
-  - Strangely_You — Game Design Document.docx
+  - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: null
+subtype: central-theme
 changelog:
-  - date: '2026-07-04T21:25:02.042Z'
-    source: Strangely_You — Game Design Document.docx
+  - date: '2026-07-05T22:06:53.627Z'
+    source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
-createdAt: '2026-07-04T21:25:00.526Z'
-updatedAt: '2026-07-04T21:25:00.526Z'
+createdAt: '2026-07-05T22:06:52.210Z'
+updatedAt: '2026-07-05T22:06:52.210Z'
 ---
-Safety in Dread is a core design principle across the author's work that explores the surreal tension between comfort and inevitable collapse. It draws a direct parallel to the mall sequences in Dawn of the Dead, depicting characters who establish beautiful, cozy lives within an environment that is destined to break. By juxtaposing a sense of sanctuary against an inescapable looming threat, the concept forces characters to reckon with the fragility of their existence even at their most secure moments.
+Safety in Dread is a central design philosophy involving the creation of cozy, sealed spaces within contexts of chaos or grief. The warmth within these hubs is genuine, yet its temporary nature—defined by the constant awareness that the encroaching dread outside will eventually breach the perimeter—is essential to the player's experience. By modeling towns and hubs as sites of ongoing relationship and evolution, the concept creates a sharp emotional contrast that highlights the fragility of peace.
 
-## Examples
-* **The Author's Canon**: The principle manifests as a recurring thematic element where protagonists find pockets of normalcy or aesthetic beauty within hostile, doomed settings.
+## Notes
+
+The design relies on the player understanding that the safety provided is not a permanent sanctuary but a reprieve that emphasizes the surrounding tension.
