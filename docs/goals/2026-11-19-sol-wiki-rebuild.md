@@ -96,3 +96,4 @@ Wall-clock limit: one Goal session. If Phase 1 takes over half of it, stop after
 ## Status
 
 - 2026-11-19: brief written; not started.
+- 2026-11-21: Phase 4 is superseded (Catalog decision J13, Jo). Asset links live in `G:/Meu Drive/Catalog/assets/canon/links/`, keyed by page file name (`character--seraphine`). Don't add `assets:` to pages. Keep page file names stable, and list renames from merges in RESULT.md so the Catalog links can be fixed.
