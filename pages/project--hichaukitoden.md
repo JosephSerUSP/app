@@ -1,0 +1,45 @@
+---
+id: 25d56616-a702-4ba5-ab1c-cc9afdec442e
+type: project
+title: Hichaukitoden
+aliases: []
+projects: []
+tags:
+  - source-index
+links: []
+sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/lore.json'
+status: unverified
+confidence: 60
+canonicity: own-work
+role: null
+subtype: null
+changelog:
+  - date: '2026-11-23T01:09:47.839Z'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/lore.json'
+    note: Indexed all three project lore records, with exact source locations.
+createdAt: '2026-11-23T01:09:47.839Z'
+updatedAt: '2026-11-23T01:09:47.839Z'
+---
+
+This page indexes the three entries in the project's game-data lore file. Their status in the broader lore and chronology remains open.
+
+## The Second Rite
+
+The rite renews a summoner's promise to the creature they call. The bond calls for shared strength, preserved memory, and remembrance of sacrifice. The game data marks this entry unlocked.
+
+Source: lore.json lines 2–8, key `second_rite`.
+
+## Summoner Mana
+
+Manifested creatures draw from a shared pool of summoner mana. The entry describes a stronger bond in battle and a mana cost for steps beyond safe ground during expeditions. The game data marks this entry unlocked.
+
+Source: lore.json lines 9–15, key `summoner_mana`.
+
+## The Old Gate
+
+Weathered marks differ from the gate's masonry. The entry says the arch was rebuilt after the road beneath it was abandoned. It leaves the builder and date unspecified.
+
+Source: lore.json lines 16–21, key `old_gate`.
+
+Source revision: Hichaukitoden `774f6bcbd`, lore.json blob `4dca6670c4f8317acada4d0840e2d2683585a187`.
