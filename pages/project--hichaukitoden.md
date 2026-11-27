@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/elements.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/project.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/quest.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/lore.json'
@@ -18,6 +19,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/elements.json'
+    note: Added affinities from the native element table.
   - date: '2026-11-27'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/project.json'
     note: Documented the development platform display names.
@@ -67,3 +71,7 @@ The default quest completion flow processes requirement collection before granti
 ## Development titles
 
 The development manifest identifies the product and window title as Second Rite. Its Android display name is Second Gate. (`project.json#/productName`, `project.json#/windowTitle`, and `project.json#/android/displayName`).
+
+## Elemental affinities
+
+White and Black are strong against each other. Green is strong against Blue, Blue against Red, and Red against Green. Each of those three is weak against the preceding color in that cycle. Source: `elements.json`, color records `strongAgainst` and `weakAgainst`.
