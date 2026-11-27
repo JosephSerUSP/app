@@ -116,3 +116,4 @@
 - 2026-11-27. Reconciled Diabolica Big Cast 0.1 as a scoped roster and map note. Next eligible game: MAGE-b (bf4c593acb), an original successor per Jo.
 - 2026-11-27. Reconciled MAGE-b as an original successor, including the search for Maria and the curse revealed in the tavern. Next: queue.py next 5 --root games.
 - 2026-11-27. Reconciled Fantastic Monster Slayer Alyssa as a build-specific roster. Next eligible game: Diary (6c81e9f72e).
+- 2026-11-27. Reconciled Diary game events on the private project page. Next: check scenemap-rooms against the tech-demo exclusion (5684e48edf).
