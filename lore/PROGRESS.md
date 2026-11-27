@@ -47,3 +47,5 @@
 - 2026-11-27. Applied Pray to Provolone ATypes.txt (d2c7ed1716) and classified both new queue entries from the pre-existing roots.json expansion. The roots edit was present at resume and left unstaged. Next: cached Project Underground source (2324840e62), then the native Hichaukitoden files. Both extra game rows remain pending for comparison/extraction.
 - 2026-11-27. Applied eight verified scene and supporting-cast claims from Project Underground (2324840e62). Source remains harvested pending a final review of the original cast cards and setting against the existing pages.
 - 2026-11-27. Closed the original Project Underground outline (2324840e62) after applying eight additional checked cast and setting citations. Next: queue.py next 5 for the small Hichaukitoden runtime files.
+
+- 2026-11-27 (Claude, from Jo): The Frozen World and MAGE under V:/Projects (and the D: MAGE copy) are remakes/studies of third-party games, so they are skipped. The 2003 MAGE/MAGE-b rows stay pending with a question for Jo.

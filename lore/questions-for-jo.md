@@ -70,3 +70,4 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - **Twelfth House** (e57fed3a3a): This copy shares Kacey, Aspen, Roc, and Jasmine with Ghosted. Are the two documents your work, a reference set, or a collaboration?
 - **Wampyr Gam / Menschwerdung** (9ad13e98fe): Who wrote this character and dialogue document, and which passages, if any, are yours?
 - **Arcane Mist** (fe75ca817f): Did you write the Ven and Kayla plot outline, or is it a reference copy?
+- **MAGE (RM2003)** (`74e75be424`, `bf4c593acb` MAGE-b): Jo says the MZ MAGE is a remake/study of a third-party game. Are the 2003 MAGE folders the same study, or a Jo project (the wiki mentions "M.A.G.E.")? Left pending.
