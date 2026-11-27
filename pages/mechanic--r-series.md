@@ -13,6 +13,8 @@ tags:
   - barrier-removal
 links: []
 sources:
+  - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
   - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - PROJECT - Pray to Provolone.txt
@@ -23,6 +25,9 @@ canonicity: own-work
 role: null
 subtype: systemic
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+    note: Reconciled the two Strangely You GDD versions.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
     note: Reconciled project-scoped chronology evidence.
@@ -51,3 +56,9 @@ Members can breach the world’s core and are unaware of their own nature. [Chro
 **Strangely You**
 
 The chronology leaves the R-Series status in Strangely You uncertain. [Chronology 1, ¶94221](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=94221-94301) [Chronology 2, ¶94253](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=94253-94333)
+
+## GDD evidence
+
+### Strangely You
+
+- R-Series mythology is uncertain and may be reduced or reframed. [GDD 2026-07-05, ¶8170](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=8170-8225) [GDD 2026-06-30, ¶8202](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=8202-8257)

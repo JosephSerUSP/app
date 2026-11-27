@@ -41,6 +41,8 @@ links:
   - target: Coeur
     relation: FRIEND
 sources:
+  - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
@@ -53,6 +55,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+    note: Reconciled the two Strangely You GDD versions.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled project-scoped chronology evidence.
@@ -100,3 +105,9 @@ Originally conceived for a tabletop campaign that never occurred, Fiel was later
 **Provolone 3**
 
 In the standalone plan, sixteen-year-old Fiel is unaware he is a re-embodiment of Seraphine. [Chronology 1, ¶89099](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89099-89198) [Chronology 2, ¶89131](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89131-89230)
+
+## GDD evidence
+
+### Strangely You
+
+- Fiel’s carryover is possible, with his role unresolved. [GDD 2026-07-05, ¶8095](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=8095-8131) [GDD 2026-06-30, ¶8127](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=8127-8163)

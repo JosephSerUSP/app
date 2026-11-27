@@ -22,6 +22,8 @@ links:
   - target: Seraphine
     relation: RELATIONSHIP_UNRESOLVED
 sources:
+  - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - Strangely_You — Game Design Document.docx
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
@@ -30,6 +32,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+    note: Reconciled the two Strangely You GDD versions.
   - date: '2026-07-05T21:56:39.443Z'
     source: Strangely_You — Game Design Document.docx
     note: Created from Strangely_You — Game Design Document.docx.
@@ -57,3 +62,11 @@ Fate was conceived as a fragment or layer of the creator's own soul, directly li
 ### (unspecified project — needs review)
 
 A potential entity that may embody the 'Multiplicity of Self' theme, serving as a fragment or layer of the creator-soul.
+
+## GDD evidence
+
+### Strangely You
+
+- The provisional protagonist is a fragment of the creator-soul; their self-knowledge, identity and relationship to Seraphine remain open. [GDD 2026-07-05, ¶8368](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=8368-8412) [GDD 2026-06-30, ¶8400](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=8400-8444)
+- Fate’s relationship to Seraphine and Fiel remains unresolved. [GDD 2026-07-05, ¶11731](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=11731-11785) [GDD 2026-06-30, ¶11763](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=11763-11817)
+- The GDD leaves Fate’s gender, appearance, and arc undefined. [GDD 2026-07-05, ¶11786](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=11786-11822) [GDD 2026-06-30, ¶11818](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=11818-11854)

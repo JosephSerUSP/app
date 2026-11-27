@@ -23,6 +23,8 @@ links:
 - target: JosephSeraph
   relation: FACET_OF
 sources:
+- https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+- https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
 - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
 - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
 - PROJECT - Ruins of Provolone (AI Reorganized).txt
@@ -34,6 +36,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+- date: '2026-11-27'
+  source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  note: Reconciled the two Strangely You GDD versions.
 - date: '2026-11-27'
   source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   note: Reconciled project-scoped chronology evidence.
@@ -73,3 +78,13 @@ He appears as a mute character represented as a realistic self-portrait of the c
 The Vessel is the mute protagonist and awakens in shock in Seraphine’s guest room. [Chronology 1, ¶35730](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=35730-36527) [Chronology 2, ¶35762](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=35762-36559)
 
 The Vessel matches Seraphine’s breathing, then struggles to speak when asked their name. [Chronology 1, ¶38142](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=38142-38426) [Chronology 2, ¶38174](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=38174-38458)
+
+## GDD evidence
+
+### Strangely You
+
+- The Vessel, also called the Bard here, is a possible cameo. [GDD 2026-07-05, ¶8226](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=8226-8260) [GDD 2026-06-30, ¶8258](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=8258-8292)
+
+### Provolone 3
+
+- The GDD identifies Victor as a traveling bard in its account of Provolone 3 continuity. [GDD 2026-07-05, ¶13306](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=13306-13352) [GDD 2026-06-30, ¶13338](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=13338-13384)

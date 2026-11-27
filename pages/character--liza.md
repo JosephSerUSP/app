@@ -59,6 +59,8 @@ links:
   - target: Will
     relation: ASSOCIATED_WITH
 sources:
+  - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
@@ -74,6 +76,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+    note: Reconciled the two Strangely You GDD versions.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled project-scoped chronology evidence.
@@ -138,3 +143,18 @@ Lisa’s soul magic consumes her own life force. [Chronology 1, ¶8978](https://
 **Ruins of Provolone**
 
 Liza is a wandering soul at the graveyard who does not recognize Seraphine. [Chronology 1, ¶36929](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=36929-37243) [Chronology 2, ¶36961](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=36961-37275)
+
+## GDD evidence
+
+### Strangely You
+
+- The GDD documents both Lisa and Liza; spelling should follow the source build for direct quotations. [GDD 2026-07-05, ¶11946](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=11946-12371) [GDD 2026-06-30, ¶11978](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=11978-12403)
+- Lisa’s projected role remains unsettled. [GDD 2026-07-05, ¶12542](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12542-12576) [GDD 2026-06-30, ¶12574](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12574-12608)
+
+### Provolone
+
+- She is Seraphine’s best friend. Her comic deterioration becomes dark and she plans to destroy the world to end pain. [GDD 2026-07-05, ¶12372](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12372-12486) [GDD 2026-06-30, ¶12404](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12404-12518)
+
+### Ruins of Provolone
+
+- She appears as a hollow echo in The City That Sleeps. [GDD 2026-07-05, ¶12487](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12487-12541) [GDD 2026-06-30, ¶12519](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12519-12573)

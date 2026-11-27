@@ -18,6 +18,8 @@ links:
   - target: Dawn of the Dead
     relation: INSPIRED_BY
 sources:
+  - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
   - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - Strangely_You — Creative Chronology_1.docx
@@ -27,6 +29,9 @@ canonicity: own-work
 role: null
 subtype: central-theme
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+    note: Reconciled the two Strangely You GDD versions.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
     note: Reconciled project-scoped chronology evidence.
@@ -47,3 +52,9 @@ The design relies on the player understanding that the safety provided is not a 
 **Provolone Series**
 
 Cozy, sealed places grant real and potentially temporary refuge amid chaos, danger or grief. [Chronology 1, ¶94512](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=94512-94783) [Chronology 2, ¶94544](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=94544-94815)
+
+## GDD evidence
+
+### Strangely You
+
+- Sealed, cozy places set within danger or grief provide real but temporary safety. The GDD also calls this Ephemeral Safety. [GDD 2026-07-05, ¶5626](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=5626-6205) [GDD 2026-06-30, ¶5658](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=5658-6237)

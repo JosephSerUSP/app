@@ -78,6 +78,8 @@ links:
   - target: Liza
     relation: ASSOCIATED_WITH
 sources:
+  - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
@@ -93,6 +95,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+    note: Reconciled the two Strangely You GDD versions.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled project-scoped chronology evidence.
@@ -153,3 +158,17 @@ A character formed from soul contact. Like Liza, his textural presence in the wo
 **Ruins of Provolone**
 
 Will appears as a wandering soul at the graveyard and says he does not feel like himself. [Chronology 1, ¶36744](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=36744-36928) [Chronology 2, ¶36776](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=36776-36960)
+
+## GDD evidence
+
+### Provolone
+
+- Will is Liza’s boyfriend and is shown as flirtatious toward Seraphine. [GDD 2026-07-05, ¶12623](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12623-12711) [GDD 2026-06-30, ¶12655](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12655-12743)
+
+### Ruins of Provolone
+
+- Will appears alongside Liza as a diminished echo in The City That Sleeps. [GDD 2026-07-05, ¶12712](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12712-12780) [GDD 2026-06-30, ¶12744](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12744-12812)
+
+### Strangely You
+
+- Will’s projected role remains unsettled. [GDD 2026-07-05, ¶12781](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12781-12815) [GDD 2026-06-30, ¶12813](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12813-12847)

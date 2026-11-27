@@ -44,6 +44,8 @@ links:
   - target: Morgana
     relation: FEATURES_CHARACTER
 sources:
+  - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Ruins of Provolone (AI Reorganized).txt
@@ -55,6 +57,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+    note: Reconciled the two Strangely You GDD versions.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled evidence from both June 2026 chronology variants.
@@ -94,3 +99,9 @@ The project remains an intentionally incomplete, stalled endeavor. It serves as 
 The chronology understands the ruins as an expression of grief and trauma, independent of Lisa’s spell in Provolone. The project was made for the 2023 Boulevard of Broken 2k3 Dreams event. [Chronology 1, ¶35095](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=35095-35561) [Chronology 2, ¶35127](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=35127-35593) [Chronology 1, ¶45108](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=45108-45622) [Chronology 2, ¶45140](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=45140-45654)
 
 In the opening guest-room scene, Seraphine guides the distressed Vessel to breathe with her. [Chronology 1, ¶37955](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=37955-38141) [Chronology 2, ¶37987](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=37987-38173)
+
+## GDD evidence
+
+### Ruins of Provolone
+
+- The GDD rejects a causal connection between Lisa’s incantation and the ruins in the sequel. [GDD 2026-07-05, ¶36541](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=36541-36902) [GDD 2026-06-30, ¶36573](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=36573-36934)

@@ -35,6 +35,8 @@ links:
   - target: Morgana
     relation: FEATURES_CHARACTER
 sources:
+  - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Provolone (AI Reorganized).txt
@@ -46,6 +48,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+    note: Reconciled the two Strangely You GDD versions.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled the two June 2026 chronology versions.
@@ -89,6 +94,12 @@ The chronology places the game across Santos, São Vicente, Humaita, and Guaruja
 
 The four-act account starts with Seraphine and Lisa rescuing Will at Marina Manor. In Act II, a second kidnapping leads to the Mellow Forest rescue and Lisa teleports the group out. In Act III, Seraphine and Will hear the castle rumor in central São Vicente and head to Guarujá. In Act IV, Lisa prevents them from leaving the Mournful Castle and casts her final spell. [Chronology 1, ¶11171](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=11171-11414) [Chronology 2, ¶11238](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=11238-11481) [Chronology 1, ¶11415](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=11415-11936) [Chronology 2, ¶11482](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=11482-12003) [Chronology 1, ¶12281](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=12281-12593) [Chronology 2, ¶12348](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=12348-12660) [Chronology 1, ¶12594](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=12594-13311) [Chronology 2, ¶12661](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=12661-13378)
 
-**Ending and release status are disputed within the chronology.** Section 2.2 describes a complete four-act ending in which Lisa breaks the thread binding the world, releasing its souls and matter. Section 2.6 calls that ending an unreachable, non-canonical draft. The relevant release build and canon status remain open. [Chronology 1, ¶7430](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=7430-7776) [Chronology 2, ¶7497](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=7497-7843) [Chronology 1, ¶13370](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=13370-13587) [Chronology 2, ¶13437](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=13437-13654) [Chronology 1, ¶35095](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=35095-35561) [Chronology 2, ¶35127](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=35127-35593)
+**Ending and release status are disputed within the chronology.** Section 2.2 describes a complete four-act ending in which Lisa breaks the thread binding the world, releasing its souls and matter. Section 2.6 calls that ending an unreachable, non-canonical draft. The July 5 GDD treats the spell as a non-canonical draft unreachable in the release. That is the current wiki reading. The earlier account is superseded on release status, and the exact build remains an open question. [Chronology 1, ¶7430](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=7430-7776) [Chronology 2, ¶7497](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=7497-7843) [Chronology 1, ¶13370](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=13370-13587) [Chronology 2, ¶13437](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=13437-13654) [Chronology 1, ¶35095](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=35095-35561) [Chronology 2, ¶35127](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=35127-35593)
 
 The Personal Crystal in Seraphine’s apartment plays the original soundtrack. The chronology’s review summary also describes equippable Peep and Blue Magic and dungeon save flames that double as vendors and healing points. [Chronology 1, ¶15965](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=15965-16372) [Chronology 2, ¶16032](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=16032-16439) [Chronology 1, ¶16966](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=16966-17309) [Chronology 2, ¶17033](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=17033-17376)
+
+## GDD evidence
+
+### Provolone
+
+- The GDD’s resolved Ruins note identifies Lisa’s world-ending incantation as an unreachable, non-canonical draft in the released first game. [GDD 2026-07-05, ¶36541](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=36541-36902) [GDD 2026-06-30, ¶36573](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=36573-36934)

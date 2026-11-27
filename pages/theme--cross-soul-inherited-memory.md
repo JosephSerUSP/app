@@ -8,6 +8,8 @@ projects:
 tags: []
 links: []
 sources:
+- https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+- https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
 - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
 - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
 status: unverified
@@ -16,6 +18,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-27'
+  source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  note: Reconciled the two Strangely You GDD versions.
 - date: '2026-11-27'
   source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
   note: Created from both June 2026 chronology variants.
@@ -28,3 +33,9 @@ updatedAt: '2026-11-27'
 **Provolone Series**
 
 Souls have a primal layer of inherited collective experience that precedes individual contact. [Chronology 1, ¶91197](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=91197-91596) [Chronology 2, ¶91229](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=91229-91628)
+
+## GDD evidence
+
+### Strangely You
+
+- Souls carry a primal and largely inaccessible residue of collective existence before individual contact. [GDD 2026-07-05, ¶4841](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=4841-5474) [GDD 2026-06-30, ¶4873](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=4873-5506)

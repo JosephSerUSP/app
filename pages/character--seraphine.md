@@ -102,6 +102,8 @@ links:
 - target: JosephSeraph
   relation: FACET_OF
 sources:
+- https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+- https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
 - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
 - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
 - PROJECT - Pray to Provolone.txt
@@ -117,6 +119,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+- date: '2026-11-27'
+  source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  note: Reconciled the two Strangely You GDD versions.
 - date: '2026-11-27'
   source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   note: Reconciled project-scoped chronology evidence.
@@ -183,3 +188,10 @@ Seraphine acts as a guide and caretaker, starting with a grounding exercise. [Ch
 **Provolone 3**
 
 Seraphine retreats toward the planet’s core and prays her form into Fiel. [Chronology 1, ¶89199](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89199-89341) [Chronology 2, ¶89231](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89231-89373)
+
+## GDD evidence
+
+### Strangely You
+
+- Seraphine is a confirmed central character in Strangely You. [GDD 2026-07-05, ¶7723](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=7723-7752) [GDD 2026-06-30, ¶7755](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=7755-7784)
+- Seraphine’s presence is settled and its particulars are open. [GDD 2026-07-05, ¶11535](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=11535-11605) [GDD 2026-06-30, ¶11567](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=11567-11637)

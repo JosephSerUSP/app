@@ -21,6 +21,8 @@ links:
   - target: Silent Hill 2
     relation: INSPIRED_BY
 sources:
+  - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
   - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - Strangely_You — Game Design Document.docx
@@ -31,6 +33,9 @@ canonicity: own-work
 role: null
 subtype: philosophical-question
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+    note: Reconciled the two Strangely You GDD versions.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
     note: Reconciled project-scoped chronology evidence.
@@ -67,3 +72,10 @@ The concept bridges the gap between metaphor and literal cosmology, framing the 
 Souls leave textural impressions upon contact, and characters form from the residue. [Chronology 1, ¶90679](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=90679-90870) [Chronology 2, ¶90711](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=90711-90902)
 
 When contact is not renewed the imprint dims, with Liza and Will as examples. [Chronology 1, ¶90999](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=90999-91090) [Chronology 2, ¶91031](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=91031-91122)
+
+## GDD evidence
+
+### Strangely You
+
+- The creature develops the texture of the player’s imprints over time. [GDD 2026-07-05, ¶15082](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=15082-15530) [GDD 2026-06-30, ¶15114](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=15114-15562)
+- Contact leaves impressions on both people; their accumulated texture shapes identity. [GDD 2026-07-05, ¶3962](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=3962-4288) [GDD 2026-06-30, ¶3994](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=3994-4320)

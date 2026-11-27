@@ -11,6 +11,8 @@ tags:
   - mother-archetype
 links: []
 sources:
+  - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+  - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - Strangely_You — Game Design Document.docx
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
@@ -19,6 +21,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
+    note: Reconciled the two Strangely You GDD versions.
   - date: '2026-07-05T21:56:45.755Z'
     source: Strangely_You — Game Design Document.docx
     note: Created from Strangely_You — Game Design Document.docx.
@@ -40,3 +45,10 @@ The M-Series Quest Giver serves as an inhabitant of the Lily Palace, where she f
 
 ## Design Notes
 The M-Series was created as a commentary on the creator's personal relationship with their mother, manifesting as a group of benevolent, maternal, and robotic figures.
+
+## GDD evidence
+
+### Strangely You
+
+- The robotic, motherly quest giver presides over the Lily Palace. [GDD 2026-07-05, ¶13418](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=13418-13480) [GDD 2026-06-30, ¶13450](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=13450-13512)
+- The character’s name and expanded backstory remain open. [GDD 2026-07-05, ¶13481](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=13481-13512) [GDD 2026-06-30, ¶13513](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=13513-13544)
