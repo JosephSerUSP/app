@@ -161,3 +161,11 @@ Later at Seraphine’s house, Will asks to rest. Lisa takes this as rejection, a
 When Lisa and Seraphine find Will’s house apparently empty, Lisa discovers a note signed by the Killers. It demands 14,000 GP from Wilma and directs her to Mellow Forest north of Humaitá. Lisa explains that Will fought with his mother over the family’s opposition to the chocolate trade. She identifies Marina as Will’s ex-girlfriend and says Marina left a Vampire Minion to attack them during their earlier rescue attempt (`Map0017.lmu#ev0007-p0001–p0005`).
 
 The house is compared to an Escher painting. Its inspection text mentions freezing witchcraft, a poorly performing Personal Crystal, and beans hard enough to suggest armor. Will’s bedroom draws a remark about its size, and Welma’s room holds Safety Slippers (`Map0017.lmu#ev0007`, `#ev0013`, `#ev0018–0019`, `Map0018.lmu#ev0002`, `Map0020.lmu#ev0003`).
+
+### The intro and Marina Manor
+
+The introductory narration frames the story through sadness, smiles, truth and lies. The waking speaker notices pixels everywhere and is startled by a changed body. The room still looks like their bedroom, so they decide to explore (`Map0024.lmu#ev0001-p0001–p0002`).
+
+In Marina Manor, one event reports a faint sound in the distance. Another displays “Brother Destroyed. Slaughter Mode On” and a separate line suggesting a switch will open a door (`Map0025.lmu#ev0001–0002`).
+
+The aerodome offers tickets to Santos for 300 pennies and Humaitá for 380. Will’s house also has an Ambrosia pickup (`Map0023.lmu#ev0007–0008`, `Map0017.lmu#ev0028`).
