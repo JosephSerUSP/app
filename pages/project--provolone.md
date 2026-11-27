@@ -35,6 +35,7 @@ links:
   - target: Morgana
     relation: FEATURES_CHARACTER
 sources:
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/Provolone DynRPG v0.4.1"
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
@@ -54,6 +55,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: "2026-11-27"
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/Provolone DynRPG v0.4.1"
+    note: Added scenes and setting from the archived DynRPG build.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
     note: Reconciled Provolone chronology evidence.
@@ -129,3 +133,11 @@ The Personal Crystal in Seraphine’s apartment plays the original soundtrack. T
 ## Provolone chronology evidence
 
 - **Provolone**. The chronology reports an opening reference to a goddess and dates it before the single-soul doctrine. [Provolone chronology 1, ¶10783](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=10783-11167) [Provolone chronology 2, ¶11388](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=11388-11773)
+
+## Archived DynRPG build
+
+### Santos, Humaitá, and Macuckoo
+
+The party sets out for São Vicente City Centre. Along the way, the characters discuss Fields, randomized destinations where monsters and many chests return between visits and rare items can be found (`Map0001.lmu#ev0043-p0001`). In Humaitá, a sign names the house of Wilma Kings. Lisa points to the forest and recommends Safety Shoes (`Map0002.lmu#ev0011`, `#ev0021-p0003`).
+
+In Macuckoo, a ration handover yields Will’s Memo. An initially unnamed speaker asks Sephine to help rescue a captive at Marina Manor near Canal 2. Sephine remembers that the speaker is Lisa and that they are friends. On a later event page, Will tells Seraphine that he and Lisa broke up after an argument and that he does not want to stay away from Seraphine (`Map0003.lmu#ev0013-p0002`, `#ev0014-p0001–p0004`).
