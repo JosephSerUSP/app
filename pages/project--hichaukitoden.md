@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/roles.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/progression.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/elements.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/project.json'
@@ -20,6 +21,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/roles.json'
+    note: Documented the native party roles.
   - date: '2026-11-27'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/progression.json'
     note: Documented level-gain transformations.
@@ -85,3 +89,21 @@ White and Black are strong against each other. Green is strong against Blue, Blu
 - Kappa reverts three levels after entering its transformed form if the origin form is recorded. (flows/progression.json#/level_gain_resolved/1.)
 - Egg hatches when level gain resolves at level 10 or higher. (flows/progression.json#/level_gain_resolved/2.)
 - Homunculus metamorphoses when level gain resolves at level 10 or higher. (flows/progression.json#/level_gain_resolved/3.)
+
+## Combat roles
+
+The native role table defines these roles in `roles.json`.
+
+- **Summoner**. The player character. Commands the party and casts spells from the shared MP pool.
+- **Healer**. Restores HP and cures ailments.
+- **Attacker**. High offense front-liner.
+- **Tank**. Soaks damage for the party.
+- **Caster**. Elemental and magical damage.
+- **Support**. Buffs allies and hinders foes.
+- **Debuffer**. Weakens enemies with ailments.
+- **Assassin**. Fast, lethal single-target strikes.
+- **Vampire**. Drains life to sustain itself.
+- **Parasite**. Feeds on allies but hits hard.
+- **Reviver**. Returns from or reverses death.
+- **Spirit**. A generic summoned spirit.
+- **None**. No specialization.
