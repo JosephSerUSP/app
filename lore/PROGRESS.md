@@ -129,3 +129,4 @@
 - 2026-11-27. Provolone PSX fb5fdbbe90 remains pending. Applied 13 claims from the extracted Courtesy dialogue and actor roster. Resume with the authored comments, remaining database, and exact claim locators before closing.
 - 2026-11-27. Completed Provolone PSX with 28 claims. Verified Courtesy event locators and applied named weapons and encounter roster. Scene comments encode rendering and timing. Next: Provolone DynRPG v0.4.1 (b804508ac1).
 - 2026-11-27. Provolone DynRPG v0.4.1 b804508ac1 remains pending. Extracted 4,119 lines and applied eight claims from maps 1-3. Resume by reading the remainder of map 3 from event 14 page 4, then maps 4 onward. Review common events and database before closing.
+- 2026-11-27. DynRPG v0.4.1 b804508ac1 remains pending. Finished Macuckoo and maps 4-5, bringing the ledger to 13 claims. Resume at map 6.

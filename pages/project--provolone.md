@@ -141,3 +141,9 @@ The Personal Crystal in Seraphine’s apartment plays the original soundtrack. T
 The party sets out for São Vicente City Centre. Along the way, the characters discuss Fields, randomized destinations where monsters and many chests return between visits and rare items can be found (`Map0001.lmu#ev0043-p0001`). In Humaitá, a sign names the house of Wilma Kings. Lisa points to the forest and recommends Safety Shoes (`Map0002.lmu#ev0011`, `#ev0021-p0003`).
 
 In Macuckoo, a ration handover yields Will’s Memo. An initially unnamed speaker asks Sephine to help rescue a captive at Marina Manor near Canal 2. Sephine remembers that the speaker is Lisa and that they are friends. On a later event page, Will tells Seraphine that he and Lisa broke up after an argument and that he does not want to stay away from Seraphine (`Map0003.lmu#ev0013-p0002`, `#ev0014-p0001–p0004`).
+
+### The Tattoo Cult and the trip to Humaitá
+
+A greeter at the Tattoo Cult says Mistress Malloo is out. The second copy of the Macuckoo breakup conversation ends with a proposed hug and an abrupt reaction (`Map0003.lmu#ev0020-p0001`, `#ev0017-p0004`).
+
+At the Santos Aerodome, Seraphine asks Lisa why someone safe at home needs rescuing. Lisa describes his mother as more fearsome than a dragon and insists they go. She buys two passages to Humaitá and tells Seraphine she is covering the fare out of affection (`Map0005.lmu#ev0007-p0001`, `#ev0011-p0001–p0002`).
