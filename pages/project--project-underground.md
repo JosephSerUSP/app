@@ -15,6 +15,7 @@ links:
   - target: Gabrie
     relation: FEATURES_CHARACTER
 sources:
+  - 'https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY'
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
@@ -27,6 +28,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY'
+    note: Added original design and scene evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
     note: Reconciled Provolone chronology evidence.
@@ -65,3 +69,21 @@ Lazarus wakes in Wanedhu and finds Machina under attack in the Labyrinth. A mask
 The dungeon crawler is set in a labyrinth beneath the underground settlement of Wanedhu. [Chronology 1, ¶2712](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=2712-2910) [v0.31 bible 2026-06-30, ¶3264](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=3264-3462) [Chronology 2, ¶2803](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=2803-3001) [Provolone chronology 2, ¶3316](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=3316-3514) [Provolone chronology 1, ¶2712](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=2712-2910)
 
 In the underground settlement of Wanedhu, the chronology names Maria as the keeper of the Laboratory. [Chronology 1, ¶61234](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=61234-61269) [v0.31 bible 2026-06-30, ¶61602](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=61602-61637) [Chronology 2, ¶61266](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=61266-61301) [Provolone chronology 2, ¶71470](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=71470-71505) [Provolone chronology 1, ¶65365](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=65365-65400)
+
+## Original outline
+
+After waking in Wanedhu, Lazarus is given a house until the next ship. He descends into the Labyrinth and encounters Machina. [Design outline](https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY#document-index=1632-1843)
+
+A masked stranger rescues Lazarus and Machina, then reveals herself in town as Gabrie. [Design outline](https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY#document-index=1856-2138)
+
+The draft ends with the cause of Gabrie’s absence and the town’s predicament unresolved. [Design outline](https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY#document-index=2152-2285)
+
+Charl prepares Lazarus medicinal tea. Daniel explains that the town has agreed to house him while he recovers. [Design outline](https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY#document-index=2543-2578)
+
+Gladys explains that she and Maxime guard the Labyrinth gate against creatures that wander into town. [Design outline](https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY#document-index=3882-4050)
+
+At the sewer tile Pau explains that the old waterways have long been out of commission and the keys are gone. [Design outline](https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY#document-index=4390-4450)
+
+The draft names Maria as the Laboratory keeper. [Design outline](https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY#document-index=1272-1295)
+
+Wanedhu counts Gabrie’s absence in years. She remembers only days. [Design outline](https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY#document-index=899-1037)
