@@ -78,3 +78,4 @@
 - 2026-11-27. Reconciled Cocoon and Leviathan, including the verified level-10 evolution from Cocoon to Notiluca. The Notiluca source remains independently queued. Next: Bahamut and queue.py next 5.
 - 2026-11-27. Reconciled the native Bahamut and Shadow Stalker unit profiles. Next: Notiluca and queue.py next 5.
 - 2026-11-27. Reconciled Notiluca and Fafnir. Cross-referenced Notiluca and the verified level-10 evolution from Cocoon. Next: Pandora and Salamander.
+- 2026-11-27. Reconciled Pandora and Salamander, including their catalyst lore. Next: Nightmare and queue.py next 5.
