@@ -147,3 +147,9 @@ In Macuckoo, a ration handover yields Will’s Memo. An initially unnamed speake
 A greeter at the Tattoo Cult says Mistress Malloo is out. The second copy of the Macuckoo breakup conversation ends with a proposed hug and an abrupt reaction (`Map0003.lmu#ev0020-p0001`, `#ev0017-p0004`).
 
 At the Santos Aerodome, Seraphine asks Lisa why someone safe at home needs rescuing. Lisa describes his mother as more fearsome than a dragon and insists they go. She buys two passages to Humaitá and tells Seraphine she is covering the fare out of affection (`Map0005.lmu#ev0007-p0001`, `#ev0011-p0001–p0002`).
+
+### Saint Vincent and Seraphine’s House
+
+A Saint Vincent conversation directs travelers to the Santos ferry for Guarujá and warns of strong monsters and a dark castle. Another event makes it clear the speaker does not want to visit Chris’s Barracks alone. The item and relic shops contrast their prices with Gonzaga (`Map0006.lmu#ev0029–0030`, `Map0009.lmu#ev0004`, `Map0010.lmu#ev0004`).
+
+At home, Seraphine says she has lost her memory, recognizes a reflection in the mirror, and feeds Morgana before returning to the memo. Lisa calls Will her boyfriend and Seraphine her best friend and proposes looking for him in Humaitá. The conversation rules out teleporting because the spell is complex. The Coliseum in São Vicente is open for training and can be reached by bridge or aerobus. Morgana stays behind because the trip is dangerous (`Map0011.lmu#ev0001`, `#ev0003–0005`). The house music menu lists *Tristezzia* as Seraphine’s small aria (`Map0011.lmu#ev0007-p0002`).
