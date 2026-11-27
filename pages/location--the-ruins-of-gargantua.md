@@ -10,6 +10,8 @@ tags:
   - dungeon
 links: []
 sources:
+  - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+  - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
   - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
@@ -21,6 +23,9 @@ canonicity: own-work
 role: null
 subtype: dungeon
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+    note: Reconciled Provolone chronology evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
     note: Reconciled v0.31 project bible evidence.
@@ -54,4 +59,4 @@ The origins of the society that constructed these ruins remain entirely undocume
 
 **Resonate**
 
-The cave-connected ruins host Monche’s arc and the final Lich King encounter. [Chronology 1, ¶22653](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=22653-22779) [v0.31 bible 2026-06-30, ¶23159](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=23159-23285) [v0.31 bible 2026-06-29, ¶28456](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=28456-28582) [Chronology 2, ¶22698](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=22698-22824)
+The cave-connected ruins host Monche’s arc and the final Lich King encounter. [Chronology 1, ¶22653](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=22653-22779) [v0.31 bible 2026-06-30, ¶23159](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=23159-23285) [v0.31 bible 2026-06-29, ¶28456](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=28456-28582) [Chronology 2, ¶22698](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=22698-22824) [Provolone chronology 2, ¶28766](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=28766-28892) [Provolone chronology 1, ¶26731](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=26731-26857)

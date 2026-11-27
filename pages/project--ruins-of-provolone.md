@@ -44,6 +44,8 @@ links:
   - target: Morgana
     relation: FEATURES_CHARACTER
 sources:
+  - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+  - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
   - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
@@ -60,6 +62,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+    note: Reconciled Provolone chronology evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
     note: Reconciled v0.31 project bible evidence.
@@ -105,12 +110,16 @@ The project remains an intentionally incomplete, stalled endeavor. It serves as 
 
 ## Chronology evidence
 
-The chronology understands the ruins as an expression of grief and trauma, independent of Lisa’s spell in Provolone. The project was made for the 2023 Boulevard of Broken 2k3 Dreams event. [Chronology 1, ¶35095](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=35095-35561) [v0.31 bible 2026-06-30, ¶35528](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=35528-35994) [v0.31 bible 2026-06-29, ¶40825](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=40825-41291) [June 28 bible v0.15, ¶19060](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=19060-19526) [Chronology 2, ¶35127](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=35127-35593) [Chronology 1, ¶45108](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=45108-45622) [v0.31 bible 2026-06-30, ¶45541](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=45541-46055) [v0.31 bible 2026-06-29, ¶50733](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=50733-51247) [Chronology 2, ¶45140](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=45140-45654)
+The chronology understands the ruins as an expression of grief and trauma, independent of Lisa’s spell in Provolone. The project was made for the 2023 Boulevard of Broken 2k3 Dreams event. [Chronology 1, ¶35095](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=35095-35561) [v0.31 bible 2026-06-30, ¶35528](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=35528-35994) [v0.31 bible 2026-06-29, ¶40825](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=40825-41291) [June 28 bible v0.15, ¶19060](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=19060-19526) [Chronology 2, ¶35127](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=35127-35593) [Provolone chronology 2, ¶44592](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=44592-45058) [Provolone chronology 1, ¶39195](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=39195-39661) [Chronology 1, ¶45108](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=45108-45622) [v0.31 bible 2026-06-30, ¶45541](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=45541-46055) [v0.31 bible 2026-06-29, ¶50733](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=50733-51247) [Chronology 2, ¶45140](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=45140-45654) [Provolone chronology 2, ¶54605](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=54605-55119) [Provolone chronology 1, ¶49208](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=49208-49722)
 
-In the opening guest-room scene, Seraphine guides the distressed Vessel to breathe with her. [Chronology 1, ¶37955](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=37955-38141) [v0.31 bible 2026-06-30, ¶38388](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=38388-38574) [v0.31 bible 2026-06-29, ¶43685](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=43685-43871) [June 28 bible v0.15, ¶21597](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=21597-21783) [Chronology 2, ¶37987](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=37987-38173)
+In the opening guest-room scene, Seraphine guides the distressed Vessel to breathe with her. [Chronology 1, ¶37955](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=37955-38141) [v0.31 bible 2026-06-30, ¶38388](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=38388-38574) [v0.31 bible 2026-06-29, ¶43685](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=43685-43871) [June 28 bible v0.15, ¶21597](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=21597-21783) [Chronology 2, ¶37987](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=37987-38173) [Provolone chronology 2, ¶47452](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=47452-47638) [Provolone chronology 1, ¶42055](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=42055-42241)
 
 ## GDD evidence
 
 ### Ruins of Provolone
 
 - The GDD rejects a causal connection between Lisa’s incantation and the ruins in the sequel. [GDD 2026-07-05, ¶36541](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=36541-36902) [v0.31 bible 2026-06-30, ¶106325](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=106325-106686) [v0.31 bible 2026-06-29, ¶72075](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=72075-72436) [June 28 bible v0.15, ¶41774](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=41774-42135) [GDD 2026-06-30, ¶36573](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=36573-36934)
+
+## Provolone chronology evidence
+
+- **Ruins of Provolone**. The Seraphine’s House node offers Enter, About and Leave options. [Provolone chronology 2, ¶59267](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=59267-59331)

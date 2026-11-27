@@ -8,6 +8,8 @@ projects:
 tags: []
 links: []
 sources:
+- https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+- https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
 - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
 - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
 - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
@@ -22,6 +24,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-27'
+  source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+  note: Reconciled Provolone chronology evidence.
 - date: '2026-11-27'
   source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   note: Reconciled v0.31 project bible evidence.
@@ -42,7 +47,7 @@ updatedAt: '2026-11-27'
 
 **Provolone 3**
 
-An underground palace with immense lilies, a statue cast from a 3D scan of the author, and an M-Series quest giver. [Chronology 1, ¶89950](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89950-90129) [v0.31 bible 2026-06-30, ¶90219](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=90219-90398) [v0.31 bible 2026-06-29, ¶56307](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=56307-56486) [June 28 bible v0.5, ¶8338](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=8338-8517) [June 28 bible v0.15, ¶28995](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=28995-29174) [Chronology 2, ¶89982](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89982-90161)
+An underground palace with immense lilies, a statue cast from a 3D scan of the author, and an M-Series quest giver. [Chronology 1, ¶89950](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89950-90129) [v0.31 bible 2026-06-30, ¶90219](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=90219-90398) [v0.31 bible 2026-06-29, ¶56307](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=56307-56486) [June 28 bible v0.5, ¶8338](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=8338-8517) [June 28 bible v0.15, ¶28995](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=28995-29174) [Chronology 2, ¶89982](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89982-90161) [Provolone chronology 2, ¶100372](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=100372-100551) [Provolone chronology 1, ¶94084](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=94084-94263)
 
 ## GDD evidence
 

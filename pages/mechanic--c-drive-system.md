@@ -13,6 +13,8 @@ tags:
   - core-loop
 links: []
 sources:
+  - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+  - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
   - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
@@ -23,6 +25,9 @@ canonicity: own-work
 role: null
 subtype: combat
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+    note: Reconciled Provolone chronology evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
     note: Reconciled v0.31 project bible evidence.
@@ -44,4 +49,8 @@ The C-Drive System is the turn-based combat framework for Strangely You, in whic
 
 **FRONTIER: Mugen O Kieru Toki Uta**
 
-Equip a Command Drive for actions other than items. Assigning it to one of five slot levels affects Stamina cost. [Chronology 1, ¶81380](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=81380-81738) [v0.31 bible 2026-06-30, ¶81710](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=81710-82068) [Chronology 2, ¶81412](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=81412-81770)
+Equip a Command Drive for actions other than items. Assigning it to one of five slot levels affects Stamina cost. [Chronology 1, ¶81380](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=81380-81738) [v0.31 bible 2026-06-30, ¶81710](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=81710-82068) [Chronology 2, ¶81412](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=81412-81770) [Provolone chronology 2, ¶91618](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=91618-91976) [Provolone chronology 1, ¶85511](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=85511-85869)
+
+## Provolone chronology evidence
+
+- **FRONTIER: Mugen O Kieru Toki Uta**. The chronology tentatively reads the Japanese sound of C-Drive as Death Drive. [Provolone chronology 2, ¶75826](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=75826-76233)

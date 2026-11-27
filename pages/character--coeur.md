@@ -29,6 +29,8 @@ links:
   - target: Flavio
     relation: PROXY_FOR
 sources:
+  - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+  - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
   - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
@@ -47,6 +49,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+    note: Reconciled Provolone chronology evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
     note: Reconciled v0.31 project bible evidence.
@@ -105,7 +110,7 @@ Coeur is based on the author's real-life friend, Flavio, who serves as his prima
 
 **Provolone 3**
 
-Fiel’s flirtatious best friend is an R-Series figure. The proposed climax had him attempt to murder Seraphine. [Chronology 1, ¶89342](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89342-89818) [v0.31 bible 2026-06-30, ¶89611](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=89611-90087) [v0.31 bible 2026-06-29, ¶55699](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=55699-56175) [Chronology 2, ¶89374](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89374-89850)
+Fiel’s flirtatious best friend is an R-Series figure. The proposed climax had him attempt to murder Seraphine. [Chronology 1, ¶89342](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89342-89818) [v0.31 bible 2026-06-30, ¶89611](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=89611-90087) [v0.31 bible 2026-06-29, ¶55699](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=55699-56175) [Chronology 2, ¶89374](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89374-89850) [Provolone chronology 2, ¶99764](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=99764-100240) [Provolone chronology 1, ¶93476](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=93476-93952)
 
 ## GDD evidence
 

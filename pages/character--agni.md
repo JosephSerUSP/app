@@ -25,6 +25,8 @@ links:
   - target: Monche
     relation: FACET_OF_SAME_SELF
 sources:
+  - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+  - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
@@ -39,6 +41,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+    note: Reconciled Provolone chronology evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
     note: Reconciled v0.31 project bible evidence.
@@ -79,4 +84,4 @@ Agni serves as a narrative proxy for the author's brother, Arthur. He is designe
 
 **Resonate**
 
-Agni embodies emotional instability. A misheard conversation makes him lash out and leave. He rejoins and works through guilt and apology. [Chronology 1, ¶21196](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=21196-21432) [v0.31 bible 2026-06-30, ¶21702](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=21702-21938) [v0.31 bible 2026-06-29, ¶26999](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=26999-27235) [Chronology 2, ¶21241](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=21241-21477)
+Agni embodies emotional instability. A misheard conversation makes him lash out and leave. He rejoins and works through guilt and apology. [Chronology 1, ¶21196](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=21196-21432) [v0.31 bible 2026-06-30, ¶21702](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=21702-21938) [v0.31 bible 2026-06-29, ¶26999](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=26999-27235) [Chronology 2, ¶21241](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=21241-21477) [Provolone chronology 2, ¶27253](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=27253-27489) [Provolone chronology 1, ¶25274](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=25274-25510)

@@ -78,6 +78,8 @@ links:
   - target: Liza
     relation: ASSOCIATED_WITH
 sources:
+  - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+  - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
   - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
@@ -99,6 +101,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+    note: Reconciled Provolone chronology evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
     note: Reconciled v0.31 project bible evidence.
@@ -167,7 +172,7 @@ A character formed from soul contact. Like Liza, his textural presence in the wo
 
 **Ruins of Provolone**
 
-Will appears as a wandering soul at the graveyard and says he does not feel like himself. [Chronology 1, ¶36744](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=36744-36928) [v0.31 bible 2026-06-30, ¶37177](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=37177-37361) [v0.31 bible 2026-06-29, ¶42474](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=42474-42658) [June 28 bible v0.15, ¶20386](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=20386-20570) [Chronology 2, ¶36776](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=36776-36960)
+Will appears as a wandering soul at the graveyard and says he does not feel like himself. [Chronology 1, ¶36744](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=36744-36928) [v0.31 bible 2026-06-30, ¶37177](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=37177-37361) [v0.31 bible 2026-06-29, ¶42474](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=42474-42658) [June 28 bible v0.15, ¶20386](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=20386-20570) [Chronology 2, ¶36776](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=36776-36960) [Provolone chronology 2, ¶46241](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=46241-46425) [Provolone chronology 1, ¶40844](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=40844-41028)
 
 ## GDD evidence
 
@@ -182,3 +187,7 @@ Will appears as a wandering soul at the graveyard and says he does not feel like
 ### Strangely You
 
 - Will’s projected role remains unsettled. [GDD 2026-07-05, ¶12781](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12781-12815) [v0.31 bible 2026-06-30, ¶96077](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=96077-96111) [v0.31 bible 2026-06-29, ¶62165](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=62165-62199) [June 28 bible v0.5, ¶13767](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=13767-13801) [June 28 bible v0.15, ¶34424](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=34424-34458) [GDD 2026-06-30, ¶12813](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12813-12847)
+
+## Provolone chronology evidence
+
+- **Provolone**. The chronology identifies Will’s staff as a visual reference to Yuna’s staff in Final Fantasy X. [Provolone chronology 1, ¶13496](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=13496-13587) [Provolone chronology 2, ¶13454](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=13454-13545)

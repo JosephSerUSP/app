@@ -20,6 +20,8 @@ links:
   - target: Lydia
     relation: MENTORS
 sources:
+  - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+  - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
@@ -31,6 +33,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+    note: Reconciled Provolone chronology evidence.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled project-scoped chronology evidence.
@@ -66,4 +71,8 @@ Talita is a witch in her 60s who teaches Lydia; she is characterized by an aesth
 
 **Records in White**
 
-Lydia is the protagonist and studies witchcraft despite her mother’s wishes. [Chronology 1, ¶30645](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30645-31218) [Chronology 2, ¶30686](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30686-31259)
+Lydia is the protagonist and studies witchcraft despite her mother’s wishes. [Chronology 1, ¶30645](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30645-31218) [Chronology 2, ¶30686](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30686-31259) [Provolone chronology 2, ¶38657](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=38657-39230) [Provolone chronology 1, ¶34731](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=34731-35304)
+
+## Provolone chronology evidence
+
+- **Records in White**. The screenshot caption quotes Lydia’s introductory diary letter giving her age as twelve. [Provolone chronology 2, ¶40152](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=40152-40216)

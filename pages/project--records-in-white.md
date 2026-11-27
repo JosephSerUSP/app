@@ -14,6 +14,8 @@ links:
   - target: Records in Blue
     relation: PREQUEL_TO
 sources:
+  - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+  - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
@@ -25,6 +27,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+    note: Reconciled Provolone chronology evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
     note: Reconciled June 28 project bible evidence.
@@ -54,8 +59,13 @@ The narrative follows an apprentice witch as she explores the familiar town loca
 
 ## Chronology evidence
 
- [Chronology 1, ¶30645](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30645-31218) [Chronology 2, ¶30686](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30686-31259)
+ [Chronology 1, ¶30645](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30645-31218) [Chronology 2, ¶30686](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30686-31259) [Provolone chronology 2, ¶38657](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=38657-39230) [Provolone chronology 1, ¶34731](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=34731-35304)
 
 ## June 28 bible evidence
 
 - **Records in White**. The early bible describes the Records projects through diaspora and cultural drift, thematically adjacent to frottage. [June 28 bible v0.15, ¶8666](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=8666-9023)
+
+## Provolone chronology evidence
+
+- **Records in White**. A screenshot caption identifies a Field Element gauge during a battle against two Dual Horns. [Provolone chronology 2, ¶40446](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=40446-40520)
+- **Records in White**. The game stretches its 320×240 artwork to 16:9, producing uneven pixel sizing. [Provolone chronology 2, ¶39231](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=39231-39607)

@@ -23,6 +23,8 @@ links:
 - target: JosephSeraph
   relation: FACET_OF
 sources:
+- https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+- https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
 - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
 - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
 - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
@@ -40,6 +42,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+- date: '2026-11-27'
+  source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+  note: Reconciled Provolone chronology evidence.
 - date: '2026-11-27'
   source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   note: Reconciled v0.31 project bible evidence.
@@ -85,9 +90,9 @@ He appears as a mute character represented as a realistic self-portrait of the c
 
 **Ruins of Provolone**
 
-The Vessel is the mute protagonist and awakens in shock in Seraphine’s guest room. [Chronology 1, ¶35730](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=35730-36527) [v0.31 bible 2026-06-30, ¶36163](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=36163-36960) [v0.31 bible 2026-06-29, ¶41460](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=41460-42257) [Chronology 2, ¶35762](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=35762-36559)
+The Vessel is the mute protagonist and awakens in shock in Seraphine’s guest room. [Chronology 1, ¶35730](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=35730-36527) [v0.31 bible 2026-06-30, ¶36163](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=36163-36960) [v0.31 bible 2026-06-29, ¶41460](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=41460-42257) [Chronology 2, ¶35762](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=35762-36559) [Provolone chronology 2, ¶45227](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=45227-46024) [Provolone chronology 1, ¶39830](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=39830-40627)
 
-The Vessel matches Seraphine’s breathing, then struggles to speak when asked their name. [Chronology 1, ¶38142](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=38142-38426) [v0.31 bible 2026-06-30, ¶38575](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=38575-38859) [v0.31 bible 2026-06-29, ¶43872](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=43872-44156) [June 28 bible v0.15, ¶21784](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=21784-22068) [Chronology 2, ¶38174](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=38174-38458)
+The Vessel matches Seraphine’s breathing, then struggles to speak when asked their name. [Chronology 1, ¶38142](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=38142-38426) [v0.31 bible 2026-06-30, ¶38575](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=38575-38859) [v0.31 bible 2026-06-29, ¶43872](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=43872-44156) [June 28 bible v0.15, ¶21784](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=21784-22068) [Chronology 2, ¶38174](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=38174-38458) [Provolone chronology 2, ¶47639](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=47639-47923) [Provolone chronology 1, ¶42242](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=42242-42526)
 
 ## GDD evidence
 

@@ -44,6 +44,8 @@ links:
   - target: Silent Hill 2
     relation: INSPIRED_BY
 sources:
+  - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+  - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
   - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
@@ -61,6 +63,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
+    note: Reconciled Provolone chronology evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
     note: Reconciled v0.31 project bible evidence.
@@ -105,13 +110,13 @@ Strangely You explores the 'Frottage of the Soul'—the concept that identity an
 
 ## Chronology evidence
 
-The companion chronology traces the direct Provolone series, parallel projects, and their shared design and cosmological ideas. It retains the unified v0.31 Project Bible’s section numbers for stable cross-references. The GDD gives a condensed account of the cosmological framework. [Chronology 1, ¶132](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=132-605) [Chronology 2, ¶132](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=132-605) [Chronology 1, ¶879](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=879-1328) [Chronology 2, ¶970](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=970-1419) [Chronology 1, ¶606](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=606-878) [Chronology 2, ¶606](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=606-969)
+The companion chronology traces the direct Provolone series, parallel projects, and their shared design and cosmological ideas. It retains the unified v0.31 Project Bible’s section numbers for stable cross-references. The GDD gives a condensed account of the cosmological framework. [Chronology 1, ¶132](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=132-605) [Chronology 2, ¶132](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=132-605) [Provolone chronology 2, ¶132](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=132-605) [Provolone chronology 1, ¶132](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=132-605) [Chronology 1, ¶879](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=879-1328) [Chronology 2, ¶970](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=970-1419) [Provolone chronology 2, ¶879](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=879-1328) [Provolone chronology 1, ¶879](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=879-1328) [Chronology 1, ¶606](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=606-878) [Chronology 2, ¶606](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=606-969) [Provolone chronology 2, ¶606](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=606-878) [Provolone chronology 1, ¶606](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=606-878)
 
 ## Additional chronology evidence
 
 **Provolone 3**
 
-The chronology says the planned Provolone 3 was absorbed into Strangely You. [Chronology 1, ¶3162](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=3162-3256) [v0.31 bible 2026-06-30, ¶3714](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=3714-3808) [v0.31 bible 2026-06-29, ¶8713](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=8713-8807) [Chronology 2, ¶3253](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=3253-3347)
+The chronology says the planned Provolone 3 was absorbed into Strangely You. [Chronology 1, ¶3162](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=3162-3256) [v0.31 bible 2026-06-30, ¶3714](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=3714-3808) [v0.31 bible 2026-06-29, ¶8713](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=8713-8807) [Chronology 2, ¶3253](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=3253-3347) [Provolone chronology 2, ¶3766](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=3766-3860) [Provolone chronology 1, ¶3162](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=3162-3256)
 
 The earlier wiki text attributed Phau, the Caela and C-Drives to this project. The chronology documents those elements under FRONTIER, while the Strangely You GDD proposes Fate and leaves the main JRPG’s systems open.
 
