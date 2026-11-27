@@ -64,3 +64,4 @@
 - 2026-11-27. Skipped two Hichaukitoden geometry comparison tilesets (8ccbb387b1, 2ac44d2b9d) after reading their heightmap and shrine-recess placement settings. Next: queue.py next 5.
 - 2026-11-27. Skipped developer depth-test map 12 (08bfd76abe) and autotile guide (038224911d) after checking both full records. Next: queue.py next 5.
 - 2026-11-27. Reconciled all 13 combat role descriptions in Hichaukitoden roles.json (ca53dd18b8). Skipped the developer shrine-recess comparison map (7a1c2d8986). Next: units/index.json, town_test.json, and then map 14.
+- 2026-11-27. Verified all 65 listed Hichaukitoden unit files have their own queue rows and skipped units/index.json. Skipped the technical town_test.json atlas. Next: queue.py next 5 starting with map 14.
