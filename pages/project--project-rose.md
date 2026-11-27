@@ -7,6 +7,7 @@ projects: []
 tags: []
 links: []
 sources:
+- "G:/Meu Drive/SeraphCircle - RPG Maker/2003/ProjectROSE"
 - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
 - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
 - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
@@ -19,6 +20,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: "2026-11-27"
+  source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/ProjectROSE"
+  note: Reconciled the surviving map scenes, roster and relic notes.
 - date: '2026-11-27'
   source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   note: Reconciled Provolone chronology evidence.
@@ -47,3 +51,11 @@ The chronology records voice acting in at least one early cutscene. [Chronology 
 - **Project ROSE**. Misery and Melody are Rose’s friends; the source cites the location-selection menu as the surviving evidence of their bedrooms. [Provolone chronology 1, ¶4477](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=4477-5045) [Provolone chronology 2, ¶5081](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=5081-5649)
 - **Project ROSE**. The chronology tentatively recalls a post-apocalyptic edge influenced by Final Fantasy VIII. [Provolone chronology 1, ¶5046](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=5046-5196) [Provolone chronology 2, ¶5650](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=5650-5800)
 - **Project ROSE**. An early build screenshot identifies the game as Meu Jogo. [Provolone chronology 1, ¶9068](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=9068-9161) [Provolone chronology 2, ¶9673](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=9673-9766)
+
+## Opening and exploration
+
+In the surviving build, an unnamed speaker feels heavy, calls for Rose and Melody, and hears voices they associate with Misery and Melody. Both sound different from what the speaker expects. The speaker cannot find an exit and decides to keep searching (`Map0003.lmu#ev0001-p0001`). In Room1, the speaker wonders if it was a dream. The old walls seem familiar, and sunlight bursts through the ceiling (`Map0005.lmu#ev0001–0002`, `#ev0024`). Room2 has unfamiliar wall material, and adjacent rooms have peeling wallpaper. The forest entry announces the Forest of Laments (`Map0006.lmu#ev0002`, `Map0008.lmu#ev0017`, `Map0009.lmu#ev0001`).
+
+## Roster and relics
+
+The actor database lists Rose with the title “???”, Misery as “Soldier?”, Melody as “Singer?”, and Arnya as “Princess?” (`RPG_RT.ldb#Actor0001–0004`). A common-event note lists the Sacrificial Doll and Ap Egg as relics (`RPG_RT.ldb#CE0009`).
