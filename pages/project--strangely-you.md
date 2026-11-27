@@ -50,6 +50,8 @@ links:
   - target: C-Drive System
     relation: CORE_MECHANIC
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Game Design Document.docx
   - Strangely_You — Creative Chronology_1.docx
   - Capture - strangely-you-stuck-point - 2026-07-05T22-19-08-909Z.txt
@@ -59,6 +61,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled the two June 2026 chronology versions.
   - date: '2026-07-05T21:56:37.490Z'
     source: Strangely_You — Game Design Document.docx
     note: >-
@@ -88,3 +93,7 @@ The project employs a deliberate aesthetic tension, layering pixel-art sprites o
 
 ## Narrative and Themes
 Strangely You explores the 'Frottage of the Soul'—the concept that identity and reality are formed by the textural residue of interpersonal contacts. The narrative follows a protagonist named Phau as they navigate through strange, isolated locations known as Caela vessels, mirroring the project's exploration of a cosmic setting and the creator's own identity. The story examines personal crisis manifesting as public spectacle, as well as the tension between individual agency and the grotesque weight of preordained roles. Positing the game world as a living soul, the project examines the relationship between home and identity, marking a shift toward self-aware creation where the world becomes conscious of its existence as an authored, subjective construct.
+
+## Chronology evidence
+
+The companion chronology traces the direct Provolone series, parallel projects, and their shared design and cosmological ideas. It retains the unified v0.31 Project Bible’s section numbers for stable cross-references. The GDD gives a condensed account of the cosmological framework. [Chronology 1, ¶132](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=132-605) [Chronology 2, ¶132](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=132-605) [Chronology 1, ¶879](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=879-1328) [Chronology 2, ¶970](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=970-1419) [Chronology 1, ¶606](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=606-878) [Chronology 2, ¶606](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=606-969)
