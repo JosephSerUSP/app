@@ -709,6 +709,7 @@ export async function runReclassification(onLog?: (e: IngestLogEntry) => void): 
 // the interview queue, never edits anything itself. Distinct from Reclassify (which corrects
 // taxonomy on the main model) — this one just watches for contradictions/formatting/template drift.
 export async function runContinuityScan(onLog?: (e: IngestLogEntry) => void): Promise<IngestLogEntry[]> {
+  assertWritable("continuity scan (Gemini lore judgement)");
   const log: IngestLogEntry[] = [];
   const emit = (e: IngestLogEntry) => {
     log.push(e);

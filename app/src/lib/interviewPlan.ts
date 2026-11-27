@@ -1,3 +1,4 @@
+import { assertWritable } from "./readonly";
 import {
   getQuestion,
   answerQuestion,
@@ -37,6 +38,7 @@ export type InterviewAnswerPlan = {
 // a plan the user reviews as a diff before anything touches disk. Splitting plan from apply is
 // the same shape as merge preview: propose, let a human look at it, only commit on confirmation.
 export async function planInterviewAnswer(questionId: string, answer: string): Promise<InterviewAnswerPlan> {
+  assertWritable("interview edit planning (Gemini)");
   const question = getQuestion(questionId) as any;
   if (!question) throw new Error("Question not found");
 
@@ -91,6 +93,7 @@ export async function planInterviewAnswer(questionId: string, answer: string): P
 // attempt — used by "regenerate with note" in the review UI, without re-running the whole plan
 // (resolve + scope + every other entity's rewrite) just to fix one page's proposal.
 export async function regenerateInterviewEdit(questionId: string, answer: string, entityId: string, guidance: string): Promise<ProposedEdit> {
+  assertWritable("interview edit planning (Gemini)");
   const question = getQuestion(questionId) as any;
   if (!question) throw new Error("Question not found");
   const entity = getEntityById(entityId);
