@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/progression.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/elements.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/project.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/quest.json'
@@ -19,6 +20,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/progression.json'
+    note: Documented level-gain transformations.
   - date: '2026-11-27'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/elements.json'
     note: Added affinities from the native element table.
@@ -75,3 +79,9 @@ The development manifest identifies the product and window title as Second Rite.
 ## Elemental affinities
 
 White and Black are strong against each other. Green is strong against Blue, Blue against Red, and Red against Green. Each of those three is weak against the preceding color in that cycle. Source: `elements.json`, color records `strongAgainst` and `weakAgainst`.
+
+## Level-gain transformations
+
+- Kappa reverts three levels after entering its transformed form if the origin form is recorded. (flows/progression.json#/level_gain_resolved/1.)
+- Egg hatches when level gain resolves at level 10 or higher. (flows/progression.json#/level_gain_resolved/2.)
+- Homunculus metamorphoses when level gain resolves at level 10 or higher. (flows/progression.json#/level_gain_resolved/3.)
