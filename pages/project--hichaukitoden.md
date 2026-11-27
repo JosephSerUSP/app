@@ -9,6 +9,7 @@ tags:
 links: []
 sources:
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/lore.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/progression.json'
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -18,6 +19,9 @@ changelog:
   - date: '2026-11-23T01:09:47.839Z'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/lore.json'
     note: Indexed all three project lore records, with exact source locations.
+  - date: '2026-11-27'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/progression.json'
+    note: Recorded the configured level experience formula.
 createdAt: '2026-11-23T01:09:47.839Z'
 updatedAt: '2026-11-23T01:09:47.839Z'
 ---
@@ -43,3 +47,7 @@ Weathered marks differ from the gate's masonry. The entry says the arch was rebu
 Source: lore.json lines 16–21, key `old_gate`.
 
 Source revision: Hichaukitoden `774f6bcbd`, lore.json blob `4dca6670c4f8317acada4d0840e2d2683585a187`.
+
+## Progression
+
+The native progression data sets the next-level experience formula to `level * 15` (`progression.json#/nextLevelExp`).
