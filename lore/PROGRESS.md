@@ -117,3 +117,4 @@
 - 2026-11-27. Reconciled MAGE-b as an original successor, including the search for Maria and the curse revealed in the tavern. Next: queue.py next 5 --root games.
 - 2026-11-27. Reconciled Fantastic Monster Slayer Alyssa as a build-specific roster. Next eligible game: Diary (6c81e9f72e).
 - 2026-11-27. Reconciled Diary game events on the private project page. Next: check scenemap-rooms against the tech-demo exclusion (5684e48edf).
+- 2026-11-27. Reconciled SceneMap Rooms authored content, including the flood and chapel bell thread. Next eligible game: Frontier Star (73364c4d10).
