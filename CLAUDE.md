@@ -17,6 +17,7 @@ From `app/`, use `npm run dev` to open the wiki and `npm run build` to verify ap
 ## Decisions and next work
 
 - Canon (Jo, 2026-11-27): there is one universe, scoped by project. Facts that conflict across projects are each canon in their own project (page section `## Per-project canon`). Within a project, Jo's own writing beats project docs, which beat derived text. At equal authority the newest source wins by default, and the loser stays as "superseded" with a line in `lore/questions-for-jo.md`.
+- Audit 2026-11-27 (`docs/audit/2026-11-27-architecture-ontology.md`): the index is never rebuilt from pages, links key on titles, and the project and relation vocabularies are uncontrolled. Its proposed steps (lint, pages→index rebuild, normalisation) wait on Jo's answers there.
 - Next: work through the queue (`queue.py next`) with lore-reconcile, starting with the Drive-root bibles, which need the Google Drive connector.
 
 The wiki is private. Canon and chronology questions stay open until Jo resolves them. Catalog decision J13 keeps asset links in `G:/Meu Drive/Catalog/assets/canon/links/`, keyed by wiki filename. Keep those filenames stable and record merge renames. The [wiki rebuild brief](docs/goals/2026-11-19-sol-wiki-rebuild.md) describes the citation audit, duplicate review and owner questions.
