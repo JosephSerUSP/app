@@ -1,0 +1,48 @@
+---
+id: 1f521a3f-64ae-47f3-a342-5b63dfa6427b
+type: project
+title: Emde Tritia
+aliases: []
+projects:
+- Emde Tritia
+tags:
+- prototype
+links: []
+sources:
+- G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Emde Tritia/data
+status: unverified
+confidence: 60
+canonicity: own-work
+role: null
+subtype: null
+changelog:
+- date: '2026-11-27'
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Emde Tritia/data
+  note: Documented the two maps and their separate event sequences.
+createdAt: '2026-11-27'
+updatedAt: '2026-11-27'
+---
+
+# Emde Tritia
+
+The RPG Maker MZ build contains two maps that each present a route toward a confrontation with Evilgod.
+
+## Opening map
+
+- The opening asks the player to name themselves and their best friend, then points them south for supplies and healing and north to face Evilgod (`Map001.json#ev1`).
+- The town menu offers Sani Lodge, Jon the Apothecary, Lucia the Blacksmith, Renée the Dressmaker, and the Plaza (`Map001.json#ev2`).
+- Evilgod’s defeat ends the opening map’s route (`Map001.json#ev16`).
+
+## World of Continent
+
+- The village of Beginnings says a mad god fractured the world into realms. South Town supplies travelers, and the path north leads to the tower (`Map002.json#ev1`).
+- Legend says the Tower of Trials reaches the heavens (`Map002.json#ev5`).
+- The Goblin King challenges the party and warns them against climbing further after defeat (`Map002.json#ev7`).
+- The Golem refuses persuasion because of its duty to protect. After defeat it tells the party to ascend (`Map002.json#ev10`).
+- Aerial Ace claims the sky, then warns that the true challenge lies beyond the summit (`Map002.json#ev13`).
+- Evil God claims the fractured world. After his defeat, the event says peace returns and thanks the player for playing The Final Realm Legend (`Map002.json#ev15`).
+- The Cave Worm threatens to eat the intruders. Once defeated, it hints at something deeper inside (`Map002.json#ev21`).
+- Oakhaven offers a shop and an inn (`Map002.json#ev26`).
+- The defeated Mountain Yeti warns that the Frozen Wasteland lies beyond the peak (`Map002.json#ev33`).
+- The defeated Ice Dragon says the route to the Evil God is clear (`Map002.json#ev37`).
+- The approach to the Evil God’s Citadel warns that proceeding is a point of no return (`Map002.json#ev38`).
