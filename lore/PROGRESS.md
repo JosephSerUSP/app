@@ -59,3 +59,4 @@
 - 2026-11-27. Reconciled the Secret Step premise (01f0e0d61c), documenting the fictional remake framing and untitled draft roster. Skipped the Town 003 atlas (05827b1827). Next: queue.py next 5.
 - 2026-11-27. Reconciled Song Ideas (tiny).txt (240e7ae9d5) as one source-scoped page for seven sketches. Skipped Hichaukitoden models.json (ebb3db15f3), which only maps assets and materials. Next: BARA.txt.
 - 2026-11-27. Indexed four unassigned CG scene premises from BARA.txt (4d82265617). Skipped the Town 001 atlas (62904a61bd). Next: Hichaukitoden maps 20 and 24.
+- 2026-11-27. Reconciled Hichaukitoden maps 20 and 24 (5c9b9ef0ff, 672ba8ef60). St. Maria now records the forge and upstairs padaria room, with destinations confirmed from map records 31 and 23. Those destination files remain pending for their own contents. Next: queue.py next 5.
