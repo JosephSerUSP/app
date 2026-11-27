@@ -89,3 +89,4 @@
 - 2026-11-27. Reconciled Mimic and Lamia with their evolutions into Pandora and Lamia Queen. The Hichaukitoden Mimic unit has a project-qualified title to distinguish it from the Provolone mechanic. Next: Incubus and Green Dragon.
 - 2026-11-27. Reconciled Incubus and Green Dragon, including the item-cost evolution into Fafnir. Next: Goblin Thief and Atlas.
 - 2026-11-27. Reconciled Goblin Thief and Atlas, including their promotions to Goblin Prince and Hyperion. Next: Black Dragon and White Dragon.
+- 2026-11-27. Reconciled Black Dragon and White Dragon, including their evolutions to Nidhogg and Bahamut. Next: Cerberus and Giant.
