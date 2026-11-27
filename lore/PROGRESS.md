@@ -132,3 +132,4 @@
 - 2026-11-27. DynRPG v0.4.1 b804508ac1 remains pending. Finished Macuckoo and maps 4-5, bringing the ledger to 13 claims. Resume at map 6.
 - 2026-11-27. DynRPG v0.4.1 b804508ac1 remains pending. Added 13 claims from maps 6-12 (26 total). Resume by checking remaining Map0011 pages 5 onward and then Map0013 onward.
 - 2026-11-27. DynRPG v0.4.1 b804508ac1 remains pending. Reviewed later house event pages and maps 13-16. Five added claims, 31 total. Resume at map 17.
+- 2026-11-27. Provolone DynRPG v0.4.1 b804508ac1 remains pending. Reviewed events on maps 17-21, added 11 claims (42 total). Finish the remainder of map 17 after event 23, then resume at map 22.
