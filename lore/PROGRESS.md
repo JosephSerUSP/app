@@ -95,3 +95,4 @@
 - 2026-11-27. Reconciled Runtime Paradigm I build evidence on RunTime Paradigm 2000. The map dialogue has repeated Anhanguera encounters. Kept its stock RPG Maker actors out of the article. Next eligible narrative game: Fantastic Odyssey. The Hichaukitoden custom-engine alias remains pending while its native inputs are reviewed.
 - 2026-11-27. Reconciled Fantastic Odyssey from its complete MV extract. The project article covers the coliseum premise and authored cast notes in one roster. Next eligible narrative game: Dungeon Saint (404e69e42d).
 - 2026-11-27. Reconciled the four Dungeon Saint map events. Next eligible narrative game: albra uno (cb4b22e7c7).
+- 2026-11-27. Reconciled the surviving albra uno scene on map 2, leaving unnamed lines unattributed. Next eligible narrative game: Project Azulea (1da54b5f24).
