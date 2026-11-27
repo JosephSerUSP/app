@@ -113,3 +113,4 @@
 - 2026-11-27. Reconciled the Forgotten Sunrise royal summons, relationship choices, and planned route. Next eligible game: Runtime Defenders (87365dd928).
 - 2026-11-27. Reconciled the Runtime Defenders actor profiles in a single roster. Next: queue.py next 5 --root games.
 - 2026-11-27. Reconciled Heaven's Door dialogue, map tree, actor roster and magic comments. Next: queue.py next 5 --root games.
+- 2026-11-27. Reconciled Diabolica Big Cast 0.1 as a scoped roster and map note. Next eligible game: MAGE-b (bf4c593acb), an original successor per Jo.
