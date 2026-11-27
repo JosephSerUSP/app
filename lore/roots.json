@@ -84,6 +84,13 @@
       "project": "Hichaukitoden",
       "depth": 3,
       "include_regex": "(?i)(lore|story|cast|character|design|claude\\.md)"
+    },
+    {
+      "name": "hichaukitoden-native",
+      "path": "D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data",
+      "authority": 1,
+      "project": "Hichaukitoden",
+      "include_regex": "(?i)\\.json$"
     }
   ],
   "derived_pattern": "(?i)ai reorgani[sz]ed",
