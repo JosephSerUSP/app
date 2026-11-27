@@ -104,3 +104,4 @@
 - 2026-11-27. Reconciled MEMORIA game data across the seven Haven and First Vault maps. The narrative is scoped to the current game build. Next: queue.py next 5 --root games.
 - 2026-11-27. Reconciled the PrincessKing game build on Princess The King, including the letters, flight, and town visits. Next eligible game: Dark Dungeon (d705c35c47).
 - 2026-11-27. Reconciled Dark Dungeon from its MV game data, including Cut 01 and the corridor, living-room, and kitchen scenes. Next: queue.py next 5 --root games.
+- 2026-11-27. Reconciled Timeless City from the LCF build, including the repeated summoning and map 8 cutscene. Next: queue.py next 5 --root games.
