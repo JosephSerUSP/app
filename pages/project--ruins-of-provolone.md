@@ -161,3 +161,11 @@ Nearby monuments hold waning power, warmth like something alive in permanent sle
 In town, a Friendly Fellow contrasts the tragic hero’s downfall with the comic hero who rises to godhood, then dismisses both as ways to describe life. A pensive lady suggests visiting the City That Sleeps, but she declines an invitation to come along. Mercury Locks asks the visitor to leave because the place has yet to open (`Map0037.lmu#ev0007`, `Map0038.lmu#ev0003`, `Map0039.lmu#ev0004`).
 
 In the intro, You wake in shock, unable to answer Seraphine’s question about your name. She guides You through breathing and offers clothes made to fit. In the house she offers drinks and suggests visiting nearby Rimsala. She remarks that she has rarely had visitors in this vessel (`Map0041.lmu#ev0001`, `Map0042.lmu#ev0001–0002`, `Map0043.lmu#ev0003`).
+
+### Church, sewers, and karaoke
+
+At the Church, one speaker asks Seraphine about the stranger she brings. Another welcomes the visitor with a blessing invoking Her Grace. The pensive woman considers returning to the City That Sleeps and declines company because the journey must be solitary. That exchange recurs on a later event page in the Santos sewer, where another interaction finds a barrier that will not move (`Map0052.lmu#ev0002–0003`, `#ev0011`, `Map0058.lmu#ev0002–0003`). In the karaoke room, a speaker names “ONE” by Ami Suzuki (`Map0061.lmu#ev0002`).
+
+### Database and menu
+
+The database gives the first four actor slots the names You, Seraphine, Child, and Craise. Other slots supply the place names Solace, Rimsala, and The City That Sleeps used by the map events (`RPG_RT.ldb#Actor0001–0004`, `#Actor0021–0023`). The custom menu offers Party, Enhance, an entry marked with question marks, and System (`RPG_RT.ldb#CE0101`).

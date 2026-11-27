@@ -124,3 +124,4 @@
 - 2026-11-27. Ruins of Provolone 49ba7d50d9 remains pending. Extracted 61 maps. Reviewed maps 1-8 and committed their first 7 claims and page updates. Resume at map 9 and review common events and database before closing this source.
 - 2026-11-27. Ruins of Provolone 49ba7d50d9 remains pending. Reviewed maps 9-26 and added 10 world-map claims (17 total). Resume at map 27, then review common events and the remaining database.
 - 2026-11-27. Ruins of Provolone 49ba7d50d9 remains pending. Reviewed maps 27-43, applied 19 claims (36 total). Resume at map 44 and review common events and database before closing.
+- 2026-11-27. Completed Ruins of Provolone 49ba7d50d9. Reviewed maps 44-61, common events and database, bringing this source to 50 claims. Next: queue.py next 5 --root games.
