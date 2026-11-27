@@ -45,6 +45,8 @@ links:
   - target: Wither
     relation: COMPARED_TO
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Resonate.txt
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
@@ -53,6 +55,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled evidence from both June 2026 chronology variants.
   - date: '2026-07-05T21:53:48.701Z'
     source: PROJECT - Resonate.txt
     note: >-
@@ -78,7 +83,7 @@ The game features turn-based combat centered on a unique "Spell Card" system, wh
 
 ## Narrative and Themes
 
-The story follows Bell, Agni, and Monche, who represent fragmented facets of a single conflicted interior rather than independent individuals. By navigating a dreamlike world to recover lost memories, the trio confronts psychological barriers such as impulsivity, paranoia, and dependency. This structure functions as a puzzle, requiring the player to reconcile the introductory sequence with dungeon challenges to understand the characters' true nature. The game serves as a direct precursor to the Provolone Series, exploring the creator's psyche through deliberate, non-linear authorship.
+The story follows Bell, Agni, and Monche, who represent fragmented facets of a single conflicted interior rather than independent individuals. By navigating a dreamlike world to recover lost memories, the trio confronts psychological barriers such as impulsivity, paranoia, and dependency. This structure functions as a puzzle, requiring the player to reconcile the introductory sequence with dungeon challenges to understand the characters' true nature. The game explores the creator’s psyche through deliberate, non-linear authorship.
 
 ## Reception
 
@@ -87,3 +92,9 @@ Reception to Resonate has been mixed. Critics frequently praise the game’s bea
 ## Notes
 
 Resonate acts as the foundational project for the creator's cosmological exploration, establishing the recurring theme of the environment as a reflection of the protagonist's inner state.
+
+## Chronology evidence
+
+The chronology treats Resonate as a parallel work in the same creative lineage. Whether it shares a soul-world with Provolone remains open. [Chronology 1, ¶19841](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=19841-20178) [Chronology 2, ¶19886](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=19886-20223) [Chronology 1, ¶27343](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=27343-27669) [Chronology 2, ¶27388](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=27388-27714)
+
+A young adult cries herself to sleep. Bell, Agni, and Monche awaken in a forest and are guided by a warm voice to nurture a sapling. The chronology interprets their separate perspectives as facets of a single conflicted interior. [Chronology 1, ¶20188](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=20188-20599) [Chronology 2, ¶20233](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=20233-20644) [Chronology 1, ¶26927](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=26927-27342) [Chronology 2, ¶26972](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=26972-27387)

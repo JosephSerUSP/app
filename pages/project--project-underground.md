@@ -15,6 +15,8 @@ links:
   - target: Gabrie
     relation: FEATURES_CHARACTER
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -22,6 +24,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled evidence from both June 2026 chronology variants.
   - date: '2026-07-05T22:06:13.140Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
@@ -37,3 +42,9 @@ The core gameplay loop of Project Underground revolves around a town-and-labyrin
 
 ## Narrative and Themes
 The game's narrative centers on a trio of protagonists—Lazarus, Machina, and Gabrie—as they navigate the depths of the labyrinth. The overarching atmosphere is guided by the 'Safety in Dread' philosophy, which informs the project's thematic tone and world-building.
+
+## Chronology evidence
+
+The chronology records the 2024 crawler as cancelled or on indefinite hiatus, with no confirmed cosmological tie to Provolone. [Chronology 1, ¶58647](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=58647-58865) [Chronology 2, ¶58679](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=58679-58897) [Chronology 1, ¶58866](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=58866-59507) [Chronology 2, ¶58898](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=58898-59539)
+
+Lazarus wakes in Wanedhu and finds Machina under attack in the Labyrinth. A masked warrior saves both during their next descent and identifies herself as Gabrie back in town. Gladys and Maxime normally guard the Labyrinth entrance. [Chronology 1, ¶59517](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=59517-60189) [Chronology 2, ¶59549](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=59549-60221) [Chronology 1, ¶61270](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=61270-61357) [Chronology 2, ¶61302](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=61302-61389)

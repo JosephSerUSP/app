@@ -23,6 +23,8 @@ links:
   - target: Devil Lord
     relation: FEATURES_CHARACTER
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -30,6 +32,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled evidence from both June 2026 chronology variants.
   - date: '2026-07-05T22:05:58.808Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: >-
@@ -47,3 +52,11 @@ The gameplay revolves around a turn-based 'Rule' system that allows the protagon
 
 ## Narrative and Themes
 The story follows Oswald and Princess as they navigate a series of tragic events, including a hostile takeover by 'The Order' and an eventual confrontation with the 'Devil Lord'. The narrative is defined by its focus on decaying environments and the tension between the protagonist's royal persona and the harsh reality of their surroundings.
+
+## Chronology evidence
+
+A 2024 RM2003 horror JRPG, described as cancelled or on indefinite hiatus. Its cosmological references to Provolone are shared motifs. The chronology establishes no narrative continuity between the projects. [Chronology 1, ¶49714](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=49714-50263) [Chronology 2, ¶49746](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=49746-50295) [Chronology 1, ¶56855](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=56855-57085) [Chronology 2, ¶56887](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=56887-57117)
+
+Princess and Oswald escape the Pasanadu incident and regroup with survivors. In the proposed Mon Creuset ending, the Devil Lord possesses Oswald and Princess kills him. A hidden intimate scene opens Me And You –TRUE–, where they seal the Devil Lord together. [Chronology 1, ¶50924](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=50924-51602) [Chronology 2, ¶50956](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=50956-51634) [Chronology 1, ¶51611](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=51611-51763) [Chronology 2, ¶51643](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=51643-51795) [Chronology 1, ¶51764](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=51764-52048) [Chronology 2, ¶51796](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=51796-52080)
+
+Princess’s Rules set battlefield-wide conditions in turn-based combat. Red world-map nodes are hostile and blue ones safe, and place names found in text usually unlock their nodes. A proposed inventory system pairs limited carried gear with an unlimited stash and ties available skills to carried items. [Chronology 1, ¶54778](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=54778-55274) [Chronology 2, ¶54810](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=54810-55306) [Chronology 1, ¶55275](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=55275-55751) [Chronology 2, ¶55307](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=55307-55783) [Chronology 1, ¶55752](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=55752-56023) [Chronology 2, ¶55784](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=55784-56055)

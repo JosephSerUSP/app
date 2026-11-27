@@ -44,6 +44,8 @@ links:
   - target: Morgana
     relation: FEATURES_CHARACTER
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Ruins of Provolone (AI Reorganized).txt
   - PROJECT - Ruins of Provolone.txt
   - Strangely_You — Creative Chronology_1.docx
@@ -53,6 +55,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled evidence from both June 2026 chronology variants.
   - date: '2026-07-05T21:54:14.476Z'
     source: >-
       PROJECT - Ruins of Provolone (AI Reorganized).txt, PROJECT - Ruins of
@@ -73,13 +78,19 @@ updatedAt: '2026-07-05T22:05:20.466Z'
 Ruins of Provolone is a walking sim-adjacent JRPG released in 2023, functioning as a project that explores the creator's personal grief. Originally conceived as an incomplete demo for the 'Boulevard of Broken 2k3 Dreams' event, the game utilizes a soul-bound cosmology where the world and its inhabitants share a single, collective existence. As part of the Provolone series, it acts as a vessel for processing the loss of family members and pets, bridging the gap between surrealist narrative and raw, personal history.
 
 ## Gameplay and Mechanics
-Built in RPG Maker 2003, the game features 3D-rendered environments alongside expressive, painterly portraits. Players navigate the world using a specialized engine script designed for dynamic dialogue, intricate state-tracking, and advanced sprite swapping. The experience is primarily focused on environmental interaction rather than traditional narrative consequences, with breathing mechanics and dialogue choices influencing world states and character relationships. The project is notable for its 'internet-brained' humor contrasted against its stalled development, which was hindered by a catastrophic data loss of the game's maps.
+Built in RPG Maker 2003, the game features 3D-rendered environments alongside expressive, painterly portraits. Players navigate the world using a specialized engine script designed for dynamic dialogue, intricate state-tracking, and advanced sprite swapping. The experience is primarily focused on environmental interaction rather than traditional narrative consequences, with breathing mechanics and dialogue choices influencing world states and character relationships. Development stalled after the loss of the game’s maps.
 
 ## Narrative and Themes
 The game centers on the protagonist—a vessel suffering from sensory overload and amnesia—navigating a series of psychic ruins. The narrative, set to the tone of David Bowie’s 'Warszawa', follows the protagonist as they wake in a house under the care of Seraphine, a recurring figure who serves as a metaphysical anchor. Through encounters with entities like the Pensive Lady and the 'Burdened Woman', the game explores themes of world destruction, shifting identity, and the heavy burden of interpersonal trauma. By manifesting personal loss into spectral geography, the game forces the player to cross thresholds between reality and the uncanny.
 
 ## Reception
-Reception to the project has been polarized. A 2019 review by 'TheRpgmakerAddict' characterized the experience as an impactful 'so bad it's so good' title, specifically highlighting its emotional ending. While some players have found the project substantively thin or boring, others—including the creator's own professor—have reported a profound, enduring emotional connection to the game’s representations of monuments and memory.
+Reception to the project has been polarized. While some players have found the project substantively thin or boring, others—including the creator's own professor—have reported a profound, enduring emotional connection to the game’s representations of monuments and memory.
 
 ## Notes
 The project remains an intentionally incomplete, stalled endeavor. It serves as a container for the creator's cosmological concepts and is deeply linked to the real-life experiences of the author, with the creator appearing in two roles: the Vessel and Seraphine.
+
+## Chronology evidence
+
+The chronology understands the ruins as an expression of grief and trauma, independent of Lisa’s spell in Provolone. The project was made for the 2023 Boulevard of Broken 2k3 Dreams event. [Chronology 1, ¶35095](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=35095-35561) [Chronology 2, ¶35127](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=35127-35593) [Chronology 1, ¶45108](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=45108-45622) [Chronology 2, ¶45140](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=45140-45654)
+
+In the opening guest-room scene, Seraphine guides the distressed Vessel to breathe with her. [Chronology 1, ¶37955](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=37955-38141) [Chronology 2, ¶37987](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=37987-38173)

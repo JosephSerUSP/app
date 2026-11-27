@@ -10,6 +10,8 @@ tags:
   - inherited-memory
 links: []
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Game Design Document.docx
 status: unverified
 confidence: 60
@@ -17,6 +19,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled evidence from both June 2026 chronology variants.
   - date: '2026-07-05T21:56:53.223Z'
     source: Strangely_You — Game Design Document.docx
     note: Tidied up article structure.
@@ -30,3 +35,7 @@ The series is defined by the 'frottage' system, a central mechanical concept whe
 
 ## Narrative and Themes
 The narrative foundation of the series centers on the 'soul-as-world' concept, where the internal state of existence is mirrored by the external geography. Themes of inherited collective memory are woven into the world-building, suggesting a history that transcends individual characters and influences the series' broader existential inquiry.
+
+## Chronology evidence
+
+The chronology grounds the setting in the literal premise that the world is the creator’s soul, with characters formed as impressions of contact with others. [Chronology 1, ¶1435](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=1435-1743) [Chronology 2, ¶1526](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=1526-1834)

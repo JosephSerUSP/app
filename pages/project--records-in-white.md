@@ -14,6 +14,8 @@ links:
   - target: Records in Blue
     relation: PREQUEL_TO
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Records in Blue.txt
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
@@ -22,6 +24,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled evidence from both June 2026 chronology variants.
   - date: '2026-07-05T21:53:46.309Z'
     source: PROJECT - Records in Blue.txt
     note: Tidied up article structure.
@@ -42,3 +47,7 @@ The game features a unique visual approach that experiments with deliberate dist
 
 ## Narrative and Themes
 The narrative follows an apprentice witch as she explores the familiar town locations featured in Records in Blue, providing players with a look at the history of the world 15 years prior to the events of the original game.
+
+## Chronology evidence
+
+ [Chronology 1, ¶30645](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30645-31218) [Chronology 2, ¶30686](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30686-31259)

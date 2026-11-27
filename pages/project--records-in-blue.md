@@ -20,6 +20,8 @@ links:
   - target: Heirukichi
     relation: COLLABORATOR
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Records in Blue.txt
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
@@ -28,6 +30,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled evidence from both June 2026 chronology variants.
   - date: '2026-07-05T21:53:34.159Z'
     source: PROJECT - Records in Blue.txt
     note: >-
@@ -54,3 +59,11 @@ Set on a mysterious island, the narrative focused on a cataclysmic history and t
 
 ## Notes
 The project remains a significant point of reflection for the author regarding the balance between ambitious world-building and the inclusion of intimate, personal themes. It stands as an example of the tension between commercial development and the creator's desire for personal expression, a struggle addressed more directly in later projects such as the Provolone series.
+
+## Chronology evidence
+
+The Queen commissions the investigation of an island struck by a cataclysm fifty years earlier. The design uses its dungeon cores to explore thanatophobia and how people live with the fear of losing loved ones. [Chronology 1, ¶28281](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=28281-28600) [Chronology 2, ¶28322](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=28322-28641) [Chronology 1, ¶28601](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=28601-28963) [Chronology 2, ¶28642](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=28642-29004)
+
+Alma’s party includes Shinta, an unnamed knight, and an unnamed pilgrim mercenary. [Chronology 1, ¶28964](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=28964-29481) [Chronology 2, ¶29005](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=29005-29522)
+
+Two proposed endings either use the cores to eradicate the monsters or have the antagonist seal both in a rift. A soul reunion can lead to a merge ending. [Chronology 1, ¶30108](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30108-30644) [Chronology 2, ¶30149](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30149-30685)
