@@ -168,4 +168,12 @@ The introductory narration frames the story through sadness, smiles, truth and l
 
 In Marina Manor, one event reports a faint sound in the distance. Another displays “Brother Destroyed. Slaughter Mode On” and a separate line suggesting a switch will open a door (`Map0025.lmu#ev0001–0002`).
 
+Elsewhere in the manor, bright roots look almost fairy-like, barriers weaken, and a locked gate calls for a key. One encounter tries to report hostility to Marina before starting a termination program. In the same event, Seraphine recognizes Morgana (`Map0027.lmu#ev0003,ev0008`, `Map0028.lmu#ev0002,ev0012`).
+
+After the vampire fight, Morgana finds a note signed by Marina Eargrave. It says Will returned home after Marina dealt with Miss Welma. Lisa reacts angrily and leaves. Seraphine remembers Lisa more clearly, worries about Will, and plans to take Morgana home for food. The room also lets the party keep or offer up the Collar of Anastasia and Ernest’s Pendant (`Map0026.lmu#ev0002,ev0004–0005`).
+
 The aerodome offers tickets to Santos for 300 pennies and Humaitá for 380. Will’s house also has an Ambrosia pickup (`Map0023.lmu#ev0007–0008`, `Map0017.lmu#ev0028`).
+
+### Coliseum tournament
+
+The Coliseum attendant offers the latest available rank or a manually selected bout. The menu labels its sequential mode bugged. Entering that mode costs an extra 100 Gil per battle (`Map0029.lmu#ev0002-p0001`).

@@ -134,3 +134,4 @@
 - 2026-11-27. DynRPG v0.4.1 b804508ac1 remains pending. Reviewed later house event pages and maps 13-16. Five added claims, 31 total. Resume at map 17.
 - 2026-11-27. Provolone DynRPG v0.4.1 b804508ac1 remains pending. Reviewed events on maps 17-21, added 11 claims (42 total). Finish the remainder of map 17 after event 23, then resume at map 22.
 - 2026-11-27. Provolone DynRPG v0.4.1 b804508ac1 remains pending. Completed the remainder of map 17 and maps 22-25. Added seven claims (49 total). Resume at map 26.
+- 2026-11-27. Provolone DynRPG v0.4.1 remains pending. Added nine claims from maps 26-29 (58 total). Resume at the remainder of the Coliseum map, after the entry fee in event 2.
