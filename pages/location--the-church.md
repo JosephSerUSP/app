@@ -10,6 +10,8 @@ tags:
   - faith
 links: []
 sources:
+  - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -17,6 +19,9 @@ canonicity: own-work
 role: null
 subtype: settlement
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:06.897Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
@@ -37,3 +42,15 @@ This location serves as the primary setting for the exploration of organized fai
 ## Notes
 
 The Church acts as a focal point for metaphysical inquiries, specifically regarding the collective consciousness of all existence and the perception of forces beyond the narrative.
+
+## Additional chronology evidence
+
+**Ruins of Provolone**
+
+A small church with friendly, unusual nuns introduces organized religion to the setting. [Chronology 1, ¶42199](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=42199-42332) [Chronology 2, ¶42231](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=42231-42364)
+
+The religion uses the Vai glyph ꕤ rotated 45 degrees. [Chronology 1, ¶42333](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=42333-42521) [Chronology 2, ¶42365](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=42365-42553)
+
+The Church teaches that everything shares one soul and one memory. [Chronology 1, ¶43671](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=43671-43740) [Chronology 2, ¶43703](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=43703-43772)
+
+The Church is aware of some mechanisms and of outside forces it cannot fully explain. [Chronology 1, ¶43800](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=43800-43987) [Chronology 2, ¶43832](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=43832-44019)

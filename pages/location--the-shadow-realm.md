@@ -10,6 +10,8 @@ tags:
   - interdimensional
 links: []
 sources:
+  - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - PROJECT - Resonate.txt
 status: unverified
 confidence: 60
@@ -17,6 +19,9 @@ canonicity: own-work
 role: null
 subtype: region
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:53:54.277Z'
     source: PROJECT - Resonate.txt
     note: Tidied up article structure.
@@ -37,3 +42,9 @@ The Shadow Realm is consistently cited as the primary access point for entities 
 
 ## Notes
 This location is fundamentally tethered to the existence of all other realms, as it cannot exist without the light sources that cast the shadows composing its landscape.
+
+## Additional chronology evidence
+
+**Resonate**
+
+Shadows from many realms converge here, connecting dimensions. Bell’s arc takes place here. [Chronology 1, ¶22537](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=22537-22652) [Chronology 2, ¶22582](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=22582-22697)

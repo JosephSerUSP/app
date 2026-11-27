@@ -39,3 +39,9 @@ The narrative foundation of the series centers on the 'soul-as-world' concept, w
 ## Chronology evidence
 
 The chronology grounds the setting in the literal premise that the world is the creator’s soul, with characters formed as impressions of contact with others. [Chronology 1, ¶1435](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=1435-1743) [Chronology 2, ¶1526](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=1526-1834)
+
+## Additional chronology evidence
+
+**Provolone Series**
+
+The Provolone world is the creator’s soul in literal cosmological terms. [Chronology 1, ¶90186](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=90186-90290) [Chronology 2, ¶90218](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=90218-90322)

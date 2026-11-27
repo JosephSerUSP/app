@@ -14,6 +14,8 @@ tags:
   - navigation
 links: []
 sources:
+  - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - PROJECT - Provolone.txt
 status: unverified
 confidence: 60
@@ -21,6 +23,9 @@ canonicity: own-work
 role: null
 subtype: settlement
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:04:47.250Z'
     source: PROJECT - Provolone.txt
     note: >-
@@ -43,3 +48,9 @@ The city is composed of several distinct and accessible zones, including a bustl
 Sao Vicente serves as a primary hub city in this project, acting as the player's central navigation point throughout the game.
 
 ## Notes
+
+## Additional chronology evidence
+
+**Provolone**
+
+São Vicente is reached by ferry and aerobus and includes the City Centre, Coliseum and Corpse Forest. [Chronology 1, ¶14710](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=14710-14846) [Chronology 2, ¶14777](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=14777-14913)

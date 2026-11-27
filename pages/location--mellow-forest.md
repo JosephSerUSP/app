@@ -9,6 +9,8 @@ tags:
   - location
 links: []
 sources:
+  - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - PROJECT - Provolone (AI Reorganized).txt
   - PROJECT - Provolone.txt
 status: unverified
@@ -17,6 +19,9 @@ canonicity: own-work
 role: null
 subtype: region
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:53:19.721Z'
     source: PROJECT - Provolone (AI Reorganized).txt
     note: Tidied up article structure.
@@ -42,3 +47,9 @@ This location serves as the primary setting for the rescue operation where Serap
 
 ## Notes
 There are no additional notes at this time.
+
+## Additional chronology evidence
+
+**Provolone**
+
+Mellow Forest lies north of Humaita and hides the kidnappers known as the Killers. [Chronology 1, ¶14847](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=14847-14973) [Chronology 2, ¶14914](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=14914-15040)

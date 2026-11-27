@@ -59,3 +59,6 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - **music video** (`f804f5b5fc`): Music Video uses stock MZ3D dungeon dialogue and default cast; does it contain a Jo-authored scene?
 
 - **Provolone ending** (Strangely You chronology 4c8672d8b0, §§2.2 and 2.6): §2.2 describes Lisa destroying the world as the complete ending. §2.6 calls that ending a non-canonical draft unreachable in the release. Which build and canon status should the wiki assign to the scene?
+- **Maria** (chronology §2.8): Is Wanedhu’s Laboratory keeper a variant of Silencio’s librarian, or should they have separate character pages?
+- **Gabriel** (chronology §2.9): Is Eir’s scholar friend in FRONTIER the same characterization currently indexed under Strangely You, and is either connected to Project Underground’s Gabrie?
+- **Provolone 3** (chronology §2.10): Which existing project page, if either, should own the canceled Fiel-led plan that the chronology says was absorbed into Strangely You?

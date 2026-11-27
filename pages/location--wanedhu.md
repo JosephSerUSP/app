@@ -13,6 +13,8 @@ tags:
   - safety-in-dread
 links: []
 sources:
+  - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -20,6 +22,9 @@ canonicity: own-work
 role: null
 subtype: settlement
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:18.852Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: >-
@@ -42,3 +47,9 @@ As the core hub for Project Underground, Wanedhu provides a safe, if unsettling,
 
 ## Notes
 None.
+
+## Additional chronology evidence
+
+**Project Underground**
+
+Wanedhu is an underground settlement built on a former research station above the Labyrinth. [Chronology 1, ¶61389](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=61389-62124) [Chronology 2, ¶61421](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=61421-62156)

@@ -21,6 +21,8 @@ links:
   - target: Silent Hill 2
     relation: INSPIRED_BY
 sources:
+  - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - Strangely_You — Game Design Document.docx
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
@@ -29,6 +31,9 @@ canonicity: own-work
 role: null
 subtype: philosophical-question
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:56:41.573Z'
     source: Strangely_You — Game Design Document.docx
     note: >-
@@ -54,3 +59,11 @@ Beyond identity, the concept functions as a mechanism of "frottage made flesh." 
 
 ## Notes
 The concept bridges the gap between metaphor and literal cosmology, framing the human experience as a process of constant impression and physicalized emotional residue.
+
+## Additional chronology evidence
+
+**Provolone Series**
+
+Souls leave textural impressions upon contact, and characters form from the residue. [Chronology 1, ¶90679](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=90679-90870) [Chronology 2, ¶90711](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=90711-90902)
+
+When contact is not renewed the imprint dims, with Liza and Will as examples. [Chronology 1, ¶90999](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=90999-91090) [Chronology 2, ¶91031](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=91031-91122)

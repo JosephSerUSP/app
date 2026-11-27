@@ -10,6 +10,8 @@ tags:
   - archetype
 links: []
 sources:
+  - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - PROJECT - Pray to Provolone.txt
 status: unverified
 confidence: 60
@@ -17,6 +19,9 @@ canonicity: own-work
 role: null
 subtype: systemic
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:53:03.201Z'
     source: PROJECT - Pray to Provolone.txt
     note: Tidied up article structure.
@@ -28,3 +33,13 @@ The M-Series represents a set of archetypal androids designed as manifestations 
 ## Notes
 
 The M-Series serves as a thematic design philosophy rather than a functional role, functioning as a narrative shorthand for exploring maternal archetypes through a mechanical, non-human lens.
+
+## Additional chronology evidence
+
+**Provolone Series**
+
+The series is characterized as motherly, robotic and benevolent. [Chronology 1, ¶94311](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=94311-94343) [Chronology 2, ¶94343](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=94343-94375)
+
+**Strangely You**
+
+The Lily Palace quest giver is identified as a confirmed carryover. [Chronology 1, ¶94405](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=94405-94469) [Chronology 2, ¶94437](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=94437-94501)

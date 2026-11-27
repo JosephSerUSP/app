@@ -10,6 +10,8 @@ tags:
   - dungeon
 links: []
 sources:
+  - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - PROJECT - Resonate.txt
 status: unverified
 confidence: 60
@@ -17,6 +19,9 @@ canonicity: own-work
 role: null
 subtype: dungeon
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:53:55.863Z'
     source: PROJECT - Resonate.txt
     note: Tidied up article structure.
@@ -39,3 +44,9 @@ These ruins serve as a recurring location within the setting, acting as a portal
 ## Notes
 
 The origins of the society that constructed these ruins remain entirely undocumented, leaving their historical purpose and eventual decline a subject of speculation.
+
+## Additional chronology evidence
+
+**Resonate**
+
+The cave-connected ruins host Monche’s arc and the final Lich King encounter. [Chronology 1, ¶22653](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=22653-22779) [Chronology 2, ¶22698](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=22698-22824)

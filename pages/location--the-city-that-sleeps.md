@@ -11,6 +11,8 @@ tags:
   - hub-area
 links: []
 sources:
+  - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - Strangely_You — Creative Chronology_1.docx
 status: flagged
 confidence: 40
@@ -18,6 +20,9 @@ canonicity: own-work
 role: null
 subtype: settlement
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:05:55.783Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
@@ -40,3 +45,9 @@ This location appears as a primary setting within the Ruins of Provolone project
 ## Notes
 
 The name 'Var23' is an internal variable designation used within the game's code; it is not a piece of in-universe lore or a cosmological mystery.
+
+## Additional chronology evidence
+
+**Ruins of Provolone**
+
+The chronology identifies Var23 as a code-level name for the City That Sleeps, which is how the location is named during play. [Chronology 1, ¶41201](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=41201-41538) [Chronology 2, ¶41233](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=41233-41570)

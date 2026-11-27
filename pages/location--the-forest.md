@@ -10,6 +10,8 @@ tags:
   - nature
 links: []
 sources:
+  - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - PROJECT - Resonate.txt
 status: unverified
 confidence: 60
@@ -17,6 +19,9 @@ canonicity: own-work
 role: null
 subtype: settlement
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:53:51.067Z'
     source: PROJECT - Resonate.txt
     note: Tidied up article structure.
@@ -34,3 +39,9 @@ As the heart of Resonate, The Forest is a sprawling and interconnected woodland 
 
 ### Resonate
 The Forest appears as the central hub location, serving as the main entry point for travel across the setting's realms.
+
+## Additional chronology evidence
+
+**Resonate**
+
+The Forest houses Anna and the Tree and serves as the hub. Dungeon crystals return the party there to restock. [Chronology 1, ¶22184](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=22184-22386) [Chronology 2, ¶22229](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=22229-22431)

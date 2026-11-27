@@ -13,6 +13,8 @@ tags:
   - barrier-removal
 links: []
 sources:
+  - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone 3 -Pray to Heart-.txt
 status: unverified
@@ -21,6 +23,9 @@ canonicity: own-work
 role: null
 subtype: systemic
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:53:04.699Z'
     source: 'PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to Heart-.txt'
     note: >-
@@ -36,3 +41,13 @@ In PROJECT - Provolone 3 -Pray to Heart-, the R-Series are organo-synth individu
 ## Notes
 
 The R-Series function as both a literal gameplay tool for navigation and a thematic representation of the author's past relationships, emphasizing their role as proxies tasked with pursuing an elusive, symbolic objective.
+
+## Additional chronology evidence
+
+**Provolone Series**
+
+Members can breach the world’s core and are unaware of their own nature. [Chronology 1, ¶94073](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=94073-94149) [Chronology 2, ¶94105](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=94105-94181)
+
+**Strangely You**
+
+The chronology leaves the R-Series status in Strangely You uncertain. [Chronology 1, ¶94221](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=94221-94301) [Chronology 2, ¶94253](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=94253-94333)

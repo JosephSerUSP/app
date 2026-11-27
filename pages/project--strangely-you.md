@@ -97,3 +97,9 @@ Strangely You explores the 'Frottage of the Soul'—the concept that identity an
 ## Chronology evidence
 
 The companion chronology traces the direct Provolone series, parallel projects, and their shared design and cosmological ideas. It retains the unified v0.31 Project Bible’s section numbers for stable cross-references. The GDD gives a condensed account of the cosmological framework. [Chronology 1, ¶132](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=132-605) [Chronology 2, ¶132](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=132-605) [Chronology 1, ¶879](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=879-1328) [Chronology 2, ¶970](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=970-1419) [Chronology 1, ¶606](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=606-878) [Chronology 2, ¶606](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=606-969)
+
+## Additional chronology evidence
+
+**Provolone 3**
+
+The chronology says the planned Provolone 3 was absorbed into Strangely You. [Chronology 1, ¶3162](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=3162-3256) [Chronology 2, ¶3253](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=3253-3347)

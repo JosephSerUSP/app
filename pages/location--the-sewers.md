@@ -10,6 +10,8 @@ tags:
   - non-linear-traversal
 links: []
 sources:
+  - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -17,6 +19,9 @@ canonicity: own-work
 role: null
 subtype: dungeon
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:08.487Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
@@ -40,3 +45,9 @@ The Sewers appear in Provolone as a foundational element of the world's geograph
 ## Notes
 
 The architecture of the tunnels is designed to function as a thematic and functional parallel to the subconscious, contrasting with the primary, surface-level traversal systems.
+
+## Additional chronology evidence
+
+**Ruins of Provolone**
+
+The sewers connect hidden areas and offer an alternative to keyword-based location unlocking. [Chronology 1, ¶44747](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=44747-44953) [Chronology 2, ¶44779](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=44779-44985)

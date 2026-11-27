@@ -1,0 +1,30 @@
+---
+id: 5f71fc71-3496-497f-b2d1-d4e69916309c
+type: location
+title: Rosenburg
+aliases: []
+projects:
+- Princess The King
+tags: []
+links: []
+sources:
+- https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+- https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
+status: unverified
+confidence: 60
+canonicity: own-work
+role: null
+subtype: null
+changelog:
+- date: '2026-11-27'
+  source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+  note: Created from both June 2026 chronology variants.
+createdAt: '2026-11-27'
+updatedAt: '2026-11-27'
+---
+
+# Rosenburg
+
+**Princess The King**
+
+Rosenburg is a province on another continent. [Chronology 1, ¶54213](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=54213-54269) [Chronology 2, ¶54245](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=54245-54301)
