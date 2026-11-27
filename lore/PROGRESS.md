@@ -84,3 +84,4 @@
 - Verified the reindex writes to a SQLite WAL while a reader remains connected. Run PRAGMA wal_checkpoint(FULL) after reindex and check the tracked database before committing.
 - 2026-11-27. Reconciled Goblin Prince and Kirin, including the in-game name Gbl. Prince and the Sleipnir origin of Kirin. Next: Mandrake and Red Dragon.
 - 2026-11-27. Reconciled Mandrake and Red Dragon, including their evolutions to Alraune and Salamander. Next: Titania and Grotesque.
+- 2026-11-27. Reconciled Titania and Grotesque, including their High Pixie and Gargoyle origins. Next: Blue Dragon and Gargoyle.
