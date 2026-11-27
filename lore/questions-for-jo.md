@@ -29,7 +29,7 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - **Crawling Quest** (`620e615987`): Crawling Quest has only a lock prompt in the sample and stock actors; is it an authored project?
 - **DUNGEON CRAWL** (`e573393314`): DUNGEON CRAWL shares Another Card title and actor initialization; is this a separate authored version?
 - **Dungeon Quest** (`77fcfdee99`): Dungeon Quest has a 37-map build with a scoring system, but no local authorship evidence; did you author it?
-- **EasyRPG RTP** (`53ea3eba49`): EasyRPG RTP folder contains a playable story titled Royal Thief Pratima; is it yours or a third-party sample?
+- **Royal Thief Pratima / Mana’s Story** (game `53ea3eba49`, outline `0d60465326`): Both name Mana and Jack from the EasyRPG RTP. Did you author either source, and does the outline belong to that game?
 - **GBCGB** (`92a41563b6`): GBCGB has custom Rebeca/Gomez/Sinthy/Barnes and battle-system comments; is there an authored project beyond the test?
 - **HallwaySim** (`0b3d8b2975`): HallwaySim has authored item-system comments and two maps; is this an authored design or a disposable test?
 - **Mystic Sunrise** (`7edb0520dd`): Mystic Sunrise has a custom Myra/Gideon cast plus ATB comments; is it an authored Forgotten Sunrise relative?
