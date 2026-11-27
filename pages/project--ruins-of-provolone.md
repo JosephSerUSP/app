@@ -44,6 +44,7 @@ links:
   - target: Morgana
     relation: FEATURES_CHARACTER
 sources:
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Provolone 2"
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
@@ -62,6 +63,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: "2026-11-27"
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Provolone 2"
+    note: Documented the separately archived Provolone 2 folder.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
     note: Reconciled Provolone chronology evidence.
@@ -123,3 +127,7 @@ In the opening guest-room scene, Seraphine guides the distressed Vessel to breat
 ## Provolone chronology evidence
 
 - **Ruins of Provolone**. The Seraphine’s House node offers Enter, About and Leave options. [Provolone chronology 2, ¶59267](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=59267-59331)
+
+## Surviving builds
+
+The RPG Maker 2003 folder titled *Provolone 2* contains one map, MAP0001, with no extracted dialogue or event comments (`RPG_RT.lmt#MapInfo1`, `Map0001.lmu`). Its battle database includes troop groups labeled Underworld, Ghost Town and Collisseum (`RPG_RT.ldb#Troop0075–0088`).
