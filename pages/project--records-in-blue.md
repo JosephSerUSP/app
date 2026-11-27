@@ -20,6 +20,7 @@ links:
   - target: Heirukichi
     relation: COLLABORATOR
 sources:
+  - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Records in Blue.txt
@@ -30,6 +31,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+    note: Reconciled June 28 project bible evidence.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled evidence from both June 2026 chronology variants.
@@ -67,3 +71,7 @@ The Queen commissions the investigation of an island struck by a cataclysm fifty
 Alma’s party includes Shinta, an unnamed knight, and an unnamed pilgrim mercenary. [Chronology 1, ¶28964](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=28964-29481) [Chronology 2, ¶29005](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=29005-29522)
 
 Two proposed endings either use the cores to eradicate the monsters or have the antagonist seal both in a rift. A soul reunion can lead to a merge ending. [Chronology 1, ¶30108](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30108-30644) [Chronology 2, ¶30149](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30149-30685)
+
+## June 28 bible evidence
+
+- **Records in Blue**. The early bible frames the Records projects through Japanese-Brazilian diaspora and community change after emigration. [June 28 bible v0.15, ¶8236](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=8236-8423)

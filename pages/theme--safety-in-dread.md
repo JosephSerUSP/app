@@ -18,6 +18,8 @@ links:
   - target: Dawn of the Dead
     relation: INSPIRED_BY
 sources:
+  - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+  - https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk
   - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
   - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
@@ -29,6 +31,9 @@ canonicity: own-work
 role: null
 subtype: central-theme
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+    note: Reconciled June 28 project bible evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
     note: Reconciled the two Strangely You GDD versions.
@@ -51,7 +56,7 @@ The design relies on the player understanding that the safety provided is not a 
 
 **Provolone Series**
 
-Cozy, sealed places grant real and potentially temporary refuge amid chaos, danger or grief. [Chronology 1, ¶94512](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=94512-94783) [Chronology 2, ¶94544](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=94544-94815)
+Cozy, sealed places grant real and potentially temporary refuge amid chaos, danger or grief. [Chronology 1, ¶94512](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=94512-94783) [June 28 bible v0.5, ¶20316](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=20316-20587) [June 28 bible v0.15, ¶43630](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=43630-43901) [Chronology 2, ¶94544](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=94544-94815)
 
 ## GDD evidence
 

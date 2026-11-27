@@ -29,6 +29,8 @@ links:
   - target: Flavio
     relation: PROXY_FOR
 sources:
+  - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+  - https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk
   - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
   - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
@@ -43,6 +45,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+    note: Reconciled June 28 project bible evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
     note: Reconciled the two Strangely You GDD versions.
@@ -101,8 +106,8 @@ Fiel’s flirtatious best friend is an R-Series figure. The proposed climax had 
 
 ### Strangely You
 
-- Coeur may carry over, with his role still to be determined. [GDD 2026-07-05, ¶8132](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=8132-8169) [GDD 2026-06-30, ¶8164](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=8164-8201)
+- Coeur may carry over, with his role still to be determined. [GDD 2026-07-05, ¶8132](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=8132-8169) [June 28 bible v0.5, ¶19908](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=19908-19945) [June 28 bible v0.15, ¶43222](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=43222-43259) [GDD 2026-06-30, ¶8164](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=8164-8201)
 
 ### Provolone 3
 
-- The canceled design has Coeur as Fiel’s R-Series friend who would attempt to kill Seraphine. [GDD 2026-07-05, ¶13525](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=13525-13611) [GDD 2026-06-30, ¶13557](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=13557-13643)
+- The canceled design has Coeur as Fiel’s R-Series friend who would attempt to kill Seraphine. [GDD 2026-07-05, ¶13525](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=13525-13611) [June 28 bible v0.5, ¶14358](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=14358-14444) [June 28 bible v0.15, ¶35015](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=35015-35101) [GDD 2026-06-30, ¶13557](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=13557-13643)

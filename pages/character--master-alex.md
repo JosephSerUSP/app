@@ -17,6 +17,7 @@ links:
   - target: Seraphine
     relation: PROVIDES_UPGRADES_TO
 sources:
+  - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Provolone (AI Reorganized).txt
@@ -28,6 +29,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+    note: Reconciled June 28 project bible evidence.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled project-scoped chronology evidence.
@@ -64,4 +68,4 @@ An NPC encountered in São Vicente who recognizes Seraphine's otherworldly natur
 
 **Provolone**
 
-The chronology tentatively identifies Alex as the Stats Master in São Vicente, trading raw materials for stat upgrades. [Chronology 1, ¶10697](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=10697-10964) [Chronology 2, ¶10764](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=10764-11031)
+The chronology tentatively identifies Alex as the Stats Master in São Vicente, trading raw materials for stat upgrades. [Chronology 1, ¶10697](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=10697-10964) [June 28 bible v0.15, ¶12879](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=12879-13146) [Chronology 2, ¶10764](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=10764-11031)

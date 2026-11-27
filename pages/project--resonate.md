@@ -45,6 +45,7 @@ links:
   - target: Wither
     relation: COMPARED_TO
 sources:
+  - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Resonate.txt
@@ -55,6 +56,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+    note: Reconciled June 28 project bible evidence.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled evidence from both June 2026 chronology variants.
@@ -98,3 +102,8 @@ Resonate acts as the foundational project for the creator's cosmological explora
 The chronology treats Resonate as a parallel work in the same creative lineage. Whether it shares a soul-world with Provolone remains open. [Chronology 1, ¶19841](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=19841-20178) [Chronology 2, ¶19886](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=19886-20223) [Chronology 1, ¶27343](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=27343-27669) [Chronology 2, ¶27388](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=27388-27714)
 
 A young adult cries herself to sleep. Bell, Agni, and Monche awaken in a forest and are guided by a warm voice to nurture a sapling. The chronology interprets their separate perspectives as facets of a single conflicted interior. [Chronology 1, ¶20188](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=20188-20599) [Chronology 2, ¶20233](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=20233-20644) [Chronology 1, ¶26927](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=26927-27342) [Chronology 2, ¶26972](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=26972-27387)
+
+## June 28 bible evidence
+
+- **Resonate**. The earlier design notes place the self-insert only in the opening and ending. [June 28 bible v0.15, ¶6973](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=6973-7063)
+- **Resonate**. Each child has a dedicated chapter, dungeon, and boss tied to growth. [June 28 bible v0.15, ¶7395](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=7395-7533)

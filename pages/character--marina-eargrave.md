@@ -24,6 +24,7 @@ links:
   - target: Will
     relation: ex-girlfriend
 sources:
+  - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Provolone (AI Reorganized).txt
@@ -35,6 +36,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+    note: Reconciled June 28 project bible evidence.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled project-scoped chronology evidence.
@@ -68,4 +72,4 @@ Will's eccentric ex-girlfriend who operates Marina Manor. She employs vampire mi
 
 **Provolone**
 
-Marina is Will’s ex-girlfriend and runs Marina Manor, where vampire minions provide security. [Chronology 1, ¶10448](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=10448-10696) [Chronology 2, ¶10515](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=10515-10763)
+Marina is Will’s ex-girlfriend and runs Marina Manor, where vampire minions provide security. [Chronology 1, ¶10448](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=10448-10696) [June 28 bible v0.15, ¶12630](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=12630-12878) [Chronology 2, ¶10515](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=10515-10763)

@@ -10,6 +10,8 @@ tags:
   - non-linear-traversal
 links: []
 sources:
+  - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+  - https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk
   - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
   - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
   - Strangely_You — Creative Chronology_1.docx
@@ -19,6 +21,9 @@ canonicity: own-work
 role: null
 subtype: dungeon
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+    note: Reconciled June 28 project bible evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
     note: Reconciled project-scoped chronology evidence.
@@ -50,4 +55,4 @@ The architecture of the tunnels is designed to function as a thematic and functi
 
 **Ruins of Provolone**
 
-The sewers connect hidden areas and offer an alternative to keyword-based location unlocking. [Chronology 1, ¶44747](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=44747-44953) [Chronology 2, ¶44779](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=44779-44985)
+The sewers connect hidden areas and offer an alternative to keyword-based location unlocking. [Chronology 1, ¶44747](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=44747-44953) [June 28 bible v0.5, ¶7350](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=7350-7556) [June 28 bible v0.15, ¶28007](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=28007-28213) [Chronology 2, ¶44779](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=44779-44985)

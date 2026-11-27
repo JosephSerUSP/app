@@ -8,6 +8,8 @@ projects:
 tags: []
 links: []
 sources:
+- https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+- https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk
 - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
 - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
 status: unverified
@@ -16,6 +18,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-27'
+  source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+  note: Reconciled June 28 project bible evidence.
 - date: '2026-11-27'
   source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
   note: Created from both June 2026 chronology variants.
@@ -27,6 +32,10 @@ updatedAt: '2026-11-27'
 
 **Ruins of Provolone**
 
-The cemetery has three unlabelled monuments with distinct descriptions. [Chronology 1, ¶38862](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=38862-38938) [Chronology 2, ¶38894](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=38894-38970)
+The cemetery has three unlabelled monuments with distinct descriptions. [Chronology 1, ¶38862](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=38862-38938) [June 28 bible v0.15, ¶22504](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=22504-22580) [Chronology 2, ¶38894](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=38894-38970)
 
-The Vessel meets diminished echoes of Will and Liza here. The chronology interprets them as fading soul-imprints. [Chronology 1, ¶40349](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=40349-40648) [Chronology 2, ¶40381](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=40381-40680)
+The Vessel meets diminished echoes of Will and Liza here. The chronology interprets them as fading soul-imprints. [Chronology 1, ¶40349](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=40349-40648) [June 28 bible v0.15, ¶23991](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=23991-24290) [Chronology 2, ¶40381](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=40381-40680)
+
+## June 28 bible evidence
+
+- **Ruins of Provolone**. The early bible describes the monuments as three registers of loss conveyed through candlelight. [June 28 bible v0.5, ¶4549](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=4549-4646)

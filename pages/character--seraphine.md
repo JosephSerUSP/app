@@ -102,6 +102,8 @@ links:
 - target: JosephSeraph
   relation: FACET_OF
 sources:
+- https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+- https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk
 - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
 - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
 - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
@@ -119,6 +121,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+- date: '2026-11-27'
+  source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+  note: Reconciled June 28 project bible evidence.
 - date: '2026-11-27'
   source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
   note: Reconciled the two Strangely You GDD versions.
@@ -175,23 +180,27 @@ Seraphine is a gender-reaffirmed self-insert of the creator. Her visual design i
 
 **Provolone**
 
-Seraphine wakes from a disjointed dream with amnesia at the opening. [Chronology 1, ¶8052](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=8052-8314) [Chronology 2, ¶8119](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=8119-8381)
+Seraphine wakes from a disjointed dream with amnesia at the opening. [Chronology 1, ¶8052](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=8052-8314) [June 28 bible v0.15, ¶10234](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=10234-10496) [Chronology 2, ¶8119](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=8119-8381)
 
-Seraphine knows the theory of soul magic. Lisa performs the Mellow Forest escape teleport. [Chronology 1, ¶8544](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=8544-8977) [Chronology 2, ¶8611](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=8611-9044)
+Seraphine knows the theory of soul magic. Lisa performs the Mellow Forest escape teleport. [Chronology 1, ¶8544](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=8544-8977) [June 28 bible v0.15, ¶10726](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=10726-11159) [Chronology 2, ¶8611](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=8611-9044)
 
-In the ending transcript discussed in the chronology, Seraphine drifts safely through the void. The scene’s release and canon status remain disputed on the Provolone project page. [Chronology 1, ¶13588](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=13588-13679) [Chronology 2, ¶13655](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=13655-13746)
+In the ending transcript discussed in the chronology, Seraphine drifts safely through the void. The scene’s release and canon status remain disputed on the Provolone project page. [Chronology 1, ¶13588](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=13588-13679) [June 28 bible v0.15, ¶15873](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=15873-15964) [Chronology 2, ¶13655](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=13655-13746)
 
 **Ruins of Provolone**
 
-Seraphine acts as a guide and caretaker, starting with a grounding exercise. [Chronology 1, ¶36528](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=36528-36743) [Chronology 2, ¶36560](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=36560-36775)
+Seraphine acts as a guide and caretaker, starting with a grounding exercise. [Chronology 1, ¶36528](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=36528-36743) [June 28 bible v0.15, ¶20170](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=20170-20385) [Chronology 2, ¶36560](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=36560-36775)
 
 **Provolone 3**
 
-Seraphine retreats toward the planet’s core and prays her form into Fiel. [Chronology 1, ¶89199](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89199-89341) [Chronology 2, ¶89231](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89231-89373)
+Seraphine retreats toward the planet’s core and prays her form into Fiel. [Chronology 1, ¶89199](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89199-89341) [June 28 bible v0.5, ¶7960](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=7960-8102) [June 28 bible v0.15, ¶28617](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=28617-28759) [Chronology 2, ¶89231](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89231-89373)
 
 ## GDD evidence
 
 ### Strangely You
 
-- Seraphine is a confirmed central character in Strangely You. [GDD 2026-07-05, ¶7723](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=7723-7752) [GDD 2026-06-30, ¶7755](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=7755-7784)
-- Seraphine’s presence is settled and its particulars are open. [GDD 2026-07-05, ¶11535](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=11535-11605) [GDD 2026-06-30, ¶11567](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=11567-11637)
+- Seraphine is a confirmed central character in Strangely You. [GDD 2026-07-05, ¶7723](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=7723-7752) [June 28 bible v0.5, ¶19503](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=19503-19532) [June 28 bible v0.15, ¶42817](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=42817-42846) [GDD 2026-06-30, ¶7755](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=7755-7784)
+- Seraphine’s presence is settled and its particulars are open. [GDD 2026-07-05, ¶11535](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=11535-11605) [June 28 bible v0.5, ¶13186](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=13186-13256) [June 28 bible v0.15, ¶33843](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=33843-33913) [GDD 2026-06-30, ¶11567](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=11567-11637)
+
+## June 28 bible evidence
+
+- **Ruins of Provolone**. In the Ruins of Provolone synopsis Seraphine takes the social lead for the mute Vessel. [June 28 bible v0.5, ¶3938](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=3938-4025)

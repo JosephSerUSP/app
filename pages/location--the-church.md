@@ -10,6 +10,8 @@ tags:
   - faith
 links: []
 sources:
+  - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+  - https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk
   - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
   - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
   - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
@@ -21,6 +23,9 @@ canonicity: own-work
 role: null
 subtype: settlement
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
+    note: Reconciled June 28 project bible evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
     note: Reconciled the two Strangely You GDD versions.
@@ -52,16 +57,16 @@ The Church acts as a focal point for metaphysical inquiries, specifically regard
 
 **Ruins of Provolone**
 
-A small church with friendly, unusual nuns introduces organized religion to the setting. [Chronology 1, ¶42199](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=42199-42332) [Chronology 2, ¶42231](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=42231-42364)
+A small church with friendly, unusual nuns introduces organized religion to the setting. [Chronology 1, ¶42199](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=42199-42332) [June 28 bible v0.5, ¶5915](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=5915-6048) [June 28 bible v0.15, ¶25459](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=25459-25592) [Chronology 2, ¶42231](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=42231-42364)
 
-The religion uses the Vai glyph ꕤ rotated 45 degrees. [Chronology 1, ¶42333](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=42333-42521) [Chronology 2, ¶42365](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=42365-42553)
+The religion uses the Vai glyph ꕤ rotated 45 degrees. [Chronology 1, ¶42333](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=42333-42521) [June 28 bible v0.5, ¶6049](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=6049-6273) [June 28 bible v0.15, ¶25593](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=25593-25781) [Chronology 2, ¶42365](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=42365-42553)
 
-The Church teaches that everything shares one soul and one memory. [Chronology 1, ¶43671](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=43671-43740) [Chronology 2, ¶43703](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=43703-43772)
+The Church teaches that everything shares one soul and one memory. [Chronology 1, ¶43671](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=43671-43740) [June 28 bible v0.5, ¶6274](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=6274-6343) [June 28 bible v0.15, ¶26931](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=26931-27000) [Chronology 2, ¶43703](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=43703-43772)
 
-The Church is aware of some mechanisms and of outside forces it cannot fully explain. [Chronology 1, ¶43800](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=43800-43987) [Chronology 2, ¶43832](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=43832-44019)
+The Church is aware of some mechanisms and of outside forces it cannot fully explain. [Chronology 1, ¶43800](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=43800-43987) [June 28 bible v0.5, ¶6403](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=6403-6590) [June 28 bible v0.15, ¶27060](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=27060-27247) [Chronology 2, ¶43832](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=43832-44019)
 
 ## GDD evidence
 
 ### Strangely You
 
-- The design carries forward the single-soul doctrine and the rotated ꕤ religion. [GDD 2026-07-05, ¶8010](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=8010-8069) [GDD 2026-06-30, ¶8042](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=8042-8101)
+- The design carries forward the single-soul doctrine and the rotated ꕤ religion. [GDD 2026-07-05, ¶8010](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=8010-8069) [June 28 bible v0.5, ¶19790](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=19790-19849) [June 28 bible v0.15, ¶43104](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=43104-43163) [GDD 2026-06-30, ¶8042](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=8042-8101)
