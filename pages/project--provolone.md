@@ -177,3 +177,9 @@ The aerodome offers tickets to Santos for 300 pennies and Humaitá for 380. Will
 ### Coliseum tournament
 
 The Coliseum attendant offers the latest available rank or a manually selected bout. The menu labels its sequential mode bugged. Entering that mode costs an extra 100 Gil per battle (`Map0029.lmu#ev0002-p0001`).
+
+Manual tournament selection allows ranks from zero through the current rank. The demo offers no way to unlock the Other modes (`Map0029.lmu#ev0002-p0001`). An aerodome vendor quotes 240 pennies for passage to São Vicente (`Map0030.lmu#ev0002-p0001`).
+
+### Corpse Forest rescue
+
+A voice in Corpse Forest warns the party against disturbing a resting place. Lisa finds Will, his captors demand the ransom, and the rescuers refuse. Will starts to pass out, so the group hurries back by teleportation despite an earlier warning about the spell. The boss room also lets the party keep or offer up the Blade of Beasts and Theorgia’s Earring (`Map0031.lmu#ev0031`, `Map0032.lmu#ev0001–0003`).
