@@ -65,3 +65,5 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - **Strangely You raising sim opening** (GDD §§7.1 and 7.6): Should the first encounter be a hatching scene, or should the creature already be alive when the player first sees it?
 - **Var23 display** (June 29 v0.31 bible and June 30 chronology): Which Ruins of Provolone demo/build, if any, shows the unresolved Var23 string in the graveyard NPC dialogue?
 - **BLEEDING BLOOD** (ideas source c89bcc53c8): Did you write this design and dialogue, or is this a reference copy? If it is shared work, which parts are yours?
+- **Ghosted** (b077d5bc14): Did you write the zodiac-party and dungeon outline, or is it a reference copy?
+- **Heroing** (3dbbb53d4a): Did you write the character designs in this copy, or should it be treated as a reference?
