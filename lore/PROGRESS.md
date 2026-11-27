@@ -75,3 +75,4 @@
 - 2026-11-27. Reconciled Undine and Diablos, including the Proteus evolution and the Diablos execution threshold. Proteus is still independently queued. Next: Kappa and queue.py next 5.
 - 2026-11-27. Reconciled the native Kappa and Firemane profiles. Kappa refers to the previously reconciled reversion rule. Next: Alraune and Nidhogg.
 - 2026-11-27. Reconciled Hichaukitoden Alraune and Nidhogg. Next: Cocoon and queue.py next 5.
+- 2026-11-27. Reconciled Cocoon and Leviathan, including the verified level-10 evolution from Cocoon to Notiluca. The Notiluca source remains independently queued. Next: Bahamut and queue.py next 5.
