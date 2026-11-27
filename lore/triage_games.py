@@ -20,7 +20,8 @@ import glob, json, os, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FLAGS = re.compile(r"(?i)(sample|template|tutorial|clean-project|rtp|jo version|final fantasy|saga1|mv3d|-master|vanilla|test|demo|maniacs|cbs|dbs|_dormant)")
+# Flags are hints to look closer, never verdicts: Jo makes fan games (Final Fantasy, SaGa) too.
+FLAGS = re.compile(r"(?i)(sample|template|tutorial|clean-project|rtp|jo version|final fantasy|saga|mv3d|-master|vanilla|test|demo|maniacs|cbs|dbs|_dormant)")
 
 
 def wiki_names():
