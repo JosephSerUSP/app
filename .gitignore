@@ -37,3 +37,7 @@ app/next-env.d.ts
 # sqlite transient files (index.sqlite itself is tracked)
 data/*.sqlite-wal
 data/*.sqlite-shm
+
+# local run logs (tunnel experiments)
+/app/*.log
+/app/localhostrun.txt

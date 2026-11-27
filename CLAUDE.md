@@ -8,7 +8,7 @@ SecondBrain is the private wiki for Jo’s game writing and creative research. I
 
 ## Run and verify
 
-From `app/`, use `npm run dev` to open the wiki and `npm run build` to verify app changes. Install dependencies as described in the README if needed. For page edits, parse the YAML with the app’s gray-matter dependency and check citations against the named sources. Gemini ingestion is a separate workflow that sends source material to a configured service.
+From `app/`, use `npm run dev` to open the wiki and `npm run build` to verify app changes. Install dependencies as described in the README if needed. For page edits, parse the YAML with the app’s gray-matter dependency and check citations against the named sources. Remote viewing (July 2026 experiment): `next.config.ts` allows `*.lhr.life`/`*.loca.lt` dev origins so `npm run dev -- -p 3001` can be reached through an `ssh -R 80:localhost:3001 nokey@localhost.run` tunnel. `app/stop_tunnel.ps1` / `app/tunnel_ttl.sh` kill the tunnel and server after 24 h. The tunnel URL is public and unauthenticated, and the wiki is private, so open one only when Jo asks. Gemini ingestion is a separate workflow that sends source material to a configured service.
 
 ## Lore queue (lore/)
 
