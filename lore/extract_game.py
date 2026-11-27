@@ -11,7 +11,7 @@ speaker from the preceding 101, choices (102), scrolling text (405) and comments
 claims can cite `<game>/data/Map012.json#ev5`.
 
 RPG Maker 2003/2000 (RPG_RT.ldb + Map*.lmu): binary LCF. Needs EasyRPG `lcf2xml`
-(liblcf tools) on PATH. If it is present, the .ldb/.lmu files are converted to XML
+(liblcf tools): on PATH, or MSYS2's C:/msys64/ucrt64/bin/lcf2xml.exe (installed 2026-11-27). If it is present, the .ldb/.lmu files are converted to XML
 in the cache and their strings are dumped the same way. If not, the script exits 3
 and the queue row should be set `blocked --note "needs lcf2xml"`.
 VX Ace/XP (.rvdata2/.rxdata, Ruby Marshal): not supported yet (exit 4).
@@ -21,6 +21,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 CACHE = HERE / "cache" / "games"
+# lcf2xml is installed from MSYS2 (pacman -S mingw-w64-ucrt-x86_64-liblcf), not on PATH.
+LCF2XML_FALLBACKS = ["C:/msys64/ucrt64/bin/lcf2xml.exe", "C:/msys64/mingw64/bin/lcf2xml.exe"]
 
 
 def load(p):
@@ -85,22 +87,57 @@ def extract_json(game: Path, out: list):
                     dump_commands(pg.get("list"), f'[{mp.stem} "{infos.get(mid, "")}" ev{ev["id"]} {ev.get("name", "")} p{pi}]', out)
 
 
+LCF_TEXT = {10110: "", 20110: "", 10140: "[choice] ", 20140: "[option] ", 12410: "[comment] ", 22410: "[comment] "}
+LCF_DB = [("Actor", ["name", "title"]), ("Class", ["name"]), ("Skill", ["name", "description"]),
+          ("Item", ["name", "description"]), ("Enemy", ["name"]), ("State", ["name"]), ("Troop", ["name"]),
+          ("Switch", ["name"]), ("Variable", ["name"])]
+
+
+def lcf_commands(parent, where, out):
+    for c in parent.iter("EventCommand"):
+        code = int(c.findtext("code") or 0)
+        if code in LCF_TEXT:
+            t = (c.findtext("string") or "").strip()
+            if t:
+                out.append(f"{where} {LCF_TEXT[code]}{t}")
+
+
 def extract_lcf(game: Path, out: list):
-    tool = shutil.which("lcf2xml")
+    import xml.etree.ElementTree as ET
+    tool = shutil.which("lcf2xml") or next((t for t in LCF2XML_FALLBACKS if Path(t).exists()), None)
     if not tool:
         sys.exit(3)
     xml_dir = CACHE / (game.name + ".xml")
     xml_dir.mkdir(parents=True, exist_ok=True)
-    files = [game / "RPG_RT.ldb", game / "RPG_RT.lmt"] + sorted(game.glob("Map*.lmu"))
-    for f in files:
+    for f in [game / "RPG_RT.ldb", game / "RPG_RT.lmt"] + sorted(game.glob("Map*.lmu")):
         if f.exists():
             subprocess.run([tool, str(f)], cwd=xml_dir, capture_output=True)
-    for x in sorted(xml_dir.glob("*.*")):
-        text = x.read_text(encoding="utf-8", errors="replace")
-        for tag in ("name", "title", "description", "string"):
-            for v in re.findall(rf"<{tag}>([^<]+)</{tag}>", text):
-                if v.strip():
-                    out.append(f"[{x.stem} {tag}] {v.strip()}")
+    db = xml_dir / "RPG_RT.edb"
+    if db.exists():
+        root = ET.parse(db).getroot()
+        for tag, fields in LCF_DB:
+            out.append(f"## {tag}")
+            for e in root.iter(tag):
+                bits = [f"{k}={(e.findtext(k) or '').strip()}" for k in fields if (e.findtext(k) or "").strip()]
+                if bits:
+                    out.append(f"[{tag} {e.get('id')}] " + "; ".join(bits))
+        out.append("## Dialog")
+        for ce in root.iter("CommonEvent"):
+            lcf_commands(ce, f'[CE{ce.get("id")} "{(ce.findtext("name") or "").strip()}"]', out)
+        for tr in root.iter("Troop"):
+            lcf_commands(tr, f'[Troop{tr.get("id")} "{(tr.findtext("name") or "").strip()}"]', out)
+    names = {}
+    tree = xml_dir / "RPG_RT.emt"
+    if tree.exists():
+        for mi in ET.parse(tree).getroot().iter("MapInfo"):
+            names[int(mi.get("id"))] = (mi.findtext("name") or "").strip()
+        out.append("## Maps")
+        out.extend(f"[MapInfo {i}] {n}" for i, n in names.items())
+    for m in sorted(xml_dir.glob("Map*.emu")):
+        mid = int(re.sub(r"\D", "", m.stem) or 0)
+        for ev in ET.parse(m).getroot().iter("Event"):
+            for pg in ev.iter("EventPage"):
+                lcf_commands(pg, f'[{m.stem} "{names.get(mid, "")}" ev{ev.get("id")} {(ev.findtext("name") or "").strip()} p{pg.get("id")}]', out)
 
 
 def main(argv):

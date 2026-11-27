@@ -14,7 +14,7 @@ Evidence per game (no LLM, reads only small files):
 - path flags: words that suggest third party, template or test (sample, template,
   tutorial, clean-project, rtp, "JO VERSION" = Jo's edit of someone else's game,
   fan remakes of commercial games, _Dormant);
-- for RM2000/2003, map count and database size only (binary data needs lcf2xml).
+- for RM2000/2003, title and map count only (extract_game.py reads the binary data).
 """
 import glob, json, os, re
 from pathlib import Path
@@ -70,7 +70,7 @@ def main():
                 m = re.search(r"(?im)^GameTitle=(.*)$", ini.read_text(encoding="cp1252", errors="replace"))
                 title = m.group(1).strip() if m else ""
             maps = len(list(g.glob("Map*.lmu")))
-            dialog = comments = "needs lcf2xml"
+            dialog = comments = "extract to see"
         if title and title.lower() in names:
             hits += 1
         flags = ", ".join(sorted({f.lower() for f in FLAGS.findall(r["path"])}))
