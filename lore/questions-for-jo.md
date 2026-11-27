@@ -57,3 +57,5 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - **craze 2025** (`585d6de570`): Craze 2025 has a two-map custom actor setup; is it part of your CRAZEGAME project?
 - **halberd** (`e375f594a6`): Halberd has a custom Milder lead with early MZ3D sample dialogue; is there a Jo-authored layer?
 - **music video** (`f804f5b5fc`): Music Video uses stock MZ3D dungeon dialogue and default cast; does it contain a Jo-authored scene?
+
+- **Provolone ending** (Strangely You chronology 4c8672d8b0, §§2.2 and 2.6): §2.2 describes Lisa destroying the world as the complete ending. §2.6 calls that ending a non-canonical draft unreachable in the release. Which build and canon status should the wiki assign to the scene?

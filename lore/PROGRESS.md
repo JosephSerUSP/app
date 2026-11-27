@@ -18,3 +18,5 @@
 - 2026-11-27. Chronology 4c8672d8b0 now has 21 validated quotes through the opening of section 2.2, including Project ROSE and the 2013 Provolone cast. No wiki pages have been changed for this pending source. Resume at the first paragraph after index 10697, then proceed through the rest of section 2.2 and the later sections.
 
 - 2026-11-27. Chronology 4c8672d8b0 now has 43 checked claims. Provolone act sequence, ending, locations and mechanics, plus Resonate opening, character arcs, settings and cosmology are harvested. Next: section 2.4 at index 27674. Both 434-paragraph chronology variants differ in only one text paragraph (the introduction at index 606 in both). Reuse independently checked shared claims for 16244875d2 with that document’s own index ranges and cite its distinct introduction where relevant.
+
+- 2026-11-27. Chronology 4c8672d8b0 now has 58 checked claims through §§2.4–2.5 and the opening of §2.6. Continue at the §2.6 cast heading (index 35719). The source itself contradicts the release and canon status of the Provolone ending. Preserve both descriptions and the owner question when reconciling.
