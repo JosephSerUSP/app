@@ -71,3 +71,4 @@
 - 2026-11-27. Reconciled Hichaukitoden Cockatrice and Phoenix native unit records. Next: iconPalettes.json, then queue.py next 5.
 - 2026-11-27. Reconciled Moa and skipped the icon color palette. Next: Larva and Ghoul.
 - 2026-11-27. Reconciled Larva and Ghoul unit records, including the verified Larva-to-Crimson-Lord evolution. Next: Talos and queue.py next 5.
+- 2026-11-27. Reconciled Talos and Surtr from native unit definitions. The origin entries are scoped to their authored flavor. Next: Undine and Diablos.
