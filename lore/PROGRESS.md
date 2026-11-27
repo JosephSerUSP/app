@@ -80,3 +80,4 @@
 - 2026-11-27. Reconciled Notiluca and Fafnir. Cross-referenced Notiluca and the verified level-10 evolution from Cocoon. Next: Pandora and Salamander.
 - 2026-11-27. Reconciled Pandora and Salamander, including their catalyst lore. Next: Nightmare and queue.py next 5.
 - 2026-11-27. Reconciled Nightmare and Proteus, cross-referencing the verified level-10 Undine evolution. Next: Hyperion and Flauros.
+- 2026-11-27. Reconciled Hyperion and Flauros from the native unit definitions. Atlas has an item-cost promotion to Hyperion to reconcile with the Atlas source. Next: Goblin Prince and Kirin.
