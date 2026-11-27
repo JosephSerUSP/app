@@ -87,3 +87,4 @@
 - 2026-11-27. Reconciled Titania and Grotesque, including their High Pixie and Gargoyle origins. Next: Blue Dragon and Gargoyle.
 - 2026-11-27. Reconciled Blue Dragon and Gargoyle, including their native evolution rules for Leviathan and Grotesque. Next: Mimic and Lamia.
 - 2026-11-27. Reconciled Mimic and Lamia with their evolutions into Pandora and Lamia Queen. The Hichaukitoden Mimic unit has a project-qualified title to distinguish it from the Provolone mechanic. Next: Incubus and Green Dragon.
+- 2026-11-27. Reconciled Incubus and Green Dragon, including the item-cost evolution into Fafnir. Next: Goblin Thief and Atlas.
