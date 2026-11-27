@@ -23,6 +23,7 @@ links:
   - target: Devil Lord
     relation: FEATURES_CHARACTER
 sources:
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/PrincessKing"
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
@@ -35,6 +36,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: "2026-11-27"
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/PrincessKing"
+    note: Documented scenes and the roster from the surviving game build.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
     note: Reconciled Provolone chronology evidence.
@@ -61,6 +65,15 @@ The gameplay revolves around a turn-based 'Rule' system that allows the protagon
 
 ## Narrative and Themes
 The story follows Oswald and Princess as they navigate a series of tragic events, including a hostile takeover by 'The Order' and an eventual confrontation with the 'Devil Lord'. The narrative is defined by its focus on decaying environments and the tension between the protagonist's royal persona and the harsh reality of their surroundings.
+
+
+The surviving game build gives the royal persona a direct introduction: Princess says who she is in two events (`Map0002.lmu#ev0016–0017`). In the Bedroom, Lucia asks her to open letters that have sat for a week. Later, a voice in the Flee map urgently calls for Princess to leave (`Map0003.lmu#ev0001-p0001`, `Map0005.lmu#ev0014-p0001`). The map tree includes a Pasanadu sewer map (`RPG_RT.lmt#MapInfo8`).
+
+In Town2_2, dialogue attributed to actor 3, Zophia, addresses Princess as royalty, promises to tell her something, and offers her gifts in a separate event. A young man in Town2_3 thanks Princess for visiting (`Map0010.lmu#ev0001-p0001`, `#ev0006-p0001`, `Map0011.lmu#ev0001-p0001`).
+
+## Roster
+
+The build lists Princess, Oswald, Zophia, and Zack in the actor database (`RPG_RT.ldb#Actor0001–0004`).
 
 ## Chronology evidence
 
