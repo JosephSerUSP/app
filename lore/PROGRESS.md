@@ -112,3 +112,4 @@
 - 2026-11-27. Reconciled the Aquos roster and map list. Next eligible game: Forgotten Sunrise (46b4ebd9b5).
 - 2026-11-27. Reconciled the Forgotten Sunrise royal summons, relationship choices, and planned route. Next eligible game: Runtime Defenders (87365dd928).
 - 2026-11-27. Reconciled the Runtime Defenders actor profiles in a single roster. Next: queue.py next 5 --root games.
+- 2026-11-27. Reconciled Heaven's Door dialogue, map tree, actor roster and magic comments. Next: queue.py next 5 --root games.

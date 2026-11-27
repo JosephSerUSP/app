@@ -10,6 +10,7 @@ tags:
   - visual-focus
 links: []
 sources:
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Project_HeavensDoor_IGMC2017"
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
@@ -18,6 +19,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: "2026-11-27"
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Project_HeavensDoor_IGMC2017"
+    note: Reconciled the IGMC build dialogue, map tree and roster.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
     note: Reconciled Provolone chronology evidence.
@@ -27,16 +31,12 @@ changelog:
 createdAt: '2026-07-05T22:05:36.643Z'
 updatedAt: '2026-07-05T22:05:36.643Z'
 ---
-Heaven's Door is an entry for the 2017 Indie Game Maker Contest (IGMC) developed using RPG Maker 2003. The project is primarily recognized for its strong visual presentation.
+*Heaven’s Door* was an RPG Maker 2003 entry for the 2017 Indie Game Maker Contest. The [creative chronology](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=2528-2671) records *Heaven’s Gate* as its development name.
 
-## Gameplay and Mechanics The game features a limited scope in terms of its core gameplay mechanics.
+## Scenes and places
 
-## Narrative and Themes The storytelling within the project is intentionally sparse, focusing on a minimalist narrative delivery.
+In Intro 2, one speaker complains about the cold and wants to go to Midgard. Another says even the sunset feels different and there is no going back to the way things were (`Map0002.lmu#ev0008–0009`). A Kjata Temple event describes Freya’s fields as a place beyond mortal reach, while an intro event calls the fields home and recalls the stories written there (`Map0012.lmu#ev0001`, `Map0015.lmu#ev0001`). The map tree includes Ghysm Ruins, Kjata Temple, Path to Etheria, and Etheria’s Room (`RPG_RT.lmt#MapInfo3–17`).
 
-## Notes
+## Roster and magic
 
-While the project has a limited gameplay feel, it is often considered a more robust experience compared to the creator's later work, Ruins of Provolone.
-
-## Provolone chronology evidence
-
-- **Heaven's Door**. Heaven’s Door was an IGMC 2017 entry known in development as Heaven’s Gate. [Provolone chronology 2, ¶2528](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=2528-2671)
+The actor database lists Ashild, Sigrid, and Osmond (`RPG_RT.ldb#Actor0001–0003`). Separately, a magic-design comment assigns healing and protection to Bjorn, speed and disruption to Valtis, and variable or elemental attacks and support to Olvaerr (`RPG_RT.ldb#CE0100`).
