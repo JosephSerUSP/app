@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/project.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/quest.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/lore.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/progression.json'
@@ -17,6 +18,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/project.json'
+    note: Documented the development platform display names.
   - date: '2026-11-27'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/quest.json'
     note: Cited the default quest completion sequence.
@@ -59,3 +63,7 @@ The native progression data sets the next-level experience formula to `level * 1
 ## Quest completion
 
 The default quest completion flow processes requirement collection before granting rewards. (`flows/quest.json#/complete`).
+
+## Development titles
+
+The development manifest identifies the product and window title as Second Rite. Its Android display name is Second Gate. (`project.json#/productName`, `project.json#/windowTitle`, and `project.json#/android/displayName`).
