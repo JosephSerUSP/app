@@ -45,6 +45,13 @@ There are about 180 game projects. Some are **not Jo's**: third-party games Jo o
 - **Write articles, not evidence logs.** Several new pages stack one section per source ("Provolone chronology evidence", "GDD evidence", "Additional chronology evidence"). That grows with every source and reads badly. Merge facts into topic sections instead (Description, Appearances by project, Personality, Abilities & Mechanics, Design Notes, `## Per-project canon`), with inline citations. Keep a source-by-source list only in `sources` and the changelog. When you next touch an affected page, fold its source sections into topics.
 - New entity types (faction and others) are allowed. Tell Claude or Jo when you add one so the app gets a label.
 
+## Correction 2 (2026-11-27, Claude, after reviewing commits through 3bf8020)
+- **Stop making one page per game unit or monster from stat data.** Around 48 Hichaukitoden unit pages are mostly stat dumps (level, tier, raw item ids, "Role: None") with one line of flavor. Game data is lore only where it carries story: names, flavor and profile text, dialog, scenes, relationships, and evolution *as a story fact*.
+  - For rosters (monsters, units, items), write **one roster page per project** (for example `mechanic--hichaukitoden-roster` or a `## Roster` section on the project page) with one line each: name → flavor sentence, plus evolutions.
+  - Give an individual unit its own page only when several sources discuss it or it appears in dialog or scenes.
+  - Fold the existing unit pages into the roster when you next pass: archive them, log the change in `lore/renames.md`, keep the citations. Stats and ids stay in the game data; the wiki doesn't repeat them.
+- **Re-prioritize:** Jo's own games with dialog (`root: games`, own, pending) and Jo's writing (`secondbrain-raw`, `ideas`) come before more engine data (`hichaukitoden-native` maps, tilesets, atlases, fixtures). Use `queue.py next 5 --root games` / `--root secondbrain-raw`. Batch technical files (tilesets, atlases, geometry fixtures) and skip them quickly, with a one-word reason and no per-file commit.
+
 ## Hard rules
 - Edit pages directly as files. The app is a read-only viewer: never run its Gemini ingest, and never send lore to any outside API or model.
 - Never delete pages. Merges archive the old file in `pages/_archive/` and log it in `lore/renames.md`. Filenames are stable ids.
