@@ -67,3 +67,5 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - **BLEEDING BLOOD** (ideas source c89bcc53c8): Did you write this design and dialogue, or is this a reference copy? If it is shared work, which parts are yours?
 - **Ghosted** (b077d5bc14): Did you write the zodiac-party and dungeon outline, or is it a reference copy?
 - **Heroing** (3dbbb53d4a): Did you write the character designs in this copy, or should it be treated as a reference?
+- **Twelfth House** (e57fed3a3a): This copy shares Kacey, Aspen, Roc, and Jasmine with Ghosted. Are the two documents your work, a reference set, or a collaboration?
+- **Wampyr Gam / Menschwerdung** (9ad13e98fe): Who wrote this character and dialogue document, and which passages, if any, are yours?
