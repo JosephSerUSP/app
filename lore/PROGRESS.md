@@ -127,3 +127,4 @@
 - 2026-11-27. Completed Ruins of Provolone 49ba7d50d9. Reviewed maps 44-61, common events and database, bringing this source to 50 claims. Next: queue.py next 5 --root games.
 - 2026-11-27. Reconciled SecretStep game data on the Secret Step project page. Next: Provolone PSX (fb5fdbbe90).
 - 2026-11-27. Provolone PSX fb5fdbbe90 remains pending. Applied 13 claims from the extracted Courtesy dialogue and actor roster. Resume with the authored comments, remaining database, and exact claim locators before closing.
+- 2026-11-27. Completed Provolone PSX with 28 claims. Verified Courtesy event locators and applied named weapons and encounter roster. Scene comments encode rendering and timing. Next: Provolone DynRPG v0.4.1 (b804508ac1).

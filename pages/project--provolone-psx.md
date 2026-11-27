@@ -43,3 +43,9 @@ updatedAt: '2026-11-27'
 - **Renée**. Red Mage, trained in swordplay, restorative magic and elemental spells (`Actors.json#1`).
 - **Knife**. Outlaw Diva, also called the Violet Scourge, a dual-dagger trickster duelist (`Actors.json#2`).
 - **Seraphine**. Red Mage with the same profile as Renée in this build (`Actors.json#3`).
+
+## Equipment and Courtesy encounters
+
+**Sovereign's Shame**. Knife’s main-gauche parrying dagger has a teal-glowing aether blade (`Weapons.json#48`). **Coup de Grâce**. Knife’s crimson-lacquered push dagger is built for precision strikes (`Weapons.json#49`).
+
+Courtesy’s encounter roster lists Red Stylus, Copyist, Revision Arm, Echo Printer, Gift Hand, Lullaby Printer, The Usher, Either & Or, The Proofreader, The Understudy, Yours Truly, Red Seal A, and Blue Seal B (`Enemies.json#11–23`).
