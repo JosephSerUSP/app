@@ -1,0 +1,56 @@
+---
+id: cd4b3415-b164-42d7-b6d9-c5c45fe9fade
+type: project
+title: MEMORIA
+aliases: []
+projects:
+- MEMORIA
+tags:
+- dungeon-crawler
+links: []
+sources:
+- V:/Projects/games/MEMORIA/data
+status: unverified
+confidence: 60
+canonicity: own-work
+role: null
+subtype: null
+changelog:
+- date: '2026-11-27'
+  source: V:/Projects/games/MEMORIA/data
+  note: Documented the current game build and the First Vault expedition.
+createdAt: '2026-11-27'
+updatedAt: '2026-11-27'
+---
+
+# MEMORIA
+
+In the current RPG Maker MZ game build, four explorers set out from Haven Refuge to retrieve the Vault Relic from the three-floor First Vault.
+
+## Haven Refuge
+
+- The Gate Warden points south to First Vault and directs explorers to the Sovereign or Sanctuary before departure. (`Map002.json#ev10`).
+- The Sovereign commissions the recovery of the Vault Relic and later records the party’s triumph in the Haven Chronicle. (`Map005.json#ev3`).
+- The Quartermaster provides expedition funds, then offers arms and tonics for the lower vaults. (`Map006.json#ev3`).
+- The Sanctuary Novice promises to bring fallen explorers back to the sanctuary rested and whole. (`Map007.json#ev4`).
+- The Vault Scout explains that attuning a Return Sigil on B1F or B3F links it to the Depths Warp Sigil beside him. (`Map002.json#ev8`).
+
+## First Vault
+
+- In the Outer Wards, a carved tablet explains that the lever beyond the northeast cistern opens the southwest armory. It also identifies cracked brickwork concealing an arcane armory. (`Map001.json#ev10`).
+- A Skeleton Guardian blocks the Spiral Descent. (`Map001.json#ev20`).
+- The Catacomb inscription places the Eastern Scriptorium beyond the Miasma Crossing and says the Archive Coven holds the key to the Inner Sanctum. (`Map003.json#ev2`).
+- The Hollow Magus challenges those who would claim the Inner Sanctum’s Brass Seal. (`Map003.json#ev7`).
+- The Sanctum Brass Key opens the sealed door. (`Map003.json#ev9`).
+- The Vault Warden rises from a gilded dais and bars the way. (`Map004.json#ev6`).
+- The Sanctum Reliquary yields the Vault Relic. (`Map004.json#ev7`).
+- The Triumphal Sigil returns the party to Haven Refuge. (`Map004.json#ev8`).
+
+## Roster
+
+- **Valerie** · Witch (`Actors.json#1`).
+- **Garrick** · Warring Merchant (`Actors.json#2`).
+- **Cedric** · Arcane Butler (`Actors.json#3`).
+- **Vane** · Cutthroat (`Actors.json#4`).
+
+The Guild Chronicler names four tactical roles: Ravager, Sentinel, Synergist, and Commando. Personal techniques include Vane’s Mug and Cedric’s Tea Service. (`Map005.json#ev4`).

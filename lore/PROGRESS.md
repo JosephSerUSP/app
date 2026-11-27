@@ -101,3 +101,4 @@
 - 2026-11-27. Reconciled First Doll from its LCF roster and map tree. The only extracted comment is technical EXP labeling. Next eligible narrative game: Provolone 2 (aa0efb40e4).
 - 2026-11-27. Reconciled the one-map Provolone 2 folder on Ruins of Provolone, scoped to the surviving build. Next eligible game: CungeonDrawler (9e3f52bca6).
 - 2026-11-27. Reconciled the CungeonDrawler roster and Communications Tower. Next eligible game: MEMORIA (791ee5da10).
+- 2026-11-27. Reconciled MEMORIA game data across the seven Haven and First Vault maps. The narrative is scoped to the current game build. Next: queue.py next 5 --root games.
