@@ -41,6 +41,9 @@ links:
   - target: Coeur
     relation: FRIEND
 sources:
+  - V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Actors.json
+  - V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Classes.json
+  - V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Weapons.json
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
@@ -60,6 +63,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: "2026-11-27"
+    source: V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Actors.json
+    note: Added the Ninth Intermission profile and role.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
     note: Reconciled Provolone chronology evidence.
@@ -113,6 +119,8 @@ Fiel specializes in the use of healing magic. He serves as a narrative proxy for
 Originally conceived for a tabletop campaign that never occurred, Fiel was later integrated into the Provolone series as a recurring vessel for the author's metaphysical explorations. His androgynous design and manufactured nature reinforce the series' focus on identity and the manifestation of the creator's inner psyche.
 
 ## Per-project canon
+
+In [[Provolone: The Ninth Intermission]], called Keeper of the Beat, Fiel treats melody as resistance to the schedule (`Actors.json#2`). Their class is Measurekeeper and their weapon is Rehearsal Key (`Classes.json#2`, `Weapons.json#2`).
 
 ### Chronology evidence
 

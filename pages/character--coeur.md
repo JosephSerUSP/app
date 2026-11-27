@@ -29,6 +29,9 @@ links:
   - target: Flavio
     relation: PROXY_FOR
 sources:
+  - V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Actors.json
+  - V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Classes.json
+  - V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Weapons.json
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
@@ -49,6 +52,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: "2026-11-27"
+    source: V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Actors.json
+    note: Added the Ninth Intermission profile and role.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
     note: Reconciled Provolone chronology evidence.
@@ -105,6 +111,8 @@ Coeur utilizes a versatile combat style that effectively incorporates both self-
 Coeur is based on the author's real-life friend, Flavio, who serves as his primary inspiration. His relationship with Fiel is designed to function as the emotional anchor of the games in which he appears.
 
 ## Per-project canon
+
+In [[Provolone: The Ninth Intermission]], called the Last Through the Door, Coeur stands where a promise might break (`Actors.json#3`). Their class is Doorwarden and their weapon is Doorline Blade (`Classes.json#3`, `Weapons.json#3`).
 
 ### Chronology evidence
 

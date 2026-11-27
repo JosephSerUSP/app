@@ -102,6 +102,9 @@ links:
 - target: JosephSeraph
   relation: FACET_OF
 sources:
+- V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Actors.json
+- V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Classes.json
+- V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Weapons.json
 - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
 - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
 - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
@@ -125,6 +128,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+- date: "2026-11-27"
+  source: V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Actors.json
+  note: Added the Ninth Intermission profile and role.
 - date: '2026-11-27'
   source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   note: Reconciled Provolone chronology evidence.
@@ -185,6 +191,8 @@ Seraphine possesses the ability to manifest characters through prayer and acts a
 Seraphine is a gender-reaffirmed self-insert of the creator. Her visual design in 'Ruins of Provolone' is a lineage-based echo, originating from an RPG Maker RTP stock character inspired by Rinoa Heartilly from Final Fantasy VIII. Her broader archetype was influenced by formative experiences watching Final Fantasy VII and Final Fantasy X, drawing inspiration from characters like Aerith and Yuna. Her development is closely tied to the author's later 'embraced softness' philosophy, which contrasts with the harsher identities found in other series characters like Rose.
 
 ## Per-project canon
+
+In [[Provolone: The Ninth Intermission]], called the Late Arrival, Seraphine takes impossible timetables personally (`Actors.json#1`). Their class is Intervalist and their weapon is Clockhand (`Classes.json#1`, `Weapons.json#1`).
 
 ### Chronology evidence
 
