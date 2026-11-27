@@ -72,3 +72,4 @@
 - 2026-11-27. Reconciled Moa and skipped the icon color palette. Next: Larva and Ghoul.
 - 2026-11-27. Reconciled Larva and Ghoul unit records, including the verified Larva-to-Crimson-Lord evolution. Next: Talos and queue.py next 5.
 - 2026-11-27. Reconciled Talos and Surtr from native unit definitions. The origin entries are scoped to their authored flavor. Next: Undine and Diablos.
+- 2026-11-27. Reconciled Undine and Diablos, including the Proteus evolution and the Diablos execution threshold. Proteus is still independently queued. Next: Kappa and queue.py next 5.
