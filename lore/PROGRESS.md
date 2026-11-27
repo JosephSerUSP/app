@@ -53,3 +53,4 @@
 - 2026-11-27. Reconciled Recurring.txt (275885f0df) as five project-unassigned concepts and skipped the Nobiax asset credit (61ba5cbd7f). Next: queue.py next 5 for Hichaukitoden project and scene data.
 - 2026-11-27. Reconciled Hichaukitoden project.json display names (9078e3275f) and skipped the scene index (332d6eb85f), which lists filenames only. Next: queue.py next 5.
 - 2026-11-27. Skipped the generic animation controller (3abd27edfd) and map 30 Gate Room fixture (7d48234047). Refreshed queue count was 365 before this batch. Next: maps/index.json and both SILENCIO/VISAGE Plot.txt copies.
+- 2026-11-27. Reconciled the byte-identical SILENCIO and VISAGE Plot.txt notes, with a ledger for each path and one draft opening on Silencio. Next: disposition the Hichaukitoden filename-only map index, then queue.py next 5.
