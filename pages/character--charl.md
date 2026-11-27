@@ -9,6 +9,7 @@ tags:
   - support-character
 links: []
 sources:
+  - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
@@ -18,6 +19,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+    note: Reconciled v0.31 project bible evidence.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled project-scoped chronology evidence.
@@ -41,4 +45,4 @@ In this project, Charl serves as the individual who first discovers Lazarus upon
 
 **Project Underground**
 
-Charl is the first to find and care for Lazarus. [Chronology 1, ¶60985](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=60985-61070) [Chronology 2, ¶61017](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=61017-61102)
+Charl is the first to find and care for Lazarus. [Chronology 1, ¶60985](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=60985-61070) [v0.31 bible 2026-06-30, ¶61353](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=61353-61438) [Chronology 2, ¶61017](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=61017-61102)

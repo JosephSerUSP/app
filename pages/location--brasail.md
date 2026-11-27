@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
 - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
 - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
 status: unverified
@@ -16,6 +17,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-27'
+  source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+  note: Reconciled v0.31 project bible evidence.
 - date: '2026-11-27'
   source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
   note: Created from both June 2026 chronology variants.
@@ -27,4 +31,4 @@ updatedAt: '2026-11-27'
 
 **FRONTIER: Mugen O Kieru Toki Uta**
 
-Brasail is a forest settlement with Wingfolk infrastructure high in the trees. [Chronology 1, ¶67734](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=67734-68163) [Chronology 2, ¶67766](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=67766-68195)
+Brasail is a forest settlement with Wingfolk infrastructure high in the trees. [Chronology 1, ¶67734](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=67734-68163) [v0.31 bible 2026-06-30, ¶68064](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=68064-68493) [Chronology 2, ¶67766](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=67766-68195)

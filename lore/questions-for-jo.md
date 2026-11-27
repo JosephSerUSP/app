@@ -63,3 +63,4 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - **Gabriel** (chronology §2.9): Is Eir’s scholar friend in FRONTIER the same characterization currently indexed under Strangely You, and is either connected to Project Underground’s Gabrie?
 - **Provolone 3** (chronology §2.10): Which existing project page, if either, should own the canceled Fiel-led plan that the chronology says was absorbed into Strangely You?
 - **Strangely You raising sim opening** (GDD §§7.1 and 7.6): Should the first encounter be a hatching scene, or should the creature already be alive when the player first sees it?
+- **Var23 display** (June 29 v0.31 bible and June 30 chronology): Which Ruins of Provolone demo/build, if any, shows the unresolved Var23 string in the graveyard NPC dialogue?

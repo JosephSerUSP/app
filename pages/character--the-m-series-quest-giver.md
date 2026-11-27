@@ -11,6 +11,8 @@ tags:
   - mother-archetype
 links: []
 sources:
+  - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+  - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
   - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
   - https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk
   - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
@@ -23,6 +25,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+    note: Reconciled v0.31 project bible evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
     note: Reconciled June 28 project bible evidence.
@@ -55,5 +60,5 @@ The M-Series was created as a commentary on the creator's personal relationship 
 
 ### Strangely You
 
-- The robotic, motherly quest giver presides over the Lily Palace. [GDD 2026-07-05, ¶13418](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=13418-13480) [June 28 bible v0.5, ¶14251](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=14251-14313) [June 28 bible v0.15, ¶34908](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=34908-34970) [GDD 2026-06-30, ¶13450](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=13450-13512)
-- The character’s name and expanded backstory remain open. [GDD 2026-07-05, ¶13481](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=13481-13512) [June 28 bible v0.5, ¶14314](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=14314-14345) [June 28 bible v0.15, ¶34971](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=34971-35002) [GDD 2026-06-30, ¶13513](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=13513-13544)
+- The robotic, motherly quest giver presides over the Lily Palace. [GDD 2026-07-05, ¶13418](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=13418-13480) [v0.31 bible 2026-06-30, ¶96927](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=96927-96989) [v0.31 bible 2026-06-29, ¶63015](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=63015-63077) [June 28 bible v0.5, ¶14251](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=14251-14313) [June 28 bible v0.15, ¶34908](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=34908-34970) [GDD 2026-06-30, ¶13450](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=13450-13512)
+- The character’s name and expanded backstory remain open. [GDD 2026-07-05, ¶13481](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=13481-13512) [v0.31 bible 2026-06-30, ¶96990](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=96990-97021) [v0.31 bible 2026-06-29, ¶63078](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=63078-63109) [June 28 bible v0.5, ¶14314](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=14314-14345) [June 28 bible v0.15, ¶34971](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=34971-35002) [GDD 2026-06-30, ¶13513](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=13513-13544)

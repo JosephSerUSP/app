@@ -13,6 +13,7 @@ tags:
   - home-limitations
 links: []
 sources:
+  - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
@@ -22,6 +23,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+    note: Reconciled v0.31 project bible evidence.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled project-scoped chronology evidence.
@@ -50,10 +54,14 @@ Neeno’s signature move is 'Sky Dive,' which is discovered at her home. The mov
 
 **FRONTIER: Mugen O Kieru Toki Uta**
 
-A wealthy 19-year-old Wingfolk heiress from Brasail becomes the third party member and is chosen as the Maiden. [Chronology 1, ¶73767](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=73767-74094) [Chronology 2, ¶73799](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=73799-74126)
+A wealthy 19-year-old Wingfolk heiress from Brasail becomes the third party member and is chosen as the Maiden. [Chronology 1, ¶73767](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=73767-74094) [v0.31 bible 2026-06-30, ¶74097](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=74097-74424) [Chronology 2, ¶73799](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=73799-74126)
 
-The planet chooses a suitable vessel, and the Maiden transformation occurs regardless of consent or ritual. [Chronology 1, ¶75260](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=75260-75791) [Chronology 2, ¶75292](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=75292-75823)
+The planet chooses a suitable vessel, and the Maiden transformation occurs regardless of consent or ritual. [Chronology 1, ¶75260](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=75260-75791) [v0.31 bible 2026-06-30, ¶75590](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=75590-76121) [Chronology 2, ¶75292](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=75292-75823)
 
-She joins with the lowest HP and later gains strong speed, magic and critical-damage potential. [Chronology 1, ¶75792](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=75792-76373) [Chronology 2, ¶75824](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=75824-76405)
+She joins with the lowest HP and later gains strong speed, magic and critical-damage potential. [Chronology 1, ¶75792](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=75792-76373) [v0.31 bible 2026-06-30, ¶76122](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=76122-76703) [Chronology 2, ¶75824](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=75824-76405)
 
-Sky Dive is found at her house and has variable damage with an indoor cap. [Chronology 1, ¶82915](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=82915-83105) [Chronology 2, ¶82947](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=82947-83137)
+Sky Dive is found at her house and has variable damage with an indoor cap. [Chronology 1, ¶82915](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=82915-83105) [v0.31 bible 2026-06-30, ¶83245](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=83245-83435) [Chronology 2, ¶82947](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=82947-83137)
+
+## v0.31 project bible evidence
+
+- **FRONTIER: Mugen O Kieru Toki Uta**. The bible tentatively relates Neeno’s forced transformation to Fate and inherited pre-texture as a thematic echo. [v0.31 bible 2026-06-30, ¶88165](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=88165-89197)

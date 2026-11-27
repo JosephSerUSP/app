@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
 - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
 - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
 status: unverified
@@ -16,6 +17,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-27'
+  source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+  note: Reconciled v0.31 project bible evidence.
 - date: '2026-11-27'
   source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
   note: Created from both June 2026 chronology variants.
@@ -27,4 +31,4 @@ updatedAt: '2026-11-27'
 
 **FRONTIER: Mugen O Kieru Toki Uta**
 
-The abandoned first Esper off-world settlement is the final world map and holds the last dungeon. [Chronology 1, ¶71283](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=71283-71769) [Chronology 2, ¶71315](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=71315-71801)
+The abandoned first Esper off-world settlement is the final world map and holds the last dungeon. [Chronology 1, ¶71283](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=71283-71769) [v0.31 bible 2026-06-30, ¶71613](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=71613-72099) [Chronology 2, ¶71315](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=71315-71801)

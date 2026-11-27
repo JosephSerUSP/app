@@ -45,6 +45,8 @@ links:
   - target: Wither
     relation: COMPARED_TO
 sources:
+  - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+  - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
   - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
@@ -56,6 +58,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+    note: Reconciled v0.31 project bible evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
     note: Reconciled June 28 project bible evidence.
@@ -99,9 +104,9 @@ Resonate acts as the foundational project for the creator's cosmological explora
 
 ## Chronology evidence
 
-The chronology treats Resonate as a parallel work in the same creative lineage. Whether it shares a soul-world with Provolone remains open. [Chronology 1, ¶19841](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=19841-20178) [Chronology 2, ¶19886](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=19886-20223) [Chronology 1, ¶27343](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=27343-27669) [Chronology 2, ¶27388](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=27388-27714)
+The chronology treats Resonate as a parallel work in the same creative lineage. Whether it shares a soul-world with Provolone remains open. [Chronology 1, ¶19841](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=19841-20178) [v0.31 bible 2026-06-30, ¶20347](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=20347-20684) [v0.31 bible 2026-06-29, ¶25644](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=25644-25981) [Chronology 2, ¶19886](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=19886-20223) [Chronology 1, ¶27343](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=27343-27669) [v0.31 bible 2026-06-30, ¶27849](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=27849-28175) [v0.31 bible 2026-06-29, ¶33146](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=33146-33472) [Chronology 2, ¶27388](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=27388-27714)
 
-A young adult cries herself to sleep. Bell, Agni, and Monche awaken in a forest and are guided by a warm voice to nurture a sapling. The chronology interprets their separate perspectives as facets of a single conflicted interior. [Chronology 1, ¶20188](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=20188-20599) [Chronology 2, ¶20233](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=20233-20644) [Chronology 1, ¶26927](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=26927-27342) [Chronology 2, ¶26972](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=26972-27387)
+A young adult cries herself to sleep. Bell, Agni, and Monche awaken in a forest and are guided by a warm voice to nurture a sapling. The chronology interprets their separate perspectives as facets of a single conflicted interior. [Chronology 1, ¶20188](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=20188-20599) [v0.31 bible 2026-06-30, ¶20694](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=20694-21105) [v0.31 bible 2026-06-29, ¶25991](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=25991-26402) [Chronology 2, ¶20233](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=20233-20644) [Chronology 1, ¶26927](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=26927-27342) [v0.31 bible 2026-06-30, ¶27433](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=27433-27848) [v0.31 bible 2026-06-29, ¶32730](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=32730-33145) [Chronology 2, ¶26972](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=26972-27387)
 
 ## June 28 bible evidence
 

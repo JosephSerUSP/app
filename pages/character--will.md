@@ -78,6 +78,8 @@ links:
   - target: Liza
     relation: ASSOCIATED_WITH
 sources:
+  - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+  - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
   - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
   - https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk
   - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
@@ -97,6 +99,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+    note: Reconciled v0.31 project bible evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
     note: Reconciled June 28 project bible evidence.
@@ -162,18 +167,18 @@ A character formed from soul contact. Like Liza, his textural presence in the wo
 
 **Ruins of Provolone**
 
-Will appears as a wandering soul at the graveyard and says he does not feel like himself. [Chronology 1, ¶36744](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=36744-36928) [June 28 bible v0.15, ¶20386](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=20386-20570) [Chronology 2, ¶36776](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=36776-36960)
+Will appears as a wandering soul at the graveyard and says he does not feel like himself. [Chronology 1, ¶36744](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=36744-36928) [v0.31 bible 2026-06-30, ¶37177](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=37177-37361) [v0.31 bible 2026-06-29, ¶42474](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=42474-42658) [June 28 bible v0.15, ¶20386](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=20386-20570) [Chronology 2, ¶36776](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=36776-36960)
 
 ## GDD evidence
 
 ### Provolone
 
-- Will is Liza’s boyfriend and is shown as flirtatious toward Seraphine. [GDD 2026-07-05, ¶12623](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12623-12711) [June 28 bible v0.5, ¶13848](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=13848-13936) [June 28 bible v0.15, ¶34505](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=34505-34593) [GDD 2026-06-30, ¶12655](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12655-12743)
+- Will is Liza’s boyfriend and is shown as flirtatious toward Seraphine. [GDD 2026-07-05, ¶12623](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12623-12711) [v0.31 bible 2026-06-30, ¶96158](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=96158-96246) [v0.31 bible 2026-06-29, ¶62246](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=62246-62334) [June 28 bible v0.5, ¶13848](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=13848-13936) [June 28 bible v0.15, ¶34505](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=34505-34593) [GDD 2026-06-30, ¶12655](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12655-12743)
 
 ### Ruins of Provolone
 
-- Will appears alongside Liza as a diminished echo in The City That Sleeps. [GDD 2026-07-05, ¶12712](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12712-12780) [June 28 bible v0.5, ¶13937](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=13937-14005) [June 28 bible v0.15, ¶34594](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=34594-34662) [GDD 2026-06-30, ¶12744](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12744-12812)
+- Will appears alongside Liza as a diminished echo in The City That Sleeps. [GDD 2026-07-05, ¶12712](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12712-12780) [v0.31 bible 2026-06-30, ¶96247](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=96247-96315) [v0.31 bible 2026-06-29, ¶62335](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=62335-62403) [June 28 bible v0.5, ¶13937](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=13937-14005) [June 28 bible v0.15, ¶34594](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=34594-34662) [GDD 2026-06-30, ¶12744](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12744-12812)
 
 ### Strangely You
 
-- Will’s projected role remains unsettled. [GDD 2026-07-05, ¶12781](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12781-12815) [June 28 bible v0.5, ¶13767](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=13767-13801) [June 28 bible v0.15, ¶34424](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=34424-34458) [GDD 2026-06-30, ¶12813](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12813-12847)
+- Will’s projected role remains unsettled. [GDD 2026-07-05, ¶12781](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=12781-12815) [v0.31 bible 2026-06-30, ¶96077](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=96077-96111) [v0.31 bible 2026-06-29, ¶62165](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=62165-62199) [June 28 bible v0.5, ¶13767](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=13767-13801) [June 28 bible v0.15, ¶34424](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=34424-34458) [GDD 2026-06-30, ¶12813](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=12813-12847)

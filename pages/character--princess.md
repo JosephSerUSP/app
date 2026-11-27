@@ -26,6 +26,7 @@ links:
   - target: Oswald
     relation: BONDED_WITH
 sources:
+  - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
@@ -37,6 +38,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+    note: Reconciled v0.31 project bible evidence.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled project-scoped chronology evidence.
@@ -79,6 +83,10 @@ Her character design is intended to serve as a commentary on identity and the tr
 
 **Princess The King**
 
-Princess is a self-proclaimed royal aligned with Free. Her Rule system modifies battlefield conditions. [Chronology 1, ¶52060](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=52060-52662) [Chronology 2, ¶52092](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=52092-52694)
+Princess is a self-proclaimed royal aligned with Free. Her Rule system modifies battlefield conditions. [Chronology 1, ¶52060](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=52060-52662) [v0.31 bible 2026-06-30, ¶52493](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=52493-53095) [Chronology 2, ¶52092](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=52092-52694)
 
 The chronology provisionally describes Princess as an othered echo of Seraphine, composed and caretaking but guarded and performative. [Chronology 1, ¶57450](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=57450-58047) [Chronology 2, ¶57482](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=57482-58079)
+
+## v0.31 project bible evidence
+
+- **Princess The King**. The tentative Seraphine parallel emphasizes the royal façade as guarded self-presentation. [v0.31 bible 2026-06-30, ¶57883](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=57883-58415)

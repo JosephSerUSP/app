@@ -15,6 +15,7 @@ links:
   - target: Gabrie
     relation: FEATURES_CHARACTER
 sources:
+  - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
@@ -24,6 +25,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+    note: Reconciled v0.31 project bible evidence.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
     note: Reconciled evidence from both June 2026 chronology variants.
@@ -45,14 +49,14 @@ The game's narrative centers on a trio of protagonists—Lazarus, Machina, and G
 
 ## Chronology evidence
 
-The chronology records the 2024 crawler as cancelled or on indefinite hiatus, with no confirmed cosmological tie to Provolone. [Chronology 1, ¶58647](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=58647-58865) [Chronology 2, ¶58679](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=58679-58897) [Chronology 1, ¶58866](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=58866-59507) [Chronology 2, ¶58898](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=58898-59539)
+The chronology records the 2024 crawler as cancelled or on indefinite hiatus, with no confirmed cosmological tie to Provolone. [Chronology 1, ¶58647](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=58647-58865) [v0.31 bible 2026-06-30, ¶59015](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=59015-59233) [Chronology 2, ¶58679](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=58679-58897) [Chronology 1, ¶58866](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=58866-59507) [v0.31 bible 2026-06-30, ¶59234](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=59234-59875) [Chronology 2, ¶58898](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=58898-59539)
 
-Lazarus wakes in Wanedhu and finds Machina under attack in the Labyrinth. A masked warrior saves both during their next descent and identifies herself as Gabrie back in town. Gladys and Maxime normally guard the Labyrinth entrance. [Chronology 1, ¶59517](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=59517-60189) [Chronology 2, ¶59549](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=59549-60221) [Chronology 1, ¶61270](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=61270-61357) [Chronology 2, ¶61302](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=61302-61389)
+Lazarus wakes in Wanedhu and finds Machina under attack in the Labyrinth. A masked warrior saves both during their next descent and identifies herself as Gabrie back in town. Gladys and Maxime normally guard the Labyrinth entrance. [Chronology 1, ¶59517](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=59517-60189) [v0.31 bible 2026-06-30, ¶59885](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=59885-60557) [Chronology 2, ¶59549](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=59549-60221) [Chronology 1, ¶61270](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=61270-61357) [v0.31 bible 2026-06-30, ¶61638](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=61638-61725) [Chronology 2, ¶61302](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=61302-61389)
 
 ## Additional chronology evidence
 
 **Project Underground**
 
-The dungeon crawler is set in a labyrinth beneath the underground settlement of Wanedhu. [Chronology 1, ¶2712](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=2712-2910) [Chronology 2, ¶2803](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=2803-3001)
+The dungeon crawler is set in a labyrinth beneath the underground settlement of Wanedhu. [Chronology 1, ¶2712](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=2712-2910) [v0.31 bible 2026-06-30, ¶3264](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=3264-3462) [Chronology 2, ¶2803](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=2803-3001)
 
-In the underground settlement of Wanedhu, the chronology names Maria as the keeper of the Laboratory. [Chronology 1, ¶61234](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=61234-61269) [Chronology 2, ¶61266](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=61266-61301)
+In the underground settlement of Wanedhu, the chronology names Maria as the keeper of the Laboratory. [Chronology 1, ¶61234](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=61234-61269) [v0.31 bible 2026-06-30, ¶61602](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=61602-61637) [Chronology 2, ¶61266](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=61266-61301)

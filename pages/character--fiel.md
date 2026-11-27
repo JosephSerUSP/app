@@ -41,6 +41,8 @@ links:
   - target: Coeur
     relation: FRIEND
 sources:
+  - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+  - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
   - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
   - https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk
   - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
@@ -57,6 +59,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+    note: Reconciled v0.31 project bible evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
     note: Reconciled June 28 project bible evidence.
@@ -109,10 +114,10 @@ Originally conceived for a tabletop campaign that never occurred, Fiel was later
 
 **Provolone 3**
 
-In the standalone plan, sixteen-year-old Fiel is unaware he is a re-embodiment of Seraphine. [Chronology 1, ¶89099](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89099-89198) [June 28 bible v0.5, ¶7860](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=7860-7959) [June 28 bible v0.15, ¶28517](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=28517-28616) [Chronology 2, ¶89131](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89131-89230)
+In the standalone plan, sixteen-year-old Fiel is unaware he is a re-embodiment of Seraphine. [Chronology 1, ¶89099](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89099-89198) [v0.31 bible 2026-06-30, ¶89368](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=89368-89467) [v0.31 bible 2026-06-29, ¶55456](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=55456-55555) [June 28 bible v0.5, ¶7860](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=7860-7959) [June 28 bible v0.15, ¶28517](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=28517-28616) [Chronology 2, ¶89131](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89131-89230)
 
 ## GDD evidence
 
 ### Strangely You
 
-- Fiel’s carryover is possible, with his role unresolved. [GDD 2026-07-05, ¶8095](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=8095-8131) [June 28 bible v0.5, ¶19871](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=19871-19907) [June 28 bible v0.15, ¶43185](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=43185-43221) [GDD 2026-06-30, ¶8127](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=8127-8163)
+- Fiel’s carryover is possible, with his role unresolved. [GDD 2026-07-05, ¶8095](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=8095-8131) [v0.31 bible 2026-06-30, ¶107401](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=107401-107437) [v0.31 bible 2026-06-29, ¶73488](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=73488-73524) [June 28 bible v0.5, ¶19871](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=19871-19907) [June 28 bible v0.15, ¶43185](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=43185-43221) [GDD 2026-06-30, ¶8127](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=8127-8163)

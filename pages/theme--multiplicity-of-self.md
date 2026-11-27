@@ -8,6 +8,8 @@ projects:
 tags: []
 links: []
 sources:
+- https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+- https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
 - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
 - https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk
 - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
@@ -20,6 +22,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-27'
+  source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+  note: Reconciled v0.31 project bible evidence.
 - date: '2026-11-27'
   source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
   note: Reconciled June 28 project bible evidence.
@@ -37,7 +42,7 @@ updatedAt: '2026-11-27'
 
 **Provolone Series**
 
-Identity is relational and distributed through the versions of ourselves that live within others. [Chronology 1, ¶93176](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=93176-93257) [June 28 bible v0.5, ¶11563](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=11563-11644) [June 28 bible v0.15, ¶32220](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=32220-32301) [Chronology 2, ¶93208](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=93208-93289)
+Identity is relational and distributed through the versions of ourselves that live within others. [Chronology 1, ¶93176](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=93176-93257) [v0.31 bible 2026-06-30, ¶93445](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=93445-93526) [v0.31 bible 2026-06-29, ¶59533](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=59533-59614) [June 28 bible v0.5, ¶11563](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=11563-11644) [June 28 bible v0.15, ¶32220](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=32220-32301) [Chronology 2, ¶93208](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=93208-93289)
 
 ## GDD evidence
 

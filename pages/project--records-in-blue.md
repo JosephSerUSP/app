@@ -20,6 +20,8 @@ links:
   - target: Heirukichi
     relation: COLLABORATOR
 sources:
+  - https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+  - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
   - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
@@ -31,6 +33,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4
+    note: Reconciled v0.31 project bible evidence.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
     note: Reconciled June 28 project bible evidence.
@@ -66,11 +71,11 @@ The project remains a significant point of reflection for the author regarding t
 
 ## Chronology evidence
 
-The Queen commissions the investigation of an island struck by a cataclysm fifty years earlier. The design uses its dungeon cores to explore thanatophobia and how people live with the fear of losing loved ones. [Chronology 1, ¶28281](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=28281-28600) [Chronology 2, ¶28322](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=28322-28641) [Chronology 1, ¶28601](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=28601-28963) [Chronology 2, ¶28642](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=28642-29004)
+The Queen commissions the investigation of an island struck by a cataclysm fifty years earlier. The design uses its dungeon cores to explore thanatophobia and how people live with the fear of losing loved ones. [Chronology 1, ¶28281](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=28281-28600) [v0.31 bible 2026-06-30, ¶28783](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=28783-29102) [v0.31 bible 2026-06-29, ¶34080](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=34080-34399) [Chronology 2, ¶28322](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=28322-28641) [Chronology 1, ¶28601](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=28601-28963) [v0.31 bible 2026-06-30, ¶29103](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=29103-29465) [v0.31 bible 2026-06-29, ¶34400](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=34400-34762) [Chronology 2, ¶28642](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=28642-29004)
 
 Alma’s party includes Shinta, an unnamed knight, and an unnamed pilgrim mercenary. [Chronology 1, ¶28964](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=28964-29481) [Chronology 2, ¶29005](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=29005-29522)
 
-Two proposed endings either use the cores to eradicate the monsters or have the antagonist seal both in a rift. A soul reunion can lead to a merge ending. [Chronology 1, ¶30108](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30108-30644) [Chronology 2, ¶30149](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30149-30685)
+Two proposed endings either use the cores to eradicate the monsters or have the antagonist seal both in a rift. A soul reunion can lead to a merge ending. [Chronology 1, ¶30108](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30108-30644) [v0.31 bible 2026-06-30, ¶30610](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=30610-31146) [v0.31 bible 2026-06-29, ¶35907](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=35907-36443) [Chronology 2, ¶30149](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30149-30685)
 
 ## June 28 bible evidence
 
