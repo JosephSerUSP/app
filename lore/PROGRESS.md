@@ -22,3 +22,5 @@
 - 2026-11-27. Chronology 4c8672d8b0 now has 58 checked claims through §§2.4–2.5 and the opening of §2.6. Continue at the §2.6 cast heading (index 35719). The source itself contradicts the release and canon status of the Provolone ending. Preserve both descriptions and the owner question when reconciling.
 
 - 2026-11-27. Chronology 4c8672d8b0 now has 76 source-checked claims through §2.6, including the Vessel’s opening scene, the graveyard echoes, Church doctrine and sewer navigation. Continue at §2.7 Princess The King (index 49662). The chronology remains pending until the full source is harvested and its claims applied.
+
+- 2026-11-27. Chronology 4c8672d8b0 now has 105 checked claims through §§2.7–2.8. Next: §2.9 FRONTIER, index 62803, then §2.10 and the cosmology/design sections. Preserve the tentative status of proposed endings, mechanics and relationships. No page reconciliation from this source has begun.
