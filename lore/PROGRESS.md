@@ -58,3 +58,4 @@
 - 2026-11-27. Skipped Hichaukitoden scenes/dialogue.json (975cea1d5f) and tilesets/town_002.json (9e82aa2c3c) after verifying their UI and atlas configurations contain no lore. Next: queue.py next 5, starting with town_003.json.
 - 2026-11-27. Reconciled the Secret Step premise (01f0e0d61c), documenting the fictional remake framing and untitled draft roster. Skipped the Town 003 atlas (05827b1827). Next: queue.py next 5.
 - 2026-11-27. Reconciled Song Ideas (tiny).txt (240e7ae9d5) as one source-scoped page for seven sketches. Skipped Hichaukitoden models.json (ebb3db15f3), which only maps assets and materials. Next: BARA.txt.
+- 2026-11-27. Indexed four unassigned CG scene premises from BARA.txt (4d82265617). Skipped the Town 001 atlas (62904a61bd). Next: Hichaukitoden maps 20 and 24.
