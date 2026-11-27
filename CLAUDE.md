@@ -14,6 +14,8 @@ From `app/`, use `npm run dev` to open the wiki and `npm run build` to verify ap
 
 `lore/queue.py` tracks every source about the lore (Raw/, the ideas folder `G:/Meu Drive/DOCUMENTS/idea`, Drive-root bibles, RPG Maker idea folders, game repo docs, Hichaukitoden). Its roots are in `lore/roots.json`. The `lore-reconcile` skill (`C:/Users/josep/.codex/skills/lore-reconcile/SKILL.md`) runs the harvest-then-reconcile loop. Claims go to `lore/claims/`, and open questions to `lore/questions-for-jo.md`. Verify with `python -X utf8 -B lore/queue.py stats`.
 
+**After editing pages:** run `python -X utf8 -B lore/lint.py` (it must report 0 errors; warnings are known ontology debt), then `cd app; npm run reindex`. That rebuilds `data/index.sqlite` from `pages/` without an LLM (`--no-embed` skips embeddings) and is idempotent. The app's search, chat and links only see edits made outside the app after a reindex. The app also exposes it as `POST /api/wiki/reindex`.
+
 ## Decisions and next work
 
 - Canon (Jo, 2026-11-27): there is one universe, scoped by project. Facts that conflict across projects are each canon in their own project (page section `## Per-project canon`). Within a project, Jo's own writing beats project docs, which beat derived text. At equal authority the newest source wins by default, and the loser stays as "superseded" with a line in `lore/questions-for-jo.md`.
