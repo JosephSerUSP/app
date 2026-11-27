@@ -44,6 +44,7 @@ links:
   - target: Morgana
     relation: FEATURES_CHARACTER
 sources:
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Ruins of Provolone"
   - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Provolone 2"
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
@@ -63,6 +64,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: "2026-11-27"
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Ruins of Provolone"
+    note: Added world-map, tournament, and Room Beyond Time scenes.
   - date: "2026-11-27"
     source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Provolone 2"
     note: Documented the separately archived Provolone 2 folder.
@@ -131,3 +135,11 @@ In the opening guest-room scene, Seraphine guides the distressed Vessel to breat
 ## Surviving builds
 
 The RPG Maker 2003 folder titled *Provolone 2* contains one map, MAP0001, with no extracted dialogue or event comments (`RPG_RT.lmt#MapInfo1`, `Map0001.lmu`). Its battle database includes troop groups labeled Underworld, Ghost Town and Collisseum (`RPG_RT.ldb#Troop0075–0088`).
+
+### Santos and the Coliseum
+
+The world-map event calls Santos the “Port of birth, love and pollution” (`Map0003.lmu#ev0003-p0001`). At the Coliseum, the attendant advertises ranked tournament battles and manual selection. The sequential mode is labeled bugged in its menu (`Map0007.lmu#ev0002-p0001`). The retained map Oldstuff repeats the potionsmaster introduction found in [[Dungeon Saint]] (`Map0001.lmu#ev0001-p0001`).
+
+### Room Beyond Time
+
+Liza questions her name and describes the connection between “me” and “I” as severed. Another speaker thinks the person they used to be is gone and that they have become You. A catlike voice feels lighter and wonders if that feels better. In another encounter, the visitor receives no answer because the soul is elsewhere (`Map0008.lmu#ev0001–0002`, `#ev0006`, `#ev0008`).
