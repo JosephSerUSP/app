@@ -122,3 +122,4 @@
 - 2026-11-27. Reconciled Emde Tritia under its existing own classification. Preserved the opening map and World of Continent event sequences separately. Next: SRPG (f5a9d984c2).
 - 2026-11-27. Reconciled SRPG and Diabolica as two builds titled Demon Tower: Steps Into Darkness. Preserved their shared story and Diabolica cooking and pickup additions. Next: Ruins of Provolone (49ba7d50d9).
 - 2026-11-27. Ruins of Provolone 49ba7d50d9 remains pending. Extracted 61 maps. Reviewed maps 1-8 and committed their first 7 claims and page updates. Resume at map 9 and review common events and database before closing this source.
+- 2026-11-27. Ruins of Provolone 49ba7d50d9 remains pending. Reviewed maps 9-26 and added 10 world-map claims (17 total). Resume at map 27, then review common events and the remaining database.

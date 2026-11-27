@@ -143,3 +143,9 @@ The world-map event calls Santos the “Port of birth, love and pollution” (`M
 ### Room Beyond Time
 
 Liza questions her name and describes the connection between “me” and “I” as severed. Another speaker thinks the person they used to be is gone and that they have become You. A catlike voice feels lighter and wonders if that feels better. In another encounter, the visitor receives no answer because the soul is elsewhere (`Map0008.lmu#ev0001–0002`, `#ev0006`, `#ev0008`).
+
+### World-map destinations
+
+The world-map descriptions call Mezarria Complex a long-abandoned cave system and Central Hospital a facility of unknown use. The Nascent Vein is said to have held the first flame (`Map0022.lmu#ev0005–0006`, `#ev0010`). Solace and Rimsala each use the same description of a quaint village in the middle of nowhere. The City That Sleeps uses the description “Rustle,” and another entry is labeled only with question marks (`RPG_RT.ldb#Actor0021–0023`, `Map0022.lmu#ev0003–0004`, `#ev0007–0008`).
+
+Seraphine’s House sits alone on a tiny island with a small boat. The Santa Maria and Santos entries reuse that About text, even though their destination labels are distinct (`Map0022.lmu#ev0009`, `#ev0011–0012`).
