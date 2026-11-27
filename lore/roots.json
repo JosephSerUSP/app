@@ -97,5 +97,20 @@
     }
   ],
   "exclude_regex": "(?i)/(work|proof|tmp|reports|contracts|studio|design-studies|fixtures?)/|-task\\.json$|report\\.json$",
-  "_doc_regex": "include_regex/exclude_regex match the forward-slash path."
+  "_doc_regex": "include_regex/exclude_regex match the forward-slash path.",
+  "game_roots": {
+    "_doc": "Game projects are queued as one row each (ext 'game'), found by engine markers. Harvest by running lore/extract_game.py <path> and reading the text dump: actors, database descriptions and every line of dialog. Shipped game text is Jo's own writing (authority 1) and is canon for that game's project context. Folders matching skip_regex are copies, tests or validation runs.",
+    "markers": [
+      "data/System.json",
+      "RPG_RT.ldb"
+    ],
+    "depth": 4,
+    "skip_regex": "(?i)(copia|copy|backup|validation-|/test$|/tmp|node_modules|/_archive|stage-test|editor-fixture|lean base project|/out/|-parked|-portable|/labs/|/dist/|/build/|/release/)",
+    "paths": [
+      "G:/Meu Drive/SeraphCircle - RPG Maker",
+      "V:/Projects/games",
+      "V:/Projects/testbeds/scenarios",
+      "D:/Antigravity"
+    ]
+  }
 }

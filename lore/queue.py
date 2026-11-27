@@ -142,6 +142,58 @@ def cmd_scan() -> None:
                     reopened += 1
             n += 1
         print(f"  {root['name']}: {n} files")
+    gr = cfg.get("game_roots")
+    if gr:
+        skip_g = re.compile(gr["skip_regex"])
+        ng = 0
+        for base in gr["paths"]:
+            b = Path(base)
+            if not b.exists():
+                print(f"  ! game root missing: {b}", file=sys.stderr)
+                continue
+            for dirpath, dirnames, _ in os.walk(b):
+                d = Path(dirpath)
+                if len(d.parts) - len(b.parts) >= gr["depth"] or skip_g.search(d.as_posix()):
+                    dirnames[:] = []
+                    if skip_g.search(d.as_posix()):
+                        continue
+                dirnames[:] = [n for n in dirnames if n not in ("node_modules", ".git", "img", "audio", "js", "movies", "effects", "fonts")]
+                marker = next((m for m in gr["markers"] if (d / m).exists()), None)
+                if not marker:
+                    continue
+                dirnames[:] = []
+                files = sorted((d / "data").glob("*.json")) if marker.endswith(".json") else [d / "RPG_RT.ldb"] + sorted(d.glob("Map*.lmu"))
+                h = hashlib.sha1("".join(f"{f.name}:{f.stat().st_size}:{int(f.stat().st_mtime)}" for f in files).encode()).hexdigest()[:16]
+                path = d.as_posix()
+                iid = hashlib.sha1(("game:" + path.lower()).encode()).hexdigest()[:10]
+                seen.add(iid)
+                engine = "rm2003" if marker == "RPG_RT.ldb" else "mz/mv"
+                row = items.get(iid)
+                if row is None:
+                    items[iid] = {"id": iid, "path": path, "root": "games", "authority": 1, "project": d.name,
+                                  "ext": "game", "engine": engine, "bytes": sum(f.stat().st_size for f in files),
+                                  "mtime": time.strftime("%Y-%m-%d", time.localtime(max(f.stat().st_mtime for f in files))),
+                                  "hash": h, "status": "pending", "harvested_hash": None, "note": ""}
+                    added += 1
+                elif row["hash"] != h:
+                    row["hash"] = h
+                    if row["status"] in ("harvested", "reconciled"):
+                        row["status"], row["note"] = "pending", "game data changed since harvest"
+                        reopened += 1
+                ng += 1
+        # Identical game data in two folders: keep the shortest path, skip the rest.
+        groups = {}
+        for r in items.values():
+            if r["ext"] == "game" and r["id"] in seen:
+                groups.setdefault(r["hash"], []).append(r)
+        dups = 0
+        for rows in groups.values():
+            rows.sort(key=lambda r: (len(r["path"]), r["path"]))
+            for r in rows[1:]:
+                if r["status"] == "pending":
+                    r["status"], r["note"] = "skipped", f"identical game data to {rows[0]['path']}"
+                    dups += 1
+        print(f"  games: {ng} projects ({dups} duplicates skipped)")
     gone = [i for i, r in items.items() if not r["path"].startswith("external:") and i not in seen and r["status"] != "skipped"]
     for i in gone:
         items[i]["status"] = "skipped"

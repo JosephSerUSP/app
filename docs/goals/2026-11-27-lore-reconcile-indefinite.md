@@ -1,0 +1,58 @@
+# Goal brief: reconcile every lore source into SecondBrain (indefinite, resumable)
+
+_doc: Paste-ready prompt for a long ChatGPT/Codex run (Goal mode), written 2026-11-27 by Claude for Jo. The run resumes after every quota reset until the queue is empty. All state lives in the repo, so any model or session can continue it. Jo keeps acceptance._
+
+---
+
+You are maintaining **SecondBrain**, Jo's private lore wiki at `V:/Projects/tools/SecondBrain`. Your goal is to work through **every** lore source Jo has (writing, ideas, bibles, and the games themselves: database, dialog, comments, cutscenes) and reconcile it into the wiki. Then keep going, session after session, until the queue is empty. Assume your quota will run out mid-task. Everything you need to resume is in the repo, so work in small, committed steps and never hold state only in the chat.
+
+## Start of every session (including after a quota reset)
+1. Read `CLAUDE.md` (repo root) and `C:/Users/josep/.codex/skills/lore-reconcile/SKILL.md`. Follow them; they override this brief where they are more specific.
+2. Read `lore/PROGRESS.md` (create it on first run). It holds your running notes: the current phase, the last source done, what's half-done, and your own lessons.
+3. `git status`: commit or finish anything a previous session left half-done before taking new work.
+4. `python -X utf8 -B lore/queue.py scan`, then `python -X utf8 -B lore/queue.py stats`.
+
+## The loop
+Repeat until no row is `pending`:
+1. `python -X utf8 -B lore/queue.py next 5`. Order: authority 1 first (Jo's own writing and Jo's games), smallest first. You may filter with `--root` or `--project`.
+2. **Harvest**, then **reconcile**, exactly as the skill says. Write claims to `lore/claims/<id>.jsonl` with a quote of 25 words or fewer and a precise locator. Merge into `pages/*.md` as files, then set the status.
+3. After every source or two: `python -X utf8 -B lore/lint.py` (must be **0 errors**), `cd app && npm run reindex`. Commit pages, claims, queue and PROGRESS.md together. The commit message names the sources.
+4. Update `lore/PROGRESS.md` before you run low on quota, not after.
+
+## Games (`root: games`, `ext: game`): triage first, then extract
+There are about 180 game projects. Many are **not Jo's**: third-party games Jo edited (for example "Paradise Blue … JO VERSION"), fan remakes, RTP samples, templates, tutorials and battle-system tests. Do not spend tokens reading those in full.
+1. **Triage pass (do it once, before any game extraction):** `python -X utf8 -B lore/triage_games.py` writes `lore/games-triage.md`. For each game the table gives the title, actor names, how many match existing wiki names, map/dialog/comment counts and path flags. Classify every game:
+   - **own**: Jo's original game or a Jo project. Evidence: actor or title matches wiki names, a known project name (Provolone, Records in Blue/White, Please Don't Cry, Love, Diary, Timeless City, Princess The King, Project ROSE, Heaven's Door, Ruins of Provolone, MAGE, Hichaukitoden, MEMORIA, Strangely You…), or real dialog in Jo's style. Keep it `pending`.
+   - **third-party / fan remake**: someone else's game, or a remake of a commercial game. Set `skipped --note "third-party: <evidence>"`. If Jo clearly added original material (the "JO VERSION" case), keep it pending but harvest **only** Jo's additions.
+   - **template / sample / tutorial / tech demo**: little or no dialog, battle or menu test, sample project. Set `skipped --note "no lore: <evidence>"`. Before skipping, still record the battle-system or tool name in PROGRESS.md if it looks like a named Jo system.
+   - **unsure**: add one line to `lore/questions-for-jo.md` and move on.
+   Record the classification in `lore/games-triage.md` (add a `class` column) and commit.
+2. **Extraction:** `python -X utf8 -B lore/extract_game.py "<game path>"` writes `lore/cache/games/<name>.txt` (gitignored). It contains the database (actor names, nicknames, profiles, notes, classes, skills, items, enemies, states), map names and **every** text command in maps, common events and troops, each with a locator such as `[Map012 "Inn" ev5 Name p0]`. Cite as `<game>/data/Map012.json#ev5`.
+   - **Comments (`[comment]`) are lore too.** Jo often writes lore, plans and character notes in comment commands. Ignore only purely technical comments (frame timings, plugin parameters).
+   - **Cutscenes are often undocumented anywhere else.** Read a map's dialog in event order as a scene. Record who is present, what happens and what is revealed as claims (attribute `scene`), with the map and event locator. Undocumented cutscenes are high-value: they are often the only source for a plot point.
+   - **Shipped game text is Jo's own writing (authority 1)** and is canon *for that game's project*. If it conflicts with a bible, both are kept per project (`## Per-project canon`). Within the same project, the newest source wins and the older fact is kept as "superseded" with a question line.
+   - Large games: harvest map by map; you may split one game across sessions. Record progress in PROGRESS.md ("Provolone 2: maps 1–40 done").
+3. **RPG Maker 2000/2003** (`engine: rm2003`, binary `RPG_RT.ldb`/`.lmu`): the extractor needs EasyRPG's `lcf2xml` on PATH and exits with code 3 without it. If it's missing, set those rows `blocked --note "needs lcf2xml"` and continue with everything else. Jo has been asked to install it. Re-check at the start of each session with `where lcf2xml`.
+
+## Other sources
+- `.gdoc` (the Drive-root bibles and chronologies): read with the Google Drive connector; the doc id is inside the `.gdoc` JSON. If you can't, set them blocked.
+- `.docx`: convert with pandoc or mammoth into `lore/cache/` (gitignored).
+- `external:` rows (Notion pages): read with the Notion connector.
+- New places you discover: add them to `lore/roots.json` and to `D:/Operations/StorageAudit/map-config.json` (the workspace map). Read `G:/Meu Drive/Catalog/MAP.md` before searching any disk.
+
+## Hard rules
+- Edit pages directly as files. The app is a read-only viewer: never run its Gemini ingest, and never send lore to any outside API or model.
+- Never delete pages. Merges archive the old file in `pages/_archive/` and log it in `lore/renames.md`. Filenames are stable ids.
+- Never edit sources (Jo's documents, game projects, other repos). They are read-only.
+- `real-person--*` pages: citations and merges only. Their content never goes to Notion, Slack or anywhere outside the repo.
+- Only Jo merges two entities that might be different people, decides canon in the same context, or classifies an unsure game. Those become one line each in `lore/questions-for-jo.md`.
+- Commit often, with the attribution your environment requires. Don't push or open PRs unless Jo asks.
+- Don't re-harvest a source whose hash hasn't changed. The queue tracks this.
+
+## Done
+The run is finished when `queue.py stats` shows no `pending` rows and every `blocked` row has a note saying what unblocks it. Then:
+- write `docs/wiki-audit/RECONCILE-RESULT.md`: sources by status, pages created and updated, merges, lint before/after, and the open questions;
+- update the Notion Agent Hub row "Lore & characters" (Current state, Waiting on Jo) if you have Notion access;
+- tell Jo, and keep a short `questions-for-jo.md` for Jo to answer in one sitting.
+
+Until then, after each quota reset, start again at "Start of every session".

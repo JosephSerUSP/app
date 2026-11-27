@@ -41,3 +41,4 @@ data/*.sqlite-shm
 # local run logs (tunnel experiments)
 /app/*.log
 /app/localhostrun.txt
+/lore/cache/
