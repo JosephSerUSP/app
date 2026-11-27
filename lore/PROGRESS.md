@@ -49,3 +49,4 @@
 - 2026-11-27. Closed the original Project Underground outline (2324840e62) after applying eight additional checked cast and setting citations. Next: queue.py next 5 for the small Hichaukitoden runtime files.
 
 - 2026-11-27 (Claude, from Jo): The Frozen World and MAGE under V:/Projects (and the D: MAGE copy) are remakes/studies of third-party games, so they are skipped. The 2003 MAGE/MAGE-b rows stay pending with a question for Jo.
+- 2026-11-27. Reconciled Hichaukitoden flows/quest.json (79bd841e2f) and skipped its keyboard-binding-only input.json (620829adc3). Next: queue.py next 5.

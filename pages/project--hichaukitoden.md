@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/quest.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/lore.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/progression.json'
 status: unverified
@@ -16,6 +17,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/quest.json'
+    note: Cited the default quest completion sequence.
   - date: '2026-11-23T01:09:47.839Z'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/lore.json'
     note: Indexed all three project lore records, with exact source locations.
@@ -51,3 +55,7 @@ Source revision: Hichaukitoden `774f6bcbd`, lore.json blob `4dca6670c4f8317acada
 ## Progression
 
 The native progression data sets the next-level experience formula to `level * 15` (`progression.json#/nextLevelExp`).
+
+## Quest completion
+
+The default quest completion flow processes requirement collection before granting rewards. (`flows/quest.json#/complete`).
