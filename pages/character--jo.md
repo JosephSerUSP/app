@@ -11,6 +11,7 @@ tags:
 - self-reflection
 links: []
 sources:
+- "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Please Don't Cry/RPG_RT.ldb"
 - PROJECT - Please Don't Cry.txt
 status: unverified
 confidence: 60
@@ -18,6 +19,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+- date: "2026-11-27"
+  source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Please Don't Cry/RPG_RT.ldb"
+  note: Reconciled the surviving RPG Maker 2003 build.
 - date: '2026-07-05T21:52:15.687Z'
   source: PROJECT - Please Don't Cry.txt
   note: Created from PROJECT - Please Don't Cry.txt.
@@ -35,4 +39,4 @@ Occupation: Student
 ## Appearances
 
 ### Please Don't Cry
-At the start of the game, the player navigates a character creation sequence to define Jo's perceived gender, height, and familial background, specifically choosing between 'Family of the Deceased' or 'Burden of Ignorance'.
+The opening asks about perceived gender, height and family background. In the surviving build's recap, Jo is perceived as a man, is of average height, and comes from the Deceased family, whose associated burden is Ignorance. Jo concludes there is no choice in the end and leaves for class (`RPG_RT.ldb#CE0001`).

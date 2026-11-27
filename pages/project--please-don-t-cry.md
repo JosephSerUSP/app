@@ -9,6 +9,7 @@ tags:
   - narrative-heavy
 links: []
 sources:
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Please Don't Cry/RPG_RT.ldb"
   - PROJECT - Please Don't Cry.txt
 status: unverified
 confidence: 60
@@ -16,18 +17,25 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: "2026-11-27"
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Please Don't Cry/RPG_RT.ldb"
+    note: Reconciled the surviving RPG Maker 2003 build.
   - date: '2026-07-05T21:52:17.966Z'
     source: PROJECT - Please Don't Cry.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T21:52:15.864Z'
 updatedAt: '2026-07-05T21:52:15.864Z'
 ---
-Please Don't Cry is an introspective project centered on a character creation process that directly influences the protagonist's identity and personal background. The experience invites players to engage with a narrative that blends exploration of student environments with choice-driven interactions. Through its unique approach to player agency, the work explores the intersection of individual history and the player's role in shaping the protagonist's development.
+*Please Don't Cry* opens with a student looking into a mirror. The player is prompted to assess the reflection and choose how others perceive the student, their relative height, and their family background. The sequence ends with Jo reflecting on how little choice there is before leaving for class (`RPG_RT.ldb#CE0001`).
 
-## Gameplay and Mechanics The gameplay is defined by its narrative-heavy, choice-based segments that allow players to influence the story's direction. Exploration is a key component, with players navigating specific, localized settings such as the Centre of Plastic Arts and the Dining Centre. These interactions are designed to reflect the protagonist's evolving identity throughout the experience.
+## Family backgrounds
 
-## Narrative and Themes The narrative focuses on the mundane aspects of student life, grounding its broader inquiries in the familiar routines of an academic environment. A primary theme throughout the project is the study of deterministic identity, questioning how much of a person's background is fixed versus how much can be defined by the choices made during the game.
+The creation prompt pairs Trade with Privilege of Class, Workers with Trials of the Land, Deceased with Burden of Ignorance, and Crown with Blessing of God (`RPG_RT.ldb#CE0001`).
 
-## Notes
+## Student life
 
-There is currently no notable public reception information available for this project.
+The location menu offers the Centre of Plastic Arts and the Dining Centre. At the arts centre, Jo hears conversation from inside the halls. At the dining centre, Jo eats alone. A separate common event looks up a speaker by variable and supplies a brief greeting (`RPG_RT.ldb#CE0002`, `#CE0003`).
+
+## Roster
+
+The actor database lists ????, Jo, Cesco, Tiffany, III, Luise, Phidro, Victoria, Bee, Maya, Edwards, Mel, Helen, Elena, Fran, Nando, Julio, and Wesley (`RPG_RT.ldb#Actor0001–0018`).
