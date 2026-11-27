@@ -87,6 +87,7 @@ export const TYPE_LABELS: Record<string, string> = {
   project: "Projects",
   location: "Locations",
   "real-person": "Real People",
+  work: "Inspirations (external works)",
   other: "Other",
 };
 

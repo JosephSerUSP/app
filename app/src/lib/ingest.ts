@@ -1,3 +1,4 @@
+import { assertWritable } from "./readonly";
 import fs from "fs";
 import path from "path";
 import crypto from "crypto";
@@ -142,6 +143,7 @@ export function getActiveOperation(): string | null {
 type Candidate = { tempId: string; sourceFile: string; entity: ExtractedEntity };
 
 export async function runIngestion(onLog?: (e: IngestLogEntry) => void): Promise<IngestLogEntry[]> {
+  assertWritable("runIngestion");
   const log: IngestLogEntry[] = [];
   const emit = (e: IngestLogEntry) => {
     log.push(e);
@@ -621,6 +623,7 @@ export async function backfillEmbeddings(onLog?: (e: IngestLogEntry) => void): P
 }
 
 export async function runReclassification(onLog?: (e: IngestLogEntry) => void): Promise<IngestLogEntry[]> {
+  assertWritable("runReclassification");
   const log: IngestLogEntry[] = [];
   const emit = (e: IngestLogEntry) => {
     log.push(e);
@@ -751,6 +754,7 @@ export async function runContinuityScan(onLog?: (e: IngestLogEntry) => void): Pr
 // to know the CODE changed, only that the files didn't, so it would otherwise skip everything
 // forever. Archived pages land in pages/_archive/, same convention as an archived merge source.
 export async function resetWiki(onLog?: (e: IngestLogEntry) => void): Promise<IngestLogEntry[]> {
+  assertWritable("wiki reset");
   const log: IngestLogEntry[] = [];
   const emit = (e: IngestLogEntry) => {
     log.push(e);

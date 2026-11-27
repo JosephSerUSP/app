@@ -85,3 +85,12 @@ app/ (viewer + chat + review UI)
 - Are `character--jo`, `character--josephseraph`, `real-person--jo`, `real-person--josephseraph` one person, two, or a persona plus characters?
 - Inspirations (Chrono Cross, Last Scenario, SaGa) as `work` pages: keep them in the wiki or drop them?
 - Is a structured `facts:` list worth it, or is prose with per-project sections enough?
+
+## Decisions (Jo, 2026-11-27): all four recommendations applied
+
+- **The app is a read-only viewer**: `app/src/lib/readonly.ts`.
+- **The Jo pages**: `Raw/PROJECT - Records in Blue.txt` shows "JO" answering the translator with the Innkeeper/Waitress/Cook concepts, so it is Jo. Three pages are merged into `real-person--josephseraph`. Victor and Seraphine are `FACET_OF` it, and `character--jo` stays fictional.
+- **Inspirations**: Chrono Cross, Last Scenario, Sunset over Imdahl, Diablo, Parasite Eve and Silent Hill 2 are now type `work`.
+- **Prose plus per-project canon**: the claims files are the structured record.
+
+Lint after these changes: 0 errors, 55 warnings (it was 75 at commit d31c1d1; this count no longer includes filename drift, which is now expected).

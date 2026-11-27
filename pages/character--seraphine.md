@@ -3,136 +3,133 @@ id: a6516b5e-8dc1-42b3-b842-9e9e1c708c0f
 type: character
 title: Seraphine
 aliases:
-  - Sephine
-  - the protagonist
-  - missy
-  - the vessel
-  - protagonist
+- Sephine
+- the protagonist
+- missy
+- the vessel
+- protagonist
 projects:
-  - Pray to Provolone
-  - Provolone
-  - Provolone 3 -Pray to Heart-
-  - Ruins of Provolone
-  - Strangely You
+- Pray to Provolone
+- Provolone
+- Provolone 3 -Pray to Heart-
+- Ruins of Provolone
+- Strangely You
 tags:
-  - manifestation
-  - undying
-  - amnesia
-  - protagonist
-  - observer
-  - mediator
-  - party-member
-  - adventurer
-  - outsider
-  - primal-figure
-  - mysterious
-  - central-narrative-node
-  - mentor-figure
-  - divine-intervention
-  - central-character
-  - enigmatic
-  - archetype
-  - self-insert
-  - sacred-selfhood
-  - sacred
-  - friendship
-  - narrative-lead
-  - struggling-artist
-  - memory-loss
-  - conflicted
-  - amnesia-plotline
-  - antagonist-potential
-  - companion
-  - amnesiac
-  - softness
-  - soul-magic-adept
-  - gender-reaffirmed
-  - healer
-  - fighter
-  - caretaker
-  - idealized-self
-  - npc
+- manifestation
+- undying
+- amnesia
+- protagonist
+- observer
+- mediator
+- party-member
+- adventurer
+- outsider
+- primal-figure
+- mysterious
+- central-narrative-node
+- mentor-figure
+- divine-intervention
+- central-character
+- enigmatic
+- archetype
+- self-insert
+- sacred-selfhood
+- sacred
+- friendship
+- narrative-lead
+- struggling-artist
+- memory-loss
+- conflicted
+- amnesia-plotline
+- antagonist-potential
+- companion
+- amnesiac
+- softness
+- soul-magic-adept
+- gender-reaffirmed
+- healer
+- fighter
+- caretaker
+- idealized-self
+- npc
 links:
-  - target: Fiel
-    relation: MANIFESTS
-  - target: Morgana
-    relation: COMPANION
-  - target: Lisa
-    relation: FRIEND
-  - target: Will
-    relation: COMPANION
-  - target: Will
-    relation: TRAVELS_WITH
-  - target: Fiel
-    relation: CREATED_BY
-  - target: Fiel
-    relation: MANIFESTED_BY
-  - target: God
-    relation: SUBJECT_TO
-  - target: Will
-    relation: CONFLICTS_WITH
-  - target: Protagonist
-    relation: CARES_FOR
-  - target: Aerith Gainsborough
-    relation: INSPIRED_BY
-  - target: Yuna
-    relation: INSPIRED_BY
-  - target: Fiel
-    relation: HISTORICAL_CONNECTION
-  - target: Fate
-    relation: RELATIONSHIP_UNRESOLVED
-  - target: Will
-    relation: ACQUAINTANCE
-  - target: Will
-    relation: SEARCHES_FOR
-  - target: Alex
-    relation: AIDED_BY
-  - target: Lisa
-    relation: CONCERNED_ABOUT
-  - target: Rose
-    relation: SUCCESSOR
-  - target: Lisa
-    relation: best-friend
-  - target: Morgana
-    relation: owner
-  - target: Rinoa Heartilly
-    relation: INSPIRED_BY
-  - target: Victor
-    relation: GUIDES
+- target: Fiel
+  relation: MANIFESTS
+- target: Morgana
+  relation: COMPANION
+- target: Lisa
+  relation: FRIEND
+- target: Will
+  relation: COMPANION
+- target: Will
+  relation: TRAVELS_WITH
+- target: Fiel
+  relation: CREATED_BY
+- target: Fiel
+  relation: MANIFESTED_BY
+- target: God
+  relation: SUBJECT_TO
+- target: Will
+  relation: CONFLICTS_WITH
+- target: Protagonist
+  relation: CARES_FOR
+- target: Aerith Gainsborough
+  relation: INSPIRED_BY
+- target: Yuna
+  relation: INSPIRED_BY
+- target: Fiel
+  relation: HISTORICAL_CONNECTION
+- target: Fate
+  relation: RELATIONSHIP_UNRESOLVED
+- target: Will
+  relation: ACQUAINTANCE
+- target: Will
+  relation: SEARCHES_FOR
+- target: Alex
+  relation: AIDED_BY
+- target: Lisa
+  relation: CONCERNED_ABOUT
+- target: Rose
+  relation: SUCCESSOR
+- target: Lisa
+  relation: best-friend
+- target: Morgana
+  relation: owner
+- target: Rinoa Heartilly
+  relation: INSPIRED_BY
+- target: Victor
+  relation: GUIDES
+- target: JosephSeraph
+  relation: FACET_OF
 sources:
-  - PROJECT - Pray to Provolone.txt
-  - PROJECT - Provolone (AI Reorganized).txt
-  - PROJECT - Provolone 3 -Pray to Heart-.txt
-  - PROJECT - Ruins of Provolone (AI Reorganized).txt
-  - Strangely_You — Game Design Document.docx
-  - PROJECT - Provolone.txt
-  - Strangely_You — Creative Chronology_1.docx
+- PROJECT - Pray to Provolone.txt
+- PROJECT - Provolone (AI Reorganized).txt
+- PROJECT - Provolone 3 -Pray to Heart-.txt
+- PROJECT - Ruins of Provolone (AI Reorganized).txt
+- Strangely_You — Game Design Document.docx
+- PROJECT - Provolone.txt
+- Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
-  - date: '2026-07-05T21:52:46.639Z'
-    source: >-
-      PROJECT - Pray to Provolone.txt, PROJECT - Provolone (AI Reorganized).txt,
-      PROJECT - Provolone 3 -Pray to Heart-.txt, PROJECT - Ruins of Provolone
-      (AI Reorganized).txt
-    note: >-
-      Added appearance in "Ruins of Provolone" from PROJECT - Ruins of Provolone
-      (AI Reorganized).txt.
-  - date: '2026-07-05T21:56:37.576Z'
-    source: Strangely_You — Game Design Document.docx
-    note: >-
-      Added appearance in "Strangely You" from Strangely_You — Game Design
-      Document.docx.
-  - date: '2026-07-05T22:04:14.549Z'
-    source: 'PROJECT - Provolone.txt, Strangely_You — Creative Chronology_1.docx'
-    note: >-
-      Integrated updated character details for Seraphine's role and design
-      origins in Ruins of Provolone.
+- date: '2026-07-05T21:52:46.639Z'
+  source: PROJECT - Pray to Provolone.txt, PROJECT - Provolone (AI Reorganized).txt, PROJECT - Provolone
+    3 -Pray to Heart-.txt, PROJECT - Ruins of Provolone (AI Reorganized).txt
+  note: Added appearance in "Ruins of Provolone" from PROJECT - Ruins of Provolone (AI Reorganized).txt.
+- date: '2026-07-05T21:56:37.576Z'
+  source: Strangely_You — Game Design Document.docx
+  note: Added appearance in "Strangely You" from Strangely_You — Game Design Document.docx.
+- date: '2026-07-05T22:04:14.549Z'
+  source: PROJECT - Provolone.txt, Strangely_You — Creative Chronology_1.docx
+  note: Integrated updated character details for Seraphine's role and design origins in Ruins of Provolone.
+- date: '2026-11-27T10:56:57.487Z'
+  source: Jo decision 2026-11-27 (audit Q2)
+  note: 'Self-insert persona of Jo: linked FACET_OF JosephSeraph.'
 createdAt: '2026-07-05T21:52:45.198Z'
-updatedAt: '2026-07-05T22:04:07.595Z'
+updatedAt: '2026-11-27T10:56:57.487Z'
 ---
 Seraphine, often referred to as 'Sephine,' is an undying entity and a recurring figure in the creator's work, serving as a metaphysical anchor for the reality of her world. As a gender-reaffirmed self-insert of the creator, she is considered a sacred archetype of the self, with her existence often tied directly to the author's own physical and creative presence.
 

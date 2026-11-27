@@ -19,6 +19,10 @@ From `app/`, use `npm run dev` to open the wiki and `npm run build` to verify ap
 ## Decisions and next work
 
 - Canon (Jo, 2026-11-27): there is one universe, scoped by project. Facts that conflict across projects are each canon in their own project (page section `## Per-project canon`). Within a project, Jo's own writing beats project docs, which beat derived text. At equal authority the newest source wins by default, and the loser stays as "superseded" with a line in `lore/questions-for-jo.md`.
+- App is a read-only viewer (Jo, 2026-11-27): `app/src/lib/readonly.ts` blocks page writes, ingest, reclassify, merge, capture and reset. It still browses, searches, chats, runs the continuity scan and records interview answers for an agent to apply. `SECONDBRAIN_ALLOW_APP_WRITES=1` overrides this for a deliberate one-off. Check with `npx tsx scripts/check-readonly.ts`.
+- Identity (Jo, 2026-11-27): Jo is the author page `real-person--josephseraph` (the merged `character--josephseraph` and `real-person--jo`). Self-insert personas (Seraphine, Victor) link `FACET_OF` to it and do not take Jo's names as aliases. `character--jo` (Please Don't Cry) is a fictional character. Filenames are stable ids: merges and renames are logged in `lore/renames.md`.
+- External works (Jo, 2026-11-27): inspirations are type `work` (canonicity `inspiration`), not projects. Don't create character or location pages for other people's works unless Jo's writing discusses them at length; the existing Rinoa, Sephiroth, Yuna and Tristram pages are kept for now.
+- Facts stay prose with `## Per-project canon` sections; the structured record is `lore/claims/*.jsonl`. Promote individual attributes into frontmatter only if Jo wants to query them.
 - Audit 2026-11-27 (`docs/audit/2026-11-27-architecture-ontology.md`): the index is never rebuilt from pages, links key on titles, and the project and relation vocabularies are uncontrolled. Its proposed steps (lint, pages→index rebuild, normalisation) wait on Jo's answers there.
 - Next: work through the queue (`queue.py next`) with lore-reconcile, starting with the Drive-root bibles, which need the Google Drive connector.
 

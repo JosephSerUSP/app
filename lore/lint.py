@@ -90,8 +90,8 @@ def main(argv):
                 continue  # same rule as app/src/lib/reindex.ts: a unique exact title wins
             if len(hits) > 1:
                 warnings.append((f, f"ambiguous link -> {l['target']} {sorted(hits)}"))
-        if p.get("type") and p.get("title") and f != f"{slug(p['type'])}--{slug(p['title'])}.md":
-            warnings.append((f, f"filename/title drift (title {p['title']!r})"))
+        # Filenames are stable ids (lore/renames.md); a title or type differing from the
+        # filename is expected after a retype or retitle, so it is not reported.
         for pr in p.get("projects") or []:
             if str(pr).lower() not in project_titles:
                 warnings.append((f, f"project {pr!r} has no project page"))

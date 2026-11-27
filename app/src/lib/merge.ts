@@ -1,3 +1,4 @@
+import { assertWritable } from "./readonly";
 import fs from "fs";
 import path from "path";
 import {
@@ -99,6 +100,7 @@ export async function planMerge(sourceId: string, targetId: string): Promise<Mer
 }
 
 export async function applyMerge(plan: MergePlan): Promise<string> {
+  assertWritable("merge");
   const source = getEntityById(plan.sourceId);
   const target = getEntityById(plan.targetId);
   if (!source || !target) throw new Error("Source or target entity no longer exists — refresh and try again");

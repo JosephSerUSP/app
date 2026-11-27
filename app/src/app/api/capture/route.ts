@@ -1,3 +1,5 @@
+import { NextResponse } from "next/server";
+import { APP_WRITES_ALLOWED } from "@/lib/readonly";
 import fs from "fs";
 import path from "path";
 import { runIngestion } from "@/lib/ingest";
@@ -23,6 +25,7 @@ function slugify(s: string): string {
 // keep working exactly as they do for anything else dropped into that folder), just without
 // having to leave the app to do it.
 export async function POST(req: Request) {
+  if (!APP_WRITES_ALLOWED) return NextResponse.json({ error: "SecondBrain app is read-only: capture would write Raw/." }, { status: 403 });
   let body: { text?: string; title?: string };
   try {
     body = await req.json();

@@ -1,3 +1,4 @@
+import { assertWritable } from "./readonly";
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
@@ -54,6 +55,7 @@ export function readPage(filePath: string): { data: PageFrontmatter; content: st
 }
 
 export function writePage(filePath: string, data: PageFrontmatter, content: string) {
+  assertWritable("page write");
   const out = matter.stringify(content, data);
   fs.writeFileSync(filePath, out, "utf-8");
 }

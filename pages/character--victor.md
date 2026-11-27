@@ -3,49 +3,51 @@ id: 6bf85b87-a769-43e4-921e-85e79a02ff4a
 type: character
 title: Victor
 aliases:
-  - The Vessel
-  - José Victor
-  - JosephSeraph
+- The Vessel
+- José Victor
 projects:
-  - Ruins of Provolone
-  - Strangely You
+- Ruins of Provolone
+- Strangely You
 tags:
-  - identity-shift
-  - self-portrait
-  - mute
-  - cameo-potential
-  - traumatized
-  - self-insert
+- identity-shift
+- self-portrait
+- mute
+- cameo-potential
+- traumatized
+- self-insert
 links:
-  - target: Protagonist
-    relation: IS_IDENTITY_OF
-  - target: Seraphine
-    relation: CONTRASTS_WITH
+- target: Protagonist
+  relation: IS_IDENTITY_OF
+- target: Seraphine
+  relation: CONTRASTS_WITH
+- target: JosephSeraph
+  relation: FACET_OF
 sources:
-  - PROJECT - Ruins of Provolone (AI Reorganized).txt
-  - Strangely_You — Game Design Document.docx
-  - Strangely_You — Creative Chronology_1.docx
+- PROJECT - Ruins of Provolone (AI Reorganized).txt
+- Strangely_You — Game Design Document.docx
+- Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
 canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
-  - date: '2026-07-05T21:54:17.299Z'
-    source: PROJECT - Ruins of Provolone (AI Reorganized).txt
-    note: Created from PROJECT - Ruins of Provolone (AI Reorganized).txt.
-  - date: '2026-07-05T21:56:44.579Z'
-    source: Strangely_You — Game Design Document.docx
-    note: >-
-      Added appearance in "Strangely You" from Strangely_You — Game Design
-      Document.docx.
-  - date: '2026-07-05T22:05:53.116Z'
-    source: Strangely_You — Creative Chronology_1.docx
-    note: >-
-      Integrated the specific narrative role and characterization of Victor as
-      the protagonist of Ruins of Provolone.
+- date: '2026-07-05T21:54:17.299Z'
+  source: PROJECT - Ruins of Provolone (AI Reorganized).txt
+  note: Created from PROJECT - Ruins of Provolone (AI Reorganized).txt.
+- date: '2026-07-05T21:56:44.579Z'
+  source: Strangely_You — Game Design Document.docx
+  note: Added appearance in "Strangely You" from Strangely_You — Game Design Document.docx.
+- date: '2026-07-05T22:05:53.116Z'
+  source: Strangely_You — Creative Chronology_1.docx
+  note: Integrated the specific narrative role and characterization of Victor as the protagonist of Ruins
+    of Provolone.
+- date: '2026-11-27T10:56:57.487Z'
+  source: Jo decision 2026-11-27 (audit Q2)
+  note: 'Self-insert persona of Jo: linked FACET_OF JosephSeraph and removed the JosephSeraph alias (a
+    persona is not the person).'
 createdAt: '2026-07-05T21:54:16.235Z'
-updatedAt: '2026-07-05T22:05:51.374Z'
+updatedAt: '2026-11-27T10:56:57.487Z'
 ---
 Victor is a persona or identity representing a silent, traumatized iteration of the creator's current self. Functioning as a raw, arriving presence within the narrative, he stands in contrast to the idealized character Seraphine. Victor is often associated with themes of sensory overload and amnesia, frequently manifesting through engine-level asset swaps during gameplay.
 
