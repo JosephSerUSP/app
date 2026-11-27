@@ -11,6 +11,7 @@ tags:
   - biographical
 links: []
 sources:
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Love"
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
@@ -19,6 +20,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: "2026-11-27"
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Love"
+    note: Reconciled the RPG Maker 2003 game database and scenes.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
     note: Reconciled Provolone chronology evidence.
@@ -28,10 +32,12 @@ changelog:
 createdAt: '2026-07-05T22:05:23.935Z'
 updatedAt: '2026-07-05T22:05:23.935Z'
 ---
-Love is a horror-genre role-playing game developed using RPG Maker 2003 and released in 2014. It serves as a darker exploration of the real-life relationship material previously addressed in the developer's earlier work, Provolone. By refracting these shared experiences through a horror lens, the game provides a distinct, somber perspective on the source material.
+Love is a 2014 RPG Maker 2003 horror game. The [creative chronology](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=23941-24288) describes it as semi-released and as a darker treatment of relationship material also explored in Provolone.
 
-## Narrative and Themes The game functions as a thematic companion to Provolone, diving deeper into the unsettling aspects of the relationship material. Its narrative relies on the horror genre to reinterpret personal experiences, shifting the tone from the original work into more distressing territory.
+## Narrative and themes
 
-## Provolone chronology evidence
+A voice orders yakisoba for two (`RPG_RT.ldb#CE0001`). In the Yakisoba Cutscene, the Ghost reassures a silent companion about the oversized meal and thanks them for the small moments they share (`Map0008.lmu#ev0003-p0001`). PathOfTheHeart and PathOfThe??? both repeat voices discussing the soba before their speech breaks into garbled text (`Map0004.lmu#ev0001–0008`, `Map0006.lmu#ev0001–0008`). The database identifies its first actor only as ??? (`RPG_RT.ldb#Actor0001`).
 
-- **Love**. A semi-released 2014 RM2003 horror game that revisits relationship material from Provolone in a different register. [Provolone chronology 2, ¶23941](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=23941-24288)
+## Places and objects
+
+The Hellevator offers a changing set of floors (`Map0003.lmu#ev0001`). A later Dinner room has handprints on its walls, and a restroom scene calls attention to the speaker's reflection (`Map0007.lmu#ev0004-p0001`, `Map0013.lmu#ev0003-p0001`). The inventory includes a Love Letter from the old days, an oak cross wrapped in black tape called The Crosse Project, and a stained Fake heart (`RPG_RT.ldb#Item0002`, `#Item0009`, `#Item0011`).
