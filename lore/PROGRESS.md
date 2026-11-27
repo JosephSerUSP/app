@@ -85,3 +85,4 @@
 - 2026-11-27. Reconciled Goblin Prince and Kirin, including the in-game name Gbl. Prince and the Sleipnir origin of Kirin. Next: Mandrake and Red Dragon.
 - 2026-11-27. Reconciled Mandrake and Red Dragon, including their evolutions to Alraune and Salamander. Next: Titania and Grotesque.
 - 2026-11-27. Reconciled Titania and Grotesque, including their High Pixie and Gargoyle origins. Next: Blue Dragon and Gargoyle.
+- 2026-11-27. Reconciled Blue Dragon and Gargoyle, including their native evolution rules for Leviathan and Grotesque. Next: Mimic and Lamia.
