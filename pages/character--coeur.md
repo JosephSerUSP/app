@@ -29,6 +29,8 @@ links:
   - target: Flavio
     relation: PROXY_FOR
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone 3 -Pray to Heart-.txt
   - Strangely_You — Game Design Document.docx
@@ -39,6 +41,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:52:26.821Z'
     source: 'PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to Heart-.txt'
     note: >-
@@ -78,3 +83,11 @@ Coeur utilizes a versatile combat style that effectively incorporates both self-
 ## Design Notes
 
 Coeur is based on the author's real-life friend, Flavio, who serves as his primary inspiration. His relationship with Fiel is designed to function as the emotional anchor of the games in which he appears.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Provolone 3**
+
+Fiel’s flirtatious best friend is an R-Series figure. The proposed climax had him attempt to murder Seraphine. [Chronology 1, ¶89342](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89342-89818) [Chronology 2, ¶89374](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89374-89850)

@@ -29,6 +29,8 @@ links:
   - target: Cook
     relation: CARES_FOR
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone 3 -Pray to Heart-.txt
   - PROJECT - Records in Blue.txt
@@ -39,6 +41,9 @@ canonicity: own-work
 role: npc
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:52:28.090Z'
     source: >-
       PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to
@@ -74,3 +79,11 @@ In the Provolone series, Frei functions as a black mage/painter, capable of tran
 
 ## Design Notes
 The Provolone series iteration of Frei is based on the real-life friend of the author named Marco. The character of Frei in Records in Blue is inspired by the author's real-life aunt, Miriam.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Records in Blue**
+
+Frei is the main-town innkeeper and a maternal figure to the Cook and Shea. Her sister died during a dungeon expedition. [Chronology 1, ¶29482](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=29482-30107) [Chronology 2, ¶29523](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=29523-30148)

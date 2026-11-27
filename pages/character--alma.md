@@ -11,6 +11,8 @@ tags:
   - reincarnation
 links: []
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Records in Blue.txt
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
@@ -19,6 +21,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:53:35.607Z'
     source: PROJECT - Records in Blue.txt
     note: Created from PROJECT - Records in Blue.txt.
@@ -39,3 +44,11 @@ In this title, Alma acts as the primary protagonist sent by the Queen to investi
 
 ## Personality
 Alma is defined by a complex combination of insecurity and a snarky, willful temperament. She often hides her inner doubts behind a sharp tongue as she navigates her role in the Queen's service.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Records in Blue**
+
+Alma leads the party. The design describes a sheltered, willful protagonist with unresolved questions about identity and a possible reincarnation thread. [Chronology 1, ¶28964](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=28964-29481) [Chronology 2, ¶29005](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=29005-29522)

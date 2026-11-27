@@ -17,6 +17,8 @@ links:
   - target: Yumeko
     relation: SUCCESSOR
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
@@ -25,6 +27,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:52:50.903Z'
     source: PROJECT - Pray to Provolone.txt
     note: Created from PROJECT - Pray to Provolone.txt.
@@ -49,3 +54,15 @@ Rose is characterized by a harsh, no-nonsense temperament that reflects her role
 
 ## Design Notes
 Rose is physically defined by her pink hair, short stature, and thin build. She stands in direct contrast to the softer, 'sacred' identity of later characters in the author's body of work, marking a specific stage in the author's personal and creative evolution.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Project ROSE**
+
+Rose is the first self-expy in the project lineage, with pink hair and a terse, uncompromising manner. [Chronology 1, ¶3402](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=3402-3504) [Chronology 2, ¶3489](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=3489-3591)
+
+**Strangely You**
+
+The chronology leaves Rose’s possible appearance open. [Chronology 1, ¶4013](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=4013-4088) [Chronology 2, ¶4100](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=4100-4175)

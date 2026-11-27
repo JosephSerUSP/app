@@ -19,6 +19,8 @@ links:
   - target: Magus & Lover
     relation: INSPIRED_BY
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -26,6 +28,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:31.940Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
@@ -50,3 +55,13 @@ He utilizes the Ice Cage C-Drive in combat.
 
 ## Design Notes
 He is visually characterized by a provocative black suit paired with a teal robe.
+
+## Per-project canon
+
+### Chronology evidence
+
+**FRONTIER: Mugen O Kieru Toki Uta**
+
+The second party member is a 25-year-old Scholar from a northern village who is intrigued by the fallen comet. [Chronology 1, ¶72940](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=72940-73766) [Chronology 2, ¶72972](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=72972-73798)
+
+Ice Cage is a single-target magical attack that can Freeze. [Chronology 1, ¶82838](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=82838-82914) [Chronology 2, ¶82870](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=82870-82946)

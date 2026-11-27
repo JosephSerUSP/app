@@ -10,6 +10,8 @@ tags:
   - youthful
 links: []
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -17,6 +19,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:15.822Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
@@ -32,3 +37,11 @@ Machina appears as the second party member to join the player's team. Her aesthe
 
 ## Personality
 Machina is noted for her detached playfulness, though she possesses significant hidden potential and a strong survival instinct.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Project Underground**
+
+The second party member, found by Lazarus in the Labyrinth. Her design evokes the 1920s and pairs playfulness with strong intuition. [Chronology 1, ¶60399](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=60399-60663) [Chronology 2, ¶60431](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=60431-60695)

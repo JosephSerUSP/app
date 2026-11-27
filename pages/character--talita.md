@@ -9,6 +9,8 @@ tags:
   - witch
 links: []
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -16,6 +18,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:05:49.555Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
@@ -37,3 +42,11 @@ Talita appears as a character within the narrative of Records in White.
 ## Design Notes
 
 Talita is designed as a challenge to conventional tropes regarding the aging of women.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Records in White**
+
+Talita is a witch in her sixties whose dress intentionally challenges conventions about sexuality and aging. [Chronology 1, ¶30645](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30645-31218) [Chronology 2, ¶30686](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30686-31259)

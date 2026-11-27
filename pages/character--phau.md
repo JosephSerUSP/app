@@ -17,6 +17,8 @@ links:
   - target: P08e
     relation: COMPANION
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
   - Capture - strangely-you-stuck-point - 2026-07-05T22-19-08-909Z.txt
 status: unverified
@@ -25,6 +27,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:30.385Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
@@ -53,3 +58,13 @@ Phau utilizes the Phase Gun C-Drive in combat, a weapon that weakens with repeat
 
 ## Design Notes
 Phau's aesthetic is influenced by captain's dress uniforms.
+
+## Per-project canon
+
+### Chronology evidence
+
+**FRONTIER: Mugen O Kieru Toki Uta**
+
+A 21-year-old Esper protagonist crashes on a planet unknown to her people. The in-character blog calls her Fau. [Chronology 1, ¶71781](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=71781-72939) [Chronology 2, ¶71813](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=71813-72971)
+
+Her initial Phase Gun deals fixed damage and weakens with repeated use during one battle. [Chronology 1, ¶82735](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=82735-82837) [Chronology 2, ¶82767](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=82767-82869)

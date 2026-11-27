@@ -23,6 +23,8 @@ links:
 - target: JosephSeraph
   relation: FACET_OF
 sources:
+- 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+- 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
 - PROJECT - Ruins of Provolone (AI Reorganized).txt
 - Strangely_You — Game Design Document.docx
 - Strangely_You — Creative Chronology_1.docx
@@ -32,6 +34,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+- date: '2026-11-27'
+  source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  note: Reconciled project-scoped chronology evidence.
 - date: '2026-07-05T21:54:17.299Z'
   source: PROJECT - Ruins of Provolone (AI Reorganized).txt
   note: Created from PROJECT - Ruins of Provolone (AI Reorganized).txt.
@@ -58,3 +63,13 @@ Victor serves as the protagonist of Ruins of Provolone. Waking in a state of sho
 
 ### Strangely You
 He appears as a mute character represented as a realistic self-portrait of the creator. He serves as a contrast to Seraphine's idealized register, appearing in a state of shock in P2 and as a traveling bard in P3. A cameo in Strangely You is possible.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Ruins of Provolone**
+
+The Vessel is the mute protagonist and awakens in shock in Seraphine’s guest room. [Chronology 1, ¶35730](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=35730-36527) [Chronology 2, ¶35762](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=35762-36559)
+
+The Vessel matches Seraphine’s breathing, then struggles to speak when asked their name. [Chronology 1, ¶38142](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=38142-38426) [Chronology 2, ¶38174](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=38174-38458)

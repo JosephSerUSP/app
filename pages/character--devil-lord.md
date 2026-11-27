@@ -10,6 +10,8 @@ tags:
   - deceptive-form
 links: []
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -17,6 +19,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:11.447Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
@@ -29,3 +34,11 @@ The Devil Lord is the main antagonist of the game Princess The King. He serves a
 
 ### Princess The King
 In this title, the Devil Lord manifests in two distinct forms: a deceptively small blonde child, whom the player interacts with as an NPC early in the game, and a massive, inhuman monster.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Princess The King**
+
+The proposed antagonist presents as a small blonde child and has a towering monstrous true form. [Chronology 1, ¶53485](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=53485-53860) [Chronology 2, ¶53517](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=53517-53892)

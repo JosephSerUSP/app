@@ -12,6 +12,8 @@ tags:
   - amnesiac
 links: []
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -19,6 +21,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:14.388Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: >-
@@ -37,3 +42,11 @@ Lazarus acts as the player's primary avatar, navigating the labyrinth of Wanedhu
 ### Strangely You
 
 The protagonist of the project, found by Charl and Daniel and brought into the town of Wanedhu. He awakens to the mystery of his arrival and serves as the player character exploring the Labyrinth.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Project Underground**
+
+A silent protagonist whose design includes blue hair, magical tattoos and a prosthetic metal right arm. [Chronology 1, ¶60201](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=60201-60398) [Chronology 2, ¶60233](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=60233-60430)

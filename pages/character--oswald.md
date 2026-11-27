@@ -15,6 +15,8 @@ links:
   - target: Princess
     relation: PROTECTS
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -22,6 +24,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:03.210Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
@@ -43,3 +48,11 @@ In combat, Oswald functions as a tank-oriented melee fighter who possesses high 
 
 ## Design Notes
 Oswald is designed with a bara aesthetic, portrayed as physically imposing and scarred.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Princess The King**
+
+Oswald is Princess’s bodyguard and second-in-command, associated with Free and Rosenburg. [Chronology 1, ¶52663](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=52663-53120) [Chronology 2, ¶52695](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=52695-53152)

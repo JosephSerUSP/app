@@ -20,6 +20,8 @@ links:
   - target: Lydia
     relation: MENTORS
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Records in Blue.txt
   - Strangely_You — Creative Chronology_1.docx
@@ -29,6 +31,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:52:35.770Z'
     source: 'PROJECT - Pray to Provolone.txt, PROJECT - Records in Blue.txt'
     note: >-
@@ -54,3 +59,11 @@ Lydia is an aspiring witch who begins by learning her first magic tricks under t
 
 ## Notes
 Talita is a witch in her 60s who teaches Lydia; she is characterized by an aesthetic contrast, possessing a weathered, aged body while dressing in a 'sultry' fashion with twintails to avoid standard elderly coding tropes.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Records in White**
+
+Lydia is the protagonist and studies witchcraft despite her mother’s wishes. [Chronology 1, ¶30645](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30645-31218) [Chronology 2, ¶30686](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30686-31259)

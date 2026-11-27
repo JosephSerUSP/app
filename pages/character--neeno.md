@@ -13,6 +13,8 @@ tags:
   - home-limitations
 links: []
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -20,6 +22,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:33.659Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
@@ -38,3 +43,17 @@ In this project, Neeno begins as a frail, spoiled, and rebellious character befo
 ## Abilities & Mechanics
 
 Neeno’s signature move is 'Sky Dive,' which is discovered at her home. The move is mechanically weaker and safer when used indoors, but becomes unrestrained and potentially harmful to her when performed outdoors. This mechanic reflects her thematic role as a person limited by her home environment, whose true and dangerous power only manifests when she departs.
+
+## Per-project canon
+
+### Chronology evidence
+
+**FRONTIER: Mugen O Kieru Toki Uta**
+
+A wealthy 19-year-old Wingfolk heiress from Brasail becomes the third party member and is chosen as the Maiden. [Chronology 1, ¶73767](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=73767-74094) [Chronology 2, ¶73799](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=73799-74126)
+
+The planet chooses a suitable vessel, and the Maiden transformation occurs regardless of consent or ritual. [Chronology 1, ¶75260](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=75260-75791) [Chronology 2, ¶75292](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=75292-75823)
+
+She joins with the lowest HP and later gains strong speed, magic and critical-damage potential. [Chronology 1, ¶75792](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=75792-76373) [Chronology 2, ¶75824](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=75824-76405)
+
+Sky Dive is found at her house and has variable damage with an indoor cap. [Chronology 1, ¶82915](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=82915-83105) [Chronology 2, ¶82947](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=82947-83137)

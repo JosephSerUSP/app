@@ -41,6 +41,8 @@ links:
   - target: Coeur
     relation: FRIEND
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone 3 -Pray to Heart-.txt
   - Strangely_You — Game Design Document.docx
@@ -51,6 +53,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:52:25.035Z'
     source: 'PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to Heart-.txt'
     note: >-
@@ -87,3 +92,11 @@ Fiel specializes in the use of healing magic. He serves as a narrative proxy for
 ## Design Notes
 
 Originally conceived for a tabletop campaign that never occurred, Fiel was later integrated into the Provolone series as a recurring vessel for the author's metaphysical explorations. His androgynous design and manufactured nature reinforce the series' focus on identity and the manifestation of the creator's inner psyche.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Provolone 3**
+
+In the standalone plan, sixteen-year-old Fiel is unaware he is a re-embodiment of Seraphine. [Chronology 1, ¶89099](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89099-89198) [Chronology 2, ¶89131](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89131-89230)

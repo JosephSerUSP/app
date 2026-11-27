@@ -78,6 +78,8 @@ links:
   - target: Liza
     relation: ASSOCIATED_WITH
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone (AI Reorganized).txt
   - PROJECT - Ruins of Provolone (AI Reorganized).txt
@@ -91,6 +93,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:52:54.913Z'
     source: >-
       PROJECT - Pray to Provolone.txt, PROJECT - Provolone (AI Reorganized).txt,
@@ -140,3 +145,11 @@ Will is based on the real-life person Wilson. His character design in later iter
 ### The City That Sleeps
 
 A character formed from soul contact. Like Liza, his textural presence in the world has dimmed due to infrequent contact.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Ruins of Provolone**
+
+Will appears as a wandering soul at the graveyard and says he does not feel like himself. [Chronology 1, ¶36744](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=36744-36928) [Chronology 2, ¶36776](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=36776-36960)

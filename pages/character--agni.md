@@ -25,6 +25,8 @@ links:
   - target: Monche
     relation: FACET_OF_SAME_SELF
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone 3 -Pray to Heart-.txt
   - PROJECT - Resonate.txt
@@ -35,6 +37,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:52:41.041Z'
     source: >-
       PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to
@@ -62,3 +67,11 @@ Agni is characterized by his hot-tempered, brash, and energetic nature. He strug
 
 ## Design Notes
 Agni serves as a narrative proxy for the author's brother, Arthur. He is designed to represent the concept of 'Emotional Instability.' As one of the three children in Resonate, he represents a specific facet of a unified interior consciousness.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Resonate**
+
+Agni embodies emotional instability. A misheard conversation makes him lash out and leave. He rejoins and works through guilt and apology. [Chronology 1, ¶21196](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=21196-21432) [Chronology 2, ¶21241](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=21241-21477)

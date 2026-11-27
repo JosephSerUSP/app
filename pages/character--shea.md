@@ -15,6 +15,8 @@ links:
   - target: Cook
     relation: FRIEND_OF
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Records in Blue.txt
 status: unverified
 confidence: 60
@@ -22,6 +24,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:53:44.017Z'
     source: PROJECT - Records in Blue.txt
     note: Created from PROJECT - Records in Blue.txt.
@@ -41,3 +46,11 @@ Shea is characterized by her dry wit and pragmatism. While she is a capable ally
 ## Abilities & Mechanics
 
 Shea is highly skilled in combat and remains constantly vigilant regarding creature invasions.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Records in Blue**
+
+Shea is a practical waitress and trained mercenary who is friends with the Cook and Frei. [Chronology 1, ¶29482](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=29482-30107) [Chronology 2, ¶29523](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=29523-30148)

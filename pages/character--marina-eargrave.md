@@ -24,6 +24,8 @@ links:
   - target: Will
     relation: ex-girlfriend
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Provolone (AI Reorganized).txt
   - PROJECT - Provolone.txt
   - Strangely_You — Creative Chronology_1.docx
@@ -33,6 +35,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:53:15.694Z'
     source: PROJECT - Provolone (AI Reorganized).txt
     note: Created from PROJECT - Provolone (AI Reorganized).txt.
@@ -56,3 +61,11 @@ In Provolone, Marina plays a central role in the social drama surrounding the di
 ### Ruins of Provolone
 
 Will's eccentric ex-girlfriend who operates Marina Manor. She employs vampire minions for security and is responsible for the 'kidnapping' of Will, which serves as a catalyst for the early game's rescue mission.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Provolone**
+
+Marina is Will’s ex-girlfriend and runs Marina Manor, where vampire minions provide security. [Chronology 1, ¶10448](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=10448-10696) [Chronology 2, ¶10515](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=10515-10763)

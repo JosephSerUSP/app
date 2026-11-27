@@ -59,6 +59,8 @@ links:
   - target: Will
     relation: ASSOCIATED_WITH
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone (AI Reorganized).txt
   - PROJECT - Ruins of Provolone (AI Reorganized).txt
@@ -72,6 +74,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:52:53.265Z'
     source: >-
       PROJECT - Pray to Provolone.txt, PROJECT - Provolone (AI Reorganized).txt,
@@ -121,3 +126,15 @@ Lisa is based on the real-life person Elizandra. She serves as a tragic figure w
 ### The City That Sleeps
 
 A character whose presence is formed from the residue of contact between souls. Her texture has dimmed due to a lack of refreshed contact, a state shared with Will.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Provolone**
+
+Lisa’s soul magic consumes her own life force. [Chronology 1, ¶8978](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=8978-9619) [Chronology 2, ¶9045](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=9045-9686)
+
+**Ruins of Provolone**
+
+Liza is a wandering soul at the graveyard who does not recognize Seraphine. [Chronology 1, ¶36929](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=36929-37243) [Chronology 2, ¶36961](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=36961-37275)

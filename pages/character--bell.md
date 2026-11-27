@@ -22,6 +22,8 @@ links:
   - target: Monche
     relation: FACET_OF_SAME_SELF
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Resonate.txt
   - Strangely_You — Creative Chronology_1.docx
@@ -31,6 +33,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:52:49.902Z'
     source: 'PROJECT - Pray to Provolone.txt, PROJECT - Resonate.txt'
     note: 'Created from PROJECT - Pray to Provolone.txt, PROJECT - Resonate.txt.'
@@ -56,3 +61,11 @@ Bell is characterized by her aloof demeanor and a deep-seated mistrust of others
 
 ## Design Notes
 Bell serves as a proxy for the author. She was designed as an embodiment of the 'Fear of Trust.'
+
+## Per-project canon
+
+### Chronology evidence
+
+**Resonate**
+
+[Chronology 1, ¶20941](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=20941-21195) [Chronology 2, ¶20986](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=20986-21240)

@@ -17,6 +17,8 @@ links:
   - target: Seraphine
     relation: PROVIDES_UPGRADES_TO
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Provolone (AI Reorganized).txt
   - PROJECT - Provolone.txt
   - Strangely_You — Creative Chronology_1.docx
@@ -26,6 +28,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:53:18.278Z'
     source: PROJECT - Provolone (AI Reorganized).txt
     note: Created from PROJECT - Provolone (AI Reorganized).txt.
@@ -52,3 +57,11 @@ In Provolone, Master Alex functions as a trainer who provides players with stat 
 ### Ruins of Provolone
 
 An NPC encountered in São Vicente who recognizes Seraphine's otherworldly nature. He functions as a merchant/systemic mechanic, trading raw materials for player stat upgrades.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Provolone**
+
+The chronology tentatively identifies Alex as the Stats Master in São Vicente, trading raw materials for stat upgrades. [Chronology 1, ¶10697](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=10697-10964) [Chronology 2, ¶10764](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=10764-11031)

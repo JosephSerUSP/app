@@ -14,6 +14,8 @@ links:
   - target: Phau
     relation: COMPANION
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -21,6 +23,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:40.225Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
@@ -36,3 +41,11 @@ P08e appears as a fixed-level temporary companion during the early stages of the
 
 ## Abilities & Mechanics
 P08e begins the game equipped with the T4-Rocket C-Drive. This is a powerful damage-dealing ability that becomes accessible to other characters later in the game.
+
+## Per-project canon
+
+### Chronology evidence
+
+**FRONTIER: Mugen O Kieru Toki Uta**
+
+The robotic assistant of Phau’s ship Marion temporarily joins the party. [Chronology 1, ¶76896](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=76896-77105) [Chronology 2, ¶76928](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=76928-77137)

@@ -25,6 +25,8 @@ links:
   - target: Seraphine
     relation: pet
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Provolone (AI Reorganized).txt
   - PROJECT - Provolone.txt
   - Strangely_You — Creative Chronology_1.docx
@@ -34,6 +36,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:53:12.962Z'
     source: PROJECT - Provolone (AI Reorganized).txt
     note: Created from PROJECT - Provolone (AI Reorganized).txt.
@@ -60,3 +65,17 @@ Morgana possesses a highly expressive temperament characterized by human-like em
 ### Ruins of Provolone
 
 (from Strangely_You — Creative Chronology_1.docx) Seraphine's cat and a playable party member. Morgana communicates through italicized 'Meows' accompanied by parenthetical translations. She is highly intelligent, capable of reading notes and understanding complex social dynamics. Her presence serves as a constant emotional anchor, and she features a poignant farewell scene when Seraphine leaves her behind. (from Strangely_You — Creative Chronology_1.docx) A deceased character represented by a grave in the Provolone series. Her grave site serves as a profound emotional anchor for players, having triggered a life-altering emotional response in the creator's professor.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Provolone**
+
+Seraphine’s cat speaks in italic meows with parenthetical translations, reads notes, and has a farewell scene. [Chronology 1, ¶9885](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=9885-10178) [Chronology 2, ¶9952](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=9952-10245)
+
+**Ruins of Provolone**
+
+[Chronology 1, ¶9885](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=9885-10178) [Chronology 2, ¶9952](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=9952-10245)
+
+The Small Mound is described as Morgana’s grave. [Chronology 1, ¶39551](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=39551-40049) [Chronology 2, ¶39583](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=39583-40081)

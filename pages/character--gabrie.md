@@ -15,6 +15,8 @@ links:
   - target: Wanedhu
     relation: DISAPPEARED_FROM
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -22,6 +24,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:17.262Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: >-
@@ -40,3 +45,11 @@ Gabrie serves as the third party member of the team. Her central narrative arc i
 ### Strangely You
 
 A mysterious warrior encountered by Lazarus and Machina within the Labyrinth. She is a tan woman with dyed blonde hair. Her presence is a mystery as she claims to have only been away for a few days despite three years passing in town.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Project Underground**
+
+The mysterious Labyrinth warrior becomes the third party member. The town counts her absence in years, though it felt much shorter to her. [Chronology 1, ¶60664](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=60664-60984) [Chronology 2, ¶60696](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=60696-61016)

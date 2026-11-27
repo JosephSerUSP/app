@@ -9,6 +9,8 @@ tags:
   - support-character
 links: []
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -16,6 +18,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:19.896Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
@@ -29,3 +34,11 @@ Charl is a reliable young man known for his teal suit. He is the first person to
 ### Strangely You
 
 In this project, Charl serves as the individual who first discovers Lazarus upon his arrival, subsequently taking on the role of his caregiver.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Project Underground**
+
+Charl is the first to find and care for Lazarus. [Chronology 1, ¶60985](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=60985-61070) [Chronology 2, ¶61017](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=61017-61102)

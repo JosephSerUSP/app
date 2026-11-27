@@ -102,6 +102,8 @@ links:
 - target: JosephSeraph
   relation: FACET_OF
 sources:
+- 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+- 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
 - PROJECT - Pray to Provolone.txt
 - PROJECT - Provolone (AI Reorganized).txt
 - PROJECT - Provolone 3 -Pray to Heart-.txt
@@ -115,6 +117,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+- date: '2026-11-27'
+  source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  note: Reconciled project-scoped chronology evidence.
 - date: '2026-07-05T21:52:46.639Z'
   source: PROJECT - Pray to Provolone.txt, PROJECT - Provolone (AI Reorganized).txt, PROJECT - Provolone
     3 -Pray to Heart-.txt, PROJECT - Ruins of Provolone (AI Reorganized).txt
@@ -158,3 +163,23 @@ Seraphine possesses the ability to manifest characters through prayer and acts a
 
 ## Design Notes
 Seraphine is a gender-reaffirmed self-insert of the creator. Her visual design in 'Ruins of Provolone' is a lineage-based echo, originating from an RPG Maker RTP stock character inspired by Rinoa Heartilly from Final Fantasy VIII. Her broader archetype was influenced by formative experiences watching Final Fantasy VII and Final Fantasy X, drawing inspiration from characters like Aerith and Yuna. Her development is closely tied to the author's later 'embraced softness' philosophy, which contrasts with the harsher identities found in other series characters like Rose.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Provolone**
+
+Seraphine wakes from a disjointed dream with amnesia at the opening. [Chronology 1, ¶8052](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=8052-8314) [Chronology 2, ¶8119](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=8119-8381)
+
+Seraphine knows the theory of soul magic. Lisa performs the Mellow Forest escape teleport. [Chronology 1, ¶8544](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=8544-8977) [Chronology 2, ¶8611](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=8611-9044)
+
+In the ending transcript discussed in the chronology, Seraphine drifts safely through the void. The scene’s release and canon status remain disputed on the Provolone project page. [Chronology 1, ¶13588](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=13588-13679) [Chronology 2, ¶13655](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=13655-13746)
+
+**Ruins of Provolone**
+
+Seraphine acts as a guide and caretaker, starting with a grounding exercise. [Chronology 1, ¶36528](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=36528-36743) [Chronology 2, ¶36560](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=36560-36775)
+
+**Provolone 3**
+
+Seraphine retreats toward the planet’s core and prays her form into Fiel. [Chronology 1, ¶89199](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=89199-89341) [Chronology 2, ¶89231](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=89231-89373)

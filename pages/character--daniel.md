@@ -10,6 +10,8 @@ tags:
   - romance-option
 links: []
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -17,6 +19,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:20.980Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
@@ -31,3 +36,11 @@ Occupation: Nurse
 
 ### Strangely You
 Daniel serves as the only nurse in Wanedhu, overseeing the medical needs of the community and acting as a potential romantic interest for the character Lazarus.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Project Underground**
+
+Wanedhu’s only nurse. The chronology proposes him as a possible romantic interest for Lazarus. [Chronology 1, ¶61071](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=61071-61170) [Chronology 2, ¶61103](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=61103-61202)

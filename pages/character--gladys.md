@@ -11,6 +11,8 @@ links:
   - target: Wanedhu
     relation: GUARDS_GATE
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
 status: unverified
 confidence: 60
@@ -18,6 +20,9 @@ canonicity: own-work
 role: npc
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T22:06:23.427Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
@@ -30,3 +35,11 @@ Gladys is a guard stationed at the entrance to the Labyrinth. She views the dung
 
 ### Strangely You
 In this project, Gladys serves as a guard at the entrance to the Labyrinth, where she maintains a pragmatic outlook on the dangers of the dungeon.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Project Underground**
+
+At the gate, Gladys warns Lazarus against entering the familiar but dangerous Labyrinth before recovering. [Chronology 1, ¶62460](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=62460-62619) [Chronology 2, ¶62492](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=62492-62651)

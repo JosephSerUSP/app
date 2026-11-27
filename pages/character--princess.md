@@ -26,6 +26,8 @@ links:
   - target: Oswald
     relation: BONDED_WITH
 sources:
+  - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Pray to Provolone.txt
   - PROJECT - Provolone 3 -Pray to Heart-.txt
   - Strangely_You — Creative Chronology_1.docx
@@ -35,6 +37,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-27'
+    source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+    note: Reconciled project-scoped chronology evidence.
   - date: '2026-07-05T21:52:32.506Z'
     source: 'PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to Heart-.txt'
     note: >-
@@ -67,3 +72,13 @@ Princess wields the Dragon Soul and an antique ceremonial sword in combat. Her p
 
 ## Design Notes
 Her character design is intended to serve as a commentary on identity and the trans experience, framing her performance as a form of 'truth.' In the context of her appearance in Princess The King, she serves as a thematic echo of the author's other character, Seraphine, though she is specifically presented as a 'refracted' reflection that replaces sincere vulnerability with a guarded, performative lens.
+
+## Per-project canon
+
+### Chronology evidence
+
+**Princess The King**
+
+Princess is a self-proclaimed royal aligned with Free. Her Rule system modifies battlefield conditions. [Chronology 1, ¶52060](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=52060-52662) [Chronology 2, ¶52092](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=52092-52694)
+
+The chronology provisionally describes Princess as an othered echo of Seraphine, composed and caretaking but guarded and performative. [Chronology 1, ¶57450](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=57450-58047) [Chronology 2, ¶57482](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=57482-58079)
