@@ -40,6 +40,11 @@ There are about 180 game projects. Some are **not Jo's**: third-party games Jo o
 - `external:` rows (Notion pages): read with the Notion connector.
 - New places you discover: add them to `lore/roots.json` and to `D:/Operations/StorageAudit/map-config.json` (the workspace map). Read `G:/Meu Drive/Catalog/MAP.md` before searching any disk.
 
+## Corrections after the first audit (2026-11-27, Claude)
+- **Run the reindex and commit `data/index.sqlite`.** The first 30 commits never did, so the app showed none of the new pages. After every page batch: `cd app && npm run reindex`, and include `data/index.sqlite` in the commit.
+- **Write articles, not evidence logs.** Several new pages stack one section per source ("Provolone chronology evidence", "GDD evidence", "Additional chronology evidence"). That grows with every source and reads badly. Merge facts into topic sections instead (Description, Appearances by project, Personality, Abilities & Mechanics, Design Notes, `## Per-project canon`), with inline citations. Keep a source-by-source list only in `sources` and the changelog. When you next touch an affected page, fold its source sections into topics.
+- New entity types (faction and others) are allowed. Tell Claude or Jo when you add one so the app gets a label.
+
 ## Hard rules
 - Edit pages directly as files. The app is a read-only viewer: never run its Gemini ingest, and never send lore to any outside API or model.
 - Never delete pages. Merges archive the old file in `pages/_archive/` and log it in `lore/renames.md`. Filenames are stable ids.
