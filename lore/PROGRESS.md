@@ -81,3 +81,4 @@
 - 2026-11-27. Reconciled Pandora and Salamander, including their catalyst lore. Next: Nightmare and queue.py next 5.
 - 2026-11-27. Reconciled Nightmare and Proteus, cross-referencing the verified level-10 Undine evolution. Next: Hyperion and Flauros.
 - 2026-11-27. Reconciled Hyperion and Flauros from the native unit definitions. Atlas has an item-cost promotion to Hyperion to reconcile with the Atlas source. Next: Goblin Prince and Kirin.
+- Verified the reindex writes to a SQLite WAL while a reader remains connected. Run PRAGMA wal_checkpoint(FULL) after reindex and check the tracked database before committing.
