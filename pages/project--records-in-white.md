@@ -14,6 +14,7 @@ links:
   - target: Records in Blue
     relation: PREQUEL_TO
 sources:
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Records in White 07.04.2020"
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw
@@ -27,6 +28,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: "2026-11-27"
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Records in White 07.04.2020"
+    note: Reconciled the mission notes in the dated game folder.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
     note: Reconciled Provolone chronology evidence.
@@ -69,3 +73,11 @@ The narrative follows an apprentice witch as she explores the familiar town loca
 
 - **Records in White**. A screenshot caption identifies a Field Element gauge during a battle against two Dual Horns. [Provolone chronology 2, ¶40446](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=40446-40520)
 - **Records in White**. The game stretches its 320×240 artwork to 16:9, producing uneven pixel sizing. [Provolone chronology 2, ¶39231](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=39231-39607)
+
+## Forest expedition and endings
+
+The dated game folder contains mission notes in common event 2. On day one Lydia explores the forest alone, discovers a sealed door, and tells a hunter she is sixteen. On day two she returns, fails to open the door, and gets an idea of what key might work. The day-three notes contain placeholders. The Normal Ending plan has the village accept Lydia’s powers and Lydia promise to be less reckless. The Space Ending plan links strange signs in the village and forest to aliens (`RPG_RT.ldb#CE0002`). The map tree includes Home, Castelo Sundries, and several forest maps (`RPG_RT.lmt#MapInfo4–15`).
+
+## Magic families
+
+The gameplay notes describe bonus EXP crystals earned by certain actions in battle. Cycle restores MP while replacing one magic skillset with another. Red magic is fire-oriented and favors offense. Green covers earth, wind and thunder and favors support. Blue covers water and ice and favors healing (`RPG_RT.ldb#CE0003`).

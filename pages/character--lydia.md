@@ -20,6 +20,7 @@ links:
   - target: Lydia
     relation: MENTORS
 sources:
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Records in White 07.04.2020"
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
@@ -33,6 +34,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: "2026-11-27"
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Records in White 07.04.2020"
+    note: Reconciled the mission notes in the dated game folder.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
     note: Reconciled Provolone chronology evidence.
@@ -57,6 +61,9 @@ Lydia is a curious young girl and apprentice witch who serves as the protagonist
 ## Appearances
 
 ### Records in White
+
+In the dated game folder’s mission notes, a hunter asks why Lydia is alone in the forest. She replies that she is sixteen (`RPG_RT.ldb#CE0002`).
+
 Lydia is the central protagonist of this title, where she works to hone her craft under the mentorship of Talita while struggling against her mother's opposition to her magical ambitions.
 
 ## Abilities & Mechanics

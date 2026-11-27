@@ -105,3 +105,4 @@
 - 2026-11-27. Reconciled the PrincessKing game build on Princess The King, including the letters, flight, and town visits. Next eligible game: Dark Dungeon (d705c35c47).
 - 2026-11-27. Reconciled Dark Dungeon from its MV game data, including Cut 01 and the corridor, living-room, and kitchen scenes. Next: queue.py next 5 --root games.
 - 2026-11-27. Reconciled Timeless City from the LCF build, including the repeated summoning and map 8 cutscene. Next: queue.py next 5 --root games.
+- 2026-11-27. Reconciled Records in White 07.04.2020 mission and battle design comments on the project and Lydia pages. Next: queue.py next 5 --root games.
