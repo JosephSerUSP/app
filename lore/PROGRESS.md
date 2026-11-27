@@ -68,3 +68,4 @@
 - 2026-11-27. Skipped Hichaukitoden map 14 developer comparison and the Balamb Town texture atlas. Next: geometry export scene and template tileset, then Crimson Lord.
 - 2026-11-27. Skipped geometry-export UI and the template tileset. Reconciled Crimson Lord (3fa86b418a), including its flavor and combat identity. Next: queue.py next 5.
 - 2026-11-27. Reconciled the Lamia Queen unit and St. Maria map 27. Verified both exits. Next: Cockatrice and Phoenix.
+- 2026-11-27. Reconciled Hichaukitoden Cockatrice and Phoenix native unit records. Next: iconPalettes.json, then queue.py next 5.
