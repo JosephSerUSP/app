@@ -50,3 +50,4 @@
 
 - 2026-11-27 (Claude, from Jo): The Frozen World and MAGE under V:/Projects (and the D: MAGE copy) are remakes/studies of third-party games, so they are skipped. The 2003 MAGE/MAGE-b rows stay pending with a question for Jo.
 - 2026-11-27. Reconciled Hichaukitoden flows/quest.json (79bd841e2f) and skipped its keyboard-binding-only input.json (620829adc3). Next: queue.py next 5.
+- 2026-11-27. Reconciled Recurring.txt (275885f0df) as five project-unassigned concepts and skipped the Nobiax asset credit (61ba5cbd7f). Next: queue.py next 5 for Hichaukitoden project and scene data.
