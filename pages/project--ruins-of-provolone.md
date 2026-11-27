@@ -149,3 +149,15 @@ Liza questions her name and describes the connection between “me” and “I�
 The world-map descriptions call Mezarria Complex a long-abandoned cave system and Central Hospital a facility of unknown use. The Nascent Vein is said to have held the first flame (`Map0022.lmu#ev0005–0006`, `#ev0010`). Solace and Rimsala each use the same description of a quaint village in the middle of nowhere. The City That Sleeps uses the description “Rustle,” and another entry is labeled only with question marks (`RPG_RT.ldb#Actor0021–0023`, `Map0022.lmu#ev0003–0004`, `#ev0007–0008`).
 
 Seraphine’s House sits alone on a tiny island with a small boat. The Santa Maria and Santos entries reuse that About text, even though their destination labels are distinct (`Map0022.lmu#ev0009`, `#ev0011–0012`).
+
+### Hospital and cemetery
+
+Floor inscriptions refer to a cave and name Solace (`Map0027.lmu#ev0001`, `Map0032.lmu#ev0002`). At the cemetery, Liza does not recognize Seraphine and asks to be left alone. Will recognizes her but says he does not feel like himself. She agrees about him. A burdened woman dislikes being alone there, and a woman who smells of incense reflects on the beauty of monuments before they erode. A disease-prevention pamphlet names Central Hospital, and an unmoving figure resembles a wax sculpture (`Map0033.lmu#ev0006–0011`).
+
+Nearby monuments hold waning power, warmth like something alive in permanent sleep, or a pain that runs down the visitor’s neck (`Map0034.lmu#ev0002`, `Map0035.lmu#ev0002`, `Map0036.lmu#ev0001`).
+
+### Town and Seraphine’s House
+
+In town, a Friendly Fellow contrasts the tragic hero’s downfall with the comic hero who rises to godhood, then dismisses both as ways to describe life. A pensive lady suggests visiting the City That Sleeps, but she declines an invitation to come along. Mercury Locks asks the visitor to leave because the place has yet to open (`Map0037.lmu#ev0007`, `Map0038.lmu#ev0003`, `Map0039.lmu#ev0004`).
+
+In the intro, You wake in shock, unable to answer Seraphine’s question about your name. She guides You through breathing and offers clothes made to fit. In the house she offers drinks and suggests visiting nearby Rimsala. She remarks that she has rarely had visitors in this vessel (`Map0041.lmu#ev0001`, `Map0042.lmu#ev0001–0002`, `Map0043.lmu#ev0003`).
