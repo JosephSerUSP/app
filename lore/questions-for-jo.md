@@ -69,3 +69,4 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - **Heroing** (3dbbb53d4a): Did you write the character designs in this copy, or should it be treated as a reference?
 - **Twelfth House** (e57fed3a3a): This copy shares Kacey, Aspen, Roc, and Jasmine with Ghosted. Are the two documents your work, a reference set, or a collaboration?
 - **Wampyr Gam / Menschwerdung** (9ad13e98fe): Who wrote this character and dialogue document, and which passages, if any, are yours?
+- **Arcane Mist** (fe75ca817f): Did you write the Ven and Kayla plot outline, or is it a reference copy?
