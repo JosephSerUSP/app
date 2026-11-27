@@ -1,0 +1,101 @@
+{
+  "_doc": "Source roots the lore queue scans (lore/queue.py scan). authority: 1 = Jo's own writing (highest), 2 = Jo's project docs and design notes, 3 = derived (AI-reorganized text, agent-written docs, game data). Lower number wins a tie; among equal authority the newest source wins by default (Jo, 2026-11-27) and the loser is recorded as superseded, not deleted. project: default project context for claims from this root (null = infer per file). Add roots here, never in the script. Locations come from G:/Meu Drive/Catalog/MAP.md.",
+  "extensions": [
+    ".txt",
+    ".md",
+    ".docx",
+    ".gdoc",
+    ".json",
+    ".pdf",
+    ".rtf"
+  ],
+  "skip_dirs": [
+    "node_modules",
+    ".git",
+    "_archive",
+    "img",
+    "audio",
+    "movies",
+    "fonts",
+    "effects",
+    "js",
+    "save",
+    ".idea",
+    "Backup",
+    "work",
+    "proof",
+    "tmp"
+  ],
+  "max_bytes": 20000000,
+  "roots": [
+    {
+      "name": "secondbrain-raw",
+      "path": "V:/Projects/tools/SecondBrain/Raw",
+      "authority": 1,
+      "project": null,
+      "_doc": "Original lore dumps already in the wiki repo; '(AI Reorganized)' files are matched by derived_pattern and get authority 3."
+    },
+    {
+      "name": "ideas",
+      "path": "G:/Meu Drive/DOCUMENTS/idea",
+      "authority": 1,
+      "project": null,
+      "_doc": "Jo's ideas folder: per-idea subfolders, txt/, Canon/Characters, Canon/Monsters."
+    },
+    {
+      "name": "drive-root-bibles",
+      "path": "G:/Meu Drive",
+      "authority": 1,
+      "project": null,
+      "depth": 0,
+      "include_regex": "(?i)(bible|chronology|design document|gdd)",
+      "_doc": "Strangely You bibles, Provolone chronologies, GDDs at the Drive root. .gdoc files are read with the Google Drive connector (doc id inside the .gdoc JSON)."
+    },
+    {
+      "name": "rpgmaker-idea-folders",
+      "path": "G:/Meu Drive/SeraphCircle - RPG Maker",
+      "authority": 1,
+      "project": null,
+      "depth": 4,
+      "include_regex": "(?i)/(idea|ideas|docs?|story|script)/",
+      "_doc": "Idea/doc folders inside Jo's own RPG Maker projects; project = the game folder name."
+    },
+    {
+      "name": "games-v",
+      "path": "V:/Projects/games",
+      "authority": 2,
+      "project": null,
+      "depth": 3,
+      "include_regex": "(?i)(claude\\.md|readme|design|story|lore|cast|character|bible|plot|script)",
+      "_doc": "Git game projects: entry docs and design docs only, never code."
+    },
+    {
+      "name": "scenarios-v",
+      "path": "V:/Projects/testbeds/scenarios",
+      "authority": 2,
+      "project": null,
+      "depth": 3,
+      "include_regex": "(?i)(claude\\.md|design|story|lore|cast|character|bible|plot)"
+    },
+    {
+      "name": "hichaukitoden",
+      "path": "D:/Antigravity/Hichaukitoden",
+      "authority": 2,
+      "project": "Hichaukitoden",
+      "depth": 3,
+      "include_regex": "(?i)(lore|story|cast|character|design|claude\\.md)"
+    }
+  ],
+  "derived_pattern": "(?i)ai reorgani[sz]ed",
+  "external": [
+    {
+      "name": "notion-narrative-cast",
+      "ref": "https://app.notion.com/p/3e038476bf4f8164b63fd7364530cc26",
+      "authority": 2,
+      "project": "Runtime Defenders",
+      "_doc": "Notion pages are queued by hand with `queue.py add-external`; read with the Notion connector."
+    }
+  ],
+  "exclude_regex": "(?i)/(work|proof|tmp|reports|contracts|studio|design-studies|fixtures?)/|-task\\.json$|report\\.json$",
+  "_doc_regex": "include_regex/exclude_regex match the forward-slash path."
+}

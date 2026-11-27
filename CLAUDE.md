@@ -10,6 +10,13 @@ SecondBrain is the private wiki for Jo’s game writing and creative research. I
 
 From `app/`, use `npm run dev` to open the wiki and `npm run build` to verify app changes. Install dependencies as described in the README if needed. For page edits, parse the YAML with the app’s gray-matter dependency and check citations against the named sources. Gemini ingestion is a separate workflow that sends source material to a configured service.
 
+## Lore queue (lore/)
+
+`lore/queue.py` tracks every source about the lore (Raw/, the ideas folder `G:/Meu Drive/DOCUMENTS/idea`, Drive-root bibles, RPG Maker idea folders, game repo docs, Hichaukitoden). Its roots are in `lore/roots.json`. The `lore-reconcile` skill (`C:/Users/josep/.codex/skills/lore-reconcile/SKILL.md`) runs the harvest-then-reconcile loop. Claims go to `lore/claims/`, and open questions to `lore/questions-for-jo.md`. Verify with `python -X utf8 -B lore/queue.py stats`.
+
 ## Decisions and next work
+
+- Canon (Jo, 2026-11-27): there is one universe, scoped by project. Facts that conflict across projects are each canon in their own project (page section `## Per-project canon`). Within a project, Jo's own writing beats project docs, which beat derived text. At equal authority the newest source wins by default, and the loser stays as "superseded" with a line in `lore/questions-for-jo.md`.
+- Next: work through the queue (`queue.py next`) with lore-reconcile, starting with the Drive-root bibles, which need the Google Drive connector.
 
 The wiki is private. Canon and chronology questions stay open until Jo resolves them. Catalog decision J13 keeps asset links in `G:/Meu Drive/Catalog/assets/canon/links/`, keyed by wiki filename. Keep those filenames stable and record merge renames. The [wiki rebuild brief](docs/goals/2026-11-19-sol-wiki-rebuild.md) describes the citation audit, duplicate review and owner questions.
