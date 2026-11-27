@@ -67,3 +67,4 @@
 - 2026-11-27. Verified all 65 listed Hichaukitoden unit files have their own queue rows and skipped units/index.json. Skipped the technical town_test.json atlas. Next: queue.py next 5 starting with map 14.
 - 2026-11-27. Skipped Hichaukitoden map 14 developer comparison and the Balamb Town texture atlas. Next: geometry export scene and template tileset, then Crimson Lord.
 - 2026-11-27. Skipped geometry-export UI and the template tileset. Reconciled Crimson Lord (3fa86b418a), including its flavor and combat identity. Next: queue.py next 5.
+- 2026-11-27. Reconciled the Lamia Queen unit and St. Maria map 27. Verified both exits. Next: Cockatrice and Phoenix.
