@@ -61,3 +61,4 @@
 - 2026-11-27. Indexed four unassigned CG scene premises from BARA.txt (4d82265617). Skipped the Town 001 atlas (62904a61bd). Next: Hichaukitoden maps 20 and 24.
 - 2026-11-27. Reconciled Hichaukitoden maps 20 and 24 (5c9b9ef0ff, 672ba8ef60). St. Maria now records the forge and upstairs padaria room, with destinations confirmed from map records 31 and 23. Those destination files remain pending for their own contents. Next: queue.py next 5.
 - 2026-11-27. Skipped the Gate Room fixture atlas and generic item/skill presentation sequences. Reconciled the native progression flow for Kappa, Egg, and Homunculus. Next: queue.py next 5 for the dungeon comparison tilesets.
+- 2026-11-27. Skipped two Hichaukitoden geometry comparison tilesets (8ccbb387b1, 2ac44d2b9d) after reading their heightmap and shrine-recess placement settings. Next: queue.py next 5.
