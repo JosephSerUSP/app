@@ -109,3 +109,4 @@
 - 2026-11-27. Reconciled Project ROSE from its LCF extract. The opening speaker and altered voices remain uncertain in the build. Next: inspect the EMDEmake triage row against the fan-remake exclusion before extraction.
 - 2026-11-27. Excluded EMDEmake under the fan-remake rule using its title and the existing triage evidence. No full extraction was needed. Next eligible game: Project Eclipse (c2772f9da2).
 - 2026-11-27. Reconciled Project Eclipse location notes and dialogue, including the Tower of Lucerne-Vidar and Forest of Silence. Next: queue.py next 5 --root games.
+- 2026-11-27. Reconciled the Aquos roster and map list. Next eligible game: Forgotten Sunrise (46b4ebd9b5).
