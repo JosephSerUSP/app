@@ -219,3 +219,7 @@ Lisa calls the castle mournful. She tells the visitors that they and the rest of
 In the event that ends with “The End,” Lisa shows the party her soul magick and announces the world’s demise. The narration says her sorcery breaks the thread binding the world, leaving the souls and matter that forged it. It calls Seraphine and everyone safe while describing them drifting through the void as nothingness (`Map0060.lmu#ev0002-p0002`).
 
 In a separate Field scene, the speakers describe soul magic as sorcery made with the caster’s life force, worry about Lisa, and decide to go home to rest. One wonders how to explain the bruises to their mother (`Map0062.lmu#ev0012-p0001`). A ferry vendor offers passage to Guarujá for 380 pennies (`Map0061.lmu#ev0007-p0001`).
+
+### Alternate maps
+
+The map labeled Santos 600 A.D. repeats the original Santos conversation about randomized Fields and replenishing chests and monsters. Santos 600 A.D. 2 reuses the Saint Vincent warning about Guarujá’s dark castle (`Map0063.lmu#ev0043`, `Map0064.lmu#ev0030`). Field 3 b repeats the Gil joke and raspberry find. The map named Part 1 contains Wood Walnut and Ambrosia pickups (`Map0066.lmu#ev0003`, `Map0070.lmu#ev0003–0004`).

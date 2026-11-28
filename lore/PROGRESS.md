@@ -142,3 +142,4 @@
 - 2026-11-28. DynRPG v0.4.1 remains pending. Compared house dialogue variants and reviewed maps 47-50. Added six claims (92 total). Resume at map 51.
 - 2026-11-28. DynRPG v0.4.1 remains pending. Reviewed maps 51-54 and added eight claims (100 total). Resume at map 55.
 - 2026-11-28. DynRPG v0.4.1 remains pending. Reviewed maps 55-62 and added six claims (106 total), including the soul magick ending and separate Field aftermath. Resume at map 63.
+- 2026-11-28. DynRPG v0.4.1 remains pending. Reviewed maps 63-70 and added five claims (111 total). Resume at map 71, then review database and common events.
