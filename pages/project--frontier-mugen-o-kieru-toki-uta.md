@@ -19,6 +19,8 @@ sources:
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/1.Main.txt"
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/998.JavaScript Systems.txt"
 status: flagged
 confidence: 40
 canonicity: own-work
@@ -39,6 +41,12 @@ changelog:
     note: >-
       Added information confirming the project is a standalone work unrelated to
       the Provolone Series.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/1.Main.txt"
+    note: Cited the MZ development notes.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/998.JavaScript Systems.txt"
+    note: Cited the MZ development notes.
 createdAt: '2026-07-05T22:06:25.675Z'
 updatedAt: '2026-07-05T22:06:25.675Z'
 ---
@@ -67,3 +75,17 @@ The chronology describes a veteran scholar called Gabriel, a friend of Eir and h
 ## v0.31 project bible evidence
 
 - **FRONTIER: Mugen O Kieru Toki Uta**. The v0.31 bible places FRONTIER outside Provolone continuity and lists no confirmed cosmological ties. [v0.31 bible 2026-06-30, ¶63853](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=63853-65026)
+
+## Media format and setting
+
+- **Media format.** The pitch pairs an in-universe blog about a fictional 1995 Super Famicom release with a real game presented as its HD remaster (1.Main.txt, line 4).
+- **Versions.** Both versions share the basic story and gameplay, with differences in narration and presentation (1.Main.txt, line 8).
+- **C-Drive.** The notes associate the sound of C-Drive with the Japanese phrase for Death Drive (1.Main.txt, line 11).
+- **Espers.** An Esper crashes on an Earth-like planet. The notes give the humanoid peoples a common ancestor (1.Main.txt, line 14).
+- **Town populations.** Towns are home to friendly monsters and robots alongside humanoids (1.Main.txt, line 15).
+- **Kimurgis.** Climate problems on Caela Kimurgis shape everyday life. The draft puts climate restoration outside the party’s quest (1.Main.txt, line 17).
+- **Sephira.** The party does not initially recognize Caela Sephira as a spaceship. Learning the nature of the place depends on gaining access to a ship (1.Main.txt, line 19).
+
+## Encounter design
+
+- **Encounters.** The encounter draft proposes random enemy composition and group size, with terrain determining the enemy pool (998.JavaScript Systems.txt, line 4).
