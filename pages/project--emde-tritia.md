@@ -33,6 +33,13 @@ The RPG Maker MZ build contains two maps that each present a route toward a conf
 
 ## Opening map
 
+### Epic Monster Dungeon Explore 2 (VX)
+
+The VX game follows Leon and Mara, who choose classes in town and head to Northvine to defeat Evilgod. Evilgod says he will make a world without warmth and compassion. Defeating him ends the game (`Data/Map001.rvdata#ev5,ev19`, `Data/Troops.rvdata#Troop41`).
+
+On the way, Gracyanne calls herself the Paragon Archangel. Gambit bars the way, Seth guards his tower and calls himself a demigod of suffering, and Demonprince challenges the party as they approach his domain. Kaidi tries to tempt Leon until Mara calls it a trap. Czarina threatens to punch them into oblivion, while Celebrina accuses them of killing her mother and prompts a reference to *Versus Xerza 01: Ultimate Showdown* (`Data/Troops.rvdata#Troop32–40`). General Leo blocks their path, Aera directs them to *Arcane Mist*, Sweetums calls herself cute and says she loves dragons, and Leon calls Bartho a necromancer (`#Troop62–65`).
+
+
 - The opening asks the player to name themselves and their best friend, then points them south for supplies and healing and north to face Evilgod (`Map001.json#ev1`).
 - The town menu offers Sani Lodge, Jon the Apothecary, Lucia the Blacksmith, Renée the Dressmaker, and the Plaza (`Map001.json#ev2`).
 - Evilgod’s defeat ends the opening map’s route (`Map001.json#ev16`).

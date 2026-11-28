@@ -100,6 +100,9 @@ Two proposed endings either use the cores to eradicate the monsters or have the 
 
 ## Community and diaspora
 
+The Ace prototype has an apparently abandoned riverside Summerhouse. It also calls Saint Joanne the commercial capital of Efrein, where wealth and poverty share the same streets. These descriptions appear beside inherited FPLE test content in this build (`Data/Map003.rvdata2#ev1-p0,ev23-p0`).
+
+
 - **Records in Blue**. The early bible frames the Records projects through Japanese-Brazilian diaspora and community change after emigration. [June 28 bible v0.15, ¶8236](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=8236-8423)
 
 ## Village roster
