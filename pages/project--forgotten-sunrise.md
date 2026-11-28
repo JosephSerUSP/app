@@ -33,4 +33,7 @@ A friend visits the protagonist with a letter bearing the royal seal. It appears
 
 ## Choices and route
 
+The House event can start a wave encounter. Clearing it displays “Tychua Cleared!” (`Map0001.lmu#ev0002-p0001`).
+
+
 Earlier dialogue choices affect whether the companion feels safe enough to confess. Relationship points also affect the camp between waves (`RPG_RT.ldb#CE0014`). The protagonist has a cottage in the Silent Forest. The pair cross the forest while a mysterious shadow trails them (`RPG_RT.ldb#CE0014`). The second planned dungeon is the Sandsea, a perilous desert (`RPG_RT.ldb#CE0014`). The map plan assigns the first forest clear to unlock Town01 and the desert. The outline calls for five dungeons of three stages each (`RPG_RT.ldb#CE0013`).
