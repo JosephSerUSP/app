@@ -72,3 +72,4 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - **Arcane Mist** (fe75ca817f): Did you write the Ven and Kayla plot outline, or is it a reference copy?
 - ~~**MAGE (RM2003)**~~ Answered 2026-11-27: `2003/MAGE` is the original third-party game (skipped). `2003/MAGE-b` is Jo's own remake, an original spiritual successor and light on lore (pending).
 - **Frontier Star** (216ea0a899): Should the MZ mayor be called Rohden (English dialogue) or Roushi (common event 411 datalog)?
+- **Heat Gate** (6602dadf70): Did you write or adopt any part of the Aethel and Furnace Town outline?
