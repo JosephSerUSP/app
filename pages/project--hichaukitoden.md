@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/docs/characters-and-creatures.md'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/items.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/commonEvents.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/engine.json'
@@ -63,6 +64,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/docs/characters-and-creatures.md'
+    note: Added creature identity and expedition design intent.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/items.json'
     note: Added story-bearing objects from the item table.
@@ -369,6 +373,8 @@ Smithing makes weapons and armor, tinkering assembles accessories, alchemy brews
 - The **Glittering Teardrop** catches the faintest light, and Laura can reshape the unmarked **Untarnished Signet**. The **Dark Scepter Lucille** is rumored to have belonged to a fallen queen. The **Forbidden Lamp** description names a planned fixed Diablos challenge and says it awaits encounter support. (`items.json#/23/description`, `items.json#/24/description`, `items.json#/19/description`, `items.json#/195/description`)
 
 ## Roster
+
+The design treats spirits as individuals who can be named, remembered and contracted. A species label tells the player what kind of being they have encountered, and a proper name distinguishes the spirit who joined, survived or was lost. Saban is already contracted and carries the opening relationship. Cerberus exemplifies how greater power can shrink the party's margin of safety. (`characters-and-creatures.md`, Individuality, Species name, Opening anchor and Powerful spirits sections.)
 
 - **Cerberus.** A dark gray hound with a bright blue flame mane and a serpentine tail. Summoners can recruit it early, though its power carries a heavy MP burden. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/cerberus.json#/flavor`)
 - **Giant.** A young giant whose promotion offers a choice between fury and endurance. The two branches are Hill Gigas and Atlas. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/giant.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/giant.json#/evolutions`)
