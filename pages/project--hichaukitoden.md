@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/nurse.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/candle.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/bat.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/egg.json'
@@ -34,6 +35,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/nurse.json'
+    note: Added the Nurse recruitment encounter.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/candle.json'
     note: Added Candle flavor and its recruitment encounter.
@@ -170,3 +174,4 @@ The native role table defines these roles in `roles.json`.
 - **Egg.** Its origin determines what is inside, and it can hatch at level ten. A mystic egg yields a Phoenix. Dungeon eggs can yield a Larva, Angel, Dragon, Moa, Lamia or Cockatrice, and the default is Larva. (`units/egg.json#/flavor`, `units/egg.json#/hatchOutcomes`)
 - **Bat.** A frail cave flier guided by sound. In its recruitment encounter, a friendly Bat circles the player and offers to join. (`units/bat.json#/flavor`, `units/bat.json#/recruitEvent/0/text`)
 - **Candle.** A wax candle brought to life. In its recruitment encounter, it flickers cheerfully and wants to accompany the player. (`units/candle.json#/flavor`, `units/candle.json#/recruitEvent/0/text`)
+- **Nurse.** Her profile tells the player to let her help. In her recruitment encounter, she mends the party’s injuries before the player makes a choice and promises to watch over their health. If they decline, they part peacefully. (`units/nurse.json#/flavor`, `units/nurse.json#/recruitEvent`)
