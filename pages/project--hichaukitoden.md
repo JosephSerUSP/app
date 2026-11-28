@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/docs/design/content-engine-gaps.md'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/docs/characters-and-creatures.md'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/items.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/commonEvents.json'
@@ -64,6 +65,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/docs/design/content-engine-gaps.md'
+    note: Added approved balance and crafting intent.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/docs/characters-and-creatures.md'
     note: Added creature identity and expedition design intent.
@@ -365,6 +369,8 @@ Diablos's Reaper passive feeds the summoning with a creature's final breath. Pan
 ## Item Creation disciplines
 
 Smithing makes weapons and armor, tinkering assembles accessories, alchemy brews potions and ink, and cooking produces food. (`engine.json#/disciplines`)
+
+The approved content design allows creature remains as ingredients while excluding them from generated outputs. Skill tomes are excluded from generic outputs and normally from ingredients. Design also calls for advance warning of Battle Strain and finite ward charges attached to the individual creature or equipment instance. (`content-engine-gaps.md`)
 
 ## Relics and keepsakes
 

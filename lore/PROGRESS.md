@@ -338,3 +338,5 @@
 - 2026-11-28. Reviewed and skipped the Metroidvania 2.5D plugin testbed guide (5c0c840b88) and derived Stillnight combat rewrite (badf3baab6). Continue in queue order.
 
 - 2026-11-28. Reviewed and skipped Hichaukitoden archived Jules combat rewrite (67e830965f) and St. Maria seam defect (1369fd1b2a). Continue with G5 split and Content Behavior Requirements.
+
+- 2026-11-28. Skipped G5 gate proposal (5dbeba8805) and reconciled selected content design requirements (a4c2e5286d).
