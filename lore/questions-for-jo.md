@@ -74,3 +74,5 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - **Frontier Star** (216ea0a899): Should the MZ mayor be called Rohden (English dialogue) or Roushi (common event 411 datalog)?
 - **Heat Gate** (6602dadf70): Did you write or adopt any part of the Aethel and Furnace Town outline?
 - **Pray to Heart — Judgement Bolt** (fb1adb098d, 2cdd725bd7): The September roster assigns Fire and the October roster assigns Thunder. The wiki uses Thunder as the later draft choice. Should the Fire variant be retained for a separate build?
+
+- Hichaukitoden (30a30903b8): Should the unlocked Summoner Mana lore entry retain its per-step cost as an in-world account, or should it reflect the current exploration flow, which makes ordinary travel free and charges expedition mana in battle?

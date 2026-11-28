@@ -8,6 +8,8 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/exploration.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/high_pixie.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json'
@@ -29,6 +31,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json'
+    note: Added Dragon and its five elemental promotions to the roster.
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/exploration.json'
+    note: Reconciled expedition counting and mana use with the native exploration flow.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json'
     note: Added Demon to the roster.
@@ -82,7 +90,9 @@ Source: lore.json lines 2–8, key `second_rite`.
 
 ## Summoner Mana
 
-Manifested creatures draw from a shared pool of summoner mana. The entry describes a stronger bond in battle and a mana cost for steps beyond safe ground during expeditions. The game data marks this entry unlocked.
+Manifested creatures draw from a shared pool of summoner mana. In the current exploration flow, ordinary travel is free and expedition mana pressure comes from channeling the party into battle. An expedition starts when the party leaves a safe map for a dangerous one and counts as one trip across floors. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/exploration.json#/step/1/text`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/exploration.json#/expedition_start/0/text`)
+
+The unlocked lore entry describes a stronger battle bond and a mana cost for steps beyond safe ground. The current exploration flow supersedes the per-step cost.
 
 Source: lore.json lines 9–15, key `summoner_mana`.
 
@@ -144,3 +154,4 @@ The native role table defines these roles in `roles.json`.
 - **Unicorn.** A gentle horned mount with instinctive healing magic. The unit record lists Sleipnir, Nightmare, and Firemane as promotions. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json#/evolutions/0/evolvesTo`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json#/evolutions/1/evolvesTo`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json#/evolutions/2/evolvesTo`)
 - **High Pixie.** A pixie that has attained a higher state of being. It can evolve into Titania. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/high_pixie.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/high_pixie.json#/evolutions/0/evolvesTo`)
 - **Demon.** A pact-bound fiend that revels in chaos and destruction. It can evolve into Incubus. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json#/evolutions/0/evolvesTo`)
+- **Dragon.** A young dragon whose element is still unsettled. Its first promotion can be Red Dragon, Blue Dragon, Green Dragon, White Dragon, or Black Dragon. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json#/evolutions`)
