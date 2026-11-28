@@ -432,3 +432,5 @@
 - 2026-11-28. Triaged SRPG95 New Game Japanese and Sem título. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged Sem títuloo and GB Studio 1st Project. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Completed all new-row triage. Reconciled the 31 flagged scenes in each of the two archived Provolone builds, with verified identical dialogue. Harvested five story-bearing events per build and documented 26 technical dismissals in each queue note. Continue with the other reopened games and authored sources.

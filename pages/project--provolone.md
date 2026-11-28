@@ -200,6 +200,9 @@ A voice in Corpse Forest warns the party against disturbing a resting place. Lis
 
 ### Field encounters
 
+In the Lut Goleim encounter, a meowing ally apologizes to Sephine for taking so long and offers to help. During the Dirceu fight, a combatant tells Liz to save their disagreement for later and focus on the enemy. The Lisa troop opens with a challenge to withstand an attack. Mimikku is identified by a scan as an enchanted chest (both archived builds, `RPG_RT.ldb#Troop0102`, `#Troop0105`, `#Troop0108`, `#Troop0150`).
+
+
 Two Field maps use the same Mimic reveal. Another treasure event jokes about an impossibly large sum of Gil before reporting a raspberry (`Map0034.lmu#ev0001`, `Map0036.lmu#ev0001`, `Map0038.lmu#ev0003`). Field3 has a gate that asks for a key. The player can keep the Bracelets of Chloe and the Diadem of Celia or offer either relic to the gods (`Map0039.lmu#ev0006–0007`, `#ev0010–0011`).
 
 ### City Centre and the Guarujá rumor

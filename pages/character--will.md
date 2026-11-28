@@ -145,6 +145,9 @@ Will is a recurring character across the Provolone series, frequently appearing 
 In this project, Will serves as a worker at a memory-related facility. During the events of the narrative, he encounters Seraphine in the form of Fiel; although he identifies her true identity, he opts not to speak of this recognition. His ongoing survival is shown to be contingent upon the prayers offered by Seraphine.
 
 ### Provolone
+
+In the archived RPG Maker 2003 builds, Will writes a letter to Joseph asking him to read *Orthodoxy*. He says his psychiatric care is helping and complains that his mother still bosses him around as if he were twelve, though he is twenty-one. A reader recognizes the name Joseph faintly and wonders why the letter is at their house (both builds, `RPG_RT.ldb#CE0007`).
+
 Will is a central character often serving as the primary objective of rescue missions, particularly when he is located in Humaita. He is the son of the wealthy Miss Welma, a background that complicates his life through intense family conflict and pressures. His social life is marked by turmoil, including a messy breakup with his former partner, Lisa, who has accused him of manipulation, and a past relationship with Marina. Despite his contentious standing, he maintains an awkward, semi-romantic dynamic with Seraphine. Frequently referred to as a 'frailboy,' he is often depicted as vulnerable and in need of protection, though he also acts as a companion who introduces the protagonist to various urban locations. In some contexts, he acts as a confident and pragmatic party member who claims combat superiority over Seraphine, highlighting a complex and often contradictory personality.
 
 ### Ruins of Provolone
