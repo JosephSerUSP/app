@@ -446,3 +446,5 @@
 - 2026-11-28. Reconciled Project ROSE Room2-1 and the paired Heaven's Door undead tutorial scenes.
 
 - 2026-11-28. Reconciled Pray to Provolone cast and Pub dialogue and the CRAZEGAMOBILE scenes with Nyau and Jolene.
+
+- 2026-11-28. Reconciled six Emde Tritia boss scenes and the MZ CRAZEGAME dialogue from its own queue-ID cache. The audit's three CRAZEGAME scenes came from the Ace project and remain assigned there.

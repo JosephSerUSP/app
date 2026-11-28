@@ -39,6 +39,13 @@ The RPG Maker MZ build contains two maps that each present a route toward a conf
 
 ## World of Continent
 
+### Battle encounters
+
+Gennefer pretends to let the party through and later admits he nearly fooled the boy. Gracia invokes the cleansing spear Longinus, which the others cannot see. The encounter named Seven has a speaker labeled Gracia in its dialogue. Someone in that exchange says the tower belongs to a man who inherited it and three apartments (`data/Troops.json#Troop25–27`).
+
+Giancarlo offers the party wine. The encounter can turn into drunken flirtation and end by establishing a bond with him. At the final battle, Lezaurus and Evilgod are treated as former lovers. They still profess love, and Lezaurus offers a parting kiss. Brownie startles the party and threatens to fry them after they insult Brownie's appearance (`data/Troops.json#Troop28`, `#Troop32`, `#Troop42`).
+
+
 - The village of Beginnings says a mad god fractured the world into realms. South Town supplies travelers, and the path north leads to the tower (`Map002.json#ev1`).
 - Legend says the Tower of Trials reaches the heavens (`Map002.json#ev5`).
 - The Goblin King challenges the party and warns them against climbing further after defeat (`Map002.json#ev7`).
