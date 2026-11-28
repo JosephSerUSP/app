@@ -402,3 +402,5 @@
 - 2026-11-28. Coverage now checks each dump's source path and prefers queue-ID dump names. Re-extracted both Luna Engine Base and both Project1 rows into separate dumps. Continue triage.
 
 - 2026-11-28. Triaged Ace Project1 and Swap In The Middle With You. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged RTP Ocean Luna Engine Base and Vagrant Crawler 01. See games-triage.md for evidence. Continue triage.
