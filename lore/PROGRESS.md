@@ -332,3 +332,5 @@
 - 2026-11-28. Reconciled Ninth Intermission identity guidance (05d1df9a63) and skipped St. Maria corner geometry notes (eacc244962).
 
 - 2026-11-28. Reviewed and skipped the MEMORIA HUD pilot (665da24986) and Support trailer recording-stage guide (301275851b).
+
+- 2026-11-28. Skipped exact Support bootstrap guide duplicate (27dd1cff86) and Jo_Fighter plugin test guide (a5934e2db4). Continue at metroidvania-25d.
