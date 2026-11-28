@@ -352,3 +352,5 @@
 - 2026-11-28. Skipped generic exterior calibration (1c9372e9ab) and reconciled documented MEMORIA tactical roles (fab956465f).
 
 - 2026-11-28. Skipped technical town-authoring findings (0aa5e65de5) and reconciled St. Maria interior vocabulary (0bde96b3cd). Provolone PSX guide remains next.
+
+- 2026-11-28. Skipped the Provolone PSX production testbed guide (2d13d972a8). The tracked queue has no pending sources. Next: rescan, audit unblock notes and history, and write the reconciliation result.
