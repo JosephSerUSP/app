@@ -8,6 +8,8 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/imp.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/professor.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/nurse.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/candle.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/bat.json'
@@ -35,6 +37,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/imp.json'
+    note: Added Imp flavor and recruitment.
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/professor.json'
+    note: Added Professor flavor and recruitment.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/nurse.json'
     note: Added the Nurse recruitment encounter.
@@ -175,3 +183,5 @@ The native role table defines these roles in `roles.json`.
 - **Bat.** A frail cave flier guided by sound. In its recruitment encounter, a friendly Bat circles the player and offers to join. (`units/bat.json#/flavor`, `units/bat.json#/recruitEvent/0/text`)
 - **Candle.** A wax candle brought to life. In its recruitment encounter, it flickers cheerfully and wants to accompany the player. (`units/candle.json#/flavor`, `units/candle.json#/recruitEvent/0/text`)
 - **Nurse.** Her profile tells the player to let her help. In her recruitment encounter, she mends the party’s injuries before the player makes a choice and promises to watch over their health. If they decline, they part peacefully. (`units/nurse.json#/flavor`, `units/nurse.json#/recruitEvent`)
+- **Professor.** The profile says Professor speaks in questions and always has the right answers. During recruitment, Professor asks from behind its notes whether the player wishes to accompany it, then tells the player to carry their own weight if they accept. If they leave, it resumes writing. (`units/professor.json#/flavor`, `units/professor.json#/recruitEvent`)
+- **Imp.** A prank-loving lesser demon that rattles a coin pouch and offers to fight for 15 Gold. It snatches the payment and accepts the deal, or scoffs if the player declines. (`units/imp.json#/flavor`, `units/imp.json#/recruitEvent`)

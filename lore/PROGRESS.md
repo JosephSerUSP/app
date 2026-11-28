@@ -226,3 +226,5 @@
 - 2026-11-28. Reconciled Candle (b4fc9f770a) and Passage House Room 3 (28a5265d12). The roster now includes Candle's recruitment encounter, and St. Maria records the room and its gallery connection. Continue in queue order.
 
 - 2026-11-28. Reconciled Nurse (18a7475131), including the healing and recruitment dialogue. Skipped Thestra tileset configuration (50ee87f757) and the display-only Datalog menu (77895990bc). Continue in queue order.
+
+- 2026-11-28. Reconciled Professor (8e34971878) and Imp (0c226a5c46), including both choices in their recruitment encounters. Continue in queue order.
