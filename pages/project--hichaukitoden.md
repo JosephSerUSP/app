@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/passives.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/troops.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/battle.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/4.json'
@@ -54,6 +55,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/passives.json'
+    note: Documented three named creature passives with lore text.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/troops.json'
     note: Added Battle Strain and Red Dragon encounter text.
@@ -288,6 +292,10 @@ The map introduction says the Eternal Warden awaits on floor six. (`maps/7.json#
 ## Recruitment contracts
 
 Recruitment is framed as a contract. The player offers it, chooses a place for the creature in the active party or reserve, then confirms the agreement. (`scenes/recruit.json#/windows`)
+
+## Creature passives
+
+Diablos's Reaper passive feeds the summoning with a creature's final breath. Pandora's Opened Box describes every possibility escaping at once. Titania's Fairy Queen passive describes the frail flourishing beneath her court. (`passives.json#/reaper`, `passives.json#/openedBox`, `passives.json#/fairyQueen`)
 
 ## Roster
 
