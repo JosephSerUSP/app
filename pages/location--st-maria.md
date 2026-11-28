@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/21.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1001.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1005.json'
@@ -43,6 +44,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1.json'
+  note: Added main town map variants and repeated dialogue citations.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/21.json'
   note: Added the Rusty Tankard and its optional encounters.
@@ -133,6 +137,8 @@ updatedAt: '2026-11-28'
 
 # St. Maria
 
+A remote settlement that makes its living from the Labyrinth beneath it. (`maps/1.json#/intro`)
+
 ## Hichaukitoden maps
 
 ### Laura’s forge
@@ -170,6 +176,8 @@ The first hall, Foundations, houses objects the town has recovered from the Laby
 
 ### Passage Office
 
+In the main town map, Celina says Summoners bring demand for meals, beds, steel and funerals. She warns them to return before their mana runs out, since the infirmary takes no payment in pride. (`maps/1.json#/events`)
+
 Registrar Celina keeps Summoners' seals separate from their names. She records the seal in a narrow ledger and issues the Crossing Writ for the Labyrinth Gate. The current ledger page is mostly empty, while the previous one is full enough to draw notice. (`maps/33.json#/intro`, `maps/33.json#/events/0/commands/0/elseCommands`)
 
 Celina directs the Summoner uphill to the Churchyard and downhill to Alicia's padaria, the pub and Laura's forge. The room is back through the Cortiço. She says walking leaves the seal untouched, while fully calling manifestations into battle spends its power. The office exits to the Praça area and has stairs down to the Passage House. (`maps/33.json#/events`)
@@ -185,6 +193,8 @@ Euler is a scruffy caramel stray who rests by the basin, sniffs Saban's bridle a
 The linked Cortiço and Passage House street repeats the Scholar and Euler encounters. It connects to Bakery side street, the Praça and Passage Office, the Working pier by the workers' stair, and the Passage House. (`maps/1001.json#/events`)
 
 ### Passage House
+
+On the main town map, five rooms open onto a common landing. Only Room 3 has a name card, and the sign says the Summoner will live there for the coming months. (`maps/1.json#/events`)
 
 Room 3 has two beds, a washstand and a window that won't close properly. The room is paid for until spring, and its door opens onto the gallery. (`maps/25.json#/intro`, `maps/25.json#/events/0`)
 
