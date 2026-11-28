@@ -48,7 +48,11 @@ The question is where that cancelled plan lives.
 - [ ] **Another Card** (be30177b9f) / **DUNGEON CRAWL** (e573393314): likely two versions of one design. One entry, with both cited.
 - [ ] **Bullet** (da0ab729a7), **Silent Gun** (ca8cb4bb4c): likely systems only. Testbeds page, after a full-extract check.
 - [ ] **HallwaySim** (0b3d8b2975): inspired by *RUINA: Fairy Tale of the Forgotten Ruins*; never got far. Testbeds page, noting the inspiration (RUINA is a `work`).
-- [ ] **thing** (e6b014ab61), **Crawling Quest** (620e615987): shown to Jo; awaiting the answer.
+- [ ] **thing** (e6b014ab61): a **very early draft of Records in Blue** (Jo). Philia's custom battle and menu system, with lots of custom graphics and a custom presentation style. Harvest it into Records in Blue's development history (an early prototype). Note the custom art and presentation as a design fact, even though the event text is mostly UI.
+- [ ] **Crawling Quest** (620e615987): a Jo fan game / reimagining of an RM2k game whose name Jo has forgotten. The cast (Albert, Vance, Craise, Zack, Arthur, Ardis, Fey-Lin, Alyssa, Mia) is the **RM2k3 default cast**, so it is not evidence of a link to *thing*. Harvest briefly as a fan reimagining (class-select opening, princess rescue). Add a question to `questions-for-jo.md` only if the source game can be identified from in-game text.
+- [ ] **Lessons for triage:**
+  - Learn the RM2000/2003 default actor names (Albert, Vance, Craise, Zack, Arthur, Ardis, Fey-Lin, Alyssa, Mia, and others in RPG_RT's stock database), so a shared stock cast is never read as a link between projects.
+  - Event text misses visual work. Check `Picture/`, `CharSet/`, `FaceSet/`, `System/` and `Panorama/` for non-RTP files. Custom graphics and presentation are evidence of an authored project, and a design fact worth recording.
 - [ ] **Saraba** (25603a3d62): Jo is unsure. Keep it blocked.
 - [ ] **LoRezCBS 2k3** (95926560ed): a test connected to Saraba. Testbeds page.
 - [ ] **Fabula Dracula** (685347ba0e), **halberd** (e375f594a6): fully Jo's, a jam game. Harvest.
