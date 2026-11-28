@@ -12,6 +12,7 @@ sources:
 - G:/Meu Drive/SeraphCircle - RPG Maker/2003/Frontier Star
 - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/data
 - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/languages/eng/main.json
+- G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/languages/jpn/main.json
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -24,6 +25,9 @@ changelog:
 - date: '2026-11-28'
   source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/data
   note: Added the MZ roster, localized scenes, and mayor datalog.
+- date: '2026-11-28'
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/languages/jpn/main.json
+  note: Cited the Japanese opening draft.
 createdAt: '2026-11-27'
 updatedAt: '2026-11-28'
 ---
@@ -40,6 +44,8 @@ The MZ opening adds these details.
 - P0-8E cannot match the planet to known records (`Map012.json#ev2-p0`, `languages/eng/main.json#Story.intro.dialogue.008`).
 - P0-8E measures the local air at 127% on the Yamani scale (`Map012.json#ev2-p0`, `languages/eng/main.json#Story.intro.dialogue.012`).
 - P0-8E later finds a match for the star, whose records indicate it should have no planets (`Map012.json#ev3-p0`, `languages/eng/main.json#npc.p08e.001`).
+
+The Japanese MZ draft opens with a poem about worlds hidden by dazzling light and the search for truth. It shares the speaker label 金宝石男 with the RM2003 opening. As he sees a star, he says humanity’s time has ended (`languages/jpn/main.json#Story.introCrawl`, `#Story.intro.name.001`, `#Story.intro.dialogue.001`).
 
 ## Exploration
 
