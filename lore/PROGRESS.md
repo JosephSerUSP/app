@@ -368,3 +368,5 @@
 - 2026-11-28. Verified and skipped Falcao Pearl ABS Liquid Espanol and U_Hud_Classic as script demonstrations. Ran coverage for both before closing. Continue triage.
 
 - 2026-11-28. Verified and skipped U_Hud_FMA and U_Hud_Madoka as script demonstrations. Ran coverage for both before closing. Continue triage.
+
+- 2026-11-28. Verified and skipped U_Hud_Mio and U_Hud_Rorona as script demonstrations. Ran coverage for both before closing. Continue triage.
