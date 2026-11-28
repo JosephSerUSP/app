@@ -187,3 +187,9 @@ A voice in Corpse Forest warns the party against disturbing a resting place. Lis
 ### Field encounters
 
 Two Field maps use the same Mimic reveal. Another treasure event jokes about an impossibly large sum of Gil before reporting a raspberry (`Map0034.lmu#ev0001`, `Map0036.lmu#ev0001`, `Map0038.lmu#ev0003`). Field3 has a gate that asks for a key. The player can keep the Bracelets of Chloe and the Diadem of Celia or offer either relic to the gods (`Map0039.lmu#ev0006–0007`, `#ev0010–0011`).
+
+### City Centre and the Guarujá rumor
+
+City Centre merchants offer homemade goods, rare attack items, and strange books. The party is warned to watch for poor wares. The conversation explains that books teach only some magic, while other magic comes naturally. The Prophet’s Bracelet and Holy Cross appear in theft interactions (`Map0040.lmu#ev0006–0008`, `#ev0015-p0001–p0002`, `#ev0016`, `#ev0020-p0002`).
+
+A rumor places a dark castle and a witch spreading chaos near Mohrinho on Guarujá. The speakers suspect Lisa, discuss how hurt she was, and decide to investigate (`Map0040.lmu#ev0015-p0004`). A separate Field map repeats the Mimic chest reveal (`Map0041.lmu#ev0001`).
