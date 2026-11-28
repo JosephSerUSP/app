@@ -398,3 +398,5 @@
 - 2026-11-28. Triaged The RTP Legend and The RTP Legend PIXEL. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged The RTP Legend PIXEL BACK TO RTP and RTP First Person RPG. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Coverage now checks each dump's source path and prefers queue-ID dump names. Re-extracted both Luna Engine Base and both Project1 rows into separate dumps. Continue triage.
