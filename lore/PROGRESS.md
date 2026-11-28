@@ -302,3 +302,5 @@
 - 2026-11-28. Skipped technical animation tracks (948f31c23e) and documented Item Creation disciplines (106698bd97). Continue in queue order.
 
 - 2026-11-28. Reconciled main St. Maria map (9c096a2138). Next is native commonEvents.json (d040a7f2c2), including linked town handlers, New Game, and dungeon scripts.
+
+- 2026-11-28. Began native commonEvents.json (d040a7f2c2). Harvested distinct TEXT commands within events 1, 4, 7, 12, 13, 15, 17, 30, 31 and 33, with per-command JSON pointers. Technical comments reviewed in these events describe descent and recovery. Source remains pending. Resume with event 34, then apply the relevant claims to the wiki and reindex before closing.
