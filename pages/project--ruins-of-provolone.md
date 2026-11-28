@@ -58,6 +58,7 @@ sources:
   - PROJECT - Ruins of Provolone (AI Reorganized).txt
   - PROJECT - Ruins of Provolone.txt
   - Strangely_You — Creative Chronology_1.docx
+  - Raw/PROJECT - Ruins of Provolone.txt
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -97,8 +98,11 @@ changelog:
     note: >-
       Integrated historical context, reception details, and narrative themes
       regarding the project's development as a vessel for the creator's grief.
+  - date: '2026-11-28'
+    source: Raw/PROJECT - Ruins of Provolone.txt
+    note: Cross-checked scene summaries against the original dialogue extract.
 createdAt: '2026-07-05T21:54:12.604Z'
-updatedAt: '2026-07-05T22:05:20.466Z'
+updatedAt: '2026-11-28'
 ---
 # Ruins of Provolone
 
@@ -152,15 +156,15 @@ Seraphine’s House sits alone on a tiny island with a small boat. The Santa Mar
 
 ### Hospital and cemetery
 
-Floor inscriptions refer to a cave and name Solace (`Map0027.lmu#ev0001`, `Map0032.lmu#ev0002`). At the cemetery, Liza does not recognize Seraphine and asks to be left alone. Will recognizes her but says he does not feel like himself. She agrees about him. A burdened woman dislikes being alone there, and a woman who smells of incense reflects on the beauty of monuments before they erode. A disease-prevention pamphlet names Central Hospital, and an unmoving figure resembles a wax sculpture (`Map0033.lmu#ev0006–0011`).
+Floor inscriptions refer to a cave and name Solace (`Map0027.lmu#ev0001`, `Map0032.lmu#ev0002`). At the cemetery, Liza does not recognize Seraphine and asks to be left alone. Will recognizes her but says he does not feel like himself. She agrees about him. A burdened woman dislikes being alone there, and a woman who smells of incense reflects on the beauty of monuments before they erode. A disease-prevention pamphlet names Central Hospital, and an unmoving figure resembles a wax sculpture (`Map0033.lmu#ev0006–0011`; dialogue extract, lines 989–1869).
 
-Nearby monuments hold waning power, warmth like something alive in permanent sleep, or a pain that runs down the visitor’s neck (`Map0034.lmu#ev0002`, `Map0035.lmu#ev0002`, `Map0036.lmu#ev0001`).
+Nearby monuments hold waning power, warmth like something alive in permanent sleep, or a pain that runs down the visitor’s neck (`Map0034.lmu#ev0002`, `Map0035.lmu#ev0002`, `Map0036.lmu#ev0001`; dialogue extract, lines 1969–2131).
 
 ### Town and Seraphine’s House
 
-In town, a Friendly Fellow contrasts the tragic hero’s downfall with the comic hero who rises to godhood, then dismisses both as ways to describe life. A pensive lady suggests visiting the City That Sleeps, but she declines an invitation to come along. Mercury Locks asks the visitor to leave because the place has yet to open (`Map0037.lmu#ev0007`, `Map0038.lmu#ev0003`, `Map0039.lmu#ev0004`).
+In town, a Friendly Fellow contrasts the tragic hero’s downfall with the comic hero who rises to godhood, then dismisses both as ways to describe life. A pensive lady suggests visiting the City That Sleeps, but she declines an invitation to come along. Mercury Locks asks the visitor to leave because the place has yet to open (`Map0037.lmu#ev0007`, `Map0038.lmu#ev0003`, `Map0039.lmu#ev0004`; Pensive Lady dialogue extract, lines 2431–2641).
 
-In the intro, You wake in shock, unable to answer Seraphine’s question about your name. She guides You through breathing and offers clothes made to fit. In the house she offers drinks and suggests visiting nearby Rimsala. She remarks that she has rarely had visitors in this vessel (`Map0041.lmu#ev0001`, `Map0042.lmu#ev0001–0002`, `Map0043.lmu#ev0003`).
+The dialogue extract identifies the player character as an unnamed vessel (line 1). In the intro, You wake in shock, unable to answer Seraphine’s question about your name. She guides You through breathing and offers clothes made to fit. In the house she offers drinks and suggests visiting nearby Rimsala. She remarks that she has rarely had visitors in this vessel (`Map0041.lmu#ev0001`, `Map0042.lmu#ev0001–0002`, `Map0043.lmu#ev0003`; dialogue extract, lines 1–891).
 
 ### Church, sewers, and karaoke
 
