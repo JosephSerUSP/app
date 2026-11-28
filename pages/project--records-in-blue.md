@@ -29,6 +29,7 @@ sources:
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Records in Blue.txt
   - Strangely_You — Creative Chronology_1.docx
+  - Raw/PROJECT - Records in Blue.txt
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -58,8 +59,11 @@ changelog:
     note: >-
       Integrated information about the project's cancellation, its status as a
       commercial JRPG, and the impact of creative restrictions on the developer.
+  - date: '2026-11-28'
+    source: Raw/PROJECT - Records in Blue.txt
+    note: Reconciled draft plot, core routes, and village cast.
 createdAt: '2026-07-05T21:53:32.263Z'
-updatedAt: '2026-07-05T22:05:37.895Z'
+updatedAt: '2026-11-28'
 ---
 # Records in Blue
 
@@ -74,7 +78,7 @@ Set on a mysterious island, the narrative focused on a cataclysmic history and t
 ## Notes
 The project remains a significant point of reflection for the author regarding the balance between ambitious world-building and the inclusion of intimate, personal themes. It stands as an example of the tension between commercial development and the creator's desire for personal expression, a struggle addressed more directly in later projects such as the Provolone series.
 
-## Chronology evidence
+## Island expedition and endings
 
 The Queen commissions the investigation of an island struck by a cataclysm fifty years earlier. The design uses its dungeon cores to explore thanatophobia and how people live with the fear of losing loved ones. [Chronology 1, ¶28281](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=28281-28600) [v0.31 bible 2026-06-30, ¶28783](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=28783-29102) [v0.31 bible 2026-06-29, ¶34080](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=34080-34399) [Chronology 2, ¶28322](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=28322-28641) [Provolone chronology 2, ¶36293](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=36293-36612) [Provolone chronology 1, ¶32367](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=32367-32686) [Chronology 1, ¶28601](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=28601-28963) [v0.31 bible 2026-06-30, ¶29103](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=29103-29465) [v0.31 bible 2026-06-29, ¶34400](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=34400-34762) [Chronology 2, ¶28642](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=28642-29004) [Provolone chronology 2, ¶36613](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=36613-36975) [Provolone chronology 1, ¶32687](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=32687-33049)
 
@@ -82,6 +86,29 @@ Alma’s party includes Shinta, an unnamed knight, and an unnamed pilgrim mercen
 
 Two proposed endings either use the cores to eradicate the monsters or have the antagonist seal both in a rift. A soul reunion can lead to a merge ending. [Chronology 1, ¶30108](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30108-30644) [v0.31 bible 2026-06-30, ¶30610](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=30610-31146) [v0.31 bible 2026-06-29, ¶35907](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=35907-36443) [Chronology 2, ¶30149](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30149-30685) [Provolone chronology 2, ¶38120](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=38120-38656) [Provolone chronology 1, ¶34194](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=34194-34730)
 
-## June 28 bible evidence
+- **Island expedition.** The Queen sends Alma to investigate the island with Shinta, a sorcerer, and an unnamed warrior (project notes, line 43).
+- **Cold Mist.** The party reaches a port district overgrown after fifty years of abandonment (project notes, line 47).
+- **Core plants.** Plants in the first core room draw little notice. Their recurrence in the second dungeon prompts Alma to investigate (project notes, line 52).
+- **Mine.** Clearing the dungeon beyond the unexplored tunnels removes nearby monsters and opens a sealed mine (project notes, line 62).
+- **Core destruction.** Destroying the first core for the monster-eradication ritual locks the alternative ending (project notes, line 67).
+- **Rift.** Preserving the cores allows the antagonist’s self-sacrifice ritual to seal both the monsters and the cores in a rift (project notes, line 71).
+- **Soul reunion.** Reuniting with the antagonist’s pure soul can lead to a merge ending (project notes, line 72).
+
+## Community and diaspora
 
 - **Records in Blue**. The early bible frames the Records projects through Japanese-Brazilian diaspora and community change after emigration. [June 28 bible v0.15, ¶8236](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=8236-8423)
+
+## Village roster
+
+- **Frei.** Frei lost her sister in a failed dungeon expedition and cares for the Cook and Shea like family (project notes, line 158).
+- **Cook.** Frei looks after the Cook after his mother dies in the expedition. He paints on a terrace and makes feasts for the town. His feelings for Shea are unspoken (project notes, line 166).
+- **Shea.** Shea works at the tavern, deals with mercenaries, and watches for incursions by creatures (project notes, line 177).
+
+## Fear of loss
+
+- **Thanatophobia.** The draft asks how people can pursue their lives despite fearing death and the loss of loved ones (project notes, line 31).
+
+## Records in White
+
+- **Records in White.** The notes place the Records in White spinoff fifteen years earlier, in the same starting town, with Lydia as an apprentice witch (project notes, line 183).
+- **Talita.** Talita teaches Lydia her first magic (project notes, line 185).
