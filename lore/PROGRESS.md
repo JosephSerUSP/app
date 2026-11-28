@@ -232,3 +232,5 @@
 - 2026-11-28. Reconciled Homunculus (11ea712104) and the Churchyard (bc5ccc4058). Added the secret Diablos transformation and the authored Crossing Writ gate encounter. Continue in queue order.
 
 - 2026-11-28. Skipped the technical default dungeon tileset (4e18cec427). Reconciled Pixie (50a58cb0d9), including the courier origin, healing before recruitment, and evolution to High Pixie. Continue in queue order.
+
+- 2026-11-28. Reconciled Ooze (976a2885c4), including its HP Tonic recruitment. Skipped the technical town tileset (3bec630792). Continue in queue order.
