@@ -8,6 +8,8 @@ tags:
   - source-index
 links: []
 sources:
+  - 'V:/Projects/games/Stillnight Win3.1/doc/gameDesign.md'
+  - 'D:/Antigravity/Hichaukitoden/inspiration/doc/gameDesign.md'
   - 'D:/Antigravity/Hichaukitoden/docs/design/content-engine-gaps.md'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/docs/characters-and-creatures.md'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/items.json'
@@ -65,6 +67,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'V:/Projects/games/Stillnight Win3.1/doc/gameDesign.md'
+    note: Compared historical Stillnight-era design against current data.
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/inspiration/doc/gameDesign.md'
+    note: Compared historical Stillnight-era design against current data.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/docs/design/content-engine-gaps.md'
     note: Added approved balance and crafting intent.
@@ -265,6 +273,10 @@ The default quest completion flow processes requirement collection before granti
 - **The Silent Shipment.** The Gate Guard asks the player to investigate a missing supply shipment, speak to Alicia about strange sightings, and report back. (`quests.json#/silent_shipment`)
 - **The Broken Legend.** The Weaponsmith hopes to reforge the Shattered Blade rumored to lie in the Cryptic Vault. (`quests.json#/shattered_blade_recovery`)
 - **The Stray Hound.** The Scholar’s caramel hound Euler goes missing from St. Maria. The quest points the player to the town water basin and then to the upper Labyrinth, where the Scholar suspects Euler followed the player. (`quests.json#/lost_hound`)
+
+## Early design
+
+The archived Hichaukitoden and Stillnight Win3.1 design documents share an early model: movement drains the Summoner's mana, reaching zero progressively weakens creatures, and the Summoner can directly use an item, change formation, cast a spell or flee after a round. They categorize creatures as Celestial, Demon, Fey, Spirit, Construct, Beast, Undead or Other. The Hichaukitoden runtime uses the exploration and battle rules described above. (Both `gameDesign.md` sources, Summoner and Creatures sections.)
 
 ## Development titles
 
