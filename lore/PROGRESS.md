@@ -438,3 +438,5 @@
 - 2026-11-28. Reconciled the shared SILENCIO and VISAGE intro scene. SQLite WAL checkpoint now runs before commits with embedded page changes.
 
 - 2026-11-28. Verified and cited both pages of the shared Map007 kitchen scene in Diabolica and SRPG. The existing Demon Tower article already describes the scene.
+
+- 2026-11-28. Reconciled both MEMORIA builds against the coverage audit, including Esebel's recruitment, Tibursi thefts and the Board PALETTE dialogue.

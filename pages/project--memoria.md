@@ -56,6 +56,11 @@ In the current RPG Maker MZ game build, four explorers set out from Haven Refuge
 
 ## Roster
 
+The Board and Gacha builds give Esebel a recruitment scene in which they offer a solitary traveler help for ten percent of their money after each battle. Both builds also preserve a Tibursi job about goods that keep disappearing after arrests and tighter security. The investigators suspect a rat (`data/CommonEvents.json#CE101`, `#CE90`, both builds).
+
+In the Board build's PALETTE encounters, a self-proclaimed hero follows a fairy's tip and asks for help saving the world. If turned down, he runs off to ask someone else. Other prospective recruits notice a citrus scent and glowing eyes, value a coin as a piece of history, or ask for pay because their circumstances leave them short on money or time (`data/Map032.json#ev1–ev10`).
+
+
 - **Valerie** · Witch (`Actors.json#1`, `hud-cast-evidence.json#/actors/0`).
 - **Garrick** · Warring Merchant (`Actors.json#2`, `hud-cast-evidence.json#/actors/1`).
 - **Cedric** · Arcane Butler (`Actors.json#3`, `hud-cast-evidence.json#/actors/2`).
