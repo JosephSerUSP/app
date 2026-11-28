@@ -436,3 +436,5 @@
 - 2026-11-28. Completed all new-row triage. Reconciled the 31 flagged scenes in each of the two archived Provolone builds, with verified identical dialogue. Harvested five story-bearing events per build and documented 26 technical dismissals in each queue note. Continue with the other reopened games and authored sources.
 
 - 2026-11-28. Reconciled the shared SILENCIO and VISAGE intro scene. SQLite WAL checkpoint now runs before commits with embedded page changes.
+
+- 2026-11-28. Verified and cited both pages of the shared Map007 kitchen scene in Diabolica and SRPG. The existing Demon Tower article already describes the scene.
