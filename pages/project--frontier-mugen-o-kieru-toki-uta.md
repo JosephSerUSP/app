@@ -24,6 +24,7 @@ sources:
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/99.Let'sPlay.txt"
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/3.Setting.txt"
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/2.Characters.txt"
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/5.Scenes.txt"
 status: flagged
 confidence: 40
 canonicity: own-work
@@ -59,6 +60,9 @@ changelog:
   - date: '2026-11-28'
     source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/2.Characters.txt"
     note: Cited the development roster.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/5.Scenes.txt"
+    note: Cited the Meera scene and Brasail revision direction.
 createdAt: '2026-07-05T22:06:25.675Z'
 updatedAt: '2026-07-05T22:06:25.675Z'
 ---
@@ -129,3 +133,13 @@ The chronology describes a veteran scholar called Gabriel, a friend of Eir and h
 - **Maiden’s call.** Neeno’s parents try to shield her from the role, but the current Maiden can reach her telepathically (2.Characters.txt, line 26).
 - **Maiden’s selection.** In the draft, the Planet chooses the Maiden as its vessel. Brasail believes the choice comes from a ritual or elders, who actually cannot intervene (2.Characters.txt, line 28).
 - **P08e.** The Marion’s analytical robot accompanies the party temporarily and has a fixed level in the first dungeon (2.Characters.txt, line 34).
+
+## Meera and Brasail scene direction
+
+- **Meera meeting.** The scene draft depicts Meera’s mayor as a one-eyed Slime. Phau interrupts his discussion with Eir about the comet (5.Scenes.txt, line 6).
+- **Dialogue tone.** The Meera draft calls for mystery with absurdist humor in Phau’s choices (5.Scenes.txt, line 7).
+- **Neeno’s parents.** Revision notes say Neeno’s parents should encourage her to flee from the Maiden role as a form of escapism (5.Scenes.txt, line 123).
+- **Telepathic contact.** Neeno feels uneasy when the Maiden contacts her telepathically. She and her parents have never seen the Maiden’s true form (5.Scenes.txt, line 124).
+- **Maiden reveal.** Revision notes delay the explanation of Neeno’s fate. Attempts to prevent her transformation are meant to end in tragedy (5.Scenes.txt, line 125).
+- **Immediate objective.** Feedback on the second draft makes the crater the party’s immediate objective. They offer Neeno company and help on the way (5.Scenes.txt, line 553).
+- **Brasail arrival.** Jo wants Neeno to show off her flight while Phau and Eir ride the lift (5.Scenes.txt, line 555).
