@@ -40,8 +40,8 @@ The question is where that cancelled plan lives.
 - [ ] **pe-day4** (77834d00cc): all Jo's, but the dialogue is AI-generated, non-canon and story-irrelevant; it's a tech demo. Log it on the testbeds page only, with no lore claims.
 - [ ] **Apocalyptica** (c15883ca5a) + **Gaypocaliptica** (cd21201bcd): one project. Harvest Apocalyptica, and diff Gaypocaliptica as a branch of the same project.
 - [ ] **Mystic Sunrise** (7edb0520dd): **Ocean's work**, which Jo worked on; not related to Forgotten Sunrise. Treat it like Rubi: a collaboration, credit Ocean, attribute only Jo's identifiable changes.
-- [ ] **Dungeon Quest** (77fcfdee99): Jo doesn't remember, possibly third-party. Keep it blocked; look for a credit, readme or title screen and report back.
-- [ ] **Donjon Fantastic 1.0** (1ecc1de36b): probably Jo's; Jo needs to check. Keep it blocked.
+- [ ] **Dungeon Quest** (77fcfdee99): **the third-party RM2k game that Crawling Quest reimagines** (Jo, 2026-11-28). Skip it as third-party. Record it as Crawling Quest's source (a `work` page if a title or credit is found in it), and link Crawling Quest INSPIRED_BY it.
+- [ ] **Donjon Fantastic 1.0** (1ecc1de36b): **Jo's own work** (confirmed). Unblock and harvest.
 - [ ] **Project1 (LV4)** (5991b17da3): Jo's own; possibly an early iteration of Antiqua 2003. Harvest, linked to Antiqua.
 - [ ] **Antiqua2003** (dc274c2099): a full game, not a system test. Harvest fully.
 - [ ] **GBCGB** (92a41563b6): a test of GBC presentation on 2k3 that didn't go far. Testbeds page.
@@ -53,7 +53,7 @@ The question is where that cancelled plan lives.
 - [ ] **Lessons for triage:**
   - Learn the RM2000/2003 default actor names (Albert, Vance, Craise, Zack, Arthur, Ardis, Fey-Lin, Alyssa, Mia, and others in RPG_RT's stock database), so a shared stock cast is never read as a link between projects.
   - Event text misses visual work. Check `Picture/`, `CharSet/`, `FaceSet/`, `System/` and `Panorama/` for non-RTP files. Custom graphics and presentation are evidence of an authored project, and a design fact worth recording.
-- [ ] **Saraba** (25603a3d62): Jo is unsure. Keep it blocked.
+- [ ] **Saraba** (25603a3d62): a **Thestra Studio test project** (Jo). It's not RPG Maker: `TS/` is the Thestra Studio engine folder. Log it on the testbeds page (engine Thestra Studio), along with LoRezCBS 2k3's link to it. No lore harvest.
 - [ ] **LoRezCBS 2k3** (95926560ed): a test connected to Saraba. Testbeds page.
 - [ ] **Fabula Dracula** (685347ba0e), **halberd** (e375f594a6): fully Jo's, a jam game. Harvest.
 - [ ] **DUNGEON EXPLORE** (ee477d1ed4): likely fully Jo's. Harvest, marked "attribution likely".
