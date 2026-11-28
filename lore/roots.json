@@ -29,6 +29,13 @@
   "max_bytes": 20000000,
   "roots": [
     {
+      "name": "one-frame-world-docs",
+      "path": "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents",
+      "authority": 2,
+      "project": "Frontier Star",
+      "_doc": "Design and development writing stored beside the One Frame World MZ build."
+    },
+    {
       "name": "secondbrain-raw",
       "path": "V:/Projects/tools/SecondBrain/Raw",
       "authority": 1,

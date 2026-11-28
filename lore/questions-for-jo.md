@@ -71,3 +71,4 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - **Wampyr Gam / Menschwerdung** (9ad13e98fe): Who wrote this character and dialogue document, and which passages, if any, are yours?
 - **Arcane Mist** (fe75ca817f): Did you write the Ven and Kayla plot outline, or is it a reference copy?
 - ~~**MAGE (RM2003)**~~ Answered 2026-11-27: `2003/MAGE` is the original third-party game (skipped). `2003/MAGE-b` is Jo's own remake, an original spiritual successor and light on lore (pending).
+- **Frontier Star** (216ea0a899): Should the MZ mayor be called Rohden (English dialogue) or Roushi (common event 411 datalog)?
