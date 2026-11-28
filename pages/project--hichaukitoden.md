@@ -8,6 +8,8 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/giant.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/cerberus.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/roles.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/progression.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/elements.json'
@@ -107,3 +109,8 @@ The native role table defines these roles in `roles.json`.
 - **Reviver**. Returns from or reverses death.
 - **Spirit**. A generic summoned spirit.
 - **None**. No specialization.
+
+## Roster
+
+- **Cerberus.** A dark gray hound with a bright blue flame mane and a serpentine tail. Summoners can recruit it early, though its power carries a heavy MP burden. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/cerberus.json#/flavor`)
+- **Giant.** A young giant whose promotion offers a choice between fury and endurance. The two branches are Hill Gigas and Atlas. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/giant.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/giant.json#/evolutions`)
