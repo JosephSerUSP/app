@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/19.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/29.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/31.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/16.json'
@@ -24,6 +25,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/19.json'
+  note: Added the Quay, its fisherman and its routes.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/29.json'
   note: Cited the 3D smithy map and its Forge quay exit.
@@ -98,3 +102,7 @@ The Churchyard sits above the rooftops, where the town keeps something it fears 
 ### The Port
 
 St. Maria's shipping waterfront faces an unobstructed horizon. One hull has sat unmoved for a long time. Routes lead to the Quay, Laura’s forge and smithy maps, up to the Cortico, and uphill to the Churchyard. (`maps/31.json#/intro`, `maps/31.json#/events`)
+
+### The Quay
+
+The Quay smells of the tide, and the fog stretches beyond town. A fisherman coils rope and says there is rarely anything worth catching. The Quay connects to Market Row, the Pub and the Port, with stairs up to the Praca. (`maps/19.json#/intro`, `maps/19.json#/events`)

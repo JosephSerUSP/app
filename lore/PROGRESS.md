@@ -240,3 +240,5 @@
 - 2026-11-28. Skipped the depth-exploration tileset (9069b8bcbf) and validator-only flow (a8e163067b) after reviewing their geometry and command configuration. Continue in queue order.
 
 - 2026-11-28. Reconciled the Port (8d2e10d614) and 3D smithy (ebec08f64b) maps into St. Maria, including the Forge quay exit. Continue in queue order.
+
+- 2026-11-28. Skipped the display-only actor-change scene (96a1d1b976). Added the Quay (e96dbf01d1) to St. Maria with the fisherman dialogue and four connections. Continue in queue order.
