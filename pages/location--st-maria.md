@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/docs/design/st-maria-interior-authoring.md'
 - 'D:/Antigravity/Hichaukitoden/docs/design/st-maria-town-screens.md'
 - 'D:/Antigravity/Hichaukitoden/docs/design/references/st-maria-chapel.md'
 - 'D:/Antigravity/Hichaukitoden/docs/design/st-maria-shop-briefs.md'
@@ -48,6 +49,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/docs/design/st-maria-interior-authoring.md'
+  note: Added the town interior design vocabulary.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/docs/design/st-maria-town-screens.md'
   note: Added location design references.
@@ -156,6 +160,8 @@ updatedAt: '2026-11-28'
 A remote settlement that makes its living from the Labyrinth beneath it. (`maps/1.json#/intro`)
 
 ## Hichaukitoden maps
+
+St. Maria’s interiors draw on colonial Portuguese architecture. The guide specifies thick limewashed walls, waist-high blue-and-white azulejo bands, dark tropical hardwood, wrought iron and terracotta. Shutters keep out the heat, and the rooms receive light from few sources. (`st-maria-interior-authoring.md`, What St. Maria is.)
 
 The side-view town plan arranges St. Maria as a circuit. The Praça and Backstreet form the upper route, with the Quay and Market Row below and stairs linking the levels. (`st-maria-town-screens.md`)
 
