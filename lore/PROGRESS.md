@@ -404,3 +404,5 @@
 - 2026-11-28. Triaged Ace Project1 and Swap In The Middle With You. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged RTP Ocean Luna Engine Base and Vagrant Crawler 01. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged Owl's Nest and Subterranean Starfield. See games-triage.md for evidence. Continue triage.
