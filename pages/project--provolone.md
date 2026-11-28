@@ -205,3 +205,11 @@ A second copy of Seraphine’s house repeats Lisa’s request to rescue Will (`M
 The Ferry map offers separate tickets to Santos Aerodome for 300 pennies and Santos Ferry for 380 (`Map0048.lmu#ev0007–0008`). At Chris’s Barracks, a resident jokes about being part of the default RPG Maker VX cast. Another asks the visitor to be their bride, and two events voice approval of gay marriage (`Map0049.lmu#ev0001`, `#ev0004–0006`).
 
 The alternate house map shortens the outburst after Lisa asks Seraphine to stop the music (`Map0045.lmu#ev0005-p0005`; original wording at `Map0011.lmu#ev0005-p0005`).
+
+### Santos Municipal Theatre
+
+The theatre is closed when no events are running, but its attendants sell tracks from JosephSeraph’s soundtrack for 1,000 Gil each. Purchased tracks play on the personal crystal at home (`Map0051.lmu#ev0001–0002`).
+
+### Lisa at Mt. Mohrinho
+
+Lisa calls the castle mournful. She tells the visitors that they and the rest of the world will feel the pain she feels every day. When they try to leave, she refuses and draws their attention to her magic. Two events repeat the confrontation (`Map0052.lmu#ev0003`, `#ev0006`). The separate Castle Vania Field map has multiple Castle Entrance events and repeats the Mimic chest reveal (`Map0054.lmu#ev0001`, `#ev0006–0008`, `#ev0012–0013`).
