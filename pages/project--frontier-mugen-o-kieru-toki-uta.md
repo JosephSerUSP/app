@@ -25,6 +25,8 @@ sources:
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/3.Setting.txt"
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/2.Characters.txt"
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/5.Scenes.txt"
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/6.Gameplay.txt"
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/4.Story.txt"
 status: flagged
 confidence: 40
 canonicity: own-work
@@ -63,6 +65,12 @@ changelog:
   - date: '2026-11-28'
     source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/5.Scenes.txt"
     note: Cited the Meera scene and Brasail revision direction.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/6.Gameplay.txt"
+    note: Cited the design outline.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/4.Story.txt"
+    note: Cited the design outline.
 createdAt: '2026-07-05T22:06:25.675Z'
 updatedAt: '2026-07-05T22:06:25.675Z'
 ---
@@ -143,3 +151,21 @@ The chronology describes a veteran scholar called Gabriel, a friend of Eir and h
 - **Maiden reveal.** Revision notes delay the explanation of Neeno’s fate. Attempts to prevent her transformation are meant to end in tragedy (5.Scenes.txt, line 125).
 - **Immediate objective.** Feedback on the second draft makes the crater the party’s immediate objective. They offer Neeno company and help on the way (5.Scenes.txt, line 553).
 - **Brasail arrival.** Jo wants Neeno to show off her flight while Phau and Eir ride the lift (5.Scenes.txt, line 555).
+
+## Combat design
+
+- **Command drives.** The draft ties actions to equipped C-Drives across five Stamina tiers. Items use a separate system (6.Gameplay.txt, line 4).
+- **Punch.** An empty slot offers Punch. P08e starts with T4-Rocket, which can later be found for another character (6.Gameplay.txt, line 8).
+- **Signature drives.** Phau has Phase Gun, Eir has Ice Cage, and Neeno has Sky Dive. Phase Gun weakens with repeated use, and Sky Dive is limited indoors (6.Gameplay.txt, line 23).
+- **Items.** Using an item is instantaneous and has a cooldown (6.Gameplay.txt, line 31).
+- **Mt. Ozora.** Magus summons his husband Lover and supports him with protective magic in the Mt. Ozora fight (6.Gameplay.txt, line 40).
+- **Sephira bosses.** Zeresta, Serena, and Celine fight aboard Caela Sephira and can use Delta Attack (6.Gameplay.txt, line 43).
+
+## Chapter outline
+
+- **Reunion.** The chapter outline takes Phau from Mt. Hoshida to Meera, where she meets Eir. They rescue Neeno near Brasail and acquire a key there (4.Story.txt, line 8).
+- **Distance.** Phau expects a teleporter to take her home, but it takes the party to Caela Sephira. They later return to reach its Forgotten Capital (4.Story.txt, line 17).
+- **Lunar Colony.** The planned finale takes the party to the ancient Esper Lunar Colony to face a being calling itself The Creator (4.Story.txt, line 26).
+- **The comet.** The opening outline identifies the comet as one of two crashed ships and names Eir and Neeno as witnesses (4.Story.txt, line 51).
+- **Underlake laboratory.** The outline considers a submerged laboratory tied to the teleporter and a mountain expedition to obtain underwater breathing (4.Story.txt, line 109).
+- **Late exploration.** The outline proposes adapting Phau’s ship near the end so she can explore the entire nameless planet (4.Story.txt, line 114).
