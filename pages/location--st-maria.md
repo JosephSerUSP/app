@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/16.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/25.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/9.json'
 - D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/23.json
@@ -21,6 +22,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/16.json'
+  note: Added the Churchyard and its guarded Labyrinth entrance.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/25.json'
   note: Added Passage House Room 3 and its gallery exit.
@@ -78,3 +82,7 @@ The first hall, Foundations, houses objects the town has recovered from the Laby
 ### Passage House
 
 Room 3 has two beds, a washstand and a window that won't close properly. The room is paid for until spring, and its door opens onto the gallery. (`maps/25.json#/intro`, `maps/25.json#/events/0`)
+
+### The Churchyard
+
+The Churchyard sits above the rooftops, where the town keeps something it fears and leaves two lamps burning. Paths lead down to the Port and across to the Praca. At the Labyrinth Gate, the guard bars the threshold with her spear and asks for a Crossing Writ if the party arrives without one. (`maps/16.json#/intro`, `maps/16.json#/events`)
