@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/golem.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/angel.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/wisp.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/ooze.json'
@@ -42,6 +43,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/golem.json'
+    note: Added Golem recruitment and evolution.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/angel.json'
     note: Added Angel flavor and recruitment.
@@ -210,3 +214,4 @@ The native role table defines these roles in `roles.json`.
 - **Ooze.** A patient, resilient creature that can absorb almost anything. Its resilience makes it useful in battle and Item Creation. In the recruitment encounter, a sickly Ooze absorbs an HP Tonic and bubbles with delight. If the player leaves, it groans softly. (`units/ooze.json#/flavor`, `units/ooze.json#/recruitEvent`)
 - **Wisp.** A fragile drifting light that quietly heals companions during travel and is costly to manifest. A weak Wisp encountered on the dungeon floor brightens with gratitude if given an HP Tonic. (`units/wisp.json#/flavor`, `units/wisp.json#/recruitEvent`)
 - **Angel.** A patient celestial guide for the lost. In its recruitment encounter, Angel asks for 30 Gold to fund a holy crusade and invokes divine light when accepting the offering. Angel can evolve into Archangel. (`units/angel.json#/flavor`, `units/angel.json#/recruitEvent`, `units/angel.json#/evolutions/0/evolvesTo`)
+- **Golem.** A slow, durable animated statue. In its recruitment encounter, Golem raises its stone fists. After defeat, it kneels and offers to become the player's shield. Golem can evolve into Talos. (`units/golem.json#/flavor`, `units/golem.json#/recruitEvent`, `units/golem.json#/evolutions/0/evolvesTo`)
