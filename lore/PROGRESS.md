@@ -372,3 +372,5 @@
 - 2026-11-28. Verified and skipped U_Hud_Mio and U_Hud_Rorona as script demonstrations. Ran coverage for both before closing. Continue triage.
 
 - 2026-11-28. Verified and skipped U_Hud_Touhou and U_Hud_Zelda as script demonstrations. Ran coverage for both before closing. Continue triage.
+
+- 2026-11-28. Triaged CRAZEGAME and Etrian Abyssey. See games-triage.md for evidence. Continue triage.
