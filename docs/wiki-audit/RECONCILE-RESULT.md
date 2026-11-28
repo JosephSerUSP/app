@@ -1,5 +1,7 @@
 # Lore reconciliation result
 
+> **Superseded 2026-11-28 (Claude audit):** the queue was not complete. 55 VX/Ace/XP/Unity/Godot projects and 16 other-engine folders were never queued, 17 reconciled games had 98 uncited dialog scenes (see `lore/coverage-2026-11-28.txt`), and the final reindex skipped embeddings (83 stale). See Correction 3 in `docs/goals/2026-11-27-lore-reconcile-indefinite.md`.
+
 The November 28 rescan found 539 sources, with zero additions, reopened sources or missing files. The Provolone PSX support guide was the last pending row.
 
 | Status | Sources |

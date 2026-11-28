@@ -162,12 +162,17 @@ def cmd_scan() -> None:
                 if not marker:
                     continue
                 dirnames[:] = []
-                files = sorted((d / "data").glob("*.json")) if marker.endswith(".json") else [d / "RPG_RT.ldb"] + sorted(d.glob("Map*.lmu"))
+                if marker == "data/System.json":
+                    files = sorted((d / "data").glob("*.json"))
+                elif marker == "RPG_RT.ldb":
+                    files = [d / "RPG_RT.ldb"] + sorted(d.glob("Map*.lmu"))
+                else:
+                    files = [f for f in (sorted((d / "Data").glob("*")) if (d / "Data").is_dir() else []) if f.is_file()] or [d / marker]
                 h = hashlib.sha1("".join(f"{f.name}:{f.stat().st_size}:{int(f.stat().st_mtime)}" for f in files).encode()).hexdigest()[:16]
                 path = d.as_posix()
                 iid = hashlib.sha1(("game:" + path.lower()).encode()).hexdigest()[:10]
                 seen.add(iid)
-                engine = "rm2003" if marker == "RPG_RT.ldb" else "mz/mv"
+                engine = {"RPG_RT.ldb": "rm2003", "data/System.json": "mz/mv", "Game.rvproj2": "vxace", "Game.rvproj": "vx", "Game.rxproj": "xp"}.get(marker, "other:" + marker.split("/")[0])
                 row = items.get(iid)
                 if row is None:
                     items[iid] = {"id": iid, "path": path, "root": "games", "authority": 1, "project": d.name,

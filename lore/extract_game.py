@@ -14,7 +14,8 @@ RPG Maker 2003/2000 (RPG_RT.ldb + Map*.lmu): binary LCF. Needs EasyRPG `lcf2xml`
 (liblcf tools): on PATH, or MSYS2's C:/msys64/ucrt64/bin/lcf2xml.exe (installed 2026-11-27). If it is present, the .ldb/.lmu files are converted to XML
 in the cache and their strings are dumped the same way. If not, the script exits 3
 and the queue row should be set `blocked --note "needs lcf2xml"`.
-VX Ace/XP (.rvdata2/.rxdata, Ruby Marshal): not supported yet (exit 4).
+VX Ace/VX/XP (.rvdata2/.rvdata/.rxdata, Ruby Marshal): read with lore/rmarshal.py (no dependencies).
+Other engines (Godot, Unity, GB Studio, RPG Architect, Wolf): exit 4; read their text assets by hand.
 """
 import json, os, re, shutil, subprocess, sys
 from pathlib import Path
@@ -140,6 +141,58 @@ def extract_lcf(game: Path, out: list):
                 lcf_commands(pg, f'[{m.stem} "{names.get(mid, "")}" ev{ev.get("id")} {(ev.findtext("name") or "").strip()} p{pg.get("id")}]', out)
 
 
+def extract_ruby(game: Path, ext: str, out: list):
+    """VX Ace (.rvdata2), VX (.rvdata), XP (.rxdata) via lore/rmarshal.py."""
+    sys.path.insert(0, str(HERE))
+    import rmarshal
+    d = game / "Data"
+    def rl(name):
+        f = d / f"{name}{ext}"
+        try:
+            return rmarshal.load(f) if f.exists() else None
+        except Exception as e:
+            out.append(f"[error] {name}{ext}: {e}")
+            return None
+    for name, fields in [("Actors", ["name", "nickname", "description", "note"]), ("Classes", ["name", "note"]),
+                         ("Skills", ["name", "description", "note"]), ("Items", ["name", "description", "note"]),
+                         ("Weapons", ["name", "description", "note"]), ("Armors", ["name", "description", "note"]),
+                         ("Enemies", ["name", "note"]), ("States", ["name", "note"])]:
+        rows = rl(name) or []
+        out.append(f"## {name}")
+        for r in rows:
+            if isinstance(r, dict) and r.get("name"):
+                bits = [f"{k}={clean(r[k])}" for k in fields if isinstance(r.get(k), str) and r[k].strip()]
+                out.append(f"[{name} {r.get('id')}] " + "; ".join(bits))
+    infos = rl("MapInfos") or {}
+    out.append("## Maps")
+    out.extend(f"[MapInfos {i}] {m.get('name', '')}" for i, m in infos.items() if isinstance(m, dict))
+    xp = ext == ".rxdata"
+    def cmds(lst, where):
+        if xp:  # XP: 101 is the first text line, 401 continues it
+            lst = [dict(c, code=401) if c.get("code") == 101 else c for c in lst or []]
+        dump_commands(lst, where, out)
+    out.append("## Dialog")
+    for ce in rl("CommonEvents") or []:
+        if isinstance(ce, dict):
+            cmds(ce.get("list"), f'[CE{ce.get("id")} "{ce.get("name", "")}"]')
+    for tr in rl("Troops") or []:
+        if isinstance(tr, dict):
+            for pi, pg in enumerate(tr.get("pages") or []):
+                cmds(pg.get("list"), f'[Troop{tr.get("id")} "{tr.get("name", "")}" p{pi}]')
+    for mf in sorted(d.glob(f"Map[0-9]*{ext}")):
+        try:
+            m = rmarshal.load(mf)
+        except Exception as e:
+            out.append(f"[error] {mf.name}: {e}")
+            continue
+        mid = int(re.sub(r"\D", "", mf.stem) or 0)
+        mname = infos.get(mid, {}).get("name", "") if isinstance(infos.get(mid), dict) else ""
+        for eid, ev in (m.get("events") or {}).items():
+            if isinstance(ev, dict):
+                for pi, pg in enumerate(ev.get("pages") or []):
+                    cmds(pg.get("list"), f'[{mf.stem} "{mname}" ev{eid} {ev.get("name", "")} p{pi}]')
+
+
 def main(argv):
     if not argv:
         sys.exit(__doc__)
@@ -149,6 +202,12 @@ def main(argv):
         extract_json(game, out)
     elif (game / "RPG_RT.ldb").exists():
         extract_lcf(game, out)
+    elif (game / "Game.rvproj2").exists() or (game / "Data" / "Actors.rvdata2").exists():
+        extract_ruby(game, ".rvdata2", out)
+    elif (game / "Game.rvproj").exists() or (game / "Data" / "Actors.rvdata").exists():
+        extract_ruby(game, ".rvdata", out)
+    elif (game / "Game.rxproj").exists() or (game / "Data" / "Actors.rxdata").exists():
+        extract_ruby(game, ".rxdata", out)
     else:
         sys.exit(4)
     dest = Path(argv[1]) if len(argv) > 1 else CACHE / f"{game.name}.txt"

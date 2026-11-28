@@ -52,6 +52,13 @@ There are about 180 game projects. Some are **not Jo's**: third-party games Jo o
   - Fold the existing unit pages into the roster when you next pass: archive them, log the change in `lore/renames.md`, keep the citations. Stats and ids stay in the game data; the wiki doesn't repeat them.
 - **Re-prioritize:** Jo's own games with dialog (`root: games`, own, pending) and Jo's writing (`secondbrain-raw`, `ideas`) come before more engine data (`hichaukitoden-native` maps, tilesets, atlases, fixtures). Use `queue.py next 5 --root games` / `--root secondbrain-raw`. Batch technical files (tilesets, atlases, geometry fixtures) and skip them quickly, with a one-word reason and no per-file commit.
 
+## Correction 3 (2026-11-28, Claude, audit of the "queue complete" closeout)
+- **The queue was not complete.** Game discovery only knew MZ/MV (`data/System.json`) and 2000/2003 (`RPG_RT.ldb`), so 55 projects were never queued. They include core Jo projects: **Records in Blue - Ace**, **Resonate 0.9.1.1**, VX **EMDE2**, VX Ace CRAZEGAME and Etrian Abyssey, plus Unity (Parasite Ribbon, Stillnight), Godot and RPG Architect projects. They are queued now (engines `vxace`, `vx`, `xp`, `other:*`).
+- `lore/extract_game.py` now reads VX Ace/VX/XP through `lore/rmarshal.py` (no dependencies). `other:*` engines (Unity, Godot, RPG Architect) have no extractor: read their docs, dialog/text assets and scene files by hand, or set them blocked with what's needed.
+- Triage the new rows first, with the same rules: fan games are Jo's, and uncertain means blocked and asked. Many Ace `_Dormant` folders are third-party script demos (Falcao, Luna Engine, XAS, Yanfly HUDs, MOG); skip those only with credit or template evidence.
+- **Missed dialog in reconciled games.** A coverage check found dialog-heavy scenes with no claim: Provolone2k3 CE0007 "Will's Memo" (27 lines, a letter to Joseph), MEMORIA_Board Map032 "PALETTE" and CE101 "Esebel Recruitment", and gaymak Map025 "7F". Reopen those games for those scenes, and run the same check (`lore/coverage.py`) before closing any game.
+- A result report saying "complete" must include a fresh `queue.py scan` *and* a check that every engine folder in `G:/Meu Drive/SeraphCircle - RPG Maker` (Ace, VX, XP, WolfRPG, GBStudio, Godot, Unity, SRPG95, RPGPaperMaker, RPGArchitect, TS, HTML, COLLABORATION) is represented in the queue.
+
 ## Hard rules
 - Edit pages directly as files. The app is a read-only viewer: never run its Gemini ingest, and never send lore to any outside API or model.
 - Never delete pages. Merges archive the old file in `pages/_archive/` and log it in `lore/renames.md`. Filenames are stable ids.

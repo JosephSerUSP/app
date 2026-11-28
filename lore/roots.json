@@ -116,7 +116,15 @@
     "_doc": "Game projects are queued as one row each (ext 'game'), found by engine markers. Harvest by running lore/extract_game.py <path> and reading the text dump: actors, database descriptions and every line of dialog. Shipped game text is Jo's own writing (authority 1) and is canon for that game's project context. Folders matching skip_regex are copies, tests or validation runs.",
     "markers": [
       "data/System.json",
-      "RPG_RT.ldb"
+      "RPG_RT.ldb",
+      "Game.rvproj2",
+      "Game.rvproj",
+      "Game.rxproj",
+      "project.godot",
+      "ProjectSettings/ProjectVersion.txt",
+      "project.gbsproj",
+      "RPG.project",
+      "Game.wolf"
     ],
     "depth": 4,
     "skip_regex": "(?i)(copia|copy|backup|validation-|/test$|/tmp|node_modules|/_archive|stage-test|editor-fixture|lean base project|/out/|-parked|-portable|/labs/|/dist/|/build/|/release/)",
@@ -127,6 +135,7 @@
       "D:/Antigravity",
       "V:/Projects/The Frozen World",
       "V:/Projects/MAGE"
-    ]
+    ],
+    "_doc_markers": "data/System.json = MZ/MV; RPG_RT.ldb = 2000/2003 (lcf2xml); Game.rvproj2/.rvproj/.rxproj = VX Ace/VX/XP (Ruby Marshal, extractor pending); others (Godot, Unity, GB Studio, RPG Architect, Wolf) have no extractor: read their docs and text assets by hand."
   }
 }

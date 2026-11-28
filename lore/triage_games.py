@@ -66,11 +66,12 @@ def main():
                 c += t.count('"code":108')
             dialog, comments = d, c
         else:
-            ini = g / "RPG_RT.ini"
-            if ini.exists():
-                m = re.search(r"(?im)^GameTitle=(.*)$", ini.read_text(encoding="cp1252", errors="replace"))
-                title = m.group(1).strip() if m else ""
-            maps = len(list(g.glob("Map*.lmu")))
+            # RM2000/2003: RPG_RT.ini GameTitle; VX/Ace/XP: Game.ini Title; other engines: folder only.
+            for ini, key in ((g / "RPG_RT.ini", "GameTitle"), (g / "Game.ini", "Title")):
+                if ini.exists():
+                    m = re.search(rf"(?im)^{key}=(.*)$", ini.read_text(encoding="cp1252", errors="replace"))
+                    title = m.group(1).strip() if m else title
+            maps = len(list(g.glob("Map*.lmu"))) + len(list((g / "Data").glob("Map[0-9]*.r*data*")))
             dialog = comments = "extract to see"
         if title and title.lower() in names:
             hits += 1

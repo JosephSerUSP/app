@@ -12,7 +12,7 @@ From `app/`, use `npm run dev` to open the wiki and `npm run build` to verify ap
 
 ## Lore queue (lore/)
 
-`lore/queue.py` tracks every source about the lore (Raw/, the ideas folder `G:/Meu Drive/DOCUMENTS/idea`, Drive-root bibles, RPG Maker idea folders, game repo docs, Hichaukitoden). Its roots are in `lore/roots.json`. The `lore-reconcile` skill (`C:/Users/josep/.codex/skills/lore-reconcile/SKILL.md`) runs the harvest-then-reconcile loop. Claims go to `lore/claims/`, and open questions to `lore/questions-for-jo.md`. Verify with `python -X utf8 -B lore/queue.py stats`.
+`lore/queue.py` tracks every source about the lore (Raw/, the ideas folder `G:/Meu Drive/DOCUMENTS/idea`, Drive-root bibles, RPG Maker idea folders, game repo docs, Hichaukitoden). Its roots are in `lore/roots.json`. The `lore-reconcile` skill (`C:/Users/josep/.codex/skills/lore-reconcile/SKILL.md`) runs the harvest-then-reconcile loop. Claims go to `lore/claims/`, and open questions to `lore/questions-for-jo.md`. Verify with `python -X utf8 -B lore/queue.py stats`. Game tools: `lore/triage_games.py` (ownership evidence), `lore/extract_game.py` (MZ/MV JSON, 2000/2003 via lcf2xml, VX/Ace/XP via `lore/rmarshal.py`) and `lore/coverage.py` (uncited dialog scenes).
 
 **After editing pages:** run `python -X utf8 -B lore/lint.py` (it must report 0 errors; warnings are known ontology debt), then `cd app; npm run reindex`. That rebuilds `data/index.sqlite` from `pages/` without an LLM (`--no-embed` skips embeddings) and is idempotent. The app's search, chat and links only see edits made outside the app after a reindex. The app also exposes it as `POST /api/wiki/reindex`.
 

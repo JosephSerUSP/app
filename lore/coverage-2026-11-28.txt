@@ -1,0 +1,118 @@
+-- 3a4f40bafa D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game: no extract cached (run lore/extract_game.py)
+46b4ebd9b5 G:/Meu Drive/SeraphCircle - RPG Maker/2003/Forgotten Sunrise
+   Map0001 "MAP0001" 19 lines: Wave: \c[19]\v[11]\c[0]/5
+   Map0005 "MAP0005" 10 lines: 15
+ff7ece346e G:/Meu Drive/SeraphCircle - RPG Maker/2003/ProjectROSE
+   Map0007 "Room2-1" 218 lines: Unghh... Was it all a dream...? I still
+bbaf581e8f G:/Meu Drive/SeraphCircle - RPG Maker/2003/Project_HeavensDoor_IGMC2017
+   Troop0040 "Seraphim" 16 lines: So it seems the undead are already
+   Troop0041 "Tutorial Battle 2 -" 16 lines: So it seems the undead are already
+ede627e25d G:/Meu Drive/SeraphCircle - RPG Maker/2003/Provolone2k3 UnDyn
+   Troop0001 "TEMPLATE" 48 lines: Flan Azul:
+   Troop0006 "Flan Marronx8" 48 lines: Flan Azul:
+   Troop0008 "Dead Liver" 48 lines: Flan Azul:
+   Troop0013 "Weeping L-" 48 lines: Flan Azul:
+   Troop0014 "Weeping L, GhoulGard" 48 lines: Flan Azul:
+   Troop0015 "Weeping L-" 48 lines: Flan Azul:
+   Troop0016 "Weeping L, GhoulGard" 48 lines: Flan Azul:
+   Troop0018 "Lambwhelk-Flycat" 48 lines: Flan Azul:
+   Troop0019 "Zuu" 48 lines: Flan Azul:
+   Troop0020 "Lamia" 48 lines: Flan Azul:
+   Troop0021 "Zuux2,Lam-" 48 lines: Flan Azul:
+   Troop0022 "[d]x5,Lamia,Flycatx2" 48 lines: Flan Azul:
+   Troop0023 "[d]x5,Zuux3" 48 lines: Flan Azul:
+   Troop0024 "[d]x7,Leviathan?" 48 lines: Flan Azul:
+   Troop0025 "[d]x5,WaterDragonx3" 48 lines: Flan Azul:
+   Troop0026 "[d]x5,WaterDragon,V-" 48 lines: Flan Azul:
+   Troop0027 "[d]x5,VampireCrabx2-" 48 lines: Flan Azul:
+   Troop0028 "[d]x7,Leviathan?" 48 lines: Flan Azul:
+   Troop0029 "[d]x5,Vampire Weedx-" 48 lines: Flan Azul:
+   Troop0010 "Dead Liver,Scarmigl-" 36 lines: Flan Azul:
+   CE0007 "Will's Memo" 27 lines: "Dear Joseph... Did you read my book yet?
+   Troop0108 "Lisa" 25 lines: Can you withstand this?
+   Troop0005 "Flan Marronx2,Flan -" 18 lines: Flan Azul:
+   Troop0009 "Dead Liverx2,Scarmi-" 18 lines: Flan Azul:
+   Troop0004 "Flan Marronx2" 12 lines: Flan Azul:
+   Troop0105 "Jos Dirceu" 12 lines: Fool...
+   Map0050 "Field5 - Monster Infest" 12 lines: Do you want to exit?
+   Map0037 "Field2 - Grotto" 11 lines: Do you want to exit?
+   Map0057 "Field3 - Goblin Caverns" 11 lines: Do you want to exit?
+   Troop0102 "Lut Goleim" 10 lines: Meow! (I'll help you, Sephine! Sorry for taking so
+   Troop0150 "Mimikku" 10 lines: The party recovers \v[01] Mp!
+b804508ac1 G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/Provolone DynRPG v0.4.1
+   Troop0001 "TEMPLATE" 48 lines: Flan Azul:
+   Troop0006 "Flan Marronx8" 48 lines: Flan Azul:
+   Troop0008 "Dead Liver" 48 lines: Flan Azul:
+   Troop0013 "Weeping L-" 48 lines: Flan Azul:
+   Troop0014 "Weeping L, GhoulGard" 48 lines: Flan Azul:
+   Troop0015 "Weeping L-" 48 lines: Flan Azul:
+   Troop0016 "Weeping L, GhoulGard" 48 lines: Flan Azul:
+   Troop0018 "Lambwhelk-Flycat" 48 lines: Flan Azul:
+   Troop0019 "Zuu" 48 lines: Flan Azul:
+   Troop0020 "Lamia" 48 lines: Flan Azul:
+   Troop0021 "Zuux2,Lam-" 48 lines: Flan Azul:
+   Troop0022 "[d]x5,Lamia,Flycatx2" 48 lines: Flan Azul:
+   Troop0023 "[d]x5,Zuux3" 48 lines: Flan Azul:
+   Troop0024 "[d]x7,Leviathan?" 48 lines: Flan Azul:
+   Troop0025 "[d]x5,WaterDragonx3" 48 lines: Flan Azul:
+   Troop0026 "[d]x5,WaterDragon,V-" 48 lines: Flan Azul:
+   Troop0027 "[d]x5,VampireCrabx2-" 48 lines: Flan Azul:
+   Troop0028 "[d]x7,Leviathan?" 48 lines: Flan Azul:
+   Troop0029 "[d]x5,Vampire Weedx-" 48 lines: Flan Azul:
+   Troop0010 "Dead Liver,Scarmigl-" 36 lines: Flan Azul:
+   CE0007 "Will's Memo" 27 lines: "Dear Joseph... Did you read my book yet?
+   Troop0108 "Lisa" 25 lines: Can you withstand this?
+   Troop0005 "Flan Marronx2,Flan -" 18 lines: Flan Azul:
+   Troop0009 "Dead Liverx2,Scarmi-" 18 lines: Flan Azul:
+   Troop0004 "Flan Marronx2" 12 lines: Flan Azul:
+   Troop0105 "Jos Dirceu" 12 lines: Fool...
+   Map0050 "Field5 - Monster Infest" 12 lines: Do you want to exit?
+   Map0037 "Field2 - Grotto" 11 lines: Do you want to exit?
+   Map0057 "Field3 - Goblin Caverns" 11 lines: Do you want to exit?
+   Troop0102 "Lut Goleim" 10 lines: Meow! (I'll help you, Sephine! Sorry for taking so
+   Troop0150 "Mimikku" 10 lines: The party recovers \v[01] Mp!
+d705c35c47 G:/Meu Drive/SeraphCircle - RPG Maker/MV/_Dormant/Dark Dungeon
+   CE7 "Cut 01" 11 lines: So here we are again\…
+6fd7a26451 G:/Meu Drive/SeraphCircle - RPG Maker/MV/_Dormant/Diabolica
+   Map007 "T03 - Lisa Lampshading" 43 lines: 
+f5a9d984c2 G:/Meu Drive/SeraphCircle - RPG Maker/MV/_Dormant/SRPG
+   Map007 "T03 - Lisa Lampshading" 43 lines: 
+477c899874 G:/Meu Drive/SeraphCircle - RPG Maker/MZ/CRAZEGAME
+   Troop14 "Story2 - E" 82 lines: Hello, kids. Some company!
+   Map001 "MAP001" 36 lines: Try to bold me like no one wear a thing
+   Map002 "Test Bed" 12 lines: -Ralph-
+db9a51564d G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Emde Tritia
+   Troop28 "Giancarlo" 28 lines: Giancarlo: Velcome to my domein, mortels!
+   Troop32 "Evilgod" 24 lines: Lezaurus... At last we meet again...
+   Troop25 "Gennefer" 20 lines: Um... Can you excuse us?
+   Troop27 "Seven" 15 lines: Gracia: EEK! Such horrifying sight!
+   Troop26 "Gracia" 11 lines: Gracia: O' gentle light, turn my soul into purifying light!
+   Troop42 "Brownie🍬" 11 lines: Brownie🍬: Prickidily pockedy-loo!
+fab2f2e642 G:/Meu Drive/SeraphCircle - RPG Maker/MZ/MEMORIA_Board
+   Map036 "WO1" 83 lines: NULL PAGE
+   Map032 "PALETTE" 47 lines: ?????: "You! You look a lot what that fairy told me to look out for!
+   CE101 "Esebel Recruitment" 12 lines: ...
+   CE90 "=Job System====" 10 lines: Hello! Can I help you?
+9fe1d5905f G:/Meu Drive/SeraphCircle - RPG Maker/MZ/MEMORIA_Gacha
+   CE101 "Esebel Recruitment" 12 lines: ...
+   CE90 "=Job System====" 10 lines: Hello! Can I help you?
+-- 216ea0a899 G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project: no extract cached (run lore/extract_game.py)
+908aa538d3 G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone
+   Map062 "Pub" 12 lines: Food's been tasting blander lately.
+   Map041 "Cast-> Quotes" 11 lines: New rule: Stop thinking. Effective immediately.
+9f9f325ef2 G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO
+   CE12 "Intro Cutscene" 23 lines: Echo! Echo! Echo! Echo!
+675bdb1772 G:/Meu Drive/SeraphCircle - RPG Maker/MZ/VISAGE
+   CE12 "Intro Cutscene" 23 lines: Echo! Echo! Echo! Echo!
+aac0173f18 G:/Meu Drive/SeraphCircle - RPG Maker/MZ/_Dormant/CRAZEGAMOBILE
+   Map008 "D1" 29 lines: \LastGainObj!
+   Map007 "FMTOWNS" 21 lines: Nyau: Hello, pretty lady!
+a6e4c98304 G:/Meu Drive/SeraphCircle - RPG Maker/MZ/gaymak
+   Map025 "🏛️7F" 53 lines: The devilish creature stares at you with ill intent.
+   CE20 "🏥Inn" 27 lines: Ok, let me examine you...
+   CE21 "🏥Reward" 20 lines: By the way, it's nothing but..
+   CE40 "💬TreasureIntroText" 12 lines: ]: "Hmm... Hopefully we'll find something of use."
+   Map026 "🏛️5F" 12 lines: Man: Habagaibagaiba.
+   Map028 "🏛️4F" 12 lines: Man: Habagaibagaiba.
+   Map027 "🏛️6F" 10 lines: Girl in Red: Would you rather be a bee or a beetle?
+50 games checked, 98 uncited scenes with >= 10 dialog lines
