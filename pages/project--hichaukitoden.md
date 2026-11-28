@@ -8,6 +8,8 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/terms.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/system.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/6.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/5.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scenes/recruit.json'
@@ -49,6 +51,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/terms.json'
+    note: Documented the title and subtitle terms.
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/system.json'
+    note: Documented Saban and the opening location.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/6.json'
     note: Added Blood Chapel and its discoveries.
@@ -180,6 +188,10 @@ Source revision: Hichaukitoden `774f6bcbd`, lore.json blob `4dca6670c4f8317acada
 
 The native progression data sets the next-level experience formula to `level * 15` (`progression.json#/nextLevelExp`).
 
+## Opening
+
+The Summoner starts in Passage House Room 3 in St. Maria, with Saban the Moa as a fixed starting companion. (`system.json#/spawn/mapId`, `system.json#/newGame/party/fixedMembers/0`, `maps/25.json#/title`)
+
 ## Quest completion
 
 The default quest completion flow processes requirement collection before granting rewards. (`flows/quest.json#/complete`).
@@ -195,6 +207,8 @@ The default quest completion flow processes requirement collection before granti
 ## Development titles
 
 The development manifest identifies the product and window title as Second Rite. Its Android display name is Second Gate. (`project.json#/productName`, `project.json#/windowTitle`, and `project.json#/android/displayName`).
+
+The text table gives the game title as *Second Gate* and the subtitle as *Thestra no Jijou*. (`terms.json#/game/title`, `terms.json#/title/subtitle`)
 
 ## Elemental affinities
 

@@ -260,3 +260,5 @@
 - 2026-11-28. Reconciled the 3D padaria (3be682f68d) and Market Row (e8f341e7eb). Keep common event IDs 36, 38 and 45 in scope for commonEvents.json. Continue in queue order.
 
 - 2026-11-28. Reconciled Churchyard stair landing (db89dcc003) and skipped the generic Game Over scene (a353db6f5c). Continue in queue order.
+
+- 2026-11-28. Reconciled system.json (a9a5bdc347) for Saban and the opening location, and terms.json (6c56abe6c7) for title and subtitle evidence. Continue in queue order.
