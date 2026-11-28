@@ -8,6 +8,8 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/29.json'
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/31.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/16.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/25.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/9.json'
@@ -22,6 +24,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/29.json'
+  note: Cited the 3D smithy map and its Forge quay exit.
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/31.json'
+  note: Added the Port and its routes.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/16.json'
   note: Added the Churchyard and its guarded Labyrinth entrance.
@@ -53,7 +61,7 @@ updatedAt: '2026-11-28'
 
 ### Laura’s forge
 
-The forge is banked low, and the room is full of iron and material waiting to be worked. The forge exit leads to the port. (maps/20.json, intro and event 2002.)
+The forge is banked low, and the room is full of iron and material waiting to be worked. The forge exit leads to the port. (maps/20.json, intro and event 2002.) The 3D smithy repeats the forge description and exits to Forge quay. (`maps/29.json#/intro`, `maps/29.json#/events/1`)
 
 ### The padaria’s upstairs room
 
@@ -86,3 +94,7 @@ Room 3 has two beds, a washstand and a window that won't close properly. The roo
 ### The Churchyard
 
 The Churchyard sits above the rooftops, where the town keeps something it fears and leaves two lamps burning. Paths lead down to the Port and across to the Praca. At the Labyrinth Gate, the guard bars the threshold with her spear and asks for a Crossing Writ if the party arrives without one. (`maps/16.json#/intro`, `maps/16.json#/events`)
+
+### The Port
+
+St. Maria's shipping waterfront faces an unobstructed horizon. One hull has sat unmoved for a long time. Routes lead to the Quay, Laura’s forge and smithy maps, up to the Cortico, and uphill to the Churchyard. (`maps/31.json#/intro`, `maps/31.json#/events`)
