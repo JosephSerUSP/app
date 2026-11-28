@@ -202,3 +202,5 @@
 - 2026-11-28. Reconciled FRONTIER scenes (8eacae27b5) with seven claims from the Meera setup and the Brasail revision notes. The crater remains the immediate goal per the explicit feedback, and discovery of the Maiden is delayed. Next: 6.Gameplay and 4.Story.
 - 2026-11-28. Reconciled FRONTIER gameplay (e2e469e898) and story (ab72f955a2) outlines with 12 verified claims. The gameplay file repeats the already reconciled fictional playthrough. The story notes mark the underlake laboratory and expanded world access as proposals. Next: AI Stuff to Parse, Merged GDD and TO DO.
 - 2026-11-28. Closed the One Frame World documents queue. Merged.txt (4f4649f4d6) contributed four verified older variants after comparison to the component files. Skipped AI Stuff to Parse (82a915d0a9) as brainstorming; the authored revision notes and story outline hold the adopted direction. Next: games-v and scenarios-v project writing.
+
+- 2026-11-28. Reconciled the Records in Blue JavaFX port README (8be69f7765) and The Ninth Intermission character design sheet (b3e92249ea). Next: skip the Stillnight engine README after its technical-only check, then continue project writing.

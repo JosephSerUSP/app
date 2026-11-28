@@ -30,6 +30,7 @@ sources:
   - PROJECT - Records in Blue.txt
   - Strangely_You — Creative Chronology_1.docx
   - Raw/PROJECT - Records in Blue.txt
+  - "V:/Projects/games/RecordsInBlueFX/README.md"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -62,6 +63,9 @@ changelog:
   - date: '2026-11-28'
     source: Raw/PROJECT - Records in Blue.txt
     note: Reconciled draft plot, core routes, and village cast.
+  - date: '2026-11-28'
+    source: "V:/Projects/games/RecordsInBlueFX/README.md"
+    note: Cited project development evidence.
 createdAt: '2026-07-05T21:53:32.263Z'
 updatedAt: '2026-11-28'
 ---
@@ -112,3 +116,7 @@ Two proposed endings either use the cores to eradicate the monsters or have the 
 
 - **Records in White.** The notes place the Records in White spinoff fifteen years earlier, in the same starting town, with Lydia as an apprentice witch (project notes, line 183).
 - **Talita.** Talita teaches Lydia her first magic (project notes, line 185).
+
+## JavaFX version
+
+- The RecordsInBlueFX repository identifies itself as the JavaFX version of Records in Blue (README.md, line 3).

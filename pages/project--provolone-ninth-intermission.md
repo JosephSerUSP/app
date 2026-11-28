@@ -9,6 +9,7 @@ tags: []
 links: []
 sources:
 - V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data
+- "V:/Projects/testbeds/scenarios/provolone-ninth-intermission/docs/CHARACTER-DESIGN-SHEET.md"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -18,6 +19,9 @@ changelog:
 - date: '2026-11-27'
   source: V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data
   note: Reconciled four map scenes and the actor database.
+- date: '2026-11-28'
+  source: "V:/Projects/testbeds/scenarios/provolone-ninth-intermission/docs/CHARACTER-DESIGN-SHEET.md"
+  note: Cited project development evidence.
 createdAt: '2026-11-27'
 updatedAt: '2026-11-27'
 ---
@@ -37,3 +41,10 @@ The scenario follows [[Seraphine]], [[Fiel]], and [[Coeur]] through four arena g
 ## Arena gates
 
 Arena gates require a full party. Each member needs Attend on their active Anima Grid. Winning stamps a seal and opens passage (`Map001.json#ev2-p0`).
+
+## Party design
+
+- The design sheet specifies Seraphine, Fiel, and Coeur as the three recurring party members (CHARACTER-DESIGN-SHEET.md, line 9).
+- Seraphine has swept chestnut hair and a tailored cream-and-deep-red outfit with a red collar and sash (CHARACTER-DESIGN-SHEET.md, line 20).
+- Fiel is nonbinary. The sheet specifies swept warm-brown hair, teal eyes, and a cream-and-gray bard outfit with teal and brass accents (CHARACTER-DESIGN-SHEET.md, line 21).
+- Coeur has tan skin, dark plum hair, a close beard, a pale blue and silver eye circlet, and a blue pendant (CHARACTER-DESIGN-SHEET.md, line 22).
