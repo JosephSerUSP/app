@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/9.json'
 - D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/23.json
 - D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/15.json
 - D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/27.json
@@ -19,6 +20,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/9.json'
+  note: Documented the museum Foundations hall.
 - date: '2026-11-28'
   source: D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/23.json
   note: Documented the padaria hearth.
@@ -62,3 +66,7 @@ The Stillnight developer map places a drowned chapel crypt beneath St. Maria. Bl
 ### The padaria hearth
 
 The hearth room has a scrubbed table, more tools than a kitchen needs, and an oven whose back wall warms the plaster. Its doors lead out to the Cortico and upstairs to the bedroom. A stair leads down to the bakery shop. (`maps/23.json#/intro`, `maps/23.json#/events/0/name`, `maps/23.json#/events/1/name`, `maps/23.json#/events/2/name`)
+
+### St. Maria Museum
+
+The first hall, Foundations, houses objects the town has recovered from the Labyrinth. (`maps/9.json#/title`, `maps/9.json#/intro`)

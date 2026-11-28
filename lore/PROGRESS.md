@@ -218,3 +218,5 @@
 - 2026-11-28. Reconciled the exploration flow (30a30903b8) and Dragon profile (ae9207d957). Kept the older per-step mana wording as superseded and queued its in-world status for Jo. Continue in queue order.
 
 - 2026-11-28. Reconciled map 15 (f1e9df355e) and map 23 (f24e73aae7). St. Maria now documents the Bellroot test's authored setting separately from the town hearth and its three connections. Continue in queue order.
+
+- 2026-11-28. Reconciled Egg (1400bf1260) and St. Maria Museum Foundations (3f27ecb303). Verified the named hatch outcomes against native units; the museum return terminal is a technical showcase comment. Continue in queue order.

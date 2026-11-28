@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/egg.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/exploration.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json'
@@ -31,6 +32,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/egg.json'
+    note: Added the Egg and its provenance-dependent hatching to the roster.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json'
     note: Added Dragon and its five elemental promotions to the roster.
@@ -155,3 +159,4 @@ The native role table defines these roles in `roles.json`.
 - **High Pixie.** A pixie that has attained a higher state of being. It can evolve into Titania. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/high_pixie.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/high_pixie.json#/evolutions/0/evolvesTo`)
 - **Demon.** A pact-bound fiend that revels in chaos and destruction. It can evolve into Incubus. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json#/evolutions/0/evolvesTo`)
 - **Dragon.** A young dragon whose element is still unsettled. Its first promotion can be Red Dragon, Blue Dragon, Green Dragon, White Dragon, or Black Dragon. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json#/evolutions`)
+- **Egg.** Its origin determines what is inside, and it can hatch at level ten. A mystic egg yields a Phoenix. Dungeon eggs can yield a Larva, Angel, Dragon, Moa, Lamia or Cockatrice, and the default is Larva. (`units/egg.json#/flavor`, `units/egg.json#/hatchOutcomes`)
