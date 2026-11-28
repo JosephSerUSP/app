@@ -183,3 +183,7 @@ Manual tournament selection allows ranks from zero through the current rank. The
 ### Corpse Forest rescue
 
 A voice in Corpse Forest warns the party against disturbing a resting place. Lisa finds Will, his captors demand the ransom, and the rescuers refuse. Will starts to pass out, so the group hurries back by teleportation despite an earlier warning about the spell. The boss room also lets the party keep or offer up the Blade of Beasts and Theorgia’s Earring (`Map0031.lmu#ev0031`, `Map0032.lmu#ev0001–0003`).
+
+### Field encounters
+
+Two Field maps use the same Mimic reveal. Another treasure event jokes about an impossibly large sum of Gil before reporting a raspberry (`Map0034.lmu#ev0001`, `Map0036.lmu#ev0001`, `Map0038.lmu#ev0003`). Field3 has a gate that asks for a key. The player can keep the Bracelets of Chloe and the Diadem of Celia or offer either relic to the gods (`Map0039.lmu#ev0006–0007`, `#ev0010–0011`).

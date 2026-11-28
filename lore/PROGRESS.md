@@ -136,3 +136,4 @@
 - 2026-11-27. Provolone DynRPG v0.4.1 b804508ac1 remains pending. Completed the remainder of map 17 and maps 22-25. Added seven claims (49 total). Resume at map 26.
 - 2026-11-27. Provolone DynRPG v0.4.1 remains pending. Added nine claims from maps 26-29 (58 total). Resume at the remainder of the Coliseum map, after the entry fee in event 2.
 - 2026-11-27. Provolone DynRPG v0.4.1 remains pending. Reviewed the rest of map 29 and maps 30-32. Added seven claims (65 total), including the Corpse Forest rescue. Resume at map 33.
+- 2026-11-28. Provolone DynRPG v0.4.1 remains pending. Reviewed maps 33-39 and added six Field claims (71 total). Resume at map 40, City Centre.
