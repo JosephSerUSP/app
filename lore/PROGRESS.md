@@ -382,3 +382,5 @@
 - 2026-11-28. Triaged XAS ACE and Imperial Action System II Demo. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged Real Time Phantasia and Star Island. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged Luxaren Allure and Recarol. See games-triage.md for evidence. Continue triage.

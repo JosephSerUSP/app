@@ -78,3 +78,4 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - Hichaukitoden (30a30903b8): Should the unlocked Summoner Mana lore entry retain its per-step cost as an in-world account, or should it reflect the current exploration flow, which makes ordinary travel free and charges expedition mana in battle?
 - [3c97341774] Real Time Phantasia. Did you author those scenes or adapt them from the LMBS sample?
 - [5a684a400f] Star Island. Is this one of your projects or a sample from someone else?
+- [84b5d0ebf7] Recarol. Did you write or adapt Carolyne or any of the scenes in this copy?
