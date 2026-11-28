@@ -188,3 +188,4 @@
 - 2026-11-28. Reconciled Last Hymn (581a3c4104) with eight verified concept claims. Skipped SecretStep_GPT3 (012c62be00) as brainstorming: it shares the cast and Cave of Ruin with Current, then branches to Etrianna, Port Spring and an airship rather than Current’s Garlisle/Trianndo route. Next: queue.py next 5 --root ideas.
 - 2026-11-28. Reconciled Heart of Fire (e1d9326367) with 12 verified story, cast, and world claims. Skipped the Kimi ni Muchuu note (37b5b3076e) as a song adaptation worksheet with no game lore. Next: BARA - Heat Gate and Sea Duction.
 - 2026-11-28. Blocked Heat Gate (6602dadf70) on attribution. Its outline opens as an assistant response and includes no user turns. Sea Duction has explicitly labeled sent messages with original story directions and remains pending.
+- 2026-11-28. Reconciled Sea Duction (700e3b69b2) with five claims from authored messages. The ideas root has no pending sources. Next: rpgmaker-idea-folders.
