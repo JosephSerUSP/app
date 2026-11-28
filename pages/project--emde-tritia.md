@@ -10,6 +10,7 @@ tags:
 links: []
 sources:
 - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Emde Tritia/data
+- G:/Meu Drive/DOCUMENTS/idea/txt/EMDE.txt
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -19,8 +20,11 @@ changelog:
 - date: '2026-11-27'
   source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Emde Tritia/data
   note: Documented the two maps and their separate event sequences.
+- date: '2026-11-28'
+  source: G:/Meu Drive/DOCUMENTS/idea/txt/EMDE.txt
+  note: Added the Ocean’s Repose walkthrough draft.
 createdAt: '2026-11-27'
-updatedAt: '2026-11-27'
+updatedAt: '2026-11-28'
 ---
 
 # Emde Tritia
@@ -46,3 +50,15 @@ The RPG Maker MZ build contains two maps that each present a route toward a conf
 - The defeated Mountain Yeti warns that the Frozen Wasteland lies beyond the peak (`Map002.json#ev33`).
 - The defeated Ice Dragon says the route to the Evil God is clear (`Map002.json#ev37`).
 - The approach to the Evil God’s Citadel warns that proceeding is a point of no return (`Map002.json#ev38`).
+
+## Ocean’s Repose walkthrough draft
+
+- **Questionnaire.** An opening questionnaire determines the initial party’s stats (line 3).
+- **Opening.** The draft starts near Ocean’s Repose and sends the party north to defeat the Evil God (line 4).
+- **Cara.** Cara is an apprentice knight who knows a few cantrips (line 9).
+- **Kind.** Kind is a brusque berserker with a softer side (line 10).
+- **Village services.** Ocean’s Repose offers an inn, smithy, magic shop, apothecary, and a pub that posts requests (line 20).
+- **Cottage.** The road cottage may yield a rare shop or a Werewolf encounter (line 25).
+- **Ice Shrine.** The Ice Shrine honors a forgotten deity, sometimes offers a magic vendor, and has an optional boss unlocked by a pub request (line 28).
+- **North Temple.** The North Temple is the site of the Evil God’s resurrection and final battle (line 32).
+- **Map structure.** Towns offer action menus, roads may trigger random events, and dungeons clear after a sequence of battles (line 37).
