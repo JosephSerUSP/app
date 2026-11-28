@@ -8,6 +8,8 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/6.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/5.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scenes/recruit.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/7.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/quests.json'
@@ -47,6 +49,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/6.json'
+    note: Added Blood Chapel and its discoveries.
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/5.json'
+    note: Added Cryptic Vault and its discoveries.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scenes/recruit.json'
     note: Documented the Creature Recruitment Contract.
@@ -216,6 +224,20 @@ The native role table defines these roles in `roles.json`.
 - **Spirit**. A generic summoned spirit.
 - **None**. No specialization.
 
+
+## Cryptic Vault
+
+Floor 4. Relic pedestals gleam with unnatural light. (`maps/5.json#/intro`)
+
+- **Misfiled Reliquary.** Brass drawers carry St. Maria household names and contain everyday possessions. The ledger lists Passage House Room 3 with a blank contents column. On return every drawer bears the player's room number, 3. (`maps/5.json#/events/4`)
+- **Counterfeit Stable.** A stall smells of the road above. Its contract repeats Saban's name in the player's handwriting. On return, hoofprints circle the post without approaching or leaving it. (`maps/5.json#/events/5`)
+
+## Blood Chapel
+
+Floor 5. Walls whisper of ancient oaths. (`maps/6.json#/intro`)
+
+- **Unfinished Procession.** Wax villagers kneel with unlit Vigil lamps, leaving a gap shaped for a rider and a small broad-backed bird. On return, one figure has turned toward the player. (`maps/6.json#/events/4`)
+- **Warm Confessional.** Someone behind warm wood breathes in time with the player. In one choice branch the player's own voice asks which of them is the summon. On return the wood is cold and something repeats Saban's name. (`maps/6.json#/events/5`)
 
 ## Stillnight Sanctum
 
