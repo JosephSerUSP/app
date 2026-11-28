@@ -322,3 +322,5 @@
 - 2026-11-28. Skipped Ninth Intermission orientation (be89e882d7) after checking existing native route coverage, and Hichaukitoden tooling rationale (dddc272aef).
 
 - 2026-11-28. Reviewed and skipped the Stillnight icon atlas guide (374bafc8eb) and the Thestra design orientation (142f3423f3). Continue in queue order.
+
+- 2026-11-28. Reviewed and skipped PE Day 4 model build notes (0413ecac7b) and architectural assembly guidance (143e0f00e8). Continue in queue order.
