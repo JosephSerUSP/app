@@ -292,3 +292,5 @@
 - 2026-11-28. Reconciled Praca routes (fc3a20e528) and recruitment scene override (4ef75e0134). Continue in queue order.
 
 - 2026-11-28. Reconciled Professor skill flavor (b5116e5527) and skipped technical Item Creation UI and formulas (1b0709ff4d). Continue in queue order.
+
+- 2026-11-28. Reconciled Cortico street map (544d387191) and Chasm Crossing (0da29fa3f7). The Cerberus traversal copy is another instance of the existing mana discrepancy. Continue in queue order.

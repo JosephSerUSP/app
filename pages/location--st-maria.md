@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1001.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1005.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1007.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1003.json'
@@ -41,6 +42,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1001.json'
+  note: Reconciled the map and its authored encounters.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1005.json'
   note: Reconciled maps/1005.json.
@@ -173,6 +177,8 @@ Many households share one address, with laundry across the court and a lit shrin
 Euler is a scruffy caramel stray who rests by the basin, sniffs Saban's bridle and leans against the Summoner's knee. The Scholar thinks the smell of rain or mountain soil drew him close. Later he says Euler slipped away while he was boiling root tea. When told about a blue-flamed hound on floor two that seemed to recognize the Summoner, the Scholar takes it as news that Euler is still keeping watch.
 
 (`maps/26.json#/intro`, `maps/26.json#/events`)
+
+The linked Cortiço and Passage House street repeats the Scholar and Euler encounters. It connects to Bakery side street, the Praça and Passage Office, the Working pier by the workers' stair, and the Passage House. (`maps/1001.json#/events`)
 
 ### Passage House
 

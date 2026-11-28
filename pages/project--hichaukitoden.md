@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/3.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/skills.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scene_overrides.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/2.json'
@@ -58,6 +59,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/3.json'
+    note: Reconciled the map and its authored encounters.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/skills.json'
     note: Added arithmetic conditions for Professor spells.
@@ -280,6 +284,15 @@ On the first floor, an iron lever hidden behind a stone slab opens a passage to 
 - **First Contract.** Saban scratches twice at the wall and reveals a wounded Pixie hiding in the seam. She watches him to see whether the Summoner treats companions as equipment. If she accepts the contract, she can heal after battle and sense weak walls Saban cannot find alone. The player can also leave her space and return. Once recruited, only a few green sparks remain.
 
 (`maps/2.json#/intro`, `maps/2.json#/events`)
+
+## Chasm Crossing
+
+Wind howls across a broken bridge on floor two. The Wandering Merchant sells supplies, warns of higher prices deeper down, and advises leaving one summon slot free and turning back before MP runs low. Daphne calls herself the part of the dungeon that learned to speak politely. She says it wants to convince people so they will pray, and likens town to a room full of mirrors where people look for an angle that makes them forgivable.
+
+- **Table Set for One.** Warm bread sits on a plate with St. Maria's old blue border. The player can gather Bell Salt or take the chapel reliquary. On return, a ring of salt remains.
+- **Contract Seam.** Beside a worn cord collar stands Cerberus, a gray hound with a blue flame mane and a serpentine tail. It appears to recognize the Summoner's coat and scent. It can seal a dual Black and White contract, or the player can step back. Once sealed, blue warmth remains on the stone. The encounter text describes a per-step traversal cost, which the current exploration flow supersedes.
+
+(`maps/3.json#/intro`, `maps/3.json#/events`)
 
 ## Rusted Choir
 
