@@ -54,6 +54,7 @@ sources:
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - PROJECT - Resonate.txt
   - Strangely_You — Creative Chronology_1.docx
+  - Raw/PROJECT - Resonate.txt
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -84,20 +85,29 @@ changelog:
       Integrated new details from the creative chronology regarding the game's
       'soul-as-world' cosmology, its role as a precursor to the Provolone
       Series, and the true nature of the three central characters.
+  - date: '2026-11-28'
+    source: Raw/PROJECT - Resonate.txt
+    note: Cited Jo’s original jam announcement.
 createdAt: '2026-07-05T21:53:46.326Z'
-updatedAt: '2026-07-05T22:05:25.349Z'
+updatedAt: '2026-11-28'
 ---
 # Resonate ∼Call Out My Angel∼
 
 Resonate ∼Call Out My Angel∼ is a narrative-focused RPG developed by JosephSeraph as an entry for the 2015 IGMC event. Built in RPG Maker VX Ace, this hand-drawn, watercolor-style title explores the transition to independent adulthood and serves as the foundational work for the creator's "personal-as-cosmological" structure. The game is often compared to 32-bit Squaresoft classics like SaGa Frontier and Chrono Cross, establishing a "soul-as-world" cosmology where the protagonist's internal fears generate the game's fantasy setting.
 
+Jo’s jam announcement presents the game as freeware with hand-made watercolor graphics. At the time it lists an alpha build, v0.9.3, with v1.0 planned (announcement, lines 1–21).
+
 ## Gameplay and Mechanics
 
 The game features turn-based combat centered on a unique "Spell Card" system, where players manage equipable cards instead of traditional gear. Exploration is supported by a touch-based encounter system and an inventory that requires strict resource management. Players navigate three distinct dungeons in a fixed order, retrieving "Miracle Water" to restore a sacred sapling, a process that serves as a central metaphor for personal growth.
 
+The announcement describes finding spell cards to customize battle behavior (line 11).
+
 ## Narrative and Themes
 
 The story follows Bell, Agni, and Monche, who represent fragmented facets of a single conflicted interior rather than independent individuals. By navigating a dreamlike world to recover lost memories, the trio confronts psychological barriers such as impulsivity, paranoia, and dependency. This structure functions as a puzzle, requiring the player to reconcile the introductory sequence with dungeon challenges to understand the characters' true nature. The game explores the creator’s psyche through deliberate, non-linear authorship.
+
+The announcement opens with three children waking in a forest and hearing a warm voice ask them to raise a sprout. It describes the story as told through ambience and short skits (lines 3 and 13).
 
 ## Reception
 
