@@ -252,3 +252,5 @@
 - 2026-11-28. Reconciled Chapel (9b7bd18928) and Praca (9a4db302b5), including Agnes, the child with the toy boat, and the routes. Continue in queue order.
 
 - 2026-11-28. Reconciled the Creature Recruitment Contract (9b2b48b969) and skipped the technical save menu (1a65f9e516). Continue in queue order.
+
+- 2026-11-28. Reviewed and skipped the combat-state configuration (8db5a46dd0) and developer geometry menu (f0a39d50d0). Continue in queue order.
