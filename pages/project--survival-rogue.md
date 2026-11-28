@@ -10,6 +10,7 @@ tags:
 - prototype
 links: []
 sources:
+- G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SurvivalHorror/data
 - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Survival Rogue/data
 status: unverified
 confidence: 60
@@ -17,6 +18,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: "2026-11-28"
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SurvivalHorror/data
+  note: Verified the same extracted scenes in the SurvivalHorror folder.
 - date: '2026-11-27'
   source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Survival Rogue/data
   note: Documented the closed-building scenes and reused map dialogue.
@@ -27,6 +31,8 @@ updatedAt: '2026-11-27'
 # Survival Rogue
 
 The RPG Maker MZ build calls itself *O Survival Horror Do Jooo* (`System.json#/gameTitle`). Its building maps include an elevator hall, security room, food court, and art hall (`MapInfos.json#17–26`).
+
+The Survival Rogue and SurvivalHorror folders have identical extracted database and event text. The scene locators below apply to both.
 
 ## The building
 
