@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/7.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/quests.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/skeleton.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/golem.json'
@@ -45,6 +46,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/7.json'
+    note: Added the Stillnight Sanctum and its two discoveries.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/quests.json'
     note: Added the five named quests from the native quest table.
@@ -207,6 +211,14 @@ The native role table defines these roles in `roles.json`.
 - **Reviver**. Returns from or reverses death.
 - **Spirit**. A generic summoned spirit.
 - **None**. No specialization.
+
+
+## Stillnight Sanctum
+
+The map introduction says the Eternal Warden awaits on floor six. (`maps/7.json#/intro`)
+
+- **Garden Without Wind.** White trees grow from black water, with paper leaves cut from St. Maria’s Summoner ledger. Most names have become roots, while Saban’s remains a leaf. On a later visit, the leaf bearing Saban’s name has grown a second stem. (`maps/7.json#/events/2/commands/0`)
+- **The Empty Bridle.** A traveler’s bridle hangs unsupported. Its bit is warm and its leather is worn to the shape of Saban’s head. There is no contract attached. A bell bears the words “WHAT ARRIVES TOGETHER MUST BE SEPARATED” and rings once when the player turns away on a later visit. (`maps/7.json#/events/3/commands/0`)
 
 ## Roster
 

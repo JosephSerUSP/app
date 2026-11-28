@@ -246,3 +246,5 @@
 - 2026-11-28. Skipped technical Bellroot tileset configuration (e1ef48965e). Reconciled Golem (8ac36fbcf0), including its post-victory offer and Talos evolution. Continue in queue order.
 
 - 2026-11-28. Reconciled Skeleton (fb4f18b689) and the five authored entries in quests.json (df9fd83672). Continue in queue order.
+
+- 2026-11-28. Reconciled Stillnight Sanctum map 7 (4f60953a7a), including first and repeat visits to Garden Without Wind and The Empty Bridle. Keep its script references 7 and 13 in scope when processing commonEvents.json (d040a7f2c2). Skipped Controls (dba3c5879f). Continue in queue order.
