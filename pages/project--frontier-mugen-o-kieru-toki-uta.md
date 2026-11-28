@@ -21,6 +21,8 @@ sources:
   - Strangely_You — Creative Chronology_1.docx
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/1.Main.txt"
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/998.JavaScript Systems.txt"
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/99.Let'sPlay.txt"
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/3.Setting.txt"
 status: flagged
 confidence: 40
 canonicity: own-work
@@ -47,6 +49,12 @@ changelog:
   - date: '2026-11-28'
     source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/998.JavaScript Systems.txt"
     note: Cited the MZ development notes.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/99.Let'sPlay.txt"
+    note: Cited the development notes.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/3.Setting.txt"
+    note: Cited the development notes.
 createdAt: '2026-07-05T22:06:25.675Z'
 updatedAt: '2026-07-05T22:06:25.675Z'
 ---
@@ -89,3 +97,21 @@ The chronology describes a veteran scholar called Gabriel, a friend of Eir and h
 ## Encounter design
 
 - **Encounters.** The encounter draft proposes random enemy composition and group size, with terrain determining the enemy pool (998.JavaScript Systems.txt, line 4).
+
+## Fictional playthrough
+
+- **Framing.** The fictional blog credits Southern Cross Soft and dates its unreleased cartridge to 1995 (99.Let'sPlay.txt, line 3).
+- **Opening.** A poem precedes two witnesses spotting the comet. The viewpoint then shifts to the protagonist waking aboard the crashed ship (99.Let'sPlay.txt, line 14).
+- **C-Drive slots.** The playthrough presents five action-command slots and a tradeoff between stronger commands and higher energy cost (99.Let'sPlay.txt, line 24).
+- **First boss.** The fictional narrator relies on P08e’s rockets to get through the first boss (99.Let'sPlay.txt, line 32).
+
+## Geography and government
+
+- **Brasail.** Brasail is a forest village in North Seress populated primarily by Wingfolk (3.Setting.txt, line 12).
+- **Sea of Gifoa.** The Sea of Gifoa is a vast lake. A device lets the party breathe its water and explore underwater (3.Setting.txt, line 15).
+- **Parliament.** Seress elects a parliament with guaranteed representation for each people. Its seat is the drifting sky city Jezebel (3.Setting.txt, line 24).
+- **Poetica.** The party first lands at a teleporter in Poetica, a ruined town and research facility on Caela Sephira (3.Setting.txt, line 42).
+- **Caela Kimorgis.** Phau was born aboard the planet-scale Caela Kimorgis, whose climate and biodiversity have deteriorated (3.Setting.txt, line 52).
+- **Caela Kimura.** Kimura is the smallest Caela, a community of artists that generates weather and energy artificially (3.Setting.txt, line 61).
+- **Caela maps.** The draft represents the cylindrical Caela vessels as overworld maps (3.Setting.txt, line 62).
+- **Lunar Colony.** The planned final location is the ruined Lunar Colony, the Espers’ first off-world settlement (3.Setting.txt, line 65).
