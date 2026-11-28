@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'V:/Projects/testbeds/scenarios/provolone-ninth-intermission/docs/CHARACTER-IDENTITY.md'
 - V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data
 - "V:/Projects/testbeds/scenarios/provolone-ninth-intermission/docs/CHARACTER-DESIGN-SHEET.md"
 status: unverified
@@ -16,6 +17,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'V:/Projects/testbeds/scenarios/provolone-ninth-intermission/docs/CHARACTER-IDENTITY.md'
+  note: Added source-art and motion direction.
 - date: '2026-11-27'
   source: V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data
   note: Reconciled four map scenes and the actor database.
@@ -48,3 +52,5 @@ Arena gates require a full party. Each member needs Attend on their active Anima
 - Seraphine has swept chestnut hair and a tailored cream-and-deep-red outfit with a red collar and sash (CHARACTER-DESIGN-SHEET.md, line 20).
 - Fiel is nonbinary. The sheet specifies swept warm-brown hair, teal eyes, and a cream-and-gray bard outfit with teal and brass accents (CHARACTER-DESIGN-SHEET.md, line 21).
 - Coeur has tan skin, dark plum hair, a close beard, a pale blue and silver eye circlet, and a blue pendant (CHARACTER-DESIGN-SHEET.md, line 22).
+
+The identity guide uses Seraphine's first face set as costume reference and the second for expressions. Seraphine gestures quickly and pauses before casting. Fiel's hands cue a beat and relax after recovery. Coeur uses a steady close-range guard and takes a moment to recover after a heavy hit. These are design directions for the scenario. (`CHARACTER-IDENTITY.md`, Seraphine, Fiel and Coeur sections.)
