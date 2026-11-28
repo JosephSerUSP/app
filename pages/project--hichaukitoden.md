@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/4.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/terms.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/system.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/6.json'
@@ -51,6 +52,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/4.json'
+    note: Added map setting and encounters.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/terms.json'
     note: Documented the title and subtitle terms.
@@ -238,6 +242,15 @@ The native role table defines these roles in `roles.json`.
 - **Spirit**. A generic summoned spirit.
 - **None**. No specialization.
 
+
+## Rusted Choir
+
+On floor three, broken bells sway above a dry pit.
+
+- **Borrowed Room.** A copy of the Summoner's room sits behind a stone arch. The traveling case left upstairs contains warm clothes in the Summoner's size. There is a chipped bowl on the washstand. Earlier discoveries can add a link matching Cerberus's chain, a ring of wet salt, or a folded napkin. On return, the blanket has been folded back.
+- **Red Dragon guardian.** The dragon guards the descent and frightens Saban. The player can pull Saban away or fight. Victory yields the First Scale and opens the deeper vault. Scorched scales and cooling embers remain on return.
+
+(`maps/4.json#/intro`, `maps/4.json#/events`)
 
 ## Cryptic Vault
 

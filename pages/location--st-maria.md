@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/26.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/33.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1009.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/18.json'
@@ -31,6 +32,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/26.json'
+  note: Added map setting and encounters.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/33.json'
   note: Added Celina and the Passage Office.
@@ -123,6 +127,14 @@ The first hall, Foundations, houses objects the town has recovered from the Laby
 Registrar Celina keeps Summoners' seals separate from their names. She records the seal in a narrow ledger and issues the Crossing Writ for the Labyrinth Gate. The current ledger page is mostly empty, while the previous one is full enough to draw notice. (`maps/33.json#/intro`, `maps/33.json#/events/0/commands/0/elseCommands`)
 
 Celina directs the Summoner uphill to the Churchyard and downhill to Alicia's padaria, the pub and Laura's forge. The room is back through the Cortiço. She says walking leaves the seal untouched, while fully calling manifestations into battle spends its power. The office exits to the Praça area and has stairs down to the Passage House. (`maps/33.json#/events`)
+
+### The Cortiço
+
+Many households share one address, with laundry across the court and a lit shrine in a repurposed niche. The court connects the Praça, Passage House, padaria hearth, Port and Market Row.
+
+Euler is a scruffy caramel stray who rests by the basin, sniffs Saban's bridle and leans against the Summoner's knee. The Scholar thinks the smell of rain or mountain soil drew him close. Later he says Euler slipped away while he was boiling root tea. When told about a blue-flamed hound on floor two that seemed to recognize the Summoner, the Scholar takes it as news that Euler is still keeping watch.
+
+(`maps/26.json#/intro`, `maps/26.json#/events`)
 
 ### Passage House
 
