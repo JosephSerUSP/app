@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/docs/design/st-maria-shop-briefs.md'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/commonEvents.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/21.json'
@@ -45,6 +46,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/docs/design/st-maria-shop-briefs.md'
+  note: Added shop trades, interior direction and the relationship behind the pair.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/commonEvents.json'
   note: Reconciled shared story events.
@@ -147,6 +151,8 @@ A remote settlement that makes its living from the Labyrinth beneath it. (`maps/
 
 ### Laura’s forge
 
+The shop brief describes Laura as the town’s only metalworker. She buys salvage and takes commissions, with a fine-work bench separate from the heavy anvil. The forge is hot, dark, loud and orderly around the tools, with disorder confined to unsorted salvage. The brief describes Laura and Alicia as in love and poor at saying so. (`st-maria-shop-briefs.md`)
+
 The forge is banked low, and the room is full of iron and material waiting to be worked. The forge exit leads to the port. (maps/20.json, intro and event 2002.) The 3D smithy repeats the forge description and exits to Forge quay. (`maps/29.json#/intro`, `maps/29.json#/events/1`) From Forge quay, routes lead to Pub quay and the Working pier, and a door leads back into the smithy. The Working pier connects back to Forge quay and has a workers' stair to the Cortiço (`maps/1008.json#/events`). The shop table labels the forge counter *Laura's Counter*. (`maps/1004.json#/events`, `shops.json#/8/name`)
 
 ### The padaria’s upstairs room
@@ -154,6 +160,8 @@ The forge is banked low, and the room is full of iron and material waiting to be
 A narrow bed and a desk of papers sit in a room whose balcony door is open to the grey. The exit leads downstairs to the hearth. (maps/24.json, intro and event 2402.)
 
 ### Alicia’s Padaria
+
+The shop brief gives the padaria a wood-fired oven, daily staples and expedition supplies. Alicia also makes the Vigil lanterns. The room should feel warm, generous and crowded with goods, with the counter as the customer-facing center. (`st-maria-shop-briefs.md`)
 
 The shop table labels Alicia's stock *Alicia's Shelf*. (`shops.json#/7/name`)
 
