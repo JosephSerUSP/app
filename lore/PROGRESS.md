@@ -290,3 +290,5 @@
 - 2026-11-28. Reconciled Pub quay (4a1aec5470) and Labyrinth forecourt (4c3d935373). Common events 34 and 43 remain queued. Continue in queue order.
 
 - 2026-11-28. Reconciled Praca routes (fc3a20e528) and recruitment scene override (4ef75e0134). Continue in queue order.
+
+- 2026-11-28. Reconciled Professor skill flavor (b5116e5527) and skipped technical Item Creation UI and formulas (1b0709ff4d). Continue in queue order.
