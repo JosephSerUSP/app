@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scenes/recruit.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/7.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/quests.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/skeleton.json'
@@ -46,6 +47,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scenes/recruit.json'
+    note: Documented the Creature Recruitment Contract.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/7.json'
     note: Added the Stillnight Sanctum and its two discoveries.
@@ -219,6 +223,10 @@ The map introduction says the Eternal Warden awaits on floor six. (`maps/7.json#
 
 - **Garden Without Wind.** White trees grow from black water, with paper leaves cut from St. Maria’s Summoner ledger. Most names have become roots, while Saban’s remains a leaf. On a later visit, the leaf bearing Saban’s name has grown a second stem. (`maps/7.json#/events/2/commands/0`)
 - **The Empty Bridle.** A traveler’s bridle hangs unsupported. Its bit is warm and its leather is worn to the shape of Saban’s head. There is no contract attached. A bell bears the words “WHAT ARRIVES TOGETHER MUST BE SEPARATED” and rings once when the player turns away on a later visit. (`maps/7.json#/events/3/commands/0`)
+
+## Recruitment contracts
+
+Recruitment is framed as a contract. The player offers it, chooses a place for the creature in the active party or reserve, then confirms the agreement. (`scenes/recruit.json#/windows`)
 
 ## Roster
 

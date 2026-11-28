@@ -250,3 +250,5 @@
 - 2026-11-28. Reconciled Stillnight Sanctum map 7 (4f60953a7a), including first and repeat visits to Garden Without Wind and The Empty Bridle. Keep its script references 7 and 13 in scope when processing commonEvents.json (d040a7f2c2). Skipped Controls (dba3c5879f). Continue in queue order.
 
 - 2026-11-28. Reconciled Chapel (9b7bd18928) and Praca (9a4db302b5), including Agnes, the child with the toy boat, and the routes. Continue in queue order.
+
+- 2026-11-28. Reconciled the Creature Recruitment Contract (9b2b48b969) and skipped the technical save menu (1a65f9e516). Continue in queue order.
