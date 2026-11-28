@@ -422,3 +422,5 @@
 - 2026-11-28. Triaged AutoBattle Dungeon and Parasite Mystery Dungeon. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged Unreal MyProject and Unreal MyProject2. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged WOLF RPG Editor English package and Yodel. See games-triage.md for evidence. Continue triage.
