@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1009.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/18.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/28.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/17.json'
@@ -29,6 +30,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1009.json'
+  note: Added the Churchyard stair landing route.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/18.json'
   note: Added map dialogue and connections.
@@ -115,7 +119,7 @@ Room 3 has two beds, a washstand and a window that won't close properly. The roo
 
 ### The Churchyard
 
-The Churchyard sits above the rooftops, where the town keeps something it fears and leaves two lamps burning. Paths lead down to the Port and across to the Praca. At the Labyrinth Gate, the guard bars the threshold with her spear and asks for a Crossing Writ if the party arrives without one. (`maps/16.json#/intro`, `maps/16.json#/events`)
+The Churchyard sits above the rooftops, where the town keeps something it fears and leaves two lamps burning. Paths lead down to the Port and across to the Praca. At the Labyrinth Gate, the guard bars the threshold with her spear and asks for a Crossing Writ if the party arrives without one. (`maps/16.json#/intro`, `maps/16.json#/events`) The stair landing connects the Praça and Passage Office area to the Churchyard on the upper island. (`maps/1009.json#/events`)
 
 ### The Port
 
