@@ -8,6 +8,8 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/shops.json'
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1004.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/34.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/26.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/33.json'
@@ -33,6 +35,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/shops.json'
+  note: Cited the named bakery and forge counters.
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1004.json'
+  note: Added Forge quay routes.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/34.json'
   note: Added the stair hall, caretaker and Registry passage.
@@ -97,13 +105,15 @@ updatedAt: '2026-11-28'
 
 ### Laura’s forge
 
-The forge is banked low, and the room is full of iron and material waiting to be worked. The forge exit leads to the port. (maps/20.json, intro and event 2002.) The 3D smithy repeats the forge description and exits to Forge quay. (`maps/29.json#/intro`, `maps/29.json#/events/1`)
+The forge is banked low, and the room is full of iron and material waiting to be worked. The forge exit leads to the port. (maps/20.json, intro and event 2002.) The 3D smithy repeats the forge description and exits to Forge quay. (`maps/29.json#/intro`, `maps/29.json#/events/1`) From Forge quay, routes lead to Pub quay and the Working pier, and a door leads back into the smithy. The shop table labels the forge counter *Laura's Counter*. (`maps/1004.json#/events`, `shops.json#/8/name`)
 
 ### The padaria’s upstairs room
 
 A narrow bed and a desk of papers sit in a room whose balcony door is open to the grey. The exit leads downstairs to the hearth. (maps/24.json, intro and event 2402.)
 
 ### Alicia’s Padaria
+
+The shop table labels Alicia's stock *Alicia's Shelf*. (`shops.json#/7/name`)
 
 Source: maps/27.json.
 

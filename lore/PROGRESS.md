@@ -270,3 +270,5 @@
 - 2026-11-28. Skipped title scene UI (0ed218f1bb) and reconciled Passage House stair hall (791c4049ec). Verify common events 42 and 46 when processing commonEvents.json. Continue in queue order.
 
 - 2026-11-28. Reviewed and skipped generic shop UI (9337ebca0f) and seeded golden battle fixtures (e29a21a584). Continue in queue order.
+
+- 2026-11-28. Reconciled Forge quay (980ae5d27c) and the named bakery and forge shops (e7629c88d0). Continue in queue order.
