@@ -1,0 +1,41 @@
+---
+id: e65ace46-53bd-4aae-887d-4e2a28872ac3
+type: project
+title: CRAZEGAME
+aliases:
+- CRAZEGAMOBILE
+projects:
+- CRAZEGAME
+tags:
+- prototype
+links: []
+sources:
+- G:/Meu Drive/SeraphCircle - RPG Maker/MZ/_Dormant/CRAZEGAMOBILE/data
+status: unverified
+confidence: 60
+canonicity: own-work
+role: null
+subtype: null
+changelog:
+- date: '2026-11-27'
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/_Dormant/CRAZEGAMOBILE/data
+  note: Documented story notes and scenes from the mobile build.
+createdAt: '2026-11-27'
+updatedAt: '2026-11-27'
+---
+
+# CRAZEGAME
+
+## Cast in the story notes
+
+- **Regina**. A sorceress in a northern cottage summons her servant to raid Maria’s castle over unfinished business (`CommonEvents.json#1`).
+- **Annelise**. Maria’s young knight loses to the witch and joins the party because Regina’s pursuit intrigues her. The notes describe her as witty and polite (`CommonEvents.json#1`).
+- **Kyle**. Annelise’s insecure brother scarcely spent time with her as a child. They decide to become heroes together (`CommonEvents.json#1`).
+- **Cidmund**. Regina’s forceful servant considers his life owed to her after she granted him a miracle (`CommonEvents.json#1`).
+
+## Scenes in the mobile build
+
+- **The seal**. The party arrives at the place where Evilgod was sealed, which one speaker knew only from fairy tales (`Map011.json#ev1-p0`).
+- **Jolene**. Jolene supports the party against cultists and gives them a device used to normalize unstable temple circuits. The party recalls what Lucio paid for one (`Map011.json#ev6-p0`).
+- **The town**. The Overburdened Man welcomes rare visitors and says few people remain, but they love their home (`Map011.json#ev25-p0`).
+- **The plains**. A sign warns that a ruthless werewolf roams the plains (`Map011.json#ev27-p0`).

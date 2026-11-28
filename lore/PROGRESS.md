@@ -147,3 +147,4 @@
 - 2026-11-28. Reconciled Provolone2k3 UnDyn (ede627e25d). All 4,118 extracted content lines matched the archived DynRPG extract, so the 127 claims now have independent UnDyn source locators. Next: queue.py next 5 --root games.
 - 2026-11-28. Reconciled Survival Rogue 4af9a12c08, including the elevator hall, Verissimo bookstore, surveillance room and air duct. Next: queue.py next 5 --root games.
 - 2026-11-28. Reconciled SurvivalHorror 19ff3ee3fa after exact comparison with the Survival Rogue extract. Nine claims now have their own SurvivalHorror locators. Next: CRAZEGAMOBILE (aac0173f18).
+- 2026-11-28. Reconciled CRAZEGAMOBILE cast notes and mobile scenes. Compare desktop CRAZEGAME (477c899874) against this extract before reuse. Next: queue.py next 5 --root games.
