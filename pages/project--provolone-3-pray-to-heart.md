@@ -25,6 +25,8 @@ sources:
   - Raw/PROJECT - Pray to Provolone.txt
   - Raw/PROJECT - Provolone 3 -Pray to Heart-.txt
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesign.txt"
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesignOld.txt"
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/Jo_SphereGridGuide.txt"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -46,6 +48,12 @@ changelog:
   - date: '2026-11-28'
     source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesign.txt"
     note: Cited the original design draft.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesignOld.txt"
+    note: Documented the progression design and its draft status.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/Jo_SphereGridGuide.txt"
+    note: Documented the progression design and its draft status.
 createdAt: '2026-07-05T21:53:24.080Z'
 updatedAt: '2026-11-28'
 ---
@@ -125,3 +133,16 @@ The narrative framework is built around the existence of manufactured identities
 - **Growth.** The design uses class entries for Archetype growth. Compatibility controls inherited parameters and can change through authored events (design draft, line 14).
 - **Skills.** Linked actors gain Archetype summons, active skills and passives. Unlocks can depend on Archetype level or custom conditions (design draft, line 28).
 - **Slots.** Each actor links one Main and two Sub Archetypes. Sub slots grant reduced parameter and innate trait effects, while skills and the states they grant apply at full strength (design draft, line 32).
+
+## Earlier A-Type design
+
+- **Linked ownership.** The earlier Link scene proposed exclusive assignment of each Archetype to one actor and a preview of changes (design notes, line 10).
+- **Compatibility.** The September 28 draft proposed slow Compatibility gains or losses from prolonged use. The September 29 draft replaces action-driven changes with authored event or script changes (design notes, line 20).
+- **Hidden skills.** The earlier draft let an unknown skill show an EXP gauge while concealing its name (design notes, line 37).
+- **Skill experience.** The earlier draft proposed skill-specific EXP and varying unlock costs (design notes, line 42).
+
+## Sphere Grid layout guide
+
+- **Connections.** The guide calls for explicitly reciprocal node links and routes without crossing connection lines (design notes, line 9).
+- **Cluster layout.** The guide proposes irregular clusters with room between them and compact rings (design notes, line 33).
+- **Detours.** A route can divert through an inner ring for a valuable skill before reconnecting with the outer loop (design notes, line 43).

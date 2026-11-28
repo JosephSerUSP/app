@@ -190,3 +190,4 @@
 - 2026-11-28. Blocked Heat Gate (6602dadf70) on attribution. Its outline opens as an assistant response and includes no user turns. Sea Duction has explicitly labeled sent messages with original story directions and remains pending.
 - 2026-11-28. Reconciled Sea Duction (700e3b69b2) with five claims from authored messages. The ideas root has no pending sources. Next: rpgmaker-idea-folders.
 - 2026-11-28. Reconciled Aquos design notes (1f1d8612fa) and Pray to Heart A-Types design (07e8d29248) with eight verified claims. Both are presented as design drafts beside existing game evidence. Next: queue.py next 5 --root rpgmaker-idea-folders.
+- 2026-11-28. Reconciled the earlier A-Type design (a1824c5cef) and Sphere Grid guide (2574f4f24f) with seven verified claims. The action-driven Compatibility proposal is identified as earlier than the event-driven design. Next: SILENCIO and VISAGE cast notes.
