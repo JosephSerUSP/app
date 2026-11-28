@@ -11,6 +11,7 @@ tags:
 links: []
 sources:
 - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/_Dormant/CRAZEGAMOBILE/data
+- G:/Meu Drive/SeraphCircle - RPG Maker/MZ/CRAZEGAME/data
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -20,20 +21,25 @@ changelog:
 - date: '2026-11-27'
   source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/_Dormant/CRAZEGAMOBILE/data
   note: Documented story notes and scenes from the mobile build.
+- date: '2026-11-28'
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/CRAZEGAME/data
+  note: Verified the same cast notes and scenes in the desktop build.
 createdAt: '2026-11-27'
-updatedAt: '2026-11-27'
+updatedAt: '2026-11-28'
 ---
 
 # CRAZEGAME
 
 ## Cast in the story notes
 
+The citations below use the same file and event locators in both builds.
+
 - **Regina**. A sorceress in a northern cottage summons her servant to raid Maria’s castle over unfinished business (`CommonEvents.json#1`).
 - **Annelise**. Maria’s young knight loses to the witch and joins the party because Regina’s pursuit intrigues her. The notes describe her as witty and polite (`CommonEvents.json#1`).
 - **Kyle**. Annelise’s insecure brother scarcely spent time with her as a child. They decide to become heroes together (`CommonEvents.json#1`).
 - **Cidmund**. Regina’s forceful servant considers his life owed to her after she granted him a miracle (`CommonEvents.json#1`).
 
-## Scenes in the mobile build
+## Scenes in both builds
 
 - **The seal**. The party arrives at the place where Evilgod was sealed, which one speaker knew only from fairy tales (`Map011.json#ev1-p0`).
 - **Jolene**. Jolene supports the party against cultists and gives them a device used to normalize unstable temple circuits. The party recalls what Lucio paid for one (`Map011.json#ev6-p0`).

@@ -148,3 +148,4 @@
 - 2026-11-28. Reconciled Survival Rogue 4af9a12c08, including the elevator hall, Verissimo bookstore, surveillance room and air duct. Next: queue.py next 5 --root games.
 - 2026-11-28. Reconciled SurvivalHorror 19ff3ee3fa after exact comparison with the Survival Rogue extract. Nine claims now have their own SurvivalHorror locators. Next: CRAZEGAMOBILE (aac0173f18).
 - 2026-11-28. Reconciled CRAZEGAMOBILE cast notes and mobile scenes. Compare desktop CRAZEGAME (477c899874) against this extract before reuse. Next: queue.py next 5 --root games.
+- 2026-11-28. Reconciled desktop CRAZEGAME (477c899874). The 878 extracted content lines match mobile except for five enemy swap notes spelling Larang Carrot as Lrang Carrot. All eight story claims have desktop locators. Next: Reverber (d6f8043854) and Reverber DRPG (e06671ebc6).
