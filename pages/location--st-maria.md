@@ -8,6 +8,8 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/17.json'
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/22.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/19.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/29.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/31.json'
@@ -25,6 +27,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/17.json'
+  note: Added the praça and its encounters.
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/22.json'
+  note: Added the chapel and its encounters.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/19.json'
   note: Added the Quay, its fisherman and its routes.
@@ -106,3 +114,11 @@ St. Maria's shipping waterfront faces an unobstructed horizon. One hull has sat 
 ### The Quay
 
 The Quay smells of the tide, and the fog stretches beyond town. A fisherman coils rope and says there is rarely anything worth catching. The Quay connects to Market Row, the Pub and the Port, with stairs up to the Praca. (`maps/19.json#/intro`, `maps/19.json#/events`)
+
+### The Chapel
+
+Blue tiles and cold wax mark the chapel, whose door is always unlocked. Sister Agnes welcomes the new Summoner and offers a quiet place, warning that certainty is found elsewhere. She returns to her work and is seen repairing the steps on repeat interaction. The exit leads toward the Praça and Passage Office. (`maps/22.json#/intro`, `maps/22.json#/events`)
+
+### The Praça
+
+The fountain never stops. The Churchyard stair climbs and the water stair descends toward the Quay. A child hides a toy boat behind her back and says her father calls the fog the Labyrinth breathing out. Other routes lead to the Passage Office, Alicia’s door, the Chapel and the Backstreet. (`maps/17.json#/intro`, `maps/17.json#/events`)
