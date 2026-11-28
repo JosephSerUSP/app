@@ -296,3 +296,5 @@
 - 2026-11-28. Reconciled Cortico street map (544d387191) and Chasm Crossing (0da29fa3f7). The Cerberus traversal copy is another instance of the existing mana discrepancy. Continue in queue order.
 
 - 2026-11-28. Reconciled shared ritual (116e78fad7), distinguishing its sacrifice branch from the later reserve menu restriction. Skipped battle UI (633e00a2d5). Continue in queue order.
+
+- 2026-11-28. Reconciled the Rusty Tankard (82c1b93cc0), including Alicia after the gift quest and optional patron encounters. Skipped map UI (e8a7dbd7af). Continue in queue order.

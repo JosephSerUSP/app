@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/21.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1001.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1005.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1007.json'
@@ -42,6 +43,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/21.json'
+  note: Added the Rusty Tankard and its optional encounters.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1001.json'
   note: Reconciled the map and its authored encounters.
@@ -202,6 +206,13 @@ St. Maria's shipping waterfront faces an unobstructed horizon. One hull has sat 
 ### The Quay
 
 The Quay smells of the tide, and the fog stretches beyond town. A fisherman coils rope and says there is rarely anything worth catching. The Quay connects to Market Row, the Pub and the Port, with stairs up to the Praca. (`maps/19.json#/intro`, `maps/19.json#/events`)
+
+
+### The Rusty Tankard
+
+The pub is warm and smoke-dark, with cheap ale, roasted meat, laughter and hushed talk. The bartender circulates rumors about sticky first-floor slimes, a golden egg on floor three and a crying statue that may be cursed. A drunk patron blames a conspiracy for the moving floor and his empty mug.
+
+After Alicia's gift quest, she may be found alone drinking tea. She tells the player that Laura wears the gift under her apron and thanks them for helping. A card-shuffling collector offers a high-or-low number game. An old mercenary by the fire tells a story about a Summoner whose creature kept draining him after his MP ran out, even as it cried. The pub exits to Pub quay. (`maps/21.json#/intro`, `maps/21.json#/events`)
 
 ### Pub quay
 
