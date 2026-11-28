@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1006.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/shops.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1004.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/34.json'
@@ -35,6 +36,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1006.json'
+  note: Added routes from the Churchyard upper island.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/shops.json'
   note: Cited the named bakery and forge counters.
@@ -159,7 +163,7 @@ The stair hall has a door to the court, a wall of lodgers' post and a stone stai
 
 ### The Churchyard
 
-The Churchyard sits above the rooftops, where the town keeps something it fears and leaves two lamps burning. Paths lead down to the Port and across to the Praca. At the Labyrinth Gate, the guard bars the threshold with her spear and asks for a Crossing Writ if the party arrives without one. (`maps/16.json#/intro`, `maps/16.json#/events`) The stair landing connects the Praça and Passage Office area to the Churchyard on the upper island. (`maps/1009.json#/events`)
+The Churchyard sits above the rooftops, where the town keeps something it fears and leaves two lamps burning. Paths lead down to the Port and across to the Praca. At the Labyrinth Gate, the guard bars the threshold with her spear and asks for a Crossing Writ if the party arrives without one. (`maps/16.json#/intro`, `maps/16.json#/events`) The stair landing connects the Praça and Passage Office area to the Churchyard on the upper island. (`maps/1009.json#/events`) From the upper island, paths lead to the Labyrinth forecourt and back to the stair landing. A service ladder descends to the Praça. (`maps/1006.json#/events`)
 
 ### The Port
 

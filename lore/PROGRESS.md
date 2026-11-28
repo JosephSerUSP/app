@@ -272,3 +272,5 @@
 - 2026-11-28. Reviewed and skipped generic shop UI (9337ebca0f) and seeded golden battle fixtures (e29a21a584). Continue in queue order.
 
 - 2026-11-28. Reconciled Forge quay (980ae5d27c) and the named bakery and forge shops (e7629c88d0). Continue in queue order.
+
+- 2026-11-28. Skipped the CRT options menu (af95e1f26b) and reconciled the Churchyard upper island routes (67ba051844). Continue in queue order.
