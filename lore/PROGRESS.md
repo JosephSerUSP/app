@@ -286,3 +286,5 @@
 - 2026-11-28. Skipped the Status UI (4b57eb5c0d) and reconciled distinctive passive lore (09d741db62). Continue in queue order.
 
 - 2026-11-28. Reconciled Entry Hall (33f2993bdf) and skipped Reserve UI (bd346a8d32). Map 2 script references 1, 4, 7, 12 and 13 remain in commonEvents.json scope. Continue in queue order.
+
+- 2026-11-28. Reconciled Pub quay (4a1aec5470) and Labyrinth forecourt (4c3d935373). Common events 34 and 43 remain queued. Continue in queue order.

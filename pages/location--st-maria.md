@@ -8,6 +8,8 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1007.json'
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1003.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1002.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1008.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1006.json'
@@ -38,6 +40,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1007.json'
+  note: Added Labyrinth forecourt dialogue and routes.
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1003.json'
+  note: Added Pub quay dialogue and routes.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1002.json'
   note: Reconciled maps/1002.json.
@@ -173,6 +181,10 @@ The stair hall has a door to the court, a wall of lodgers' post and a stone stai
 
 The Churchyard sits above the rooftops, where the town keeps something it fears and leaves two lamps burning. Paths lead down to the Port and across to the Praca. At the Labyrinth Gate, the guard bars the threshold with her spear and asks for a Crossing Writ if the party arrives without one. (`maps/16.json#/intro`, `maps/16.json#/events`) The stair landing connects the Praça and Passage Office area to the Churchyard on the upper island. (`maps/1009.json#/events`) From the upper island, paths lead to the Labyrinth forecourt and back to the stair landing. A service ladder descends to the Praça. (`maps/1006.json#/events`)
 
+### Labyrinth forecourt
+
+The forecourt connects back to the Churchyard upper island. The guard demands a Crossing Writ at the iron gate and directs arrivals without one to the Registrar. She says the missing shipment usually comes through the old tunnel and asks the player to talk to Alicia. On hearing that the shipment stopped near the chasm, the guard suspects goblins or worse and says she will double the watch. (`maps/1007.json#/events`)
+
 ### The Port
 
 St. Maria's shipping waterfront faces an unobstructed horizon. One hull has sat unmoved for a long time. Routes lead to the Quay, Laura’s forge and smithy maps, up to the Cortico, and uphill to the Churchyard. (`maps/31.json#/intro`, `maps/31.json#/events`)
@@ -180,6 +192,10 @@ St. Maria's shipping waterfront faces an unobstructed horizon. One hull has sat 
 ### The Quay
 
 The Quay smells of the tide, and the fog stretches beyond town. A fisherman coils rope and says there is rarely anything worth catching. The Quay connects to Market Row, the Pub and the Port, with stairs up to the Praca. (`maps/19.json#/intro`, `maps/19.json#/events`)
+
+### Pub quay
+
+On Pub quay, the fisherman repeats the Quay dialogue about poor catches. Routes lead to Bakery side street and Forge quay, and there is a door into the Pub. (`maps/1003.json#/events`)
 
 ### The Chapel
 
