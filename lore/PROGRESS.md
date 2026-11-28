@@ -416,3 +416,5 @@
 - 2026-11-28. Triaged CRTV and Halberd Unity. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged ORKTest2 and orktest. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged GB Vania backup and Sem título3. See games-triage.md for evidence. Continue triage.
