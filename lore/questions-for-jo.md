@@ -79,3 +79,4 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - [3c97341774] Real Time Phantasia. Did you author those scenes or adapt them from the LMBS sample?
 - [5a684a400f] Star Island. Is this one of your projects or a sample from someone else?
 - [84b5d0ebf7] Recarol. Did you write or adapt Carolyne or any of the scenes in this copy?
+- [2edaead279] XP Project1. Is this your XP project or a third-party game?

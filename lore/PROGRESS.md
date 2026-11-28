@@ -392,3 +392,5 @@
 - 2026-11-28. Triaged Corridorrrr and Rigna. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged I don't really know and Project1 RESTORE 2018. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged VX Project1 and XP Project1. See games-triage.md for evidence. Continue triage.
