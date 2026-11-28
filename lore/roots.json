@@ -100,7 +100,7 @@
       "include_regex": "(?i)\\.json$"
     }
   ],
-  "derived_pattern": "(?i)ai reorgani[sz]ed",
+  "derived_pattern": "(?i)ai reorgani[sz]ed|SecretStep_GPT[0-9]",
   "external": [
     {
       "name": "notion-narrative-cast",
