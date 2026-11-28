@@ -334,3 +334,5 @@
 - 2026-11-28. Reviewed and skipped the MEMORIA HUD pilot (665da24986) and Support trailer recording-stage guide (301275851b).
 
 - 2026-11-28. Skipped exact Support bootstrap guide duplicate (27dd1cff86) and Jo_Fighter plugin test guide (a5934e2db4). Continue at metroidvania-25d.
+
+- 2026-11-28. Reviewed and skipped the Metroidvania 2.5D plugin testbed guide (5c0c840b88) and derived Stillnight combat rewrite (badf3baab6). Continue in queue order.
