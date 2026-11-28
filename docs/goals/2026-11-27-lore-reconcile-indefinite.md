@@ -8,7 +8,7 @@ You are maintaining **SecondBrain**, Jo's private lore wiki at `V:/Projects/tool
 
 ## Start of every session (including after a quota reset)
 1. Read `CLAUDE.md` (repo root) and `C:/Users/josep/.codex/skills/lore-reconcile/SKILL.md`. Follow them; they override this brief where they are more specific.
-2. Read `lore/PROGRESS.md` (create it on first run). It holds your running notes: the current phase, the last source done, what's half-done, and your own lessons.
+2. Read `lore/jo-answers.md` and apply any unchecked answer before other work. Then read `lore/PROGRESS.md` (create it on first run). It holds your running notes: the current phase, the last source done, what's half-done, and your own lessons.
 3. `git status`: commit or finish anything a previous session left half-done before taking new work.
 4. `python -X utf8 -B lore/queue.py scan`, then `python -X utf8 -B lore/queue.py stats`.
 
