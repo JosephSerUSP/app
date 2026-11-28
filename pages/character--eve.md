@@ -16,6 +16,7 @@ links:
     relation: TARGETED_BY
 sources:
   - PROJECT - Silencio.txt
+  - Raw/PROJECT - Silencio.txt
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -25,8 +26,11 @@ changelog:
   - date: '2026-07-05T21:54:38.022Z'
     source: PROJECT - Silencio.txt
     note: Created from PROJECT - Silencio.txt.
+  - date: '2026-11-28'
+    source: Raw/PROJECT - Silencio.txt
+    note: Verified Silencio details against the original writing.
 createdAt: '2026-07-05T21:54:36.720Z'
-updatedAt: '2026-07-05T21:54:36.720Z'
+updatedAt: '2026-11-28'
 ---
 Eve is a young woman who is actually an otherworldly spirit occupying a human vessel. Though currently unaware of her true origins or nature, she is fundamentally tied to the mysterious incident plaguing her island. 
 
@@ -34,6 +38,8 @@ Eve is a young woman who is actually an otherworldly spirit occupying a human ve
 
 ### Silencio
 In Silencio, Eve serves as a central figure caught in the island's mysterious incident. Throughout the story, she is portrayed as a curious and wonder-filled individual who is navigating her circumstances while remaining oblivious to her true identity.
+
+- Eve is an otherworldly spirit born into a human vessel, unaware of what she is or how she is connected to the island’s disaster (project notes, line 34).
 
 ## Personality
 She demonstrates a ravenous, childlike hunger for knowledge and maintains a curious, wonder-filled outlook on the world.

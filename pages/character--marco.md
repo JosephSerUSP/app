@@ -16,6 +16,7 @@ links:
     relation: CAMARADERIE
 sources:
   - PROJECT - Silencio.txt
+  - Raw/PROJECT - Silencio.txt
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -25,8 +26,11 @@ changelog:
   - date: '2026-07-05T21:54:36.689Z'
     source: PROJECT - Silencio.txt
     note: Created from PROJECT - Silencio.txt.
+  - date: '2026-11-28'
+    source: Raw/PROJECT - Silencio.txt
+    note: Verified Silencio details against the original writing.
 createdAt: '2026-07-05T21:54:35.175Z'
-updatedAt: '2026-07-05T21:54:35.175Z'
+updatedAt: '2026-11-28'
 ---
 Marco is a charismatic, pansexual traveling bard who has returned to his hometown after decades of absence. He utilizes a carefree and flirtatious demeanor to mask his hyper-vigilance and a secret, vast knowledge of a traumatic incident that occurred in the town when he was a teenager. Upon his return, his primary goal is to prevent that past tragedy from repeating itself.
 
@@ -34,3 +38,5 @@ Marco is a charismatic, pansexual traveling bard who has returned to his hometow
 
 ### Silencio
 In Silencio, Marco returns to his hometown after an absence of several decades. He navigates a complex camaraderie with Ayaka, recognizing her hidden nature while maintaining their public dynamic as fellow artists.
+
+- Marco returns decades after surviving a terrible incident as a teenager. He wants to prevent a recurrence and keeps his knowledge of the incident secret (project notes, line 30).

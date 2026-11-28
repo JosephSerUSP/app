@@ -16,6 +16,7 @@ sources:
   - PROJECT - Silencio.txt
   - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/data
   - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/VISAGE/data
+  - Raw/PROJECT - Silencio.txt
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -34,6 +35,9 @@ changelog:
   - date: '2026-11-28'
     source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/VISAGE/data
     note: Cited this build’s actor roster and shared map events.
+  - date: '2026-11-28'
+    source: Raw/PROJECT - Silencio.txt
+    note: Verified Silencio details against the original writing.
 createdAt: '2026-07-05T21:54:38.055Z'
 updatedAt: '2026-11-28'
 ---
@@ -47,7 +51,7 @@ The central plot revolves around a past disaster that is poised to repeat, forci
 
 ## Draft tavern opening
 
-Maria is speaking to Eve in the tavern when Ayaka enters and catches Maria’s eye. Ayaka tells the party she is lost in town and asks for help. Marco introduces himself and offers the group’s help. Ayaka introduces herself as a wandering dancer. The SILENCIO and VISAGE copies of Plot.txt are identical (lines 1–10 in both).
+Maria is speaking to Eve in the tavern when Ayaka enters and catches Maria’s eye. Ayaka tells the party she is lost in town and asks for help. Marco introduces himself and offers the group’s help. Ayaka introduces herself as a wandering dancer. The SILENCIO and VISAGE copies of Plot.txt are identical (lines 1–10 in both). The original project notes also give this opening in lines 1–10.
 
 ## Roster
 
