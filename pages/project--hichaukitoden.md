@@ -8,6 +8,8 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/high_pixie.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/archangel.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/sleipnir.json'
@@ -27,6 +29,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json'
+    note: Added Demon to the roster.
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/high_pixie.json'
+    note: Added High Pixie to the roster.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json'
     note: Added Unicorn to the roster.
@@ -134,3 +142,5 @@ The native role table defines these roles in `roles.json`.
 - **Sleipnir.** An eight-legged mount built for fast expeditions, with basic healing. It can evolve into Kirin. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/sleipnir.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/sleipnir.json#/evolutions/0/evolvesTo`)
 - **Archangel.** A celestial guide for the lost, known for its patience. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/archangel.json#/flavor`)
 - **Unicorn.** A gentle horned mount with instinctive healing magic. The unit record lists Sleipnir, Nightmare, and Firemane as promotions. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json#/evolutions/0/evolvesTo`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json#/evolutions/1/evolvesTo`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json#/evolutions/2/evolvesTo`)
+- **High Pixie.** A pixie that has attained a higher state of being. It can evolve into Titania. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/high_pixie.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/high_pixie.json#/evolutions/0/evolvesTo`)
+- **Demon.** A pact-bound fiend that revels in chaos and destruction. It can evolve into Incubus. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json#/evolutions/0/evolvesTo`)

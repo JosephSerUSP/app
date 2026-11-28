@@ -212,3 +212,5 @@
 - 2026-11-28. Reconciled Hill Gigas (91829b9dbf) and Sleipnir (c7446b0bdb) into the project roster. Verified their evolution names against target unit files. Continue with Archangel and the next native unit.
 
 - 2026-11-28. Added Archangel (8db44c16c9) and Unicorn (7035893066) to the project roster. Unicorn flavor describes several promotion roles. The native evolution list explicitly names three targets, cited in the roster. Continue with queue.py next 5.
+
+- 2026-11-28. Reconciled High Pixie (230cd576f7) and Demon (2c09ca55a6) into the Hichaukitoden roster. Verified Titania and Incubus as the named evolution targets. Continue in queue order.
