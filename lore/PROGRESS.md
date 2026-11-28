@@ -454,3 +454,5 @@
 - 2026-11-28. VX database extraction now decodes plain Ruby text fields instead of returning blank names and byte-literal dialogue. Re-extracted EMDE2 and Etrian Abyssey for harvesting.
 
 - 2026-11-28. Reconciled the recovered VX EMDE2 story and battle dialogue and the new Records in Blue Ace map descriptions.
+
+- 2026-11-28. Harvested the shared ship, route and repair story in The RTP Legend and its PIXEL copy. The BACK TO RTP version has identical event text and is next.
