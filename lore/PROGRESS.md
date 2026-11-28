@@ -204,3 +204,5 @@
 - 2026-11-28. Closed the One Frame World documents queue. Merged.txt (4f4649f4d6) contributed four verified older variants after comparison to the component files. Skipped AI Stuff to Parse (82a915d0a9) as brainstorming; the authored revision notes and story outline hold the adopted direction. Next: games-v and scenarios-v project writing.
 
 - 2026-11-28. Reconciled the Records in Blue JavaFX port README (8be69f7765) and The Ninth Intermission character design sheet (b3e92249ea). Next: skip the Stillnight engine README after its technical-only check, then continue project writing.
+
+- 2026-11-28. Skipped the Stillnight engine README (66ef90df75) after checking its single technical description. Resume the authority-ordered queue at Hichaukitoden native units, starting with Cerberus and Giant.
