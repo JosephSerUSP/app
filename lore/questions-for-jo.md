@@ -73,3 +73,4 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~**MAGE (RM2003)**~~ Answered 2026-11-27: `2003/MAGE` is the original third-party game (skipped). `2003/MAGE-b` is Jo's own remake, an original spiritual successor and light on lore (pending).
 - **Frontier Star** (216ea0a899): Should the MZ mayor be called Rohden (English dialogue) or Roushi (common event 411 datalog)?
 - **Heat Gate** (6602dadf70): Did you write or adopt any part of the Aethel and Furnace Town outline?
+- **Pray to Heart — Judgement Bolt** (fb1adb098d, 2cdd725bd7): The September roster assigns Fire and the October roster assigns Thunder. The wiki uses Thunder as the later draft choice. Should the Fire variant be retained for a separate build?
