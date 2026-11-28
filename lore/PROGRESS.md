@@ -354,3 +354,5 @@
 - 2026-11-28. Skipped technical town-authoring findings (0aa5e65de5) and reconciled St. Maria interior vocabulary (0bde96b3cd). Provolone PSX guide remains next.
 
 - 2026-11-28. Skipped the Provolone PSX production testbed guide (2d13d972a8). The tracked queue has no pending sources. Next: rescan, audit unblock notes and history, and write the reconciliation result.
+
+- 2026-11-28. Final rescan found 539 tracked sources, added 0, reopened 0, missing 0. Verified 241 reconciled, 238 skipped and 60 blocked with notes and matching question IDs. Completion audit remains open: the goal brief also requires consolidating older stat-heavy unit pages into the roster. The working tree has 43 character pages tagged with Hichaukitoden to review for scope, with individually significant characters kept. Then write RECONCILE-RESULT.md and update the Agent Hub with status only.
