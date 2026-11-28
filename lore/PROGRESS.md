@@ -262,3 +262,5 @@
 - 2026-11-28. Reconciled Churchyard stair landing (db89dcc003) and skipped the generic Game Over scene (a353db6f5c). Continue in queue order.
 
 - 2026-11-28. Reconciled system.json (a9a5bdc347) for Saban and the opening location, and terms.json (6c56abe6c7) for title and subtitle evidence. Continue in queue order.
+
+- 2026-11-28. Skipped technical sounds (264c0ce5e6). Reconciled Passage Office (b8dffd803f), including both Celina dialogue branches and the Crossing Writ. Celina's in-world advice corroborates the current exploration flow on mana. Continue in queue order.

@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/33.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1009.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/18.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/28.json'
@@ -30,6 +31,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/33.json'
+  note: Added Celina and the Passage Office.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1009.json'
   note: Added the Churchyard stair landing route.
@@ -112,6 +116,13 @@ The hearth room has a scrubbed table, more tools than a kitchen needs, and an ov
 ### St. Maria Museum
 
 The first hall, Foundations, houses objects the town has recovered from the Labyrinth. (`maps/9.json#/title`, `maps/9.json#/intro`)
+
+
+### Passage Office
+
+Registrar Celina keeps Summoners' seals separate from their names. She records the seal in a narrow ledger and issues the Crossing Writ for the Labyrinth Gate. The current ledger page is mostly empty, while the previous one is full enough to draw notice. (`maps/33.json#/intro`, `maps/33.json#/events/0/commands/0/elseCommands`)
+
+Celina directs the Summoner uphill to the Churchyard and downhill to Alicia's padaria, the pub and Laura's forge. The room is back through the Cortiço. She says walking leaves the seal untouched, while fully calling manifestations into battle spends its power. The office exits to the Praça area and has stairs down to the Passage House. (`maps/33.json#/events`)
 
 ### Passage House
 
