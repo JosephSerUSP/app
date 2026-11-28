@@ -35,6 +35,7 @@ links:
   - target: Morgana
     relation: FEATURES_CHARACTER
 sources:
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Provolone2k3 UnDyn"
   - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/Provolone DynRPG v0.4.1"
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac
@@ -55,6 +56,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: "2026-11-28"
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Provolone2k3 UnDyn"
+    note: Verified the UnDyn build as a second source for the same extracted game text.
   - date: "2026-11-27"
     source: "G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/Provolone DynRPG v0.4.1"
     note: Added scenes and setting from the archived DynRPG build.
@@ -134,7 +138,9 @@ The Personal Crystal in Seraphine’s apartment plays the original soundtrack. T
 
 - **Provolone**. The chronology reports an opening reference to a goddess and dates it before the single-soul doctrine. [Provolone chronology 1, ¶10783](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=10783-11167) [Provolone chronology 2, ¶11388](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=11388-11773)
 
-## Archived DynRPG build
+## Archived RPG Maker 2003 builds
+
+The DynRPG v0.4.1 and UnDyn folders produce identical extracted database, dialogue, and event-comment text. The scenes below are attested in both builds at the same event locators.
 
 ### Santos, Humaitá, and Macuckoo
 
