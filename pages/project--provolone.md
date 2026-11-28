@@ -50,6 +50,7 @@ sources:
   - PROJECT - Provolone (AI Reorganized).txt
   - PROJECT - Provolone.txt
   - Strangely_You — Creative Chronology_1.docx
+  - Raw/PROJECT - Provolone.txt
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -88,8 +89,11 @@ changelog:
       Integrated historical context regarding the game's 2013 origins, its role
       as the series' first entry, and specific gameplay details like the
       hub-and-spoke travel system and arena mechanics.
+  - date: '2026-11-28'
+    source: Raw/PROJECT - Provolone.txt
+    note: Reconciled the original map dialogue export.
 createdAt: '2026-07-05T21:53:09.430Z'
-updatedAt: '2026-07-05T22:04:29.285Z'
+updatedAt: '2026-11-28'
 ---
 # Provolone
 
@@ -235,3 +239,69 @@ The map labeled Santos 600 A.D. repeats the original Santos conversation about r
 Part2 has pickups for Peep, Spare Change, and Sing. Its treasure room offers Blue Magic and Health, and a later Part 5 event promises a key if the party returns (`Map0071.lmu#ev0008,ev0011–0012`, `Map0075.lmu#ev0001,ev0003`, `Map0076.lmu#ev0005`). The Waza common event names Seraphine a Sword Master and Will a Rod Master. Seraphine’s Sword Waza includes Final Edge, Prism Cutter, Blitz, Cyclone, and Backslash. Will’s Rod Waza includes Eternal Rest, Delta Attack, and Antipode (`RPG_RT.ldb#CE0028`). The arena substitutes a class 2 fight at rank 3 because the demo lacks class 3 monsters (`RPG_RT.ldb#CE0015`).
 
 This build’s actor records include Seraphine, Will, Morgana, Lisa, Lumalk, Sandro, Gabrielle, Stephany, and Tiphany (`RPG_RT.ldb#Actor0001–0017`).
+
+### Travel and Fields
+
+- The world map offers travel to Macuckoo (dialogue export, line 11).
+- Separate world-map event pages mark the Santos Aerodome off-limits or offer travel there (dialogue export, line 41).
+- A world-map conversation explains that Fields appear randomly and include randomized dungeons and items (dialogue export, line 395).
+- Fields are said to offer exclusive equipment, and most chests and monsters refill after each visit (dialogue export, line 457).
+- A Humaitá sign identifies the house of Wilma Kings. A separate event wonders whether Welma is in the forest to the east (dialogue export, line 561).
+- The ration exchange yields Will’s Memo (dialogue export, line 881).
+- Lisa asks Sephine to accompany her to rescue someone held at Marina Manor near Canal 2. Sephine remembers they are friends (dialogue export, line 931).
+- Will tells Seraphine that he and Lisa separated after an argument and that he does not want to stay away from Seraphine (dialogue export, line 1071).
+- A Tattoo Cult greeter says Mistress Malloo is out (dialogue export, line 1635).
+- At the aerodome Lisa insists on rescuing the captive even though he is at home, comparing his mother to a dragon (dialogue export, line 1933).
+- Lisa buys two passages to Humaitá for 760 GP and tells Seraphine she is paying out of affection (dialogue export, line 2015).
+- One world-map page refuses to visit Chris’s Barracks alone, while another offers the trip (dialogue export, line 2443).
+- Lisa identifies Marina as Will’s ex-girlfriend and says she left a Vampire Minion to attack the party (dialogue export, line 4371).
+- A ticket counter offers travel to São Vicente Aerodome for 240 pennies (dialogue export, line 6901).
+- Alex senses unfamiliar energy in Seraphine and offers to improve her stats in exchange for raw materials (dialogue export, line 11131).
+- Guarujá travel options include the Aerodome or Ferry, Beach Barracks, and Mr. Mohrinho’s place. The Decrepit Watchtower is off-limits (dialogue export, line 11211).
+- The ferry counter sells tickets to Santos Ferry (dialogue export, line 12835).
+
+### Rescue and castle scenes
+
+- A ticket from Santos Aerodome to Humaitá costs 380 pennies (dialogue export, line 1761).
+- Someone explains that Guarujá is reached by ferry from Santos and warns of strong monsters and a dark castle (dialogue export, line 2483).
+- A house event shows the speaker experiencing head pain and memory loss (dialogue export, line 2751).
+- The speaker calls Will her boyfriend, asks Seraphine to help rescue him in Humaitá and offers to pay the fare regardless of Seraphine’s funds (dialogue export, line 2899).
+- Asked to teleport them, the speaker hesitates because the spell is complex and she might make a mistake (dialogue export, line 3013).
+- The Coliseum on São Vicente island is open for training and can be reached by foot over the bridge or by aerobus (dialogue export, line 3083).
+- The speaker leaves Morgana at home because the rescue trip is too dangerous (dialogue export, line 3157).
+- When Will asks to rest, the other speaker takes it as rejection and accuses him of cheating (dialogue export, line 3235).
+- After saying goodbye, the speaker blushes, internally corrects a reference to the best friend’s boyfriend, and wonders why the feeling seems familiar (dialogue export, line 3559).
+- The Killers demand 14,000 GP from Wilma for her son and direct her to Mellow Forest north of Humaitá (dialogue export, line 4275).
+- Lisa says Will left after a fight over a chocolate dessert because his family opposes the chocolate trade (dialogue export, line 4333).
+- The opening alternates narration with a reluctant awakening. The character reacts to the pixelated surroundings and realizes the room still resembles their bedroom (dialogue export, line 5521).
+- A switch is identified as likely to open a blocked door (dialogue export, line 5749).
+- After the fight, a note signed by Marina Eargrave says Will is safe at home after an arrangement with Miss Welma (dialogue export, line 5911).
+- After the other speaker leaves, Seraphine says she remembers her better and is worried about Will despite not knowing him (dialogue export, line 5973).
+- A voice detects hostility, calls for a report to Madam Marina and announces a termination program (dialogue export, line 6345).
+- The speaker remembers Morgana and asks whether she has eaten. Another speaker says they fed her (dialogue export, line 6367).
+- At the rescue, the captors demand the money and Lisa’s party refuses to pay. Will says he is about to pass out (dialogue export, line 7545).
+- An injured Will prompts a hurried escape by teleport despite the earlier doubts about casting it (dialogue export, line 7655).
+- Seraphine and Will hear about a dark castle near Mohrinho on Guarujá and a witch spreading chaos. They wonder if it is Lisa and decide to investigate (dialogue export, line 10151).
+- Lisa calls it a mournful castle and refuses to let Seraphine and Will leave. She wants them and the world to feel her pain (dialogue export, line 13769).
+- Map0060 contains an ending script where Lisa’s soul magic breaks the thread binding the world. Its matter and souls drift in the void. The later GDD treats this as an unreachable draft (dialogue export, line 15189).
+- A later conversation defines soul magic as sorcery made with the caster’s life force. The speakers worry about Lisa and decide to rest first (dialogue export, line 15781).
+
+### Shops, offerings, and abilities
+
+- The Personal Crystal event offers Artwork and Music. The music menu labels tracks, including Seraphine’s small Aria (dialogue export, line 3605).
+- A cactus introduces itself and asks what the visitor wants (dialogue export, line 3989).
+- In the mansion, the visitor mocks the food but credits its owner’s freezing witchcraft (dialogue export, line 4577).
+- After trying the hard beans and joking about wearing them as armor, the visitor acquires Diamond Hard Beans (dialogue export, line 4719).
+- A ticket counter offers a trip to Santos Aerodome for 300 pennies (dialogue export, line 5311).
+- The Collar of Anastasia and Ernest’s Pendant can each be kept or offered to the gods (dialogue export, line 6039).
+- Several barriers block passage and have alternate text saying they look weaker (dialogue export, line 6195).
+- The Coliseum offers current-rank, sequential and manual battles. The menu labels sequential mode bugged and the attendant asks an extra 100 Gil per battle (dialogue export, line 6507).
+- An unseen speaker bars the way and warns the party against defying their resting place (dialogue export, line 7223).
+- The same chest dialogue in two map exports reveals a Mimic (dialogue export, line 7721).
+- The Bracelets of Chloe and Diadem of Celia can be kept or offered to the gods (dialogue export, line 9129).
+- Several city exit events refuse departure on one page and offer an exit choice on another (dialogue export, line 9263).
+- The city centre has vendors selling homemade wares, rare attack items, and strange books found in a parent’s room (dialogue export, line 9559).
+- A city-centre conversation says books teach some magic and other spells are gained naturally (dialogue export, line 10065).
+- A resident asks the visitor to be their bride. Other residents voice support for gay marriage (dialogue export, line 12969).
+- The Santos Municipal Theatre sells tracks for 1,000 Gil each, playable at home through the Personal Crystal (dialogue export, line 13535).
+- Later map events award abilities including Peep, Spare Change, Sing, Blue Magic and Health (dialogue export, line 17299).
