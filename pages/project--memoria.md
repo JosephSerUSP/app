@@ -9,6 +9,7 @@ tags:
 - dungeon-crawler
 links: []
 sources:
+- 'V:/Projects/games/MEMORIA/hud-cast-evidence.json'
 - V:/Projects/games/MEMORIA/data
 status: unverified
 confidence: 60
@@ -16,6 +17,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'V:/Projects/games/MEMORIA/hud-cast-evidence.json'
+  note: Corroborated the vertical-slice cast labels.
 - date: '2026-11-27'
   source: V:/Projects/games/MEMORIA/data
   note: Documented the current game build and the First Vault expedition.
@@ -48,9 +52,9 @@ In the current RPG Maker MZ game build, four explorers set out from Haven Refuge
 
 ## Roster
 
-- **Valerie** · Witch (`Actors.json#1`).
-- **Garrick** · Warring Merchant (`Actors.json#2`).
-- **Cedric** · Arcane Butler (`Actors.json#3`).
-- **Vane** · Cutthroat (`Actors.json#4`).
+- **Valerie** · Witch (`Actors.json#1`, `hud-cast-evidence.json#/actors/0`).
+- **Garrick** · Warring Merchant (`Actors.json#2`, `hud-cast-evidence.json#/actors/1`).
+- **Cedric** · Arcane Butler (`Actors.json#3`, `hud-cast-evidence.json#/actors/2`).
+- **Vane** · Cutthroat (`Actors.json#4`, `hud-cast-evidence.json#/actors/3`).
 
 The Guild Chronicler names four tactical roles: Ravager, Sentinel, Synergist, and Commando. Personal techniques include Vane’s Mug and Cedric’s Tea Service. (`Map005.json#ev4`).
