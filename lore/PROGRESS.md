@@ -310,3 +310,5 @@
 - 2026-11-28. Closed native commonEvents.json (d040a7f2c2). Reverified all claim pointers, added opening captions, and integrated the opening, Vigil, gate dialogue and character details. Continue in queue order.
 
 - 2026-11-28. Reconciled Hichaukitoden item descriptions (2640ab4f96). Next: audit native coverage before closing the Hichaukitoden game alias (3a4f40bafa).
+
+- 2026-11-28. Verified all three existing datalog sections against native lore.json (f6e99ff834). Audited every file in the native data tree: 122 reconciled and 55 skipped. Closed custom-engine game alias 3a4f40bafa. Next: project docs and audit build copies. Check exact bytes before closing duplicates.
