@@ -8,6 +8,8 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/inspiration/doc/storyDoc.md'
+  - 'V:/Projects/games/Stillnight Win3.1/doc/storyDoc.md'
   - 'V:/Projects/games/Stillnight Win3.1/doc/gameDesign.md'
   - 'D:/Antigravity/Hichaukitoden/inspiration/doc/gameDesign.md'
   - 'D:/Antigravity/Hichaukitoden/docs/design/content-engine-gaps.md'
@@ -67,6 +69,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/inspiration/doc/storyDoc.md'
+    note: Added the historical Alencar story and initial cast.
   - date: '2026-11-28'
     source: 'V:/Projects/games/Stillnight Win3.1/doc/gameDesign.md'
     note: Compared historical Stillnight-era design against current data.
@@ -277,6 +282,17 @@ The default quest completion flow processes requirement collection before granti
 ## Early design
 
 The archived Hichaukitoden and Stillnight Win3.1 design documents share an early model: movement drains the Summoner's mana, reaching zero progressively weakens creatures, and the Summoner can directly use an item, change formation, cast a spell or flee after a round. They categorize creatures as Celestial, Demon, Fey, Spirit, Construct, Beast, Undead or Other. The Hichaukitoden runtime uses the exploration and battle rules described above. (Both `gameDesign.md` sources, Summoner and Creatures sections.)
+
+
+### Alencar story draft
+
+The 2025 draft sets the dungeon under the remote town of Alencar. The Summoner can recover for free in an abandoned house that becomes their home, where visitors, gifts and nighttime events can occur. Rare Return Beads offer a route back. Creatures are encountered individually and join through offers, payments, quests, challenges or rescues. Cerberus is powerful early and is eventually outclassed across runs.
+
+Alicia runs the consumables shop and longs for Laura, her friend and occasional housemate. One proposed rescue makes Alicia a guest who can die permanently. Laura is a goldsmith and Summoner who seeks an undead creature's ring as material for a wedding ring for Raphael, her fiancé of seven years' relationship. Raphael's infrequent visits expose the rivalry with Alicia. The later St. Maria shop briefs describe Alicia and Laura's love as mutual.
+
+Geraldo runs the auction house for rare unidentified goods. Yukio is a rival Summoner and possible guest whose summons shield him and act on his behalf. Daphne is a fourth-floor stub in this draft. The later native game places her at Chasm Crossing on floor two. A proposed dancer event lets the player express attraction through their choice.
+
+The early ending plan makes the ordinary ending a terrible defeat with a variable epilogue. Repeated clears open progression layers leading to a true ending. (Both `storyDoc.md` copies, December 2025.)
 
 ## Development titles
 
