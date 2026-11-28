@@ -216,3 +216,5 @@
 - 2026-11-28. Reconciled High Pixie (230cd576f7) and Demon (2c09ca55a6) into the Hichaukitoden roster. Verified Titania and Incubus as the named evolution targets. Continue in queue order.
 
 - 2026-11-28. Reconciled the exploration flow (30a30903b8) and Dragon profile (ae9207d957). Kept the older per-step mana wording as superseded and queued its in-world status for Jo. Continue in queue order.
+
+- 2026-11-28. Reconciled map 15 (f1e9df355e) and map 23 (f24e73aae7). St. Maria now documents the Bellroot test's authored setting separately from the town hearth and its three connections. Continue in queue order.

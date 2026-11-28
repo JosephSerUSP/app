@@ -8,6 +8,8 @@ projects:
 tags: []
 links: []
 sources:
+- D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/23.json
+- D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/15.json
 - D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/27.json
 - D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/20.json
 - D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/24.json
@@ -17,6 +19,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/23.json
+  note: Documented the padaria hearth.
+- date: '2026-11-28'
+  source: D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/15.json
+  note: Documented bellroot vigil lighting test.
 - date: '2026-11-27'
   source: D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/27.json
   note: Added the bakery map.
@@ -24,7 +32,7 @@ changelog:
   source: D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/20.json
   note: Indexed the original forge and padaria maps.
 createdAt: '2026-11-27'
-updatedAt: '2026-11-27'
+updatedAt: '2026-11-28'
 ---
 
 # St. Maria
@@ -46,3 +54,11 @@ Source: maps/27.json.
 - Alicia’s bakery smells of warm flour and woodsmoke. The oven is the loudest thing in the room (/intro).
 - The door exits onto Market Row (/events/0).
 - The stairs lead up to the hearth (/events/1).
+
+### Bellroot Vigil lighting test
+
+The Stillnight developer map places a drowned chapel crypt beneath St. Maria. Blue tile, cold wax and wet stone frame the mineral light of the Bellroot Depths. This is the setting described by the lighting test. (`maps/15.json#/intro`)
+
+### The padaria hearth
+
+The hearth room has a scrubbed table, more tools than a kitchen needs, and an oven whose back wall warms the plaster. Its doors lead out to the Cortico and upstairs to the bedroom. A stair leads down to the bakery shop. (`maps/23.json#/intro`, `maps/23.json#/events/0/name`, `maps/23.json#/events/1/name`, `maps/23.json#/events/2/name`)
