@@ -24,6 +24,7 @@ sources:
   - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/data
   - Raw/PROJECT - Pray to Provolone.txt
   - Raw/PROJECT - Provolone 3 -Pray to Heart-.txt
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesign.txt"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -42,6 +43,9 @@ changelog:
   - date: '2026-11-28'
     source: Raw/PROJECT - Provolone 3 -Pray to Heart-.txt
     note: Reconciled design notes and cross-checked draft citations.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesign.txt"
+    note: Cited the original design draft.
 createdAt: '2026-07-05T21:53:24.080Z'
 updatedAt: '2026-11-28'
 ---
@@ -114,3 +118,10 @@ The narrative framework is built around the existence of manufactured identities
 - **Via To The Heart.** Via To The Heart is planned as a 100-floor dungeon with randomized rooms and treasure and enemies that scale by floor. Placement in the sewers is tentative (October notes, line 267).
 - **Demon Wall.** Demon Wall guards the entrance to the Ancient Site and ambushes the party (October notes, line 281).
 - **Mimir.** Mimir is described as a great sleeping giant (October notes, line 284).
+
+## A-Type progression
+
+- **Menus.** The Gallery shows owned Archetypes and their status. The Equip scene links them to an actor and previews stat changes (design draft, line 9).
+- **Growth.** The design uses class entries for Archetype growth. Compatibility controls inherited parameters and can change through authored events (design draft, line 14).
+- **Skills.** Linked actors gain Archetype summons, active skills and passives. Unlocks can depend on Archetype level or custom conditions (design draft, line 28).
+- **Slots.** Each actor links one Main and two Sub Archetypes. Sub slots grant reduced parameter and innate trait effects, while skills and the states they grant apply at full strength (design draft, line 32).
