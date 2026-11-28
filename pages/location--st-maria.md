@@ -8,6 +8,8 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/docs/design/st-maria-town-screens.md'
+- 'D:/Antigravity/Hichaukitoden/docs/design/references/st-maria-chapel.md'
 - 'D:/Antigravity/Hichaukitoden/docs/design/st-maria-shop-briefs.md'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/commonEvents.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1.json'
@@ -46,6 +48,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/docs/design/st-maria-town-screens.md'
+  note: Added location design references.
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/docs/design/references/st-maria-chapel.md'
+  note: Added location design references.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/docs/design/st-maria-shop-briefs.md'
   note: Added shop trades, interior direction and the relationship behind the pair.
@@ -149,6 +157,8 @@ A remote settlement that makes its living from the Labyrinth beneath it. (`maps/
 
 ## Hichaukitoden maps
 
+The side-view town plan arranges St. Maria as a circuit. The Praça and Backstreet form the upper route, with the Quay and Market Row below and stairs linking the levels. (`st-maria-town-screens.md`)
+
 ### Laura’s forge
 
 The shop brief describes Laura as the town’s only metalworker. She buys salvage and takes commissions, with a fine-work bench separate from the heavy anvil. The forge is hot, dark, loud and orderly around the tools, with disorder confined to unsorted salvage. The brief describes Laura and Alicia as in love and poor at saying so. (`st-maria-shop-briefs.md`)
@@ -251,6 +261,8 @@ St. Maria closes its shops at dusk. Names hang from the chapel eaves. The first 
 The village officially excludes summons from the remembrance. Alicia hides a lantern with no human name, while Laura goes cold at the forge and flattens old lantern frames for reuse. Alicia sends Laura bread, cheese and a bruised pear. Afterward, she is pleased Laura sent the cloth back folded into a square. (`commonEvents.json#/38`, `commonEvents.json#/39`)
 
 ### The Chapel
+
+The chapel reference uses Nossa Senhora do Rosario in Cidade Velha as its model. Its design calls for limewashed walls, blue tile below the windows, two banks of pews, a red aisle runner and a step at the altar end. (`st-maria-chapel.md`)
 
 Blue tiles and cold wax mark the chapel, whose door is always unlocked. Sister Agnes welcomes the new Summoner and offers a quiet place, warning that certainty is found elsewhere. She returns to her work and is seen repairing the steps on repeat interaction. The exit leads toward the Praça and Passage Office. (`maps/22.json#/intro`, `maps/22.json#/events`)
 

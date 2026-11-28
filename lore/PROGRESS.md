@@ -346,3 +346,5 @@
 - 2026-11-28. Reconciled early Hichaukitoden (1d685354cc) and Stillnight Win3.1 (fe073a7f5f) design variants. Shared historical systems are documented on the project page.
 
 - 2026-11-28. Reconciled the historical Alencar story (2d036afc8f) and closed its byte-identical Stillnight copy (789d22504b). Continue in queue order.
+
+- 2026-11-28. Reconciled St. Maria chapel reference (faccd7c822) and side-view town plan (4ad98be5a1). Continue with the five remaining documents.
