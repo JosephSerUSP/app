@@ -220,3 +220,5 @@
 - 2026-11-28. Reconciled map 15 (f1e9df355e) and map 23 (f24e73aae7). St. Maria now documents the Bellroot test's authored setting separately from the town hearth and its three connections. Continue in queue order.
 
 - 2026-11-28. Reconciled Egg (1400bf1260) and St. Maria Museum Foundations (3f27ecb303). Verified the named hatch outcomes against native units; the museum return terminal is a technical showcase comment. Continue in queue order.
+
+- 2026-11-28. Skipped the quest-log menu (7510337b05) after checking its display bindings and hooks. Added Bat (a4d849ff2d) flavor and recruitment text to the roster. Continue in queue order.

@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/bat.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/egg.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/exploration.json'
@@ -32,6 +33,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/bat.json'
+    note: Added Bat flavor and its recruitment encounter.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/egg.json'
     note: Added the Egg and its provenance-dependent hatching to the roster.
@@ -160,3 +164,4 @@ The native role table defines these roles in `roles.json`.
 - **Demon.** A pact-bound fiend that revels in chaos and destruction. It can evolve into Incubus. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/demon.json#/evolutions/0/evolvesTo`)
 - **Dragon.** A young dragon whose element is still unsettled. Its first promotion can be Red Dragon, Blue Dragon, Green Dragon, White Dragon, or Black Dragon. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json#/evolutions`)
 - **Egg.** Its origin determines what is inside, and it can hatch at level ten. A mystic egg yields a Phoenix. Dungeon eggs can yield a Larva, Angel, Dragon, Moa, Lamia or Cockatrice, and the default is Larva. (`units/egg.json#/flavor`, `units/egg.json#/hatchOutcomes`)
+- **Bat.** A frail cave flier guided by sound. In its recruitment encounter, a friendly Bat circles the player and offers to join. (`units/bat.json#/flavor`, `units/bat.json#/recruitEvent/0/text`)
