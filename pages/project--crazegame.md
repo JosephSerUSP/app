@@ -41,6 +41,9 @@ The citations below use the same file and event locators in both builds.
 
 ## Scenes in both builds
 
+In the Ace build, a lady asks the party for chamomile and shares fresh biscuits. The group is trying to rescue a prince. She can give them her charm and explains that losing her name left her freer than she had ever been. The build also names Fortress Toyota in a lodging prompt and places a gauntlet in the Forest of Canaria (`Data/Troops.rvdata2#Troop14`, `Data/CommonEvents.rvdata2#CE10`, `Data/Map001.rvdata2#ev29-p1`).
+
+
 In the mobile build, Nyau expects the party to be startled by a talking cat. She calls herself a seasoned battle-maiden and offers to explain combat. The mobile build also retains Jolene’s gift and the remark about Lucio’s expense (`Map007.json#ev5-p0`, `Map008.json#ev17-p0`).
 
 

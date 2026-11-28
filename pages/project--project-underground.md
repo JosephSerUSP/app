@@ -63,6 +63,11 @@ The nurse offers restoration and sells medicine (gaymak `Map023.json#ev5-p0`).
 An outline quest proposes removing a body from the B2F well to fix the nurse’s muddied water (gaymak `Map030.json#ev3-p0`).
 
 ## Narrative and Themes
+
+On the seventh floor, an encounter with a Dryad can turn hostile. Another Dryad says some people try to make a living there. A woman asks the party to get her out and can join them. A breeze through cracks marks a passage players can open by moving rocks. The Girl in Red poses the same questions about forms, colors and gender on the sixth and seventh floors (`Map025.json#ev3–8,ev14,ev16`, `Map027.json#ev4`).
+
+The nurse sometimes waives the treatment cost, though she says medicine is scarce. She can give the party supplies or a personal gift and later arrange a discount with suppliers (`CommonEvents.json#CE20–CE21`).
+
 The game's narrative centers on a trio of protagonists—Lazarus, Machina, and Gabrie—as they navigate the depths of the labyrinth. The overarching atmosphere is guided by the 'Safety in Dread' philosophy, which informs the project's thematic tone and world-building.
 
 The intro shows the protagonist waking after being found outside. The town offers temporary lodging while the protagonist recovers (gaymak `Map031.json#ev1-p0`). The build outline sends Lazarus and Machina on an SMR-88 Taskforce mission to find the Secular Orb rumored to lie beneath ancient ruins (gaymak `Map030.json#ev1-p0`). The mission appears in the internal OUTLINE map and the recovery scene in the separate INTRO map.
