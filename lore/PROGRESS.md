@@ -414,3 +414,5 @@
 - 2026-11-28. Triaged 120 degrees and SSSS. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged CRTV and Halberd Unity. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged ORKTest2 and orktest. See games-triage.md for evidence. Continue triage.
