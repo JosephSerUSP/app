@@ -10,6 +10,7 @@ tags: []
 links: []
 sources:
 - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/MEMORIA_Gacha/data
+- G:/Meu Drive/SeraphCircle - RPG Maker/MZ/MEMORIA_Board/data
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -19,6 +20,9 @@ changelog:
 - date: '2026-11-28'
   source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/MEMORIA_Gacha/data
   note: Documented the prototype's outline, cast and scenes.
+- date: '2026-11-28'
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/MEMORIA_Board/data
+  note: Verified shared story citations and added the Board variant’s cast and recruitment scenes.
 createdAt: '2026-11-28'
 updatedAt: '2026-11-28'
 ---
@@ -26,6 +30,8 @@ updatedAt: '2026-11-28'
 # MEMORIA Gacha
 
 The build’s internal Story event outlines a group called The Five and plans individual character chapters (`CommonEvents.json#3`).
+
+The Story event and the roster and scene citations below also appear at the same locators in the Board build.
 
 ## Roster
 
@@ -40,6 +46,9 @@ The build’s internal Story event outlines a group called The Five and plans in
 - **Ezechiel.** Ezechiel, the Crimson Count, is planned as an Ancient Manor recruit who learns enemy abilities and enters Overdeath at zero HP (`CommonEvents.json#3`).
 - **Esebel.** Esebel is a mercenary hunter recruitable in pubs who charges a share of gold after battles until she meets her target (`CommonEvents.json#3`).
 
+- **Reyche.** The Board actor list names Reyche and gives a tentative Red Mage profile (Board `Actors.json#11`).
+- **Cherise.** The Board actor list names Cherise as a ranger (Board `Actors.json#22`).
+
 ## Scenes
 
 - **Mercenary payment.** A BattleEnd comment identifies Esebel’s mercenary mechanic beside dialogue where the speaker decides to stay and stop charging (`CommonEvents.json#2`).
@@ -47,3 +56,13 @@ The build’s internal Story event outlines a group called The Five and plans in
 - **Willow Cave.** Michelle presses deeper into Willow Cave because someone depends on her (`Map019.json#ev1-p0`).
 - **Margar.** In Margar, someone wakes after three days and learns their seeds saved a woman who has sailed to Tibursi for medical treatment (`Map016.json#ev4-p0`).
 - **Arena.** Saki welcomes visitors at the Colosseum, where the event lists Solo Cup, Normal Mode and Spirit Mode (`Map028.json#ev3-p0`).
+
+## Board exploration and recruitment
+
+- **Lead selection.** A questionnaire asks the player to choose a lead character (Board `CommonEvents.json#1`).
+- **Hiring.** The recruitment event includes checking conditions, offering a fee and adding the recruit to the party (Board `CommonEvents.json#32`).
+- **Town discovery.** The board can reveal a town whose next event page offers shops and recruitment (Board `Map029.json#ev37-p1`).
+- **Dungeon traps.** Dungeon effects include losing a purse and being struck by a gas that draws enemies to the party (Board `CommonEvents.json#34`).
+- **Hero recruitment.** An unnamed aspiring hero asks to join, saying a fairy told him whom to look for (Board `Map030.json#ev1-p1`).
+- **Coin recruitment.** An unnamed recruit accepts a coin and values it as a piece of history (Board `Map030.json#ev8-p2`).
+- **Year off.** An unnamed hire asks a high fee because they are taking a year off (Board `Map030.json#ev10-p2`).
