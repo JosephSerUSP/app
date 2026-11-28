@@ -388,3 +388,5 @@
 - 2026-11-28. Triaged Master Demo 11.3 and Parasite Ribbon. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged Stillnight URP. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged Corridorrrr and Rigna. See games-triage.md for evidence. Continue triage.
