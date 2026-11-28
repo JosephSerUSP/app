@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/34.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/26.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/33.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1009.json'
@@ -32,6 +33,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/34.json'
+  note: Added the stair hall, caretaker and Registry passage.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/26.json'
   note: Added map setting and encounters.
@@ -139,6 +143,9 @@ Euler is a scruffy caramel stray who rests by the basin, sniffs Saban's bridle a
 ### Passage House
 
 Room 3 has two beds, a washstand and a window that won't close properly. The room is paid for until spring, and its door opens onto the gallery. (`maps/25.json#/intro`, `maps/25.json#/events/0`)
+
+
+The stair hall has a door to the court, a wall of lodgers' post and a stone staircase up to the gallery. The caretaker sends the Summoner to the Passage Office to register, gives directions around town, and offers a rest in Room 3 that restores the party's HP, MP and spell charges. A Crossing Writ lets the player open the gallery gate and take the passage under the Praça to the Registry. (`maps/34.json#/intro`, `maps/34.json#/events`)
 
 ### The Churchyard
 

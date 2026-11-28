@@ -266,3 +266,5 @@
 - 2026-11-28. Skipped technical sounds (264c0ce5e6). Reconciled Passage Office (b8dffd803f), including both Celina dialogue branches and the Crossing Writ. Celina's in-world advice corroborates the current exploration flow on mana. Continue in queue order.
 
 - 2026-11-28. Reconciled Cortico (0ebb407e75) and Rusted Choir (03ac30e6de), including Euler, Borrowed Room and Red Dragon. Shared scripts remain in commonEvents.json. Continue in queue order.
+
+- 2026-11-28. Skipped title scene UI (0ed218f1bb) and reconciled Passage House stair hall (791c4049ec). Verify common events 42 and 46 when processing commonEvents.json. Continue in queue order.
