@@ -11,6 +11,7 @@ links: []
 sources:
   - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Please Don't Cry/RPG_RT.ldb"
   - PROJECT - Please Don't Cry.txt
+  - "Raw/PROJECT - Please Don't Cry.txt"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -23,10 +24,15 @@ changelog:
   - date: '2026-07-05T21:52:17.966Z'
     source: PROJECT - Please Don't Cry.txt
     note: Tidied up article structure.
+  - date: '2026-11-28'
+    source: "Raw/PROJECT - Please Don't Cry.txt"
+    note: Verified scene details against the original writing.
 createdAt: '2026-07-05T21:52:15.864Z'
-updatedAt: '2026-07-05T21:52:15.864Z'
+updatedAt: '2026-11-28'
 ---
 *Please Don't Cry* opens with a student looking into a mirror. The player is prompted to assess the reflection and choose how others perceive the student, their relative height, and their family background. The sequence ends with Jo reflecting on how little choice there is before leaving for class (`RPG_RT.ldb#CE0001`).
+
+The script then presents the student as Jo, perceived as a man, of average height, and from a family of the Deceased. Jo reflects on the lack of choice and leaves for class. (event script lines 116–138). The mirror can be rejected to return to portrait selection (lines 28–35).
 
 ## Family backgrounds
 
@@ -34,7 +40,7 @@ The creation prompt pairs Trade with Privilege of Class, Workers with Trials of 
 
 ## Student life
 
-The location menu offers the Centre of Plastic Arts and the Dining Centre. At the arts centre, Jo hears conversation from inside the halls. At the dining centre, Jo eats alone. A separate common event looks up a speaker by variable and supplies a brief greeting (`RPG_RT.ldb#CE0002`, `#CE0003`).
+The location menu offers the Centre of Plastic Arts and the Dining Centre. At the arts centre, Jo hears conversation from inside the halls. At the dining centre, Jo eats alone. A separate common event looks up a speaker by variable and supplies a brief greeting (`RPG_RT.ldb#CE0002`, `#CE0003`; event script lines 181–206).
 
 ## Roster
 
