@@ -93,3 +93,5 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - [3c3355cbac] CRTV. Is this a project with intended lore or a rendering test?
 - [62ed211312] Yodel. Which materials here contain your contributions, and are there scripts or transcripts for them?
 - [4e4410a97a] PGMMV Project1. What game is represented by this Pixel Game Maker MV project?
+- [28ef25cd4e] Goggogg. Is this your prototype or a packaged sample from elsewhere?
+- [368ca1a9fd] SRPG95 New Game English. Is this a default project or do its data files contain your work?

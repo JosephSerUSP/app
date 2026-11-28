@@ -426,3 +426,5 @@
 - 2026-11-28. Triaged WOLF RPG Editor English package and Yodel. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged LavosBattle and PGMMV Project1. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged Goggogg and SRPG95 New Game English. See games-triage.md for evidence. Continue triage.
