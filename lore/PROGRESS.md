@@ -442,3 +442,5 @@
 - 2026-11-28. Reconciled both MEMORIA builds against the coverage audit, including Esebel's recruitment, Tibursi thefts and the Board PALETTE dialogue.
 
 - 2026-11-28. Reconciled the Tychua clear in Forgotten Sunrise and verified that Dark Dungeon's CE7 introduction was already harvested under its numeric locator.
+
+- 2026-11-28. Reconciled Project ROSE Room2-1 and the paired Heaven's Door undead tutorial scenes.

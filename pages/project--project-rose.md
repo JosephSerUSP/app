@@ -58,6 +58,9 @@ The chronology records voice acting in at least one early cutscene. [Chronology 
 
 ## Opening and exploration
 
+In Room2-1 the speaker again wonders if the preceding events were a dream. They still do not recognize the room and decide to find the other two. The walls have peeling wallpaper, which the speaker finds unexpected for this building (`Map0007.lmu#ev0001–0002`).
+
+
 In the surviving build, an unnamed speaker feels heavy, calls for Rose and Melody, and hears voices they associate with Misery and Melody. Both sound different from what the speaker expects. The speaker cannot find an exit and decides to keep searching (`Map0003.lmu#ev0001-p0001`). In Room1, the speaker wonders if it was a dream. The old walls seem familiar, and sunlight bursts through the ceiling (`Map0005.lmu#ev0001–0002`, `#ev0024`). Room2 has unfamiliar wall material, and adjacent rooms have peeling wallpaper. The forest entry announces the Forest of Laments (`Map0006.lmu#ev0002`, `Map0008.lmu#ev0017`, `Map0009.lmu#ev0001`).
 
 ## Roster and relics

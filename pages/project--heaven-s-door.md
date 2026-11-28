@@ -43,6 +43,9 @@ In Intro 2, one speaker complains about the cold and wants to go to Midgard. Ano
 
 ## Roster and magic
 
+As undead gather, one fighter suggests Fire Storm but has enough mana only for Thunder. Another explains that mana flows continuously through Midgard. In battle it replenishes each turn, and guarding restores more (`RPG_RT.ldb#Troop0040`, `#Troop0041`).
+
+
 The actor database lists Ashild, Sigrid, and Osmond (`RPG_RT.ldb#Actor0001–0003`). Separately, a magic-design comment assigns healing and protection to Bjorn, speed and disruption to Valtis, and variable or elemental attacks and support to Olvaerr (`RPG_RT.ldb#CE0100`).
 
 ## Development notes
