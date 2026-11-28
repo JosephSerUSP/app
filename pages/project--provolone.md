@@ -199,3 +199,9 @@ A rumor places a dark castle and a witch spreading chaos near Mohrinho on Guaruj
 Alex recognizes Seraphine as a fighter, senses an energy that seems otherworldly, and offers to improve her stats if she brings him raw materials (`Map0042.lmu#ev0005-p0001`). The Guarujá map offers travel to Mr. Mohrinho’s and marks the Decrepit Watchtower off limits (`Map0043.lmu#ev0002`, `#ev0010`).
 
 A second copy of Seraphine’s house repeats Lisa’s request to rescue Will (`Map0045.lmu#ev0005-p0002`). Field4 - Bisado contains a message saying the area does not work (`Map0046.lmu#ev0012-p0001`).
+
+### Ferry and Chris’s Barracks
+
+The Ferry map offers separate tickets to Santos Aerodome for 300 pennies and Santos Ferry for 380 (`Map0048.lmu#ev0007–0008`). At Chris’s Barracks, a resident jokes about being part of the default RPG Maker VX cast. Another asks the visitor to be their bride, and two events voice approval of gay marriage (`Map0049.lmu#ev0001`, `#ev0004–0006`).
+
+The alternate house map shortens the outburst after Lisa asks Seraphine to stop the music (`Map0045.lmu#ev0005-p0005`; original wording at `Map0011.lmu#ev0005-p0005`).
