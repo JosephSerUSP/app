@@ -330,3 +330,5 @@
 - 2026-11-28. Reconciled Hichaukitoden creature design guide (ffd90f576d). Skipped PE Day 4 creature model rebuild notes (5f6a0f97c0).
 
 - 2026-11-28. Reconciled Ninth Intermission identity guidance (05d1df9a63) and skipped St. Maria corner geometry notes (eacc244962).
+
+- 2026-11-28. Reviewed and skipped the MEMORIA HUD pilot (665da24986) and Support trailer recording-stage guide (301275851b).
