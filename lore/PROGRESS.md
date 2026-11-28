@@ -378,3 +378,5 @@
 - 2026-11-28. Triaged Basic and Playground. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged GTBS 2.4 and Project2 DEV 2023. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged XAS ACE and Imperial Action System II Demo. See games-triage.md for evidence. Continue triage.
