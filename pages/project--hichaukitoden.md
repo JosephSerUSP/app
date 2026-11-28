@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/2.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/passives.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/troops.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/battle.json'
@@ -55,6 +56,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/2.json'
+    note: Added Entry Hall discoveries and the first Pixie contract.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/passives.json'
     note: Documented three named creature passives with lore text.
@@ -258,6 +262,16 @@ The native role table defines these roles in `roles.json`.
 - **Spirit**. A generic summoned spirit.
 - **None**. No specialization.
 
+
+
+## Entry Hall
+
+On the first floor, an iron lever hidden behind a stone slab opens a passage to the Alchemist’s Hidden Workshop. A pedestal holds the Glittering Teardrop and an Ether Seed that permanently raises the Summoner's maximum MP. Spikes, seeping gas and a wired chest can catch the party. A companion who senses traps can warn the player to lift the chest lid carefully.
+
+- **Blue Chalk.** A blue line runs around every corner without breaking. Under it, someone wrote INES backward, then crossed it out from the other side of the warm wall. On return, the line points toward St. Maria whichever side the player stands on.
+- **First Contract.** Saban scratches twice at the wall and reveals a wounded Pixie hiding in the seam. She watches him to see whether the Summoner treats companions as equipment. If she accepts the contract, she can heal after battle and sense weak walls Saban cannot find alone. The player can also leave her space and return. Once recruited, only a few green sparks remain.
+
+(`maps/2.json#/intro`, `maps/2.json#/events`)
 
 ## Rusted Choir
 

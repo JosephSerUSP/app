@@ -284,3 +284,5 @@
 - 2026-11-28. Skipped the Developer Room test harness (71c4e8bcdb). Reconciled troops.json (f0643c543f), including Battle Strain and Red Dragon phase text. Continue in queue order.
 
 - 2026-11-28. Skipped the Status UI (4b57eb5c0d) and reconciled distinctive passive lore (09d741db62). Continue in queue order.
+
+- 2026-11-28. Reconciled Entry Hall (33f2993bdf) and skipped Reserve UI (bd346a8d32). Map 2 script references 1, 4, 7, 12 and 13 remain in commonEvents.json scope. Continue in queue order.
