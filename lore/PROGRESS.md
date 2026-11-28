@@ -256,3 +256,5 @@
 - 2026-11-28. Reviewed and skipped the combat-state configuration (8db5a46dd0) and developer geometry menu (f0a39d50d0). Continue in queue order.
 
 - 2026-11-28. Reconciled Blood Chapel (9200cf98ca) and Cryptic Vault (98bb4654ec), including first visits, choice dialogue and repeat visits. Shared script IDs 1, 4, 7 and 13 remain under the queued commonEvents.json. Continue in queue order.
+
+- 2026-11-28. Reconciled the 3D padaria (3be682f68d) and Market Row (e8f341e7eb). Keep common event IDs 36, 38 and 45 in scope for commonEvents.json. Continue in queue order.

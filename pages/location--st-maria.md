@@ -8,6 +8,8 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/18.json'
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/28.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/17.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/22.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/19.json'
@@ -27,6 +29,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/18.json'
+  note: Added map dialogue and connections.
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/28.json'
+  note: Added map dialogue and connections.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/17.json'
   note: Added the praça and its encounters.
@@ -91,6 +99,8 @@ Source: maps/27.json.
 
 The Stillnight developer map places a drowned chapel crypt beneath St. Maria. Blue tile, cold wax and wet stone frame the mineral light of the Bellroot Depths. This is the setting described by the lighting test. (`maps/15.json#/intro`)
 
+In the 3D bakery, Alicia sells warm rolls, flour, salt and lamp oil, with a shelf under the counter for Summoners. She says everyone eventually comes in for bread. This map exits to Bakery side street. (`maps/28.json#/events`)
+
 ### The padaria hearth
 
 The hearth room has a scrubbed table, more tools than a kitchen needs, and an oven whose back wall warms the plaster. Its doors lead out to the Cortico and upstairs to the bedroom. A stair leads down to the bakery shop. (`maps/23.json#/intro`, `maps/23.json#/events/0/name`, `maps/23.json#/events/1/name`, `maps/23.json#/events/2/name`)
@@ -122,3 +132,7 @@ Blue tiles and cold wax mark the chapel, whose door is always unlocked. Sister A
 ### The Praça
 
 The fountain never stops. The Churchyard stair climbs and the water stair descends toward the Quay. A child hides a toy boat behind her back and says her father calls the fog the Labyrinth breathing out. Other routes lead to the Passage Office, Alicia’s door, the Chapel and the Backstreet. (`maps/17.json#/intro`, `maps/17.json#/events`)
+
+### Market Row
+
+Rain weighs down the awnings above the rooftops and water. The Auctioneer advertises rare finds as if taking bids, then admits the prices are fixed and says buyers pay for unidentified goods before asking questions. Yukio is also on Market Row. Paths lead to the Cortico, Alicia's Padaria and the Quay. (`maps/18.json#/intro`, `maps/18.json#/events`)
