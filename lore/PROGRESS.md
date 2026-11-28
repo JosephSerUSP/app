@@ -456,3 +456,5 @@
 - 2026-11-28. Reconciled the recovered VX EMDE2 story and battle dialogue and the new Records in Blue Ace map descriptions.
 
 - 2026-11-28. Harvested the shared ship, route and repair story in The RTP Legend and its PIXEL copy. The BACK TO RTP version has identical event text and is next.
+
+- 2026-11-28. Cited the matching BACK TO RTP dialogue and harvested the Etrian Abyssey opening and adapted profiles.
