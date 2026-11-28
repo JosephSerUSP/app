@@ -198,3 +198,4 @@
 - 2026-11-28. Finished the Silencio datalog conversation PDF (647f98db09). Applied six claims from labeled User turns across five pages. Closed the byte-identical VISAGE copy (8d26da13c1). Next: One Frame World documents.
 - 2026-11-28. Reconciled One Frame World 1.Main.txt (5398db31ec) and 998.JavaScript Systems.txt (3c102b8e4c). Added eight verified claims to the FRONTIER long-title page because Main explicitly names it. Next: the playthrough and setting notes.
 - 2026-11-28. Reconciled the fictional FRONTIER playthrough (0aaf355a51) and setting notes (b3ec9524ab). Twelve citations cover the cartridge framing, C-Drives, Seress and the Caela. Next: 2.Characters and 5.Scenes.
+- 2026-11-28. Reconciled FRONTIER 2.Characters.txt (993642b85e) with seven verified roster and Maiden claims. Began scene review: 5.Scenes.txt contains a Meera scene and two Brasail versions starting at lines 118 and 547. Next: compare those scene versions and their development notes.

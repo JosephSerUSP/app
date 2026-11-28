@@ -23,6 +23,7 @@ sources:
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/998.JavaScript Systems.txt"
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/99.Let'sPlay.txt"
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/3.Setting.txt"
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/2.Characters.txt"
 status: flagged
 confidence: 40
 canonicity: own-work
@@ -55,6 +56,9 @@ changelog:
   - date: '2026-11-28'
     source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/3.Setting.txt"
     note: Cited the development notes.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/2.Characters.txt"
+    note: Cited the development roster.
 createdAt: '2026-07-05T22:06:25.675Z'
 updatedAt: '2026-07-05T22:06:25.675Z'
 ---
@@ -115,3 +119,13 @@ The chronology describes a veteran scholar called Gabriel, a friend of Eir and h
 - **Caela Kimura.** Kimura is the smallest Caela, a community of artists that generates weather and energy artificially (3.Setting.txt, line 61).
 - **Caela maps.** The draft represents the cylindrical Caela vessels as overworld maps (3.Setting.txt, line 62).
 - **Lunar Colony.** The planned final location is the ruined Lunar Colony, the Espers’ first off-world settlement (3.Setting.txt, line 65).
+
+## Roster and the Maiden
+
+- **Phau.** The draft casts Phau as a 21-year-old Esper who welcomes a break from ordinary life after crashing on an uncharted planet (2.Characters.txt, line 3).
+- **The Marion.** The character notes say Phau was fleeing an unknown pursuer in a ship that was not hers (2.Characters.txt, line 7).
+- **Eir.** Eir is a 25-year-old scholar interested in prophecies about humanity’s end. He becomes lovesick around Gabriel, a veteran scholar and friend (2.Characters.txt, line 17).
+- **Neeno.** Neeno is a 19-year-old heiress from Brasail who cannot avoid becoming the Maiden despite her family’s position (2.Characters.txt, line 24).
+- **Maiden’s call.** Neeno’s parents try to shield her from the role, but the current Maiden can reach her telepathically (2.Characters.txt, line 26).
+- **Maiden’s selection.** In the draft, the Planet chooses the Maiden as its vessel. Brasail believes the choice comes from a ritual or elders, who actually cannot intervene (2.Characters.txt, line 28).
+- **P08e.** The Marion’s analytical robot accompanies the party temporarily and has a fixed level in the first dungeon (2.Characters.txt, line 34).
