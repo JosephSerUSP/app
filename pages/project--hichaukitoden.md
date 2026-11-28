@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/pixie.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/homunculus.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/imp.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/professor.json'
@@ -38,6 +39,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/pixie.json'
+    note: Added Pixie origin, recruitment and evolution.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/homunculus.json'
     note: Added Homunculus flavor and its hidden Diablos transformation.
@@ -190,3 +194,4 @@ The native role table defines these roles in `roles.json`.
 - **Professor.** The profile says Professor speaks in questions and always has the right answers. During recruitment, Professor asks from behind its notes whether the player wishes to accompany it, then tells the player to carry their own weight if they accept. If they leave, it resumes writing. (`units/professor.json#/flavor`, `units/professor.json#/recruitEvent`)
 - **Imp.** A prank-loving lesser demon that rattles a coin pouch and offers to fight for 15 Gold. It snatches the payment and accepts the deal, or scoffs if the player declines. (`units/imp.json#/flavor`, `units/imp.json#/recruitEvent`)
 - **Homunculus.** An unfinished life cultivated in alchemical glass. Its future form can be seen, but the reason for that fate is obscure. A hidden transformation leads to Diablos at exactly 666 intrinsic maximum HP. (`units/homunculus.json#/flavor`, `units/homunculus.json#/secretTransforms/0`)
+- **Pixie.** A wandering mote-courier who got lost between shrines and kept going. In the recruitment encounter, Pixie heals the party before asking to travel with them. Pixie can evolve into High Pixie. (`units/pixie.json#/flavor`, `units/pixie.json#/recruitEvent`, `units/pixie.json#/evolutions/0/evolvesTo`)
