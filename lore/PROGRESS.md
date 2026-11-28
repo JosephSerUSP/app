@@ -208,3 +208,5 @@
 - 2026-11-28. Skipped the Stillnight engine README (66ef90df75) after checking its single technical description. Resume the authority-ordered queue at Hichaukitoden native units, starting with Cerberus and Giant.
 
 - 2026-11-28. Added Cerberus (2ea6b68448) and Giant (46ca7b5a43) to the Hichaukitoden project roster with native citations. The remaining games row is the custom-engine alias, tracked through its native inputs. Continue with Hill Gigas and Sleipnir and fold older unit pages into the roster as reviewed.
+
+- 2026-11-28. Reconciled Hill Gigas (91829b9dbf) and Sleipnir (c7446b0bdb) into the project roster. Verified their evolution names against target unit files. Continue with Archangel and the next native unit.

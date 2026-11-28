@@ -8,6 +8,8 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/sleipnir.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/hill_gigas.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/giant.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/cerberus.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/roles.json'
@@ -23,6 +25,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/sleipnir.json'
+    note: Added Sleipnir to the roster.
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/hill_gigas.json'
+    note: Added Hill Gigas to the roster.
   - date: '2026-11-27'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/roles.json'
     note: Documented the native party roles.
@@ -114,3 +122,5 @@ The native role table defines these roles in `roles.json`.
 
 - **Cerberus.** A dark gray hound with a bright blue flame mane and a serpentine tail. Summoners can recruit it early, though its power carries a heavy MP burden. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/cerberus.json#/flavor`)
 - **Giant.** A young giant whose promotion offers a choice between fury and endurance. The two branches are Hill Gigas and Atlas. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/giant.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/giant.json#/evolutions`)
+- **Hill Gigas.** A red-and-black giant modeled after the hill titans of old tales. It is the more destructive, magic-oriented Giant promotion. It can evolve into Surtr. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/hill_gigas.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/hill_gigas.json#/evolutions/0/evolvesTo`)
+- **Sleipnir.** An eight-legged mount built for fast expeditions, with basic healing. It can evolve into Kirin. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/sleipnir.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/sleipnir.json#/evolutions/0/evolvesTo`)
