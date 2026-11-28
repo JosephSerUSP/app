@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/candle.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/bat.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/egg.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json'
@@ -33,6 +34,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/candle.json'
+    note: Added Candle flavor and its recruitment encounter.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/bat.json'
     note: Added Bat flavor and its recruitment encounter.
@@ -165,3 +169,4 @@ The native role table defines these roles in `roles.json`.
 - **Dragon.** A young dragon whose element is still unsettled. Its first promotion can be Red Dragon, Blue Dragon, Green Dragon, White Dragon, or Black Dragon. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/dragon.json#/evolutions`)
 - **Egg.** Its origin determines what is inside, and it can hatch at level ten. A mystic egg yields a Phoenix. Dungeon eggs can yield a Larva, Angel, Dragon, Moa, Lamia or Cockatrice, and the default is Larva. (`units/egg.json#/flavor`, `units/egg.json#/hatchOutcomes`)
 - **Bat.** A frail cave flier guided by sound. In its recruitment encounter, a friendly Bat circles the player and offers to join. (`units/bat.json#/flavor`, `units/bat.json#/recruitEvent/0/text`)
+- **Candle.** A wax candle brought to life. In its recruitment encounter, it flickers cheerfully and wants to accompany the player. (`units/candle.json#/flavor`, `units/candle.json#/recruitEvent/0/text`)

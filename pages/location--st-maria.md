@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/25.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/9.json'
 - D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/23.json
 - D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/15.json
@@ -20,6 +21,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/25.json'
+  note: Added Passage House Room 3 and its gallery exit.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/9.json'
   note: Documented the museum Foundations hall.
@@ -70,3 +74,7 @@ The hearth room has a scrubbed table, more tools than a kitchen needs, and an ov
 ### St. Maria Museum
 
 The first hall, Foundations, houses objects the town has recovered from the Labyrinth. (`maps/9.json#/title`, `maps/9.json#/intro`)
+
+### Passage House
+
+Room 3 has two beds, a washstand and a window that won't close properly. The room is paid for until spring, and its door opens onto the gallery. (`maps/25.json#/intro`, `maps/25.json#/events/0`)
