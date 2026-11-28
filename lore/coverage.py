@@ -46,7 +46,20 @@ def main(argv):
                 first.setdefault(m.group(1), m.group(3)[:70])
         cf = os.path.join(ROOT, "lore/claims", r["id"] + ".jsonl")
         claims = open(cf, encoding="utf-8").read() if os.path.exists(cf) else ""
-        miss = [(k, v) for k, v in lines.most_common() if v >= mn and not re.search(re.escape(k) + r"(?!\d)", claims)]
+        def cited(k):
+            # Accept the extract's locator (CE7, Map012) and the source-file forms claims use
+            # (CommonEvents.json#7, Troops.json#14, Map012.json, Map0012.lmu).
+            kind, num = re.match(r"(Map|CE|Troop)(\d+)", k).groups()
+            n = int(num)
+            pats = [re.escape(k) + r"(?!\d)"]
+            if kind == "CE":
+                pats.append(r"CommonEvents?\.(?:json|rvdata2?|rxdata)#0*%d(?!\d)" % n)
+            elif kind == "Troop":
+                pats.append(r"Troops?\.(?:json|rvdata2?|rxdata)#0*%d(?!\d)" % n)
+            else:
+                pats.append(r"Map0*%d\.(?:json|lmu|rvdata2?|rxdata)" % n)
+            return any(re.search(p, claims) for p in pats)
+        miss = [(k, v) for k, v in lines.most_common() if v >= mn and not cited(k)]
         if miss:
             total += len(miss)
             print(f"{r['id']} {r['path']}")
