@@ -408,3 +408,5 @@
 - 2026-11-28. Triaged Owl's Nest and Subterranean Starfield. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged Mystic Bell Saga Drustan Geterix and TDS Lufia II CMS. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged Puro Dungeon Under Mind and RPG Architect. See games-triage.md for evidence. Continue triage.

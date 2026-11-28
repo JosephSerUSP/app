@@ -87,3 +87,4 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - [783cd74c47] Owl's Nest. Did you write or adapt any of this demo?
 - [eea4b75563] Subterranean Starfield. Is this your project or somebody else's?
 - [e3053c5a20] Mystic Bell Saga Drustan Geterix. Is this build yours?
+- [32b4d87123] RPG Architect. Which RPG Architect project is this and did you author its contents?
