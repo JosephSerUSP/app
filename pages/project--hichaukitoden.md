@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/engine.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scenes/ritual.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/3.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/skills.json'
@@ -60,6 +61,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/engine.json'
+    note: Documented the four item creation disciplines.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scenes/ritual.json'
     note: Documented the shared summoning ritual scene.
@@ -339,6 +343,10 @@ Recruitment is framed as a contract. The player offers it, chooses a place for t
 ## Creature passives
 
 Diablos's Reaper passive feeds the summoning with a creature's final breath. Pandora's Opened Box describes every possibility escaping at once. Titania's Fairy Queen passive describes the frail flourishing beneath her court. (`passives.json#/reaper`, `passives.json#/openedBox`, `passives.json#/fairyQueen`)
+
+## Item Creation disciplines
+
+Smithing makes weapons and armor, tinkering assembles accessories, alchemy brews potions and ink, and cooking produces food. (`engine.json#/disciplines`)
 
 ## Roster
 

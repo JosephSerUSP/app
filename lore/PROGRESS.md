@@ -298,3 +298,5 @@
 - 2026-11-28. Reconciled shared ritual (116e78fad7), distinguishing its sacrifice branch from the later reserve menu restriction. Skipped battle UI (633e00a2d5). Continue in queue order.
 
 - 2026-11-28. Reconciled the Rusty Tankard (82c1b93cc0), including Alicia after the gift quest and optional patron encounters. Skipped map UI (e8a7dbd7af). Continue in queue order.
+
+- 2026-11-28. Skipped technical animation tracks (948f31c23e) and documented Item Creation disciplines (106698bd97). Continue in queue order.
