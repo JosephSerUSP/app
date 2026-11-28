@@ -20,6 +20,8 @@ Other engines (Godot, Unity, GB Studio, RPG Architect, Wolf): exit 4; read their
 import json, os, re, shutil, subprocess, sys
 from pathlib import Path
 
+from rmarshal import decode_text
+
 HERE = Path(__file__).resolve().parent
 CACHE = HERE / "cache" / "games"
 # lcf2xml is installed from MSYS2 (pacman -S mingw-w64-ucrt-x86_64-liblcf), not on PATH.
@@ -34,6 +36,8 @@ def load(p):
 
 
 def clean(s):
+    if isinstance(s, bytes):
+        s = decode_text(s)
     return re.sub(r"\\[A-Za-z]+\[[^\]]*\]|\\[{}!.|<>^$]", "", str(s)).strip()
 
 
@@ -161,11 +165,11 @@ def extract_ruby(game: Path, ext: str, out: list):
         out.append(f"## {name}")
         for r in rows:
             if isinstance(r, dict) and r.get("name"):
-                bits = [f"{k}={clean(r[k])}" for k in fields if isinstance(r.get(k), str) and r[k].strip()]
+                bits = [f"{k}={clean(r[k])}" for k in fields if isinstance(r.get(k), (str, bytes)) and r[k].strip()]
                 out.append(f"[{name} {r.get('id')}] " + "; ".join(bits))
     infos = rl("MapInfos") or {}
     out.append("## Maps")
-    out.extend(f"[MapInfos {i}] {m.get('name', '')}" for i, m in infos.items() if isinstance(m, dict))
+    out.extend(f"[MapInfos {i}] {clean(m.get('name', ''))}" for i, m in infos.items() if isinstance(m, dict))
     xp = ext == ".rxdata"
     def cmds(lst, where):
         if xp:  # XP: 101 is the first text line, 401 continues it
@@ -174,11 +178,11 @@ def extract_ruby(game: Path, ext: str, out: list):
     out.append("## Dialog")
     for ce in rl("CommonEvents") or []:
         if isinstance(ce, dict):
-            cmds(ce.get("list"), f'[CE{ce.get("id")} "{ce.get("name", "")}"]')
+            cmds(ce.get("list"), f'[CE{ce.get("id")} "{clean(ce.get("name", ""))}"]')
     for tr in rl("Troops") or []:
         if isinstance(tr, dict):
             for pi, pg in enumerate(tr.get("pages") or []):
-                cmds(pg.get("list"), f'[Troop{tr.get("id")} "{tr.get("name", "")}" p{pi}]')
+                cmds(pg.get("list"), f'[Troop{tr.get("id")} "{clean(tr.get("name", ""))}" p{pi}]')
     for mf in sorted(d.glob(f"Map[0-9]*{ext}")):
         try:
             m = rmarshal.load(mf)
@@ -186,11 +190,11 @@ def extract_ruby(game: Path, ext: str, out: list):
             out.append(f"[error] {mf.name}: {e}")
             continue
         mid = int(re.sub(r"\D", "", mf.stem) or 0)
-        mname = infos.get(mid, {}).get("name", "") if isinstance(infos.get(mid), dict) else ""
+        mname = clean(infos.get(mid, {}).get("name", "")) if isinstance(infos.get(mid), dict) else ""
         for eid, ev in (m.get("events") or {}).items():
             if isinstance(ev, dict):
                 for pi, pg in enumerate(ev.get("pages") or []):
-                    cmds(pg.get("list"), f'[{mf.stem} "{mname}" ev{eid} {ev.get("name", "")} p{pi}]')
+                    cmds(pg.get("list"), f'[{mf.stem} "{mname}" ev{eid} {clean(ev.get("name", ""))} p{pi}]')
 
 
 def main(argv):

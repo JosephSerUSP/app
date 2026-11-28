@@ -450,3 +450,5 @@
 - 2026-11-28. Reconciled six Emde Tritia boss scenes and the MZ CRAZEGAME dialogue from its own queue-ID cache. The audit's three CRAZEGAME scenes came from the Ace project and remain assigned there.
 
 - 2026-11-28. Closed the remaining gaymak dialogue and harvested the Ace CRAZEGAME scenes misattributed to MZ by the old shared cache. Continue with newly discovered authored projects.
+
+- 2026-11-28. VX database extraction now decodes plain Ruby text fields instead of returning blank names and byte-literal dialogue. Re-extracted EMDE2 and Etrian Abyssey for harvesting.

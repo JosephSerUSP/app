@@ -2,12 +2,20 @@
 
 No dependencies. load(path) returns plain Python values: Ruby objects become
 dicts with "__class__" plus their instance variables without the "@"
-("@name" -> "name"). Strings are decoded as UTF-8, falling back to cp932
-(Shift-JIS) and then latin-1. User-defined binary types (Table, Color, Tone,
+("@name" -> "name"). Encoded strings are decoded with decode_text. Plain
+Ruby strings stay bytes until the extractor reads text fields. User-defined binary types (Table, Color, Tone,
 Rect) are returned as {"__class__": name} without their bytes, because they
 carry no text. Used by lore/extract_game.py.
 """
 import struct
+
+
+def decode_text(bs):
+    for enc in ("utf-8", "cp932", "latin-1"):
+        try:
+            return bs.decode(enc)
+        except UnicodeDecodeError:
+            pass
 
 
 class _R:
@@ -40,17 +48,10 @@ class _R:
     def rstr(self):
         return self.raw(self.long())
 
-    def text(self, bs):
-        for enc in ("utf-8", "cp932", "latin-1"):
-            try:
-                return bs.decode(enc)
-            except UnicodeDecodeError:
-                pass
-
     def sym(self):
         t = chr(self.byte())
         if t == ":":
-            s = self.text(self.rstr())
+            s = decode_text(self.rstr())
             self.syms.append(s)
             return s
         if t == ";":
@@ -83,7 +84,7 @@ class _R:
                 if k == "E" and isinstance(v, bytes):
                     pass
             if isinstance(v, bytes):
-                s = self.text(v)
+                s = decode_text(v)
                 # replace the raw bytes placeholder in the object table
                 for j in range(len(self.objs) - 1, -1, -1):
                     if self.objs[j] is v:
@@ -133,10 +134,10 @@ class _R:
             self.sym()
             return self.val()
         if t in ("c", "m", "M"):
-            return self.keep({"__class__": self.text(self.rstr())})
+            return self.keep({"__class__": decode_text(self.rstr())})
         if t == "/":
             s = self.rstr(); self.byte()
-            return self.keep(self.text(s))
+            return self.keep(decode_text(s))
         raise ValueError(f"unsupported marshal tag {t!r} at {self.i}")
 
 
