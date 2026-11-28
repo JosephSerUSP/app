@@ -9,6 +9,7 @@ tags:
 - dungeon-crawler
 links: []
 sources:
+- 'V:/Projects/games/MEMORIA/CLAUDE.md'
 - 'V:/Projects/games/MEMORIA/hud-cast-evidence.json'
 - V:/Projects/games/MEMORIA/data
 status: unverified
@@ -17,6 +18,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'V:/Projects/games/MEMORIA/CLAUDE.md'
+  note: Added the documented party role assignments.
 - date: '2026-11-28'
   source: 'V:/Projects/games/MEMORIA/hud-cast-evidence.json'
   note: Corroborated the vertical-slice cast labels.
@@ -58,3 +62,5 @@ In the current RPG Maker MZ game build, four explorers set out from Haven Refuge
 - **Vane** · Cutthroat (`Actors.json#4`, `hud-cast-evidence.json#/actors/3`).
 
 The Guild Chronicler names four tactical roles: Ravager, Sentinel, Synergist, and Commando. Personal techniques include Vane’s Mug and Cedric’s Tea Service. (`Map005.json#ev4`).
+
+The project guide assigns Valerie to Ravager, Garrick to Sentinel, Cedric to Synergist and Vane to Commando. The broader role vocabulary also includes Saboteur and Medic. (`MEMORIA/CLAUDE.md`, Current state and map layout.)

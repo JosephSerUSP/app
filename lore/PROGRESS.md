@@ -348,3 +348,5 @@
 - 2026-11-28. Reconciled the historical Alencar story (2d036afc8f) and closed its byte-identical Stillnight copy (789d22504b). Continue in queue order.
 
 - 2026-11-28. Reconciled St. Maria chapel reference (faccd7c822) and side-view town plan (4ad98be5a1). Continue with the five remaining documents.
+
+- 2026-11-28. Skipped generic exterior calibration (1c9372e9ab) and reconciled documented MEMORIA tactical roles (fab956465f).
