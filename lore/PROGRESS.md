@@ -308,3 +308,5 @@
 - 2026-11-28. Harvested shared event dialogue for IDs 34 through 46 into claims/d040a7f2c2.jsonl. Next: verify the opening scene's image-caption command types against the harvested rows, then integrate opening, Vigil, character and gate details. Source remains pending.
 
 - 2026-11-28. Closed native commonEvents.json (d040a7f2c2). Reverified all claim pointers, added opening captions, and integrated the opening, Vigil, gate dialogue and character details. Continue in queue order.
+
+- 2026-11-28. Reconciled Hichaukitoden item descriptions (2640ab4f96). Next: audit native coverage before closing the Hichaukitoden game alias (3a4f40bafa).

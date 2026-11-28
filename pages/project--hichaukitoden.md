@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/items.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/commonEvents.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/engine.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scenes/ritual.json'
@@ -62,6 +63,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/items.json'
+    note: Added story-bearing objects from the item table.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/commonEvents.json'
     note: Reconciled shared story events.
@@ -357,6 +361,12 @@ Diablos's Reaper passive feeds the summoning with a creature's final breath. Pan
 ## Item Creation disciplines
 
 Smithing makes weapons and armor, tinkering assembles accessories, alchemy brews potions and ink, and cooking produces food. (`engine.json#/disciplines`)
+
+## Relics and keepsakes
+
+- The **Crossing Writ** is a narrow stamped authorization for one Summoner. A **Town Portal** opens a seam to St. Maria and leads back to the exact spot where it was used. The **Moa Harness** is made for Saban. (`items.json#/197/description`, `items.json#/196/description`, `items.json#/200/description`)
+- A **Mourning Ribbon** commemorates fallen companions. **Bell Salt** comes from the Bellroot font, and St. Maria appraisers prize the sealed chapel reliquary. The **First Scale** from the Red Dragon radiates ancient heat. (`items.json#/203/description`, `items.json#/205/description`, `items.json#/206/description`, `items.json#/204/description`)
+- The **Glittering Teardrop** catches the faintest light, and Laura can reshape the unmarked **Untarnished Signet**. The **Dark Scepter Lucille** is rumored to have belonged to a fallen queen. The **Forbidden Lamp** description names a planned fixed Diablos challenge and says it awaits encounter support. (`items.json#/23/description`, `items.json#/24/description`, `items.json#/19/description`, `items.json#/195/description`)
 
 ## Roster
 
