@@ -223,3 +223,9 @@ In a separate Field scene, the speakers describe soul magic as sorcery made with
 ### Alternate maps
 
 The map labeled Santos 600 A.D. repeats the original Santos conversation about randomized Fields and replenishing chests and monsters. Santos 600 A.D. 2 reuses the Saint Vincent warning about Guarujá’s dark castle (`Map0063.lmu#ev0043`, `Map0064.lmu#ev0030`). Field 3 b repeats the Gil joke and raspberry find. The map named Part 1 contains Wood Walnut and Ambrosia pickups (`Map0066.lmu#ev0003`, `Map0070.lmu#ev0003–0004`).
+
+### Abilities and cast
+
+Part2 has pickups for Peep, Spare Change, and Sing. Its treasure room offers Blue Magic and Health, and a later Part 5 event promises a key if the party returns (`Map0071.lmu#ev0008,ev0011–0012`, `Map0075.lmu#ev0001,ev0003`, `Map0076.lmu#ev0005`). The Waza common event names Seraphine a Sword Master and Will a Rod Master. Seraphine’s Sword Waza includes Final Edge, Prism Cutter, Blitz, Cyclone, and Backslash. Will’s Rod Waza includes Eternal Rest, Delta Attack, and Antipode (`RPG_RT.ldb#CE0028`). The arena substitutes a class 2 fight at rank 3 because the demo lacks class 3 monsters (`RPG_RT.ldb#CE0015`).
+
+This build’s actor records include Seraphine, Will, Morgana, Lisa, Lumalk, Sandro, Gabrielle, Stephany, and Tiphany (`RPG_RT.ldb#Actor0001–0017`).

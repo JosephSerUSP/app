@@ -143,3 +143,4 @@
 - 2026-11-28. DynRPG v0.4.1 remains pending. Reviewed maps 51-54 and added eight claims (100 total). Resume at map 55.
 - 2026-11-28. DynRPG v0.4.1 remains pending. Reviewed maps 55-62 and added six claims (106 total), including the soul magick ending and separate Field aftermath. Resume at map 63.
 - 2026-11-28. DynRPG v0.4.1 remains pending. Reviewed maps 63-70 and added five claims (111 total). Resume at map 71, then review database and common events.
+- 2026-11-28. Completed Provolone DynRPG v0.4.1 b804508ac1. The final batch checked maps 71-78, the common events and cast, bringing the ledger to 127 claims. Next: Provolone2k3 UnDyn (ede627e25d). Compare the two extracts before reusing claims.
