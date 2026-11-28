@@ -360,3 +360,5 @@
 - 2026-11-28. Folded 38 older Hichaukitoden unit pages into the project roster, keeping native flavor and evolution references. Archived originals and logged each move. Kept Red Dragon, Moa, Diablos, Pandora and Titania as individually supported entries. Next: completion result and handoff.
 
 - 2026-11-28. Completed the configured queue audit. See docs/wiki-audit/RECONCILE-RESULT.md for counts, page changes and validation. Updated the Agent Hub project status and pointed it to the private owner questions. Resume individual blocked rows as Jo answers.
+
+- 2026-11-28. Resumed under Correction 3. Fresh scan found 610 sources, 88 pending, and zero additions, reopenings or missing sources. Appended triage evidence for all 55 new game rows while preserving past decisions. Classified Records in Blue - Ace, Resonate 0.9.1.1 and EMDE2 as own based on Jo's identification and local metadata. Next: classify the other 52 new game rows and 16 external folders before harvesting. The earlier completion report is superseded.
