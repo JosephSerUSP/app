@@ -276,3 +276,5 @@
 - 2026-11-28. Skipped the CRT options menu (af95e1f26b) and reconciled the Churchyard upper island routes (67ba051844). Continue in queue order.
 
 - 2026-11-28. Reviewed and skipped the Options (0040a2c8dd) and Items (03d3daa41b) menus. Continue in queue order.
+
+- 2026-11-28. Skipped developer menu (a62c30c35f), reconciled Working pier routes (4495a1e579). Continue in queue order.

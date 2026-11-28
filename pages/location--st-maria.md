@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1008.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1006.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/shops.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1004.json'
@@ -36,6 +37,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1008.json'
+  note: Added Working pier routes.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1006.json'
   note: Added routes from the Churchyard upper island.
@@ -109,7 +113,7 @@ updatedAt: '2026-11-28'
 
 ### Laura’s forge
 
-The forge is banked low, and the room is full of iron and material waiting to be worked. The forge exit leads to the port. (maps/20.json, intro and event 2002.) The 3D smithy repeats the forge description and exits to Forge quay. (`maps/29.json#/intro`, `maps/29.json#/events/1`) From Forge quay, routes lead to Pub quay and the Working pier, and a door leads back into the smithy. The shop table labels the forge counter *Laura's Counter*. (`maps/1004.json#/events`, `shops.json#/8/name`)
+The forge is banked low, and the room is full of iron and material waiting to be worked. The forge exit leads to the port. (maps/20.json, intro and event 2002.) The 3D smithy repeats the forge description and exits to Forge quay. (`maps/29.json#/intro`, `maps/29.json#/events/1`) From Forge quay, routes lead to Pub quay and the Working pier, and a door leads back into the smithy. The Working pier connects back to Forge quay and has a workers' stair to the Cortiço (`maps/1008.json#/events`). The shop table labels the forge counter *Laura's Counter*. (`maps/1004.json#/events`, `shops.json#/8/name`)
 
 ### The padaria’s upstairs room
 
