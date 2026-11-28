@@ -396,3 +396,5 @@
 - 2026-11-28. Triaged VX Project1 and XP Project1. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged The RTP Legend and The RTP Legend PIXEL. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged The RTP Legend PIXEL BACK TO RTP and RTP First Person RPG. See games-triage.md for evidence. Continue triage.

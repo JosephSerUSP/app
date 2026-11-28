@@ -80,3 +80,4 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - [5a684a400f] Star Island. Is this one of your projects or a sample from someone else?
 - [84b5d0ebf7] Recarol. Did you write or adapt Carolyne or any of the scenes in this copy?
 - [2edaead279] XP Project1. Is this your XP project or a third-party game?
+- [430a308c02] RTP First Person RPG. Is the Solais material your work?
