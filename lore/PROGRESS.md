@@ -430,3 +430,5 @@
 - 2026-11-28. Triaged Goggogg and SRPG95 New Game English. See games-triage.md for evidence. Continue triage.
 
 - 2026-11-28. Triaged SRPG95 New Game Japanese and Sem título. See games-triage.md for evidence. Continue triage.
+
+- 2026-11-28. Triaged Sem títuloo and GB Studio 1st Project. See games-triage.md for evidence. Continue triage.

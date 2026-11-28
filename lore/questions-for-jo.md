@@ -97,3 +97,5 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - [368ca1a9fd] SRPG95 New Game English. Is this a default project or do its data files contain your work?
 - [ba090288e0] SRPG95 New Game Japanese. Is this a sample or one of your SRPG95 projects?
 - [618faa185d] Sem título. Which scenes or text did you add to this copy?
+- [beb0585188] Sem títuloo. Which scenes or text did you add to this copy?
+- [5d77039127] GB Studio 1st Project. Is there original writing in this project and where should I look?
