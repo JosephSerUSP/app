@@ -28,3 +28,31 @@ The question is where that cancelled plan lives.
 - [ ] **Craze's documents are not Jo's** (Jo, 2026-11-28): BLEEDING BLOOD (c89bcc53c8), Ghosted (b077d5bc14), Heroing (3dbbb53d4a), Twelfth House (e57fed3a3a), Wampyr Gam / Menschwerdung (9ad13e98fe) and Arcane Mist (fe75ca817f) were written by Craze and shared with Jo. Set each `skipped --note "third-party: Craze's work shared with Jo (Jo, 2026-11-28)"`. Remove any claims or page text taken from them, and close their questions.
 - [ ] **Heat Gate is Jo's idea, written by an AI** (6602dadf70): the premise is Jo's (prompted), but the prose is an AI chat reply. Harvest only the premise-level ideas (title, setting Aethel and Furnace Town, cast concept, core loop) with authority 3 (derived), on an `idea` or project page marked "AI-drafted from Jo's prompt". Don't quote its prose as Jo's writing.
 - [ ] **Mana / Royal Thief Pratima are Jo's work on the EasyRPG RTP** (game 53ea3eba49, outline 0d60465326): Jo was working on the EasyRPG RTP (the open-source replacement RTP), and these use its default characters Mana and Jack. Unblock both. Record them as Jo's contribution to the EasyRPG RTP: one project page "EasyRPG RTP (Jo's work)" with canonicity `collaboration`, holding the Royal Thief Pratima / Mana's Story material. The RTP characters themselves belong to the EasyRPG project, so don't treat them as Jo's original characters.
+
+### Game answers (Jo, 2026-11-28)
+- [ ] **Correction to the test rule: a stock cast is not evidence.** Jo's games often bypass the default cast with common events and evented systems. A project is a test only when the **full** extract (maps, common events and troops) has no authored text *and* no custom evented systems. Read the whole extract, not a sample. Example: triage called Crawling Quest "only a lock prompt", but its Intro map has a class-selection opening ("You have selected the brave knight! … go forth and save our princess!").
+- [ ] **FINAL FANTASY 1** (97dae4032d): a custom spiritual retelling of FF1 with fully original graphics and setting. **Jo's own work**: harvest it.
+- [ ] **ProjectTABUA** (907e5430f6), **RM2k3MVFF** (c3e2fb3030): Jo's own text. EVILGOD is RPG Maker canon (a nod), and "Mystic Town Mysidia" is a nod too. Harvest.
+- [ ] **Full Frontal SaGa / RPG Maker Mystic Quest** (256ee7ec40): fully original Jo project; the name is a cheeky nod, and it is *not* a fan game. Harvest.
+- [ ] **SaGa1** (2724f63824): Jo leans yes (reinterpreted that game several times). Harvest the authored layer, marked "reinterpretation".
+- [ ] **MV3D-master** (b0cc391d2f): a Jo Breath of Fire fan game. Harvest as a fan game.
+- [ ] **Parasite Ribbon Turn Based Game** (35145f2863): both a fan project and a mechanics test. Harvest briefly, and log it on the testbeds page.
+- [ ] **pe-day4** (77834d00cc): all Jo's, but the dialogue is AI-generated, non-canon and story-irrelevant; it's a tech demo. Log it on the testbeds page only, with no lore claims.
+- [ ] **Apocalyptica** (c15883ca5a) + **Gaypocaliptica** (cd21201bcd): one project. Harvest Apocalyptica, and diff Gaypocaliptica as a branch of the same project.
+- [ ] **Mystic Sunrise** (7edb0520dd): **Ocean's work**, which Jo worked on; not related to Forgotten Sunrise. Treat it like Rubi: a collaboration, credit Ocean, attribute only Jo's identifiable changes.
+- [ ] **Dungeon Quest** (77fcfdee99): Jo doesn't remember, possibly third-party. Keep it blocked; look for a credit, readme or title screen and report back.
+- [ ] **Donjon Fantastic 1.0** (1ecc1de36b): probably Jo's; Jo needs to check. Keep it blocked.
+- [ ] **Project1 (LV4)** (5991b17da3): Jo's own; possibly an early iteration of Antiqua 2003. Harvest, linked to Antiqua.
+- [ ] **Antiqua2003** (dc274c2099): a full game, not a system test. Harvest fully.
+- [ ] **GBCGB** (92a41563b6): a test of GBC presentation on 2k3 that didn't go far. Testbeds page.
+- [ ] **Another Card** (be30177b9f) / **DUNGEON CRAWL** (e573393314): likely two versions of one design. One entry, with both cited.
+- [ ] **Bullet** (da0ab729a7), **Silent Gun** (ca8cb4bb4c): likely systems only. Testbeds page, after a full-extract check.
+- [ ] **HallwaySim** (0b3d8b2975): inspired by *RUINA: Fairy Tale of the Forgotten Ruins*; never got far. Testbeds page, noting the inspiration (RUINA is a `work`).
+- [ ] **thing** (e6b014ab61), **Crawling Quest** (620e615987): shown to Jo; awaiting the answer.
+- [ ] **Saraba** (25603a3d62): Jo is unsure. Keep it blocked.
+- [ ] **LoRezCBS 2k3** (95926560ed): a test connected to Saraba. Testbeds page.
+- [ ] **Fabula Dracula** (685347ba0e), **halberd** (e375f594a6): fully Jo's, a jam game. Harvest.
+- [ ] **DUNGEON EXPLORE** (ee477d1ed4): likely fully Jo's. Harvest, marked "attribution likely".
+- [ ] **MZ3D 1.0** (e09cd3265a), **NIS Ameraph Circle** (c2f28447a0), **Bara Odyssey** (48b6fda1ea), **HIKARI TO YAMI NA SENSHI** (4f05845ed3), **music video** (f804f5b5fc): various original Jo things on the MZ3D base. Harvest what's original; document briefly at least.
+- [ ] **Odd Roguelike** (1807f9934b), **RPG MAKER GACHA** (1bbd769744), **Mothersea** (49aade5740), **craze 2025** (585d6de570): various original Jo things. "Craze games" is Jo's own label for many projects (Craze is a big inspiration), so the name does **not** mean Craze authored it. Harvest.
+- [ ] **For future questions:** always link the folder (full path) and quote a few lines of evidence. Jo shouldn't have to scroll up to answer.
