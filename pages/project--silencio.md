@@ -17,6 +17,7 @@ sources:
   - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/data
   - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/VISAGE/data
   - Raw/PROJECT - Silencio.txt
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/DOCS/bingo1.pdf"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -38,6 +39,9 @@ changelog:
   - date: '2026-11-28'
     source: Raw/PROJECT - Silencio.txt
     note: Verified Silencio details against the original writing.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/DOCS/bingo1.pdf"
+    note: Cited the datalog design discussion.
 createdAt: '2026-07-05T21:54:38.055Z'
 updatedAt: '2026-11-28'
 ---
@@ -61,3 +65,7 @@ Maria is speaking to Eve in the tavern when Ayaka enters and catches Maria’s e
 ## Town and temple
 
 Both builds contain a town inn (`Map027.json#ev13-p0`) and an area labeled Another World with events marked as temple transfers (`MapInfos.json#40`, `Map040.json#ev3-p0`). In the Ruined Temple, an unnamed speaker insists that the group keep exploring until they find something (`Map054.json#ev6-p0`).
+
+## Silencio datalog design
+
+- Jo describes a small JRPG set in a cursed town on the verge of disaster (conversation PDF, page 6).

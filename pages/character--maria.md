@@ -28,6 +28,7 @@ sources:
   - Strangely_You — Game Design Document.docx
   - Strangely_You — Creative Chronology_1.docx
   - Raw/PROJECT - Silencio.txt
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/DOCS/bingo1.pdf"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -50,6 +51,9 @@ changelog:
   - date: '2026-11-28'
     source: Raw/PROJECT - Silencio.txt
     note: Verified Silencio details against the original writing.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/DOCS/bingo1.pdf"
+    note: Cited the datalog design discussion.
 createdAt: '2026-07-05T21:54:33.914Z'
 updatedAt: '2026-11-28'
 ---
@@ -71,3 +75,7 @@ In Silencio, Maria works in the local library while conducting secretive researc
 ### Strangely You
 
 The individual in charge of the Laboratory within Wanedhu.
+
+## Silencio datalog design
+
+- Jo intended the nature of Maria’s god to be implied subtly, with Maria unaware of the scope of her research (conversation PDF, page 3).

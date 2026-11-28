@@ -17,6 +17,7 @@ links:
 sources:
   - PROJECT - Silencio.txt
   - Raw/PROJECT - Silencio.txt
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/DOCS/bingo1.pdf"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -29,6 +30,9 @@ changelog:
   - date: '2026-11-28'
     source: Raw/PROJECT - Silencio.txt
     note: Verified Silencio details against the original writing.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/DOCS/bingo1.pdf"
+    note: Cited the datalog design discussion.
 createdAt: '2026-07-05T21:54:35.175Z'
 updatedAt: '2026-11-28'
 ---
@@ -40,3 +44,8 @@ Marco is a charismatic, pansexual traveling bard who has returned to his hometow
 In Silencio, Marco returns to his hometown after an absence of several decades. He navigates a complex camaraderie with Ayaka, recognizing her hidden nature while maintaining their public dynamic as fellow artists.
 
 - Marco returns decades after surviving a terrible incident as a teenager. He wants to prevent a recurrence and keeps his knowledge of the incident secret (project notes, line 30).
+
+## Silencio datalog design
+
+- Jo describes Marco as blond, dark-skinned, and older than he looks (conversation PDF, page 4).
+- Jo wanted Marco to come across as both seductive and fatherly. Marco witnessed the earlier incident and knows more about it than Maria (conversation PDF, page 5).

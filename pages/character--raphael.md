@@ -14,6 +14,7 @@ links: []
 sources:
   - PROJECT - Silencio.txt
   - Raw/PROJECT - Silencio.txt
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/DOCS/bingo1.pdf"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -26,6 +27,9 @@ changelog:
   - date: '2026-11-28'
     source: Raw/PROJECT - Silencio.txt
     note: Verified Silencio details against the original writing.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/DOCS/bingo1.pdf"
+    note: Cited the datalog design discussion.
 createdAt: '2026-07-05T21:54:32.581Z'
 updatedAt: '2026-11-28'
 ---
@@ -44,3 +48,7 @@ Raphael is described as a gentle, kind, and socially awkward individual. He is d
 
 ## Abilities & Mechanics
 Raphael possesses a unique physical trait: his pale skin turns translucent whenever he makes direct eye contact with others.
+
+## Silencio datalog design
+
+- Jo wanted to imply a possible gay romance for Raphael through subtext (conversation PDF, page 2).
