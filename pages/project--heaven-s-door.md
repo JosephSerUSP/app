@@ -13,6 +13,7 @@ sources:
   - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Project_HeavensDoor_IGMC2017"
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - Strangely_You — Creative Chronology_1.docx
+  - "Raw/Strangely_You — Creative Chronology_1.docx"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -28,8 +29,11 @@ changelog:
   - date: '2026-07-05T22:05:37.871Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
+  - date: "2026-11-28"
+    source: "Raw/Strangely_You — Creative Chronology_1.docx"
+    note: Cited the local Creative Chronology variant.
 createdAt: '2026-07-05T22:05:36.643Z'
-updatedAt: '2026-07-05T22:05:36.643Z'
+updatedAt: "2026-11-28"
 ---
 *Heaven’s Door* was an RPG Maker 2003 entry for the 2017 Indie Game Maker Contest. The [creative chronology](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=2528-2671) records *Heaven’s Gate* as its development name.
 
@@ -40,3 +44,7 @@ In Intro 2, one speaker complains about the cold and wants to go to Midgard. Ano
 ## Roster and magic
 
 The actor database lists Ashild, Sigrid, and Osmond (`RPG_RT.ldb#Actor0001–0003`). Separately, a magic-design comment assigns healing and protection to Bjorn, speed and disruption to Valtis, and variable or elemental attacks and support to Olvaerr (`RPG_RT.ldb#CE0100`).
+
+## Development notes
+
+- The chronology identifies Heaven’s Gate as the working title of the 2017 IGMC entry (local chronology, nonblank paragraph 19).

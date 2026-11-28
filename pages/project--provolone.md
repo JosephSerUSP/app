@@ -51,6 +51,7 @@ sources:
   - PROJECT - Provolone.txt
   - Strangely_You — Creative Chronology_1.docx
   - Raw/PROJECT - Provolone.txt
+  - "Raw/Strangely_You — Creative Chronology_1.docx"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -92,8 +93,11 @@ changelog:
   - date: '2026-11-28'
     source: Raw/PROJECT - Provolone.txt
     note: Reconciled the original map dialogue export.
+  - date: "2026-11-28"
+    source: "Raw/Strangely_You — Creative Chronology_1.docx"
+    note: Cited the local Creative Chronology variant.
 createdAt: '2026-07-05T21:53:09.430Z'
-updatedAt: '2026-11-28'
+updatedAt: "2026-11-28"
 ---
 # Provolone
 
@@ -305,3 +309,10 @@ This build’s actor records include Seraphine, Will, Morgana, Lisa, Lumalk, San
 - A resident asks the visitor to be their bride. Other residents voice support for gay marriage (dialogue export, line 12969).
 - The Santos Municipal Theatre sells tracks for 1,000 Gil each, playable at home through the Personal Crystal (dialogue export, line 13535).
 - Later map events award abilities including Peep, Spare Change, Sing, Blue Magic and Health (dialogue export, line 17299).
+
+## Character design and party
+
+- The chronology traces Seraphine’s design to an RPG Maker stock character and treats that stock design’s resemblance to Rinoa as tentative (local chronology, nonblank paragraph 66).
+- Will’s staff directly references Yuna’s staff. The later Church symbolism postdates the game (local chronology, nonblank paragraph 71).
+- The chronology identifies Morgana as playable alongside Seraphine, Lisa and Will (local chronology, nonblank paragraph 74).
+- The chronology describes a save-slot portrait showing Morgana in the party (local chronology, nonblank paragraph 114).

@@ -14,6 +14,7 @@ sources:
   - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Love"
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - Strangely_You — Creative Chronology_1.docx
+  - "Raw/Strangely_You — Creative Chronology_1.docx"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -29,8 +30,11 @@ changelog:
   - date: '2026-07-05T22:05:25.311Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
+  - date: "2026-11-28"
+    source: "Raw/Strangely_You — Creative Chronology_1.docx"
+    note: Cited the local Creative Chronology variant.
 createdAt: '2026-07-05T22:05:23.935Z'
-updatedAt: '2026-07-05T22:05:23.935Z'
+updatedAt: "2026-11-28"
 ---
 Love is a 2014 RPG Maker 2003 horror game. The [creative chronology](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=23941-24288) describes it as semi-released and as a darker treatment of relationship material also explored in Provolone.
 
@@ -41,3 +45,7 @@ A voice orders yakisoba for two (`RPG_RT.ldb#CE0001`). In the Yakisoba Cutscene,
 ## Places and objects
 
 The Hellevator offers a changing set of floors (`Map0003.lmu#ev0001`). A later Dinner room has handprints on its walls, and a restroom scene calls attention to the speaker's reflection (`Map0007.lmu#ev0004-p0001`, `Map0013.lmu#ev0003-p0001`). The inventory includes a Love Letter from the old days, an oak cross wrapped in black tape called The Crosse Project, and a stained Fake heart (`RPG_RT.ldb#Item0002`, `#Item0009`, `#Item0011`).
+
+## Development notes
+
+- The chronology reports that Love is an RPG Maker 2003 horror game semi-released the year after Provolone (local chronology, nonblank paragraph 117).

@@ -13,6 +13,7 @@ sources:
   - "G:/Meu Drive/SeraphCircle - RPG Maker/2003/Timeless City"
   - https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
   - Strangely_You — Creative Chronology_1.docx
+  - "Raw/Strangely_You — Creative Chronology_1.docx"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -28,8 +29,11 @@ changelog:
   - date: '2026-07-05T22:05:36.578Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
+  - date: "2026-11-28"
+    source: "Raw/Strangely_You — Creative Chronology_1.docx"
+    note: Cited the local Creative Chronology variant.
 createdAt: '2026-07-05T22:05:35.213Z'
-updatedAt: '2026-07-05T22:05:35.213Z'
+updatedAt: "2026-11-28"
 ---
 Timeless City is a platformer tech demo released in 2016, notable for its unconventional engine choice. Developed using RPG Maker 2003, the project serves as a technical experiment in adapting the software for platforming gameplay.
 
@@ -52,3 +56,7 @@ The map tree includes Timeless City and two maps named Abandoned House (`RPG_RT.
 ## Roster
 
 The first three actor records name Ashild, Sigrid, and Osmond (`RPG_RT.ldb#Actor0001–0003`).
+
+## Development notes
+
+- The chronology describes Timeless City as a 2016 RPG Maker 2003 platformer tech demo inspired by Valkyrie Profile and Standstill Girl (local chronology, nonblank paragraph 18).

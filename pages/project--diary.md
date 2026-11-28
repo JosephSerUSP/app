@@ -22,6 +22,7 @@ sources:
   - 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
   - 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
   - Strangely_You — Creative Chronology_1.docx
+  - "Raw/Strangely_You — Creative Chronology_1.docx"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -45,8 +46,11 @@ changelog:
     note: >-
       Updated the project description to include the 'frottage' cosmology and
       the ethical status of its unreleased state.
+  - date: "2026-11-28"
+    source: "Raw/Strangely_You — Creative Chronology_1.docx"
+    note: Cited the local Creative Chronology variant.
 createdAt: '2026-07-05T22:05:49.576Z'
-updatedAt: '2026-07-05T22:05:49.576Z'
+updatedAt: "2026-11-28"
 ---
 # Diary
 
@@ -67,3 +71,8 @@ The chronology distinguishes Diary from the separate Game Boy Color raising sim 
 ## Rooms and events
 
 The actor database names Jo and labels the second actor with question marks (`RPG_RT.ldb#Actor0001–0002`). The map tree includes the Room of Heroes, two Nexus maps, and rooms numbered 19 through 26 (`RPG_RT.lmt#MapInfo2–12`). In rooms 19 through 23, the same line asks whether the figure is the speaker or somebody they used to be (`Map0002.lmu#ev0003`, `Map0005.lmu#ev0003`, `Map0006.lmu#ev0003`, `Map0007.lmu#ev0001`, `Map0008.lmu#ev0001`). The Flavio Doll responds with a single period in rooms 25 and 26 (`Map0010.lmu#ev0003`, `Map0012.lmu#ev0003`). In Nexus: Part 2, an event says the path beyond lies unmade (`Map0011.lmu#ev0005-p0001`).
+
+## Gallery notes
+
+- The gallery caption connects the numbered rooms to Diary’s architecture (local chronology, nonblank paragraph 193).
+- The gallery identifies a Day 8 entry dated April 15, 2024 (local chronology, nonblank paragraph 194).

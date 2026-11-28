@@ -14,6 +14,7 @@ sources:
 - https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0
 - https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
 - https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
+- "Raw/Strangely_You — Creative Chronology_1.docx"
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -32,8 +33,11 @@ changelog:
 - date: '2026-11-27'
   source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
   note: Created from both June 2026 chronology variants.
+- date: "2026-11-28"
+  source: "Raw/Strangely_You — Creative Chronology_1.docx"
+  note: Cited the local Creative Chronology variant.
 createdAt: '2026-11-27'
-updatedAt: '2026-11-27'
+updatedAt: "2026-11-28"
 ---
 
 # Project ROSE
@@ -59,3 +63,9 @@ In the surviving build, an unnamed speaker feels heavy, calls for Rose and Melod
 ## Roster and relics
 
 The actor database lists Rose with the title “???”, Misery as “Soldier?”, Melody as “Singer?”, and Arnya as “Princess?” (`RPG_RT.ldb#Actor0001–0004`). A common-event note lists the Sacrificial Doll and Ap Egg as relics (`RPG_RT.ldb#CE0009`).
+
+## Cast and setting
+
+- Yumeko predates Rose as the first incarnation of her soul and was a sacrifice (local chronology, nonblank paragraph 35).
+- The chronology recalls a post-apocalyptic setting influenced by Final Fantasy VIII and identifies this as a reconstruction from memory (local chronology, nonblank paragraph 37).
+- The chronology identifies the location-select menu as evidence naming Misery and Melody through their bedrooms (local chronology, nonblank paragraph 53).
