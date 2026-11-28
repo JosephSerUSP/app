@@ -213,3 +213,9 @@ The theatre is closed when no events are running, but its attendants sell tracks
 ### Lisa at Mt. Mohrinho
 
 Lisa calls the castle mournful. She tells the visitors that they and the rest of the world will feel the pain she feels every day. When they try to leave, she refuses and draws their attention to her magic. Two events repeat the confrontation (`Map0052.lmu#ev0003`, `#ev0006`). The separate Castle Vania Field map has multiple Castle Entrance events and repeats the Mimic chest reveal (`Map0054.lmu#ev0001`, `#ev0006–0008`, `#ev0012–0013`).
+
+### Soul magick and the void
+
+In the event that ends with “The End,” Lisa shows the party her soul magick and announces the world’s demise. The narration says her sorcery breaks the thread binding the world, leaving the souls and matter that forged it. It calls Seraphine and everyone safe while describing them drifting through the void as nothingness (`Map0060.lmu#ev0002-p0002`).
+
+In a separate Field scene, the speakers describe soul magic as sorcery made with the caster’s life force, worry about Lisa, and decide to go home to rest. One wonders how to explain the bruises to their mother (`Map0062.lmu#ev0012-p0001`). A ferry vendor offers passage to Guarujá for 380 pennies (`Map0061.lmu#ev0007-p0001`).
