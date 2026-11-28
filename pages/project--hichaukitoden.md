@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/commonEvents.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/engine.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scenes/ritual.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/3.json'
@@ -61,6 +62,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/commonEvents.json'
+    note: Reconciled shared story events.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/engine.json'
     note: Documented the four item creation disciplines.
@@ -234,6 +238,8 @@ The native progression data sets the next-level experience formula to `level * 1
 
 ## Opening
 
+The opening places the arrival in late autumn. Saban carries the Summoner through rain as their mount and sole summon, and the village notices him first. The narration says every bond below town is recorded as debt and souls lose their edges beyond the gate. In Room 3, someone has brought in a feed bowl from the stable. (`commonEvents.json#/42`)
+
 The Summoner starts in Passage House Room 3 in St. Maria, with Saban the Moa as a fixed starting companion. (`system.json#/spawn/mapId`, `system.json#/newGame/party/fixedMembers/0`, `maps/25.json#/title`)
 
 ## Quest completion
@@ -283,6 +289,10 @@ The native role table defines these roles in `roles.json`.
 - **None**. No specialization.
 
 
+
+### The Bellroot Depths
+
+The first stratum opens when the iron gate parts without a sound. Cold air rises from the stairs carrying the echo of a bell struck far below. (`commonEvents.json#/43`)
 
 ## Entry Hall
 

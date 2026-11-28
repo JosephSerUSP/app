@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/commonEvents.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/21.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1001.json'
@@ -44,6 +45,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/commonEvents.json'
+  note: Reconciled shared story events.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1.json'
   note: Added main town map variants and repeated dialogue citations.
@@ -165,6 +169,8 @@ The Stillnight developer map places a drowned chapel crypt beneath St. Maria. Bl
 
 In the 3D bakery, Alicia sells warm rolls, flour, salt and lamp oil, with a shelf under the counter for Summoners. She says everyone eventually comes in for bread. This map exits to Bakery side street. (`maps/28.json#/events`)
 
+Alicia likes baking and listening to rain, which makes the dungeon sound asleep to her. She wants to make Laura a necklace from the Glittering Teardrop because rings interfere with forge work. Laura values Alicia's bread and plain questions, and trusts steel because it cannot lie. Laura also offers to reforge the Shattered Blade and puts special stock on sale when the work is done. Alicia heard the supply cart's squeaky wheels stop near the chasm, followed by what sounded like goblins. (`commonEvents.json#/15`, `commonEvents.json#/17`, `commonEvents.json#/44`, `commonEvents.json#/45`)
+
 ### The padaria hearth
 
 The hearth room has a scrubbed table, more tools than a kitchen needs, and an oven whose back wall warms the plaster. Its doors lead out to the Cortico and upstairs to the bedroom. A stair leads down to the bakery shop. (`maps/23.json#/intro`, `maps/23.json#/events/0/name`, `maps/23.json#/events/1/name`, `maps/23.json#/events/2/name`)
@@ -209,6 +215,8 @@ The Churchyard sits above the rooftops, where the town keeps something it fears 
 
 The forecourt connects back to the Churchyard upper island. The guard demands a Crossing Writ at the iron gate and directs arrivals without one to the Registrar. She says the missing shipment usually comes through the old tunnel and asks the player to talk to Alicia. On hearing that the shipment stopped near the chasm, the guard suspects goblins or worse and says she will double the watch. (`maps/1007.json#/events`)
 
+After descent, the guard warns against eating food the Labyrinth makes and says the blue dinnerware border predates the chapel roof's collapse. She remembers Ines and her blue chalk from childhood. Ines returned three times, and on the fourth only her creatures came back. The guard tells the Summoner to keep their room key and find her if they hear themselves moving in the copied room. (`commonEvents.json#/33`)
+
 ### The Port
 
 St. Maria's shipping waterfront faces an unobstructed horizon. One hull has sat unmoved for a long time. Routes lead to the Quay, Laura’s forge and smithy maps, up to the Cortico, and uphill to the Churchyard. (`maps/31.json#/intro`, `maps/31.json#/events`)
@@ -227,6 +235,12 @@ After Alicia's gift quest, she may be found alone drinking tea. She tells the pl
 ### Pub quay
 
 On Pub quay, the fisherman repeats the Quay dialogue about poor catches. Routes lead to Bakery side street and Forge quay, and there is a door into the Pub. (`maps/1003.json#/events`)
+
+### The Vigil
+
+St. Maria closes its shops at dusk. Names hang from the chapel eaves. The first bell names the living, and the village answers “RETURNED” when Agnes names the Summoner. At midnight the second bell names those still below. After the final name, something beneath town rings a third time, the flames bend toward the gate, and an extinguished lantern relights. Yukio says the tower contains only two bells, while the Tankard bartender insists the player heard two. A card on an unclaimed lantern reads THESTRA in the Summoner's handwriting. (`commonEvents.json#/35`, `commonEvents.json#/36`, `commonEvents.json#/37`)
+
+The village officially excludes summons from the remembrance. Alicia hides a lantern with no human name, while Laura goes cold at the forge and flattens old lantern frames for reuse. Alicia sends Laura bread, cheese and a bruised pear. Afterward, she is pleased Laura sent the cloth back folded into a square. (`commonEvents.json#/38`, `commonEvents.json#/39`)
 
 ### The Chapel
 
