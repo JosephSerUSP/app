@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1005.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1007.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1003.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1002.json'
@@ -40,6 +41,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1005.json'
+  note: Reconciled maps/1005.json.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1007.json'
   note: Added Labyrinth forecourt dialogue and routes.
@@ -203,7 +207,7 @@ Blue tiles and cold wax mark the chapel, whose door is always unlocked. Sister A
 
 ### The Praça
 
-The fountain never stops. The Churchyard stair climbs and the water stair descends toward the Quay. A child hides a toy boat behind her back and says her father calls the fog the Labyrinth breathing out. Other routes lead to the Passage Office, Alicia’s door, the Chapel and the Backstreet. (`maps/17.json#/intro`, `maps/17.json#/events`)
+The fountain never stops. The Churchyard stair climbs and the water stair descends toward the Quay. A child hides a toy boat behind her back and says her father calls the fog the Labyrinth breathing out. Other routes lead to the Passage Office, Alicia’s door, the Chapel and the Backstreet. (`maps/17.json#/intro`, `maps/17.json#/events`) The linked Praça and Passage Office map repeats the child's dialogue and adds access to the Cortiço and Passage House, Churchyard stair landing and service ladder, Chapel, and Passage Office. (`maps/1005.json#/events`)
 
 ### Market Row
 

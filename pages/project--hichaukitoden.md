@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scene_overrides.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/2.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/passives.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/troops.json'
@@ -56,6 +57,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scene_overrides.json'
+    note: Reconciled scene_overrides.json.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/2.json'
     note: Added Entry Hall discoveries and the first Pixie contract.
@@ -305,7 +309,7 @@ The map introduction says the Eternal Warden awaits on floor six. (`maps/7.json#
 
 ## Recruitment contracts
 
-Recruitment is framed as a contract. The player offers it, chooses a place for the creature in the active party or reserve, then confirms the agreement. (`scenes/recruit.json#/windows`)
+Recruitment is framed as a contract. The player offers it, chooses a place for the creature in the active party or reserve, then confirms the agreement. (`scenes/recruit.json#/windows`) The scene override calls confirmation *Seal the Bond*. Replacing an active creature sends it to an open reserve slot if available, or to Town Storage. Replacing a creature already in reserve sends it to Town Storage. The reserve scene comments place new summoning at a town ritual site. (`scene_overrides.json#/sceneReplacements/0`, `scene_overrides.json#/sceneReplacements/1/scripts/setupReservePopup`)
 
 ## Creature passives
 

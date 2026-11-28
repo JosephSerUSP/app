@@ -288,3 +288,5 @@
 - 2026-11-28. Reconciled Entry Hall (33f2993bdf) and skipped Reserve UI (bd346a8d32). Map 2 script references 1, 4, 7, 12 and 13 remain in commonEvents.json scope. Continue in queue order.
 
 - 2026-11-28. Reconciled Pub quay (4a1aec5470) and Labyrinth forecourt (4c3d935373). Common events 34 and 43 remain queued. Continue in queue order.
+
+- 2026-11-28. Reconciled Praca routes (fc3a20e528) and recruitment scene override (4ef75e0134). Continue in queue order.
