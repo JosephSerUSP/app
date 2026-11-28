@@ -14,6 +14,8 @@ sources:
   - 'G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/DOCS/Plot.txt'
   - 'G:/Meu Drive/SeraphCircle - RPG Maker/MZ/VISAGE/DOCS/Plot.txt'
   - PROJECT - Silencio.txt
+  - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/data
+  - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/VISAGE/data
 status: unverified
 confidence: 60
 canonicity: own-work
@@ -26,8 +28,14 @@ changelog:
   - date: '2026-07-05T21:54:39.429Z'
     source: PROJECT - Silencio.txt
     note: Tidied up article structure.
+  - date: '2026-11-28'
+    source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/SILENCIO/data
+    note: Cited this build’s actor roster and shared map events.
+  - date: '2026-11-28'
+    source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/VISAGE/data
+    note: Cited this build’s actor roster and shared map events.
 createdAt: '2026-07-05T21:54:38.055Z'
-updatedAt: '2026-07-05T21:54:38.055Z'
+updatedAt: '2026-11-28'
 ---
 # Silencio
 
@@ -40,3 +48,12 @@ The central plot revolves around a past disaster that is poised to repeat, forci
 ## Draft tavern opening
 
 Maria is speaking to Eve in the tavern when Ayaka enters and catches Maria’s eye. Ayaka tells the party she is lost in town and asks for help. Marco introduces himself and offers the group’s help. Ayaka introduces herself as a wandering dancer. The SILENCIO and VISAGE copies of Plot.txt are identical (lines 1–10 in both).
+
+## Roster
+
+- **SILENCIO build.** Ayaka, Raphael, Maria, Marco and Eva (`Actors.json#1–5`).
+- **VISAGE build.** Leona, Philio, Yara and Anti (`Actors.json#1–4`). The shared events give no basis for pairing these names with the SILENCIO cast.
+
+## Town and temple
+
+Both builds contain a town inn (`Map027.json#ev13-p0`) and an area labeled Another World with events marked as temple transfers (`MapInfos.json#40`, `Map040.json#ev3-p0`). In the Ruined Temple, an unnamed speaker insists that the group keep exploring until they find something (`Map054.json#ev6-p0`).
