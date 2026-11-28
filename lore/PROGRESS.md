@@ -312,3 +312,5 @@
 - 2026-11-28. Reconciled Hichaukitoden item descriptions (2640ab4f96). Next: audit native coverage before closing the Hichaukitoden game alias (3a4f40bafa).
 
 - 2026-11-28. Verified all three existing datalog sections against native lore.json (f6e99ff834). Audited every file in the native data tree: 122 reconciled and 55 skipped. Closed custom-engine game alias 3a4f40bafa. Next: project docs and audit build copies. Check exact bytes before closing duplicates.
+
+- 2026-11-28. Reconciled Runtime Defenders Narrative and Cast (c167778204). Continue in queue order.
