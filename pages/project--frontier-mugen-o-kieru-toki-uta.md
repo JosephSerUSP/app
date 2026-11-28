@@ -27,6 +27,7 @@ sources:
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/5.Scenes.txt"
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/6.Gameplay.txt"
   - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/4.Story.txt"
+  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/GDD/Merged.txt"
 status: flagged
 confidence: 40
 canonicity: own-work
@@ -71,6 +72,9 @@ changelog:
   - date: '2026-11-28'
     source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/4.Story.txt"
     note: Cited the design outline.
+  - date: '2026-11-28'
+    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/GDD/Merged.txt"
+    note: Cited changes found in the earlier compilation.
 createdAt: '2026-07-05T22:06:25.675Z'
 updatedAt: '2026-07-05T22:06:25.675Z'
 ---
@@ -169,3 +173,10 @@ The chronology describes a veteran scholar called Gabriel, a friend of Eir and h
 - **The comet.** The opening outline identifies the comet as one of two crashed ships and names Eir and Neeno as witnesses (4.Story.txt, line 51).
 - **Underlake laboratory.** The outline considers a submerged laboratory tied to the teleporter and a mountain expedition to obtain underwater breathing (4.Story.txt, line 109).
 - **Late exploration.** The outline proposes adapting Phau’s ship near the end so she can explore the entire nameless planet (4.Story.txt, line 114).
+
+## Earlier setting and progression variants
+
+- **Neeno progression variant.** An earlier roster puts Neeno at level 1 when the party is around level 15. The later character notes describe her starting disadvantage in terms of HP (Merged.txt, line 223).
+- **Mt. Ozora.** The earlier setting compilation places Mt. Ozora between Brasail and Gris (Merged.txt, line 301).
+- **Lake naming variant.** The earlier compilation calls the immense lake the Sea of Gaspos. The later setting notes use Sea of Gifoa (Merged.txt, line 302).
+- **Lunar Colony access.** The earlier compilation proposes a space elevator to reach the abandoned Esper Lunar Colony (Merged.txt, line 318).
