@@ -236,3 +236,5 @@
 - 2026-11-28. Reconciled Ooze (976a2885c4), including its HP Tonic recruitment. Skipped the technical town tileset (3bec630792). Continue in queue order.
 
 - 2026-11-28. Reconciled Wisp (b67d3803fe) and Angel (edc4c1de9f), including their recruitment terms and Angel's evolution. Continue in queue order.
+
+- 2026-11-28. Skipped the depth-exploration tileset (9069b8bcbf) and validator-only flow (a8e163067b) after reviewing their geometry and command configuration. Continue in queue order.
