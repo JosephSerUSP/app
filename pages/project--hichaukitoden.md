@@ -8,6 +8,44 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/alraune.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/atlas.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/bahamut.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/black_dragon.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/blue_dragon.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/cockatrice.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/cocoon.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/crimson_lord.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/fafnir.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/firemane.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/flauros.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/gargoyle.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/ghoul.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/goblin_prince.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/goblin_thief.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/green_dragon.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/grotesque.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/hyperion.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/incubus.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/kappa.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/kirin.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/lamia.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/lamia_queen.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/larva.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/leviathan.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/mandrake.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/mimic.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/nidhogg.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/nightmare.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/notiluca.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/phoenix.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/proteus.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/salamander.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/shadow_stalker.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/surtr.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/talos.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/undine.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/white_dragon.json'
   - 'D:/Antigravity/Hichaukitoden/inspiration/doc/storyDoc.md'
   - 'V:/Projects/games/Stillnight Win3.1/doc/storyDoc.md'
   - 'V:/Projects/games/Stillnight Win3.1/doc/gameDesign.md'
@@ -69,6 +107,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: Hichaukitoden native unit definitions
+    note: Consolidated single-source creature profiles into the roster.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/inspiration/doc/storyDoc.md'
     note: Added the historical Alencar story and initial cast.
@@ -432,3 +473,41 @@ The design treats spirits as individuals who can be named, remembered and contra
 - **Angel.** A patient celestial guide for the lost. In its recruitment encounter, Angel asks for 30 Gold to fund a holy crusade and invokes divine light when accepting the offering. Angel can evolve into Archangel. (`units/angel.json#/flavor`, `units/angel.json#/recruitEvent`, `units/angel.json#/evolutions/0/evolvesTo`)
 - **Golem.** A slow, durable animated statue. In its recruitment encounter, Golem raises its stone fists. After defeat, it kneels and offers to become the player's shield. Golem can evolve into Talos. (`units/golem.json#/flavor`, `units/golem.json#/recruitEvent`, `units/golem.json#/evolutions/0/evolvesTo`)
 - **Skeleton.** A reanimated corpse that wants to go back to sleep. In its recruitment encounter it challenges the player, then lowers its sword in respect and offers its service if defeated. (`units/skeleton.json#/flavor`, `units/skeleton.json#/recruitEvent`)
+- **Alraune.** A flowering plant spirit steeped in restorative sap. Its cooking and support magic can sustain an entire expedition. (`units/alraune.json#/flavor`)
+- **Atlas.** A white-and-green giant built to bear impossible burdens. It is more physical, defensive, and reliable than Hill Gigas. It can evolve into Hyperion. (`units/atlas.json#/flavor`, `units/atlas.json#/evolutions`)
+- **Bahamut.** A heavenly dragon released by a sacred catalyst. Its presence turns defense and white creation into acts of majesty. (`units/bahamut.json#/flavor`)
+- **Black Dragon.** A black dragon carrying the stillness of deep caverns. Its magic erodes defenses before the final strike. It can evolve into Nidhogg. (`units/black_dragon.json#/flavor`, `units/black_dragon.json#/evolutions`)
+- **Blue Dragon.** A dragon steeped in cold blue currents. It favors magical pressure and water-aligned creation. It can evolve into Leviathan. (`units/blue_dragon.json#/flavor`, `units/blue_dragon.json#/evolutions`)
+- **Cockatrice.** A dangerous hybrid of rooster and serpent born from an egg. Its horrifying gaze turns living prey into motionless stone. (`units/cockatrice.json#/flavor`)
+- **Cocoon.** Something enormous dreams behind the silk. Its patient light unsettles enemies even before it hatches. It can evolve into Notiluca. (`units/cocoon.json#/flavor`, `units/cocoon.json#/evolutions`)
+- **Crimson Lord.** He has drunk his fill, and now commands the blood. (`units/crimson_lord.json#/flavor`)
+- **Fafnir.** A legendary green dragon whose hunger has hardened into cunning. Its craft bends natural ingredients toward rare results. (`units/fafnir.json#/flavor`)
+- **Firemane.** A fiery mount reached through an accessible catalyst. It preserves simple healing while adding aggressive red magic. (`units/firemane.json#/flavor`)
+- **Flauros.** A savage leopard demon. It smells of brimstone and burnt hair. (`units/flauros.json#/flavor`)
+- **Gargoyle.** A watchful stone fiend more magical than a Golem. It provokes attacks and raises the party's magical defenses. It can evolve into Grotesque. (`units/gargoyle.json#/flavor`, `units/gargoyle.json#/evolutions`)
+- **Ghoul.** An animated statue, slow but incredibly durable. (`units/ghoul.json#/flavor`)
+- **Gbl. Prince.** A goblin whose stolen crown has become strangely legitimate. It turns underhanded survival tricks into party leadership. (`units/goblin_prince.json#/flavor`)
+- **Gbl. Thief.** A quick-fingered goblin who knows when a fight has gone sour. Cheap to maintain, it excels at scouting and escape. It can evolve into Gbl. Prince. (`units/goblin_thief.json#/flavor`, `units/goblin_thief.json#/evolutions`)
+- **Green Dragon.** A green dragon shaped by wind and living earth. It is the swiftest and most expedition-minded of its siblings. It can evolve into Fafnir. (`units/green_dragon.json#/flavor`, `units/green_dragon.json#/evolutions`)
+- **Grotesque.** A Gargoyle whose protective sorcery has grown stranger and stronger. It anchors the party through provocation and magical shelter. (`units/grotesque.json#/flavor`)
+- **Hyperion.** A celestial titan promoted through an adamant relic. Its defense becomes a foundation the whole party can fight around. (`units/hyperion.json#/flavor`)
+- **Incubus.** A demon that invades dreams to steal vitality. (`units/incubus.json#/flavor`)
+- **Kappa.** A sturdy river creature whose greatest talents lie outside battle. Some victims of kappa curses can regain their former shape by surviving long enough. (`units/kappa.json#/flavor`)
+- **Kirin.** A sacred healer unlocked from Sleipnir by a rare bell. It cleanses afflictions and bestows regeneration on the entire party. (`units/kirin.json#/flavor`)
+- **Lamia Queen.** Ruler of the serpent abyss. Her sovereign charm and dark tides enslave minds and drain life effortlessly. (`units/lamia_queen.json#/flavor`)
+- **Lamia.** A creature of cold scales and hypnotic grace. Her seductive gaze and shadow magic weaken foes before her constriction. It can evolve into Lamia Queen. (`units/lamia.json#/flavor`, `units/lamia.json#/evolutions`)
+- **Larva.** It's eating your rations. And your tank. It can evolve into Crimson Lord. (`units/larva.json#/flavor`, `units/larva.json#/evolutions`)
+- **Leviathan.** A sovereign sea dragon promoted through a rare blue catalyst. Its immense breath rolls across whole formations. (`units/leviathan.json#/flavor`)
+- **Mandrake.** A stubborn medicinal root with an alarming voice. It is more valuable in the kitchen than its humble appearance suggests. It can evolve into Alraune. (`units/mandrake.json#/flavor`, `units/mandrake.json#/evolutions`)
+- **Mimic.** A living chest with a talent for making items work harder. It is sturdy, opportunistic, and available for promotion immediately. It can evolve into Pandora. (`units/mimic.json#/flavor`, `units/mimic.json#/evolutions`)
+- **Nidhogg.** A deathly dragon unlocked by a forbidden black catalyst. It specializes in ruinous magic and dangerous creation. (`units/nidhogg.json#/flavor`)
+- **Nightmare.** A Unicorn that surrendered its healing light to black flame. It is the family's lone branch without basic restorative magic. (`units/nightmare.json#/flavor`)
+- **Notiluca.** A giant moth whose wings pulse like a midnight lantern. Its mesmerizing light turns an enemy formation against itself. (`units/notiluca.json#/flavor`, `units/cocoon.json#/evolutions`)
+- **Phoenix.** A sacred bird hatched from a Mystic Egg. Its tremendous power is matched by an exceptional MP burden. (`units/phoenix.json#/flavor`)
+- **Proteus.** An androgynous water sage whose fluid body can hold the front line. It exchanges simple frost for healing and protection. (`units/proteus.json#/flavor`, `units/undine.json#/evolutions`)
+- **Salamander.** A mythic fire dragon awakened by a branch-specific catalyst. It distills destruction into the finest red creations. (`units/salamander.json#/flavor`)
+- **Shadow Stalker.** A patient hunter that steps between shadows. Its speed and critical strikes reward precise aggression. (`units/shadow_stalker.json#/flavor`)
+- **Surtr.** A fire giant awakened by a molten relic. It turns the Hill Gigas's aggression into apocalyptic force. (`units/surtr.json#/flavor`)
+- **Talos.** A Golem perfected through a celestial fossil. It remains an uncompromising physical wall with a catastrophic weakness to magic. (`units/talos.json#/flavor`)
+- **Undine.** A water spirit learning to shape cold into magic. Its adaptable spellwork rewards patient raising. It can evolve into Proteus. (`units/undine.json#/flavor`, `units/undine.json#/evolutions`)
+- **White Dragon.** A white dragon radiant with disciplined force. It protects allies without abandoning draconic power. It can evolve into Bahamut. (`units/white_dragon.json#/flavor`, `units/white_dragon.json#/evolutions`)
