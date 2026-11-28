@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/troops.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/battle.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/4.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/terms.json'
@@ -53,6 +54,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/troops.json'
+    note: Added Battle Strain and Red Dragon encounter text.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/battle.json'
     note: Reconciled flows/battle.json.
@@ -186,6 +190,8 @@ The victory flow reaps spirits still down at battle end. Survivors gain a battle
 
 Source: lore.json lines 9–15, key `summoner_mana`.
 
+**Battle Strain.** Manifestations flare into battle at an MP cost. Ordinary rounds do not spend MP through Strain. Once a fight lasts past five rounds, Strain begins taxing the summoning and increases at rounds ten and fifteen. (`troops.json#/base/events/2/note`)
+
 ## The Old Gate
 
 Weathered marks differ from the gate's masonry. The entry says the arch was rebuilt after the road beneath it was abandoned. It leaves the builder and date unspecified.
@@ -254,7 +260,7 @@ The native role table defines these roles in `roles.json`.
 On floor three, broken bells sway above a dry pit.
 
 - **Borrowed Room.** A copy of the Summoner's room sits behind a stone arch. The traveling case left upstairs contains warm clothes in the Summoner's size. There is a chipped bowl on the washstand. Earlier discoveries can add a link matching Cerberus's chain, a ring of wet salt, or a folded napkin. On return, the blanket has been folded back.
-- **Red Dragon guardian.** The dragon guards the descent and frightens Saban. The player can pull Saban away or fight. Victory yields the First Scale and opens the deeper vault. Scorched scales and cooling embers remain on return.
+- **Red Dragon guardian.** The dragon guards the descent and frightens Saban. The player can pull Saban away or fight. Victory yields the First Scale and opens the deeper vault. Scorched scales and cooling embers remain on return. In battle, its roar distorts the air, its scales turn white-hot, and its flames intensify in the fury phase. The encounter is designed to make prolonged summoning strain a threat. (`troops.json#/boss_red_dragon`)
 
 (`maps/4.json#/intro`, `maps/4.json#/events`)
 

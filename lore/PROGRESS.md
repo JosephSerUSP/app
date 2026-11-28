@@ -280,3 +280,5 @@
 - 2026-11-28. Skipped developer menu (a62c30c35f), reconciled Working pier routes (4495a1e579). Continue in queue order.
 
 - 2026-11-28. Reconciled Bakery side street (4527cefb8a) and battle flow (0af978fd8b). Continue in queue order.
+
+- 2026-11-28. Skipped the Developer Room test harness (71c4e8bcdb). Reconciled troops.json (f0643c543f), including Battle Strain and Red Dragon phase text. Continue in queue order.
