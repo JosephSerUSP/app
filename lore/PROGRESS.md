@@ -210,3 +210,5 @@
 - 2026-11-28. Added Cerberus (2ea6b68448) and Giant (46ca7b5a43) to the Hichaukitoden project roster with native citations. The remaining games row is the custom-engine alias, tracked through its native inputs. Continue with Hill Gigas and Sleipnir and fold older unit pages into the roster as reviewed.
 
 - 2026-11-28. Reconciled Hill Gigas (91829b9dbf) and Sleipnir (c7446b0bdb) into the project roster. Verified their evolution names against target unit files. Continue with Archangel and the next native unit.
+
+- 2026-11-28. Added Archangel (8db44c16c9) and Unicorn (7035893066) to the project roster. Unicorn flavor describes several promotion roles. The native evolution list explicitly names three targets, cited in the roster. Continue with queue.py next 5.

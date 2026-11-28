@@ -8,6 +8,8 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json'
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/archangel.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/sleipnir.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/hill_gigas.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/giant.json'
@@ -25,6 +27,12 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json'
+    note: Added Unicorn to the roster.
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/archangel.json'
+    note: Added Archangel to the roster.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/sleipnir.json'
     note: Added Sleipnir to the roster.
@@ -124,3 +132,5 @@ The native role table defines these roles in `roles.json`.
 - **Giant.** A young giant whose promotion offers a choice between fury and endurance. The two branches are Hill Gigas and Atlas. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/giant.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/giant.json#/evolutions`)
 - **Hill Gigas.** A red-and-black giant modeled after the hill titans of old tales. It is the more destructive, magic-oriented Giant promotion. It can evolve into Surtr. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/hill_gigas.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/hill_gigas.json#/evolutions/0/evolvesTo`)
 - **Sleipnir.** An eight-legged mount built for fast expeditions, with basic healing. It can evolve into Kirin. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/sleipnir.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/sleipnir.json#/evolutions/0/evolvesTo`)
+- **Archangel.** A celestial guide for the lost, known for its patience. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/archangel.json#/flavor`)
+- **Unicorn.** A gentle horned mount with instinctive healing magic. The unit record lists Sleipnir, Nightmare, and Firemane as promotions. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json#/flavor`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json#/evolutions/0/evolvesTo`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json#/evolutions/1/evolvesTo`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/units/unicorn.json#/evolutions/2/evolvesTo`)
