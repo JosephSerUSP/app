@@ -8,6 +8,7 @@ projects:
 tags: []
 links: []
 sources:
+- 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1002.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1008.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1006.json'
 - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/shops.json'
@@ -37,6 +38,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-28'
+  source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1002.json'
+  note: Reconciled maps/1002.json.
 - date: '2026-11-28'
   source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/1008.json'
   note: Added Working pier routes.
@@ -187,4 +191,4 @@ The fountain never stops. The Churchyard stair climbs and the water stair descen
 
 ### Market Row
 
-Rain weighs down the awnings above the rooftops and water. The Auctioneer advertises rare finds as if taking bids, then admits the prices are fixed and says buyers pay for unidentified goods before asking questions. Yukio is also on Market Row. Paths lead to the Cortico, Alicia's Padaria and the Quay. (`maps/18.json#/intro`, `maps/18.json#/events`)
+Rain weighs down the awnings above the rooftops and water. The Auctioneer advertises rare finds as if taking bids, then admits the prices are fixed and says buyers pay for unidentified goods before asking questions. Yukio is also on Market Row. Paths lead to the Cortico, Alicia's Padaria and the Quay. (`maps/18.json#/intro`, `maps/18.json#/events`) In the Bakery side street map, the Auctioneer and Yukio appear beside routes to the Cortiço and Passage House, Pub quay, and the bakery. (`maps/1002.json#/events`)

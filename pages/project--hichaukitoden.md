@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/battle.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/4.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/terms.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/system.json'
@@ -52,6 +53,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/battle.json'
+    note: Reconciled flows/battle.json.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/4.json'
     note: Added map setting and encounters.
@@ -177,6 +181,8 @@ Source: lore.json lines 2–8, key `second_rite`.
 Manifested creatures draw from a shared pool of summoner mana. In the current exploration flow, ordinary travel is free and expedition mana pressure comes from channeling the party into battle. An expedition starts when the party leaves a safe map for a dangerous one and counts as one trip across floors. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/exploration.json#/step/1/text`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/exploration.json#/expedition_start/0/text`)
 
 The unlocked lore entry describes a stronger battle bond and a mana cost for steps beyond safe ground. The current exploration flow supersedes the per-step cost.
+
+The victory flow reaps spirits still down at battle end. Survivors gain a battle in their history, while a reaped creature's record is closed. (`flows/battle.json#/victory`)
 
 Source: lore.json lines 9–15, key `summoner_mana`.
 

@@ -278,3 +278,5 @@
 - 2026-11-28. Reviewed and skipped the Options (0040a2c8dd) and Items (03d3daa41b) menus. Continue in queue order.
 
 - 2026-11-28. Skipped developer menu (a62c30c35f), reconciled Working pier routes (4495a1e579). Continue in queue order.
+
+- 2026-11-28. Reconciled Bakery side street (4527cefb8a) and battle flow (0af978fd8b). Continue in queue order.
