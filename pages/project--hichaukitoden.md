@@ -8,6 +8,7 @@ tags:
   - source-index
 links: []
 sources:
+  - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scenes/ritual.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/3.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/skills.json'
   - 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scene_overrides.json'
@@ -59,6 +60,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-28'
+    source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/scenes/ritual.json'
+    note: Documented the shared summoning ritual scene.
   - date: '2026-11-28'
     source: 'D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/maps/3.json'
     note: Reconciled the map and its authored encounters.
@@ -323,6 +327,10 @@ The map introduction says the Eternal Warden awaits on floor six. (`maps/7.json#
 
 - **Garden Without Wind.** White trees grow from black water, with paper leaves cut from St. Maria’s Summoner ledger. Most names have become roots, while Saban’s remains a leaf. On a later visit, the leaf bearing Saban’s name has grown a second stem. (`maps/7.json#/events/2/commands/0`)
 - **The Empty Bridle.** A traveler’s bridle hangs unsupported. Its bit is warm and its leather is worn to the shape of Saban’s head. There is no contract attached. A bell bears the words “WHAT ARRIVES TOGETHER MUST BE SEPARATED” and rings once when the player turns away on a later visit. (`maps/7.json#/events/3/commands/0`)
+
+## Summoning ritual
+
+The shared ritual scene checks both mana and banked experience when summoning. It also supports promotion and contains a sacrifice branch that refuses to take the last active creature. That branch describes the scene's capabilities. The newer reserve override disables sacrifice from the expedition roster while an inheritance-based replacement is designed. (`scenes/ritual.json#/scripts/confirmRitual`, `scene_overrides.json#/sceneReplacements/1/scripts/setupReservePopup`)
 
 ## Recruitment contracts
 
