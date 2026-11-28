@@ -88,3 +88,5 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - [eea4b75563] Subterranean Starfield. Is this your project or somebody else's?
 - [e3053c5a20] Mystic Bell Saga Drustan Geterix. Is this build yours?
 - [32b4d87123] RPG Architect. Which RPG Architect project is this and did you author its contents?
+- [fe62498eb3] 120 degrees. Did you add original game text to this Unite project?
+- [9cb2b084d5] SSSS. Did you add original game text to this Unite project?
