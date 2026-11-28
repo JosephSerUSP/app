@@ -42,3 +42,4 @@ data/*.sqlite-shm
 /app/*.log
 /app/localhostrun.txt
 /lore/cache/
+/media/
