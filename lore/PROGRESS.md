@@ -364,3 +364,5 @@
 - 2026-11-28. Resumed under Correction 3. Fresh scan found 610 sources, 88 pending, and zero additions, reopenings or missing sources. Appended triage evidence for all 55 new game rows while preserving past decisions. Classified Records in Blue - Ace, Resonate 0.9.1.1 and EMDE2 as own based on Jo's identification and local metadata. Next: classify the other 52 new game rows and 16 external folders before harvesting. The earlier completion report is superseded.
 
 - 2026-11-28. Verified and skipped Schala Battle System 2.0, the FPLE Ace base and Menus Demo using Game.ini and cached event text. Coverage checked all three before closing. Continue classifying the remaining new games and other-engine folders.
+
+- 2026-11-28. Verified and skipped Falcao Pearl ABS Liquid Espanol and U_Hud_Classic as script demonstrations. Ran coverage for both before closing. Continue triage.
