@@ -145,3 +145,4 @@
 - 2026-11-28. DynRPG v0.4.1 remains pending. Reviewed maps 63-70 and added five claims (111 total). Resume at map 71, then review database and common events.
 - 2026-11-28. Completed Provolone DynRPG v0.4.1 b804508ac1. The final batch checked maps 71-78, the common events and cast, bringing the ledger to 127 claims. Next: Provolone2k3 UnDyn (ede627e25d). Compare the two extracts before reusing claims.
 - 2026-11-28. Reconciled Provolone2k3 UnDyn (ede627e25d). All 4,118 extracted content lines matched the archived DynRPG extract, so the 127 claims now have independent UnDyn source locators. Next: queue.py next 5 --root games.
+- 2026-11-28. Reconciled Survival Rogue 4af9a12c08, including the elevator hall, Verissimo bookstore, surveillance room and air duct. Next: queue.py next 5 --root games.
