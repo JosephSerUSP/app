@@ -41,6 +41,9 @@ The citations below use the same file and event locators in both builds.
 
 ## Scenes in both builds
 
+In the mobile build, Nyau expects the party to be startled by a talking cat. She calls herself a seasoned battle-maiden and offers to explain combat. The mobile build also retains Jolene’s gift and the remark about Lucio’s expense (`Map007.json#ev5-p0`, `Map008.json#ev17-p0`).
+
+
 - **The seal**. The party arrives at the place where Evilgod was sealed, which one speaker knew only from fairy tales (`Map011.json#ev1-p0`).
 - **Jolene**. Jolene supports the party against cultists and gives them a device used to normalize unstable temple circuits. The party recalls what Lucio paid for one (`Map011.json#ev6-p0`).
 - **The town**. The Overburdened Man welcomes rare visitors and says few people remain, but they love their home (`Map011.json#ev25-p0`).

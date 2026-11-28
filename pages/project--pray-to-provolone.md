@@ -43,4 +43,7 @@ Pray to Provolone is an exploration-focused JRPG designed as a tool for both int
 
 ## Notes
 
+In the draft cast quotes, a speaker addressing Fiel offers an open invitation to hug and says the city makes them fall in love whenever they go out. A recurring Pub vendor line wonders why food has been tasting blander lately (`Map041.json#ev2-p0`, `Map062.json#ev2-p0`).
+
+
 There is currently no recorded external reception for this project.
