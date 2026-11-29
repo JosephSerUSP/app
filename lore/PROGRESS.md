@@ -556,3 +556,5 @@
 - 2026-11-29. Reconciled RTP Ocean from the loose-only Test Shop map, its parallax/collision pair and the archive comparison. Map002 is byte-identical to the template archive and is dismissed in the queue. Next: Mystic Bell Saga rework provenance, then build and use the engine readers.
 
 - 2026-11-29. Applied Mystic Bell Saga collaboration credit and linked the jam entry to Swap In The Middle With You. Deferred specific scene attribution pending provenance, listed all 16 coverage scenes in the queue note, and replaced the ownership question with a cited rework question. Next: SRPG95 and the other engine readers.
+
+- 2026-11-29. Added local GB Studio, Unity, SRPG95 and Yodel readers to extract_game.py via extract_other.py. Verified CRTV scene labels, Yodel loose and ZIP inventories, SRPG95 native binary headers and CP932 evidence, and exercised GB Studio dialogue and Unity field parsing. The required scan refreshed the two pending MEMORIA signatures. Next process GB Studio/Unity/SRPG95/Yodel extraction results and classify each row before the 28-game audit.

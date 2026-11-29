@@ -15,12 +15,14 @@ RPG Maker 2003/2000 (RPG_RT.ldb + Map*.lmu): binary LCF. Needs EasyRPG `lcf2xml`
 in the cache and their strings are dumped the same way. If not, the script exits 3
 and the queue row should be set `blocked --note "needs lcf2xml"`.
 VX Ace/VX/XP (.rvdata2/.rvdata/.rxdata, Ruby Marshal): read with lore/rmarshal.py (no dependencies).
-Other engines (Godot, Unity, GB Studio, RPG Architect, Wolf): exit 4; read their text assets by hand.
+Unity, GB Studio, SRPG95 and Yodel: read source text via extract_other.py.
+Other engines exit 4; read their text assets by hand.
 """
 import json, os, re, shutil, subprocess, sys
 from pathlib import Path
 
 from rmarshal import decode_text
+from extract_other import extract_other
 
 HERE = Path(__file__).resolve().parent
 CACHE = HERE / "cache" / "games"
@@ -212,7 +214,7 @@ def main(argv):
         extract_ruby(game, ".rvdata", out)
     elif (game / "Game.rxproj").exists() or (game / "Data" / "Actors.rxdata").exists():
         extract_ruby(game, ".rxdata", out)
-    else:
+    elif not extract_other(game, out):
         sys.exit(4)
     dest = Path(argv[1]) if len(argv) > 1 else CACHE / f"{game.name}.txt"
     dest.parent.mkdir(parents=True, exist_ok=True)
