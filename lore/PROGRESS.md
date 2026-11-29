@@ -712,3 +712,5 @@
 - 2026-11-29. Audited the M-Series Quest Giver, Victor and Yumeko against their project claims. Preserved the cited role and identity material and marked July interpretation and engine attribution unsourced where the claims do not corroborate them. Will is next, then remaining mixed locations, mechanics and projects.
 
 - 2026-11-29. Audited Will against the RPG Maker memo, Pray draft, script and GDD claims. Preserved the cited project roles, marked unverified July mechanics and metaphysics unsourced, and folded the evidence headings into the appearances. Next audit the mixed location pages, starting with the Graveyard of Monuments.
+
+- 2026-11-29. Audited the Graveyard of Monuments, the Forest and the Lily Palace against their project claims and moved the citations into project sections. Continue with the Ruins of Gargantua, the Sewers and the Shadow Realm.
