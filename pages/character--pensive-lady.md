@@ -23,6 +23,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Ruins of Provolone.txt#L2431-L2443'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T21:54:18.849Z'
     source: >-
       PROJECT - Ruins of Provolone (AI Reorganized).txt, PROJECT - Ruins of
@@ -33,14 +36,6 @@ changelog:
 createdAt: '2026-07-05T21:54:17.318Z'
 updatedAt: '2026-07-05T21:54:17.318Z'
 ---
-The Pensive Lady is a wandering soul encountered in the graveyard who observes the protagonist's shifting appearance. She maintains a solitary nature, insisting that her own journey—and the protagonist's—must be conducted alone.
+The Pensive Lady notices that the protagonist looks different and suggests a visit to the destination the script identifies as name slot 23. In another exchange she declines an offer, saying it must be a solitary journey. (`Raw/PROJECT - Ruins of Provolone.txt#L2635-L2641`.) (`Raw/PROJECT - Ruins of Provolone.txt#L2431-L2443`.)
 
-## Appearances
-
-### Ruins of Provolone
-
-In Ruins of Provolone, the Pensive Lady interacts with the protagonist by noting their physical transformations and offering guidance about the City That Sleeps. She suggests that the protagonist travel to a specific location, though she declines any offer to join them, maintaining that the journey must be solitary. Her visual sprite is identified in the engine scripts under the internal label 'NPC1'.
-
-## Personality
-
-She speaks with a somber tone and possesses a contemplative, reserved worldview, emphasizing the necessity of solitude in her travels.
+She also insists the protagonist must travel alone (unsourced).
