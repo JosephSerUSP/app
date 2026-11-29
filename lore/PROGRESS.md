@@ -498,3 +498,5 @@
 - 2026-11-29. Reopened Rubi and Rubi Type-S per Jo's ownership decision. Queue-ID extracts are ready for a native before/after comparison.
 
 - 2026-11-29. Harvested the early Records in Blue prototype and Jo’s spiritual Final Fantasy 1 retelling, including their map text, design and retained presentation.
+
+- 2026-11-29. Reconciled Jo’s Donjon Fantastic and Full Frontal SaGa, including the Forzena route, cave scenes and Guild City setup.

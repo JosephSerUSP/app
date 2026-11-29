@@ -33,7 +33,7 @@ The question is where that cancelled plan lives.
 - [ ] **Correction to the test rule: a stock cast is not evidence.** Jo's games often bypass the default cast with common events and evented systems. A project is a test only when the **full** extract (maps, common events and troops) has no authored text *and* no custom evented systems. Read the whole extract, not a sample. Example: triage called Crawling Quest "only a lock prompt", but its Intro map has a class-selection opening ("You have selected the brave knight! … go forth and save our princess!").
 - [x] **FINAL FANTASY 1** (97dae4032d): a custom spiritual retelling of FF1 with fully original graphics and setting. **Jo's own work**: harvest it.
 - [x] **ProjectTABUA** (907e5430f6), **RM2k3MVFF** (c3e2fb3030): Jo's own text. EVILGOD is RPG Maker canon (a nod), and "Mystic Town Mysidia" is a nod too. Harvest.
-- [ ] **Full Frontal SaGa / RPG Maker Mystic Quest** (256ee7ec40): fully original Jo project; the name is a cheeky nod, and it is *not* a fan game. Harvest.
+- [x] **Full Frontal SaGa / RPG Maker Mystic Quest** (256ee7ec40): fully original Jo project; the name is a cheeky nod, and it is *not* a fan game. Harvest.
 - [ ] **SaGa1** (2724f63824): Jo leans yes (reinterpreted that game several times). Harvest the authored layer, marked "reinterpretation".
 - [ ] **MV3D-master** (b0cc391d2f): a Jo Breath of Fire fan game. Harvest as a fan game.
 - [ ] **Parasite Ribbon Turn Based Game** (35145f2863): both a fan project and a mechanics test. Harvest briefly, and log it on the testbeds page.
@@ -41,7 +41,7 @@ The question is where that cancelled plan lives.
 - [x] **Apocalyptica** (c15883ca5a) + **Gaypocaliptica** (cd21201bcd): one project. Harvest Apocalyptica, and diff Gaypocaliptica as a branch of the same project.
 - [ ] **Mystic Sunrise** (7edb0520dd): **Ocean's work**, which Jo worked on; not related to Forgotten Sunrise. Treat it like Rubi: a collaboration, credit Ocean, attribute only Jo's identifiable changes.
 - [x] **Dungeon Quest** (77fcfdee99): **the third-party RM2k game that Crawling Quest reimagines** (Jo, 2026-11-28). Skip it as third-party. Record it as Crawling Quest's source (a `work` page if a title or credit is found in it), and link Crawling Quest INSPIRED_BY it.
-- [ ] **Donjon Fantastic 1.0** (1ecc1de36b): **Jo's own work** (confirmed). Unblock and harvest.
+- [x] **Donjon Fantastic 1.0** (1ecc1de36b): **Jo's own work** (confirmed). Unblock and harvest.
 - [ ] **Project1 (LV4)** (5991b17da3): Jo's own; possibly an early iteration of Antiqua 2003. Harvest, linked to Antiqua.
 - [ ] **Antiqua2003** (dc274c2099): a full game, not a system test. Harvest fully.
 - [x] **GBCGB** (92a41563b6): a test of GBC presentation on 2k3 that didn't go far. Testbeds page.
