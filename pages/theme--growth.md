@@ -20,6 +20,9 @@ canonicity: own-work
 role: null
 subtype: central-theme
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Resonate.txt#L89-L91'
+    note: Checked July thematic prose against the original notes.
   - date: '2026-07-05T21:53:57.261Z'
     source: PROJECT - Resonate.txt
     note: >-
@@ -28,10 +31,6 @@ changelog:
 createdAt: '2026-07-05T21:53:55.906Z'
 updatedAt: '2026-07-05T21:53:55.906Z'
 ---
-# Growth
+Jo’s Resonate notes connect the IGMC 2015 theme of Growth to raising the Tree and to three children learning to cope with fear of trust, emotional instability and fear of loneliness. The opening and ending frame another person’s transition from adolescence to adulthood and life without parents. (`Raw/PROJECT - Resonate.txt#L89-L91`.)
 
-In the game *Resonate*, Growth serves as a central thematic throughline, functioning as a narrative metaphor for the struggle to outgrow self-destructive personality patterns and the necessity of seeking support when facing adversity. This theme is explored through the central mechanic of raising a mystical tree, the personal development of the three protagonists as they overcome their psychological flaws, and the broader narrative context of the intro and outro characters transitioning into adulthood.
-
-## Notes
-
-The game frames the process of maturing not as a solitary achievement, but as an ongoing journey requiring both internal resolve and external community support.
+Growth requires external community support (unsourced).

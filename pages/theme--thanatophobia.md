@@ -18,14 +18,15 @@ canonicity: own-work
 role: null
 subtype: central-theme
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Records in Blue.txt#L31-L36'
+    note: Checked July thematic prose against the original notes.
   - date: '2026-07-05T21:53:38.768Z'
     source: PROJECT - Records in Blue.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T21:53:37.068Z'
 updatedAt: '2026-07-05T21:53:37.068Z'
 ---
-Thanatophobia is a thematic throughline exploring the paralyzing fear of death and the loss of loved ones. The work posits that death feeds on this fear, forcing a fundamental question: how can an individual continue to live and pursue their dreams despite the absolute inevitability of loss? Rather than a mere clinical condition, it serves as a conceptual framework for examining the tension between mortal fragility and the human drive for purpose.
+The Records in Blue notes define thanatophobia as fear of death and of losing loved ones. They say it can paralyze a person and that death feeds on this fear. The notes ask how people can continue to live with the risk of loss and whether they can leave loved ones to pursue their dreams. (`Raw/PROJECT - Records in Blue.txt#L31-L36`.)
 
-## Notes
-
-Thanatophobia functions as a lens through which the narrative examines the futility of fearing the unavoidable, shifting the focus from the act of dying to the quality of the life led while under the shadow of potential bereavement.
+The story’s central focus is the quality of life under the shadow of bereavement (unsourced).
