@@ -458,3 +458,5 @@
 - 2026-11-28. Harvested the shared ship, route and repair story in The RTP Legend and its PIXEL copy. The BACK TO RTP version has identical event text and is next.
 
 - 2026-11-28. Cited the matching BACK TO RTP dialogue and harvested the Etrian Abyssey opening and adapted profiles.
+
+- 2026-11-29. Applied Jo's newly recorded ownership decisions to the queue. Six Craze documents were skipped as third-party. Confirmed and tentative game ownership rows moved to pending for source-specific handling. Other owner decisions still need application.
