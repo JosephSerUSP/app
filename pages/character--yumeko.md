@@ -30,16 +30,8 @@ changelog:
 createdAt: '2026-07-05T22:05:09.859Z'
 updatedAt: '2026-07-05T22:05:09.859Z'
 ---
-Yumeko is the first incarnation of Rose's soul and a precursor to the protagonist lineage. She serves as a thematic representation of femininity that the creator explored and subsequently rejected in favor of the hardened character development seen in Rose.
+## Project ROSE
 
-## Appearances
+Yumeko is described as the earliest incarnation of Rose’s soul. [Provolone chronology 1, ¶4013](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=4013-4476) [Provolone chronology 2, ¶4617](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=4617-5080)
 
-### Project ROSE
-In Project ROSE, Yumeko occupies the role of a sacrifice. She is described as being more conventionally 'womanly' than Rose, though this is presented in a compromised way to highlight the creator's exploration of gender roles.
-
-## Design Notes
-Her character serves as the initial phase of femininity that the creator eventually moved away from, contrasting significantly with the subsequent hardening of Rose's character.
-
-## Provolone chronology evidence
-
-- **Project ROSE**. Yumeko is described as the earliest incarnation of Rose’s soul. [Provolone chronology 1, ¶4013](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=4013-4476) [Provolone chronology 2, ¶4617](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=4617-5080)
+The July entry casts Yumeko as a sacrifice and interprets her as a more conventional, compromised version of femininity, preceding the harder character of Rose (unsourced).
