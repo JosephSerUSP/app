@@ -488,3 +488,5 @@
 - 2026-11-29. Reconciled Royal Thief Pratima and the cached Mana’s Story outline as Jo’s EasyRPG RTP collaboration.
 
 - 2026-11-29. Extended lint for Jo's collaboration classification. The SQLite index preserves it. The viewer's existing fallback badge still needs a collaboration label; app presentation is outside this lore pass.
+
+- 2026-11-29. Compared the full Apocalyptica and Gaypocaliptica dumps and reconciled both copies into one project entry.
