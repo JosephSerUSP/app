@@ -514,3 +514,5 @@
 - 2026-11-29. Reconciled MZ3D 1.0’s original Alyssa story and cast comments and Hikari’s added maps and Crawler Dungeon route.
 
 - 2026-11-29. Reconciled Dungeon Explore’s likely authored cast and dungeon interactions and RPG Maker Gacha’s roster and map structure.
+
+- 2026-11-29. Recorded Mothersea’s retained one-map state and reconciled the original craze 2025 actor notes.
