@@ -42,6 +42,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-131'
+    note: Verified July descriptions and integrated project citations.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
     note: Reconciled Provolone chronology evidence.
@@ -67,31 +70,8 @@ changelog:
 createdAt: '2026-07-05T21:52:36.898Z'
 updatedAt: '2026-07-05T22:05:32.372Z'
 ---
-# Monche
+## Resonate
 
-Monche is a demi-human character typically depicted as a humanoid rabbit or, in some instances, a strange half-dog creature. Standing at approximately 145cm tall, he is defined by a kind and loving nature, tempered by significant insecurity and a persistent desire to please others. Within the creator's 'soul-as-world' cosmology, he is often used to explore themes of personal growth, the struggle for independence, and the transition into adulthood.
+Monche is a demi-human, tank-oriented party member who represents fear of loneliness. The final dungeon’s entrance forces Monche to enter alone. Monche defeats its enemy without the party, gaining confidence in acting independently. (`Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-131`.) [Chronology 1, ¶21433](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=21433-21716) [v0.31 bible 2026-06-30, ¶21939](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=21939-22222) [v0.31 bible 2026-06-29, ¶27236](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=27236-27519) [Chronology 2, ¶21478](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=21478-21761) [Provolone chronology 2, ¶27517](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=27517-27800) [Provolone chronology 1, ¶25511](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=25511-25794)
 
-## Appearances
-
-### Pray to Provolone / Provolone 3 -Pray to Heart-
-In these projects, Monche's story explores the difficulty of developing independence and transitioning into adulthood. His character arc focuses on overcoming people-pleasing tendencies and learning self-reliance.
-
-### Resonate ~Call Out My Angel~
-Monche is one of three children in Resonate who represent facets of a single, fragmented interior. As the embodiment of the 'Fear of Loneliness,' he participates in the drama of an interior in conflict alongside other manifest facets like Bell and Agni. During the final segment of the project, he is forced to explore a dungeon alone due to his small physical size, leading to a confrontation that helps him build self-confidence and arrive at self-sufficiency.
-
-## Personality
-Monche is characterized by a kind and loving nature, tempered by significant insecurity and a strong desire for approval from those around him. He struggles with a tendency to prioritize pleasing others over his own needs, a core conflict he works to overcome throughout his narrative arcs.
-
-## Abilities & Mechanics
-In Resonate, Monche functions as a tank-oriented character. His gameplay involves navigating dungeon challenges that emphasize his growth toward self-sufficiency.
-
-## Notes
-There are conflicting accounts of Monche's species, with source materials describing him alternatively as a humanoid rabbit and a strange half-dog creature. Like Agni, his true nature and origins outside of his role as an interior facet remain unexplored in most projects.
-
-## Per-project canon
-
-### Chronology evidence
-
-**Resonate**
-
-[Chronology 1, ¶21433](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=21433-21716) [v0.31 bible 2026-06-30, ¶21939](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=21939-22222) [v0.31 bible 2026-06-29, ¶27236](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=27236-27519) [Chronology 2, ¶21478](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=21478-21761) [Provolone chronology 2, ¶27517](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=27517-27800) [Provolone chronology 1, ¶25511](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=25511-25794)
+The Pray to Provolone draft describes Monche as a humanoid rabbit about 145 cm tall, kind and caring but insecure about acting alone (`Raw/PROJECT - Pray to Provolone.txt#L128-L129`). A review preserved with Resonate instead calls Monche half-dog (`Raw/PROJECT - Resonate.txt#L293`).
