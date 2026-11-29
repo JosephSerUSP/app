@@ -61,6 +61,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: G:/Meu Drive/SeraphCircle - RPG Maker/Ace/_Dormant/Resonate 0.9.1.1/Resonate 0.9.1.1
+    note: Reconciled the Ace version, including its hospital ending.
   - date: '2026-11-27'
     source: https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0
     note: Reconciled Provolone chronology evidence.
@@ -108,6 +111,14 @@ The announcement describes finding spell cards to customize battle behavior (lin
 The story follows Bell, Agni, and Monche, who represent fragmented facets of a single conflicted interior rather than independent individuals. By navigating a dreamlike world to recover lost memories, the trio confronts psychological barriers such as impulsivity, paranoia, and dependency. This structure functions as a puzzle, requiring the player to reconcile the introductory sequence with dungeon challenges to understand the characters' true nature. The game explores the creator’s psyche through deliberate, non-linear authorship.
 
 The announcement opens with three children waking in a forest and hearing a warm voice ask them to raise a sprout. It describes the story as told through ambience and short skits (lines 3 and 13).
+
+### The sapling and the return home
+
+In the Ace build, a fairy tells an amnesiac girl to nurture a sapling so she can go home. Two travelers find her in the forest and take her to Anne, who cared for them when they woke without memories. Anne offers supplies for Quartz, and the group uses stones as portals to search for Miracle Water. As they tend the sapling, it grows into a tree. All three fall asleep beside it (`Data/Map001.rvdata2#ev6`, `Map003#ev3`, `Map004#ev2,ev1`, `Map008#ev1`).
+
+The kingdom mocks people without magic, and the group argues over how to respond. The others rescue Agni when he runs off. Voices in the ruins sow distrust, and Bell considers leaving before accepting the others’ help. Monche is the only one who can pass through a narrow opening. Alone, Monche rejects a threatening voice, survives and finds Miracle Water. The others wait and welcome Monche back (`Map011#ev9`, `Map026#ev1–2`, `Map035–039`, `Map047#ev1`).
+
+In the intro, an overworked young adult misses her mother and grandmother and cries about being alone. In the outro, she wakes in hospital after fainting in her apartment. Her mother tells her to stop worrying about growing up, to love herself, and to get the rest she needs (`Map009#ev4`, `Map048#ev1`).
 
 ## Reception
 
