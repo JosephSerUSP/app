@@ -31,7 +31,7 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~[5961f95552] Vagrant Crawler 01. Is this your game or a downloaded project?~~
 - ~~[783cd74c47] Owl's Nest. Did you write or adapt any of this demo?~~
 - ~~[eea4b75563] Subterranean Starfield. Is this your project or somebody else's?~~
-- [e3053c5a20] Mystic Bell Saga Drustan Geterix. Is this build yours?
+- ~~[e3053c5a20] Mystic Bell Saga Drustan Geterix. Is this build yours?~~
 - ~~[32b4d87123] RPG Architect. Which RPG Architect project is this and did you author its contents?~~
 - [fe62498eb3] 120 degrees. Did you add original game text to this Unite project?
 - [9cb2b084d5] SSSS. Did you add original game text to this Unite project?
@@ -105,3 +105,4 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~**Heat Gate** (6602dadf70): Did you write or adopt any part of the Aethel and Furnace Town outline?~~ Answered 2026-11-28: see jo-answers.md
 
 - ~~Batch of 30 questions~~ Answered 2026-11-29: see `lore/jo-answers.md` ("Answers 2026-11-29"). Still open: XP Project1, plus anything the per-engine readers can't settle.
+- [e3053c5a20] `G:/Meu Drive/SeraphCircle - RPG Maker/Ace/_Dormant/mystic bell saga drustan geterix/README.rtf` (lines 214, 221) says “SYF Party Swap Fix” and “Crafting Customize Section”. The surviving build has no pre-rework baseline in the folder. Which changes were Jo’s rework?

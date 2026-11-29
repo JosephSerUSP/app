@@ -7,7 +7,9 @@ projects:
 - Swap In The Middle With You
 tags:
 - rpg-maker-vx-ace
-links: []
+links:
+- target: "Mystic Bell Saga: Drustan Geterix"
+  relation: includes jam entry
 sources:
 - G:/Meu Drive/SeraphCircle - RPG Maker/Ace/Swap In The Middle With You/Luna Engine Base
 - lore/jo-answers.md
@@ -30,3 +32,7 @@ Jo confirmed ownership of this RPG Maker VX Ace jam build. (lore/jo-answers.md, 
 - The character Jo draws is a bard and cleric who could tank. Rayane draws a Red Mage who heals and favors lightning. Victor sketches a Time Mage using cards. (`G:/Meu Drive/SeraphCircle - RPG Maker/Ace/Swap In The Middle With You/Luna Engine Base/Data/Map003.rvdata2#ev1`)
 - The world map describes Saint Joanne as Efrein's commercial capital, where a diverse population shares streets despite sharp inequality. (`G:/Meu Drive/SeraphCircle - RPG Maker/Ace/Swap In The Middle With You/Luna Engine Base/Data/Map005.rvdata2#ev23`)
 - Multiple world-map events describe the Summerhouse as small, riverside and apparently abandoned. (`G:/Meu Drive/SeraphCircle - RPG Maker/Ace/Swap In The Middle With You/Luna Engine Base/Data/Map005.rvdata2#ev1`)
+
+## Related jam entry
+
+Jo reworked another entrant’s Mystic Bell Saga: Drustan Geterix (lore/jo-answers.md, 2026-11-29).
