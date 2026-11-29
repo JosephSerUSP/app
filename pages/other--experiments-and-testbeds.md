@@ -17,6 +17,9 @@ canonicity: own-work
 changelog:
 - date: '2026-11-29'
   source: lore/jo-answers.md
+  note: Added three owner-identified engine tests.
+- date: '2026-11-29'
+  source: lore/jo-answers.md
   note: Started a log of experiments and testbeds Jo identified.
 - date: '2026-11-29'
   source: G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/HallwaySim
@@ -143,3 +146,9 @@ This log records what each prototype or fixture was used to try.
 - **MyProject** (Unreal Engine, `874c6fa088`). Content uses the stock ThirdPersonBP, Mannequin, Geometry and StarterContent folders, including ThirdPersonExampleMap.
 - **MyProject2** (Unreal Engine, `a49549c1b9`). Content is the ThirdPersonCPP template with Mannequin, Geometry and StarterContent folders.
 - **WRPGE English 2.24Z Full Package** (WOLF RPG Editor, `66c999dcfb`). Packaged WOLF RPG Editor sample, identified in its included manual.
+
+## Owner-identified engine tests
+
+- **RPG Architect** (32b4d87123). Jo identified this as an engine test on 2026-11-29 (lore/jo-answers.md). Project marker: `G:/Meu Drive/SeraphCircle - RPG Maker/RPGArchitect/RPG.project`.
+- **Pixel Game Maker MV Project1** (4e4410a97a). Jo identified this as an engine test on 2026-11-29 (lore/jo-answers.md). Project marker: `G:/Meu Drive/SeraphCircle - RPG Maker/PGMMV/_Dormant/Project1/Game.pgmproject`.
+- **RPG Paper Maker Goggogg** (28ef25cd4e). Jo identified this as an packaged engine test on 2026-11-29 (lore/jo-answers.md). Project marker: `G:/Meu Drive/SeraphCircle - RPG Maker/RPGPaperMaker/Goggogg/game.rpm`.

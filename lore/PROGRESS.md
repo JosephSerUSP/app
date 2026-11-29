@@ -548,3 +548,5 @@
 - 2026-11-29. Reconciled RTP First Person RPG with RTP/FPLE credit and identified Solais as the tavern's place name. Reconciled the Swap In The Middle With You opening and world-map text. Both pass coverage. Next are RTP Ocean, Mystic Bell Saga, Vagrant Crawler and the engine-test answers, followed by the local engine readers, reopened games and July pages.
 
 - 2026-11-29. Reconciled Vagrant Crawler 01 from the village and Ruins of Nagille events, with zero coverage gaps. Next: check RTP Ocean assets and Mystic Bell Saga rework provenance before closing either answer.
+
+- 2026-11-29. Applied Jo’s RPG Architect, PGMMV Project1 and RPG Paper Maker Goggogg answers to Experiments and testbeds and cleared the three questions. The RPG Maker coverage tool cannot inspect these engines; the test classifications come from Jo and the verified project markers.
