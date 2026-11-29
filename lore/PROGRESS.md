@@ -464,3 +464,5 @@
 - 2026-11-29. Applied Jo's Provolone ending and Var23 decisions. The Ruins ending and the original game's unreachable draft are scoped to their own projects.
 
 - 2026-11-29. Applied the separate Maria identities and recorded the undecided project status of Knife and Prince Ghoulash with a PSX appearance citation.
+
+- 2026-11-29. Created the separate FRONTIER Gabriel and linked the scholar citations to it. The possible connection to Gabrie remains unanswered.

@@ -98,7 +98,7 @@ The Caela are O’Neill cylinder ships presented as ordinary overworld maps. Pha
 
 **FRONTIER: Mugen O Kieru Toki Uta**
 
-The chronology describes a veteran scholar called Gabriel, a friend of Eir and his unspoken crush. [Chronology 1, ¶77106](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=77106-77198) [v0.31 bible 2026-06-30, ¶77436](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=77436-77528) [Chronology 2, ¶77138](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=77138-77230) [Provolone chronology 2, ¶87344](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=87344-87436) [Provolone chronology 1, ¶81237](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=81237-81329)
+The chronology describes a veteran scholar called [[Gabriel (FRONTIER)|Gabriel]], a friend of Eir and his unspoken crush. [Chronology 1, ¶77106](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=77106-77198) [v0.31 bible 2026-06-30, ¶77436](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=77436-77528) [Chronology 2, ¶77138](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=77138-77230) [Provolone chronology 2, ¶87344](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=87344-87436) [Provolone chronology 1, ¶81237](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=81237-81329)
 
 ## v0.31 project bible evidence
 
@@ -140,7 +140,7 @@ The chronology describes a veteran scholar called Gabriel, a friend of Eir and h
 
 - **Phau.** The draft casts Phau as a 21-year-old Esper who welcomes a break from ordinary life after crashing on an uncharted planet (2.Characters.txt, line 3).
 - **The Marion.** The character notes say Phau was fleeing an unknown pursuer in a ship that was not hers (2.Characters.txt, line 7).
-- **Eir.** Eir is a 25-year-old scholar interested in prophecies about humanity’s end. He becomes lovesick around Gabriel, a veteran scholar and friend (2.Characters.txt, line 17).
+- **Eir.** Eir is a 25-year-old scholar interested in prophecies about humanity’s end. He becomes lovesick around [[Gabriel (FRONTIER)|Gabriel]], a veteran scholar and friend (2.Characters.txt, line 17).
 - **Neeno.** Neeno is a 19-year-old heiress from Brasail who cannot avoid becoming the Maiden despite her family’s position (2.Characters.txt, line 24).
 - **Maiden’s call.** Neeno’s parents try to shield her from the role, but the current Maiden can reach her telepathically (2.Characters.txt, line 26).
 - **Maiden’s selection.** In the draft, the Planet chooses the Maiden as its vessel. Brasail believes the choice comes from a ritual or elders, who actually cannot intervene (2.Characters.txt, line 28).
