@@ -610,3 +610,5 @@
 - 2026-11-29. Reconciled the MZ3D perspective/collision prototype and metroidvania-25d traversal and Warden events. No original reopened audit rows remain pending. Next: sentence-level July citation audit and other pending sources, including MEMORIA.
 
 - 2026-11-29. Began the July sentence audit with Ambrosia and Santos Ferry. Checked the original Provolone text and claims. Marked the unsupported interpretation about Ambrosia as unsourced and corrected Santos Ferry to the sale of a ticket, not the ferry. A first-pass heuristic found 92 July-only pages with no inline link or source marker before this batch; include partially sourced July pages in the broader review. Next candidate: Pau, after checking the chronology source and the Project Underground claim.
+
+- 2026-11-29. Audited July pages Pau and Anna against the original local chronology DOCX and checked the related game/claims evidence. Pau’s description and residence and Anna’s Forest shop now have exact paragraph citations. Continue the July candidate list.
