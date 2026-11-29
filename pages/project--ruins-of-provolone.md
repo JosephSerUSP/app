@@ -106,39 +106,23 @@ updatedAt: '2026-11-28'
 ---
 # Ruins of Provolone
 
-Ruins of Provolone is a walking sim-adjacent JRPG released in 2023, functioning as a project that explores the creator's personal grief. Originally conceived as an incomplete demo for the 'Boulevard of Broken 2k3 Dreams' event, the game utilizes a soul-bound cosmology where the world and its inhabitants share a single, collective existence. As part of the Provolone series, it acts as a vessel for processing the loss of family members and pets, bridging the gap between surrealist narrative and raw, personal history.
-
-## Gameplay and Mechanics
-Built in RPG Maker 2003, the game features 3D-rendered environments alongside expressive, painterly portraits. Players navigate the world using a specialized engine script designed for dynamic dialogue, intricate state-tracking, and advanced sprite swapping. The experience is primarily focused on environmental interaction rather than traditional narrative consequences, with breathing mechanics and dialogue choices influencing world states and character relationships. Development stalled after the loss of the game’s maps.
-
-## Narrative and Themes
-The game centers on the protagonist—a vessel suffering from sensory overload and amnesia—navigating a series of psychic ruins. The narrative, set to the tone of David Bowie’s 'Warszawa', follows the protagonist as they wake in a house under the care of Seraphine, a recurring figure who serves as a metaphysical anchor. Through encounters with entities like the Pensive Lady and the 'Burdened Woman', the game explores themes of world destruction, shifting identity, and the heavy burden of interpersonal trauma. By manifesting personal loss into spectral geography, the game forces the player to cross thresholds between reality and the uncanny.
-
-## Reception
-Reception to the project has been polarized. While some players have found the project substantively thin or boring, others—including the creator's own professor—have reported a profound, enduring emotional connection to the game’s representations of monuments and memory.
-
-## Notes
-The project remains an intentionally incomplete, stalled endeavor. It serves as a container for the creator's cosmological concepts and is deeply linked to the real-life experiences of the author, with the creator appearing in two roles: the Vessel and Seraphine.
-
-## Per-project canon
-
-Lisa completes the four-act ending by destroying the world. She uses soul magic to break the thread binding it, releasing its matter and souls. Jo confirmed this as the complete ending of Ruins of Provolone on 2026-11-28 (Strangely You chronology §2.2).
-
-## Chronology evidence
-
 The chronology understands the ruins as an expression of grief and trauma, independent of Lisa’s spell in Provolone. The project was made for the 2023 Boulevard of Broken 2k3 Dreams event. [Chronology 1, ¶35095](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=35095-35561) [v0.31 bible 2026-06-30, ¶35528](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=35528-35994) [v0.31 bible 2026-06-29, ¶40825](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=40825-41291) [June 28 bible v0.15, ¶19060](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=19060-19526) [Chronology 2, ¶35127](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=35127-35593) [Provolone chronology 2, ¶44592](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=44592-45058) [Provolone chronology 1, ¶39195](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=39195-39661) [Chronology 1, ¶45108](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=45108-45622) [v0.31 bible 2026-06-30, ¶45541](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=45541-46055) [v0.31 bible 2026-06-29, ¶50733](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=50733-51247) [Chronology 2, ¶45140](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=45140-45654) [Provolone chronology 2, ¶54605](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=54605-55119) [Provolone chronology 1, ¶49208](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=49208-49722)
+
+## Story and setting
 
 In the opening guest-room scene, Seraphine guides the distressed Vessel to breathe with her. [Chronology 1, ¶37955](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=37955-38141) [v0.31 bible 2026-06-30, ¶38388](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=38388-38574) [v0.31 bible 2026-06-29, ¶43685](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=43685-43871) [June 28 bible v0.15, ¶21597](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=21597-21783) [Chronology 2, ¶37987](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=37987-38173) [Provolone chronology 2, ¶47452](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=47452-47638) [Provolone chronology 1, ¶42055](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=42055-42241)
 
-## GDD evidence
+The Seraphine’s House node offers Enter, About and Leave options. [Provolone chronology 2, ¶59267](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=59267-59331)
 
-### Ruins of Provolone
+## Ending and design history
 
-- The GDD rejects a causal connection between Lisa’s incantation and the ruins in the sequel. [GDD 2026-07-05, ¶36541](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=36541-36902) [v0.31 bible 2026-06-30, ¶106325](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=106325-106686) [v0.31 bible 2026-06-29, ¶72075](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=72075-72436) [June 28 bible v0.15, ¶41774](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=41774-42135) [GDD 2026-06-30, ¶36573](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=36573-36934)
+Lisa completes the four-act ending by destroying the world. She uses soul magic to break the thread binding it, releasing its matter and souls. Jo confirmed this as the complete ending of Ruins of Provolone on 2026-11-28 (Strangely You chronology §2.2).
 
-## Provolone chronology evidence
+The earlier GDD gives a different account of the cause of the ruins. The GDD rejects a causal connection between Lisa’s incantation and the ruins in the sequel. [GDD 2026-07-05, ¶36541](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=36541-36902) [v0.31 bible 2026-06-30, ¶106325](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=106325-106686) [v0.31 bible 2026-06-29, ¶72075](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=72075-72436) [June 28 bible v0.15, ¶41774](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=41774-42135) [GDD 2026-06-30, ¶36573](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=36573-36934)
 
-- **Ruins of Provolone**. The Seraphine’s House node offers Enter, About and Leave options. [Provolone chronology 2, ¶59267](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=59267-59331)
+## July descriptions
+
+The July entry attributes the stalled development to lost maps, describes painted portraits and rendered backgrounds, and identifies David Bowie’s ‘Warszawa’ as tonal inspiration (unsourced). It reports a range of player reactions, including a lasting response from Jo’s professor (unsourced).
 
 ## Surviving builds
 

@@ -726,3 +726,5 @@
 - 2026-11-29. Audited Provolone and Records in White against the chronology and native build material. Corrected the Provolone protagonist in the summary, moved the alternate ending into development history, and restored the missing Records in White chronology statement from its claim. Continue with Resonate and Resonate 2.
 
 - 2026-11-29. Audited Resonate and Resonate 2 using Jo’s jam announcement, Ace event locators and existing chronology citations. Placed the version, mechanics, plot and design influences with their sources. Continue with Ruins of Provolone and Strangely You.
+
+- 2026-11-29. Audited the Ruins of Provolone July summary against the project chronology and Jo’s 2026-11-28 ending answer. Retained the surviving-build event locators and put the earlier GDD account with design history. Continue with Strangely You, Timeless City and the remaining theme pages.
