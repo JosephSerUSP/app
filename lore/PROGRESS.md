@@ -582,3 +582,5 @@
 - 2026-11-29. Audited both dormant RM2K Project1 folders (298aa01bab and be7e1d7dae) against complete extracts, converted native map/database commands and the five required graphics folders. Confirmed empty seeds and updated their testbed notes. Continue the remaining reopened rows.
 
 - 2026-11-29. Reopened audit confirmed CHTW and Project1 (LV1) are empty seeds after complete event/database and five-folder art checks. Half Gate has Town1 dialogue, menu events and custom graphics. My Lovely Diary has no dialogue but its native Map0001 contains command 12330; inspect that command’s payload before deciding the row.
+
+- 2026-11-29. Reconciled Half Gate from the Town1 events, init menu and non-RTP art. My Lovely Diary’s native command 12330 has the string “start” and arguments 5 5; identify that command and its context before disposition.
