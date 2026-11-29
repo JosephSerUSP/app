@@ -91,7 +91,7 @@ For each reconciled own game, the files in `Title/` (2k3), `img/titles1/` (MZ/MV
 ## Status
 | Phase | Kind | Owner | State |
 |---|---|---|---|
-| 0 Serving and checks | build | strong model | not started |
+| 0 Serving and checks | build | strong model | **done 2026-11-28**: `lore/media.py`, `app/src/app/api/media/[id]/route.ts`, Seraphine seed row. The route was tested: 200 for a manifest id, 404 for unknown, malformed and outside-root ids. The Gallery hadn't yet been seen rendered in the page view. |
 | 1 Catalog art | run | Haiku | waiting on 0 |
 | 2 Map renderer | build | strong model | not started |
 | 3 Render locations | run | Haiku | waiting on 2 |

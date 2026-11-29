@@ -113,8 +113,8 @@ sources:
 - https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk
 - https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
 - https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM
-- 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
-- 'https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8'
+- https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
+- https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8
 - PROJECT - Pray to Provolone.txt
 - PROJECT - Provolone (AI Reorganized).txt
 - PROJECT - Provolone 3 -Pray to Heart-.txt
@@ -128,7 +128,7 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
-- date: "2026-11-27"
+- date: '2026-11-27'
   source: V:/Projects/testbeds/scenarios/provolone-ninth-intermission/data/Actors.json
   note: Added the Ninth Intermission profile and role.
 - date: '2026-11-27'
@@ -144,7 +144,7 @@ changelog:
   source: https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY
   note: Reconciled the two Strangely You GDD versions.
 - date: '2026-11-27'
-  source: 'https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U'
+  source: https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U
   note: Reconciled project-scoped chronology evidence.
 - date: '2026-07-05T21:52:46.639Z'
   source: PROJECT - Pray to Provolone.txt, PROJECT - Provolone (AI Reorganized).txt, PROJECT - Provolone
@@ -159,8 +159,11 @@ changelog:
 - date: '2026-11-27T10:56:57.487Z'
   source: Jo decision 2026-11-27 (audit Q2)
   note: 'Self-insert persona of Jo: linked FACET_OF JosephSeraph.'
+- date: '2026-11-28T22:20:02.582Z'
+  source: lore/media.jsonl
+  note: Added Gallery with the first catalog-linked image (Phase 0 of the image brief).
 createdAt: '2026-07-05T21:52:45.198Z'
-updatedAt: '2026-11-27T10:56:57.487Z'
+updatedAt: '2026-11-28T22:20:02.582Z'
 ---
 Seraphine, often referred to as 'Sephine,' is an undying entity and a recurring figure in the creator's work, serving as a metaphysical anchor for the reality of her world. As a gender-reaffirmed self-insert of the creator, she is considered a sacred archetype of the self, with her existence often tied directly to the author's own physical and creative presence.
 
@@ -226,3 +229,8 @@ Seraphine retreats toward the planet’s core and prays her form into Fiel. [Chr
 ## Provolone chronology evidence
 
 - **Provolone**. Seraphine’s design draws on an RPG Maker stock character whose own design the chronology links to Rinoa Heartilly. [Provolone chronology 1, ¶12051](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=12051-12199) [Provolone chronology 2, ¶11790](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=11790-11938)
+
+## Gallery
+
+![Seraphine casting, RM2k3 battle animation sheet (Provolone)](/api/media/7653f6fdcb)
+*source: Provolone2k3 UnDyn/Battle/Seraphine.png (catalog link g2-b1)*
