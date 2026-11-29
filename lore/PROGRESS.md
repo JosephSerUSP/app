@@ -666,3 +666,5 @@
 - 2026-11-29. Audited July Pensive Lady, the Labyrinth, Queen Machina and Pocane. Cited native dialogue, the gameplay walkthrough and the original Pray to Provolone draft. Continue the remaining July pages, starting with Guarujá.
 
 - 2026-11-29. Audited July Guarujá against the original Provolone ferry and castle events. Cited the travel directions, strong monsters, witch rumor and mournful castle wording. Marked final confrontation as unsourced. Continue remaining July entries.
+
+- 2026-11-29. Audited July Coppins Dwellings, Stone Monument and Spell Card System against local drafts and review text. Cited the exact construction, monument dialogue and equipment details. Continue with the Maiden’s Transformation and both Protagonist pages.

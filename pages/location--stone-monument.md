@@ -19,22 +19,15 @@ canonicity: own-work
 role: null
 subtype: landmark
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Ruins of Provolone.txt#L1321-L1333'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T21:54:23.454Z'
     source: PROJECT - Ruins of Provolone.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T21:54:21.775Z'
 updatedAt: '2026-07-05T21:54:21.775Z'
 ---
-Stone Monuments are a collection of stone structures and statues scattered throughout the game world. They serve as significant landmarks for the protagonist, acting as focal points for contemplation regarding history, the passage of time, and the inevitable process of erosion. These monoliths are known to emanate a latent power that affects those nearby.
+A woman whose scent reminds the protagonist of incense reflects on the labor and emotions people put into monuments. Although monuments erode, she says they are beautiful while they stand. (`Raw/PROJECT - Ruins of Provolone.txt#L1321-L1333`.)
 
-## Description
-
-The monuments are characterized by their weathered stone composition and an aura of profound age. They are often found in desolate or quiet areas, providing a somber atmosphere. Proximity to these structures frequently triggers intense and sometimes painful physical or mental sensations within the protagonist.
-
-## Appearances
-
-### Base Game The Stone Monuments appear throughout the primary game world as environmental set pieces.
-
-## Notes
-
-The interaction between the protagonist and these monuments suggests a deeper, unexplained connection to the world's latent energy.
+Stone monuments can emanate latent power (unsourced).

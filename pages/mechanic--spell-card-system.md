@@ -27,6 +27,9 @@ canonicity: own-work
 role: null
 subtype: combat
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Resonate.txt#L81'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T21:53:58.990Z'
     source: PROJECT - Resonate.txt
     note: >-
@@ -36,10 +39,6 @@ changelog:
 createdAt: '2026-07-05T21:53:57.294Z'
 updatedAt: '2026-07-05T21:53:57.294Z'
 ---
-# Spell Card System
+In Resonate, equipped Spell Cards determine the character’s spell pool. Characters also have natural skills that can change as the story advances. A review preserved in the notes describes finding or buying cards and equipping up to six spells (`Raw/PROJECT - Resonate.txt#L310`). (`Raw/PROJECT - Resonate.txt#L81`.)
 
-The Spell Card System is the primary progression and combat mechanic in *Resonate*, where character abilities are defined by collectible cards rather than traditional leveling or fixed gear progressions. Instead of learning spells through experience points, players acquire them as cards in dungeons or shops. The system features six limited inventory slots that must be shared between these spell cards and stat-boosting accessories, necessitating strategic management of both combat utility and passive character growth. By focusing on loadout configuration, the system aims to provide deep tactical balance while avoiding the convoluted number crunching often associated with traditional RPGs.
-
-## Examples
-
-* **Resonate**: Players curate a pool of six cards to balance active magic capabilities against passive stat-boosting equipment, emphasizing flexible inventory management over permanent level-based character development.
+The six spell slots are shared with other inventory categories (unsourced).

@@ -16,22 +16,13 @@ canonicity: own-work
 role: null
 subtype: settlement
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Pray to Provolone.txt#L166-L167'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T21:53:07.726Z'
     source: PROJECT - Pray to Provolone.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T21:53:06.217Z'
 updatedAt: '2026-07-05T21:53:06.217Z'
 ---
-Coppins Dwellings are a collection of tiny habitations constructed within holes or formed by applying cement-like substances to existing, remote structures. These dwellings are defined by their deep reliance on human infrastructure, serving as a symbolic representation of contemporary anxieties regarding post-industrialism and personal isolation.
-
-## Description
-
-The dwellings are characterized by their cramped, minimalist construction and their integration into decaying or abandoned peripheral sites. By utilizing cement-like materials and existing gaps in the landscape, the structures maintain a parasitic relationship with the environments they inhabit.
-
-## Appearances
-
-### General Projects The dwellings appear across various remote settings where they function as markers of withdrawal from industrial society.
-
-## Notes
-
-The construction method highlights a synthesis of organic hole-dwelling and synthetic architectural patching.
+Coppins live in small city dwellings, either within holes in old structures or by applying a cement-like substance to surfaces in remote or hard-to-reach places. Jo’s notes connect their reliance on human-like architecture, technology and labor to post-industrial anxiety and isolation. (`Raw/PROJECT - Pray to Provolone.txt#L166-L167`.)
