@@ -20,15 +20,15 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Ruins of Provolone.txt#L1153-L1165'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T21:54:21.746Z'
     source: PROJECT - Ruins of Provolone.txt
     note: Created from PROJECT - Ruins of Provolone.txt.
 createdAt: '2026-07-05T21:54:20.248Z'
 updatedAt: '2026-07-05T21:54:20.248Z'
 ---
-The Burdened Woman is a recurring character encountered by the protagonist in a house. She is characterized by a reflective nature and a distinct unease regarding the silence of her surroundings, often seeking company to alleviate her discomfort. She is not a frequent visitor to the locations where she is found, instead acting as a temporary presence within desolate environments.
+In Ruins of Provolone, the Burdened Woman says the silence is unsettling and that she hates being there alone. The native event places the encounter in the cemetery (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/Ruins of Provolone/Map0033.lmu#ev0008-p0001`). (`Raw/PROJECT - Ruins of Provolone.txt#L1153-L1165`.)
 
-## Appearances
-
-### Ruins of Provolone
-In this project, the Burdened Woman appears as an NPC who visits a desolate location. She expresses significant unease at being alone and speaks reflectively about the nature of monuments, noting that they remain beautiful despite their inevitable erosion.
+The character also reflects on the beauty of eroding monuments (unsourced).

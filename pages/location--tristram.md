@@ -18,21 +18,15 @@ canonicity: inspiration
 role: null
 subtype: settlement
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-315'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T22:06:57.094Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
 createdAt: '2026-07-05T22:06:55.509Z'
 updatedAt: '2026-07-05T22:06:55.509Z'
 ---
-Tristram is the hub town featured in the original Diablo. It functions as the central point of activity within the game, serving as a site of relationship for the player rather than a static rest stop.
+Jo’s chronology identifies Tristram from the original Diablo as the model for Wanedhu, a small town with a recurring cast that the player returns to between Labyrinth descents. (`Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-315`.)
 
-## Description
-The town is defined by its density and the evolving nature of its cast as the game progresses.
-
-## Appearances
-
-### Diablo
-Tristram acts as the primary hub location throughout the events of the original Diablo, hosting the remaining NPCs and providing access to the cathedral.
-
-## Notes
-Tristram serves as the primary inspiration for the author's 'Safety in Dread' philosophy, which highlights the importance of safe zones within high-tension environments.
+Tristram was the main inspiration for Safety in Dread (unsourced).

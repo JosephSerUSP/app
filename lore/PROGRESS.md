@@ -646,3 +646,5 @@
 - 2026-11-29. Audited the July Soul Magic page against the original event text and chronology. Cited the life-force cost and Lisa’s role in the escape, and marked the claim of world-scale destruction as unsourced. Continue the remaining July entries.
 
 - 2026-11-29. Audited July Yuna, Heirukichi and Misery using local original notes. Cited the archetype, contributor credit and Project ROSE references. Continue with Innkeeper, Tristram and Burdened Woman.
+
+- 2026-11-29. Audited July Innkeeper, Tristram and Burdened Woman against local originals and the cemetery event claim. Corrected the encounter location and marked the broader interpretations as unsourced. Continue remaining July entries.
