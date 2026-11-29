@@ -37,14 +37,14 @@ The question is where that cancelled plan lives.
 - [ ] **SaGa1** (2724f63824): Jo leans yes (reinterpreted that game several times). Harvest the authored layer, marked "reinterpretation".
 - [ ] **MV3D-master** (b0cc391d2f): a Jo Breath of Fire fan game. Harvest as a fan game.
 - [ ] **Parasite Ribbon Turn Based Game** (35145f2863): both a fan project and a mechanics test. Harvest briefly, and log it on the testbeds page.
-- [ ] **pe-day4** (77834d00cc): all Jo's, but the dialogue is AI-generated, non-canon and story-irrelevant; it's a tech demo. Log it on the testbeds page only, with no lore claims.
+- [x] **pe-day4** (77834d00cc): all Jo's, but the dialogue is AI-generated, non-canon and story-irrelevant; it's a tech demo. Log it on the testbeds page only, with no lore claims.
 - [ ] **Apocalyptica** (c15883ca5a) + **Gaypocaliptica** (cd21201bcd): one project. Harvest Apocalyptica, and diff Gaypocaliptica as a branch of the same project.
 - [ ] **Mystic Sunrise** (7edb0520dd): **Ocean's work**, which Jo worked on; not related to Forgotten Sunrise. Treat it like Rubi: a collaboration, credit Ocean, attribute only Jo's identifiable changes.
 - [ ] **Dungeon Quest** (77fcfdee99): **the third-party RM2k game that Crawling Quest reimagines** (Jo, 2026-11-28). Skip it as third-party. Record it as Crawling Quest's source (a `work` page if a title or credit is found in it), and link Crawling Quest INSPIRED_BY it.
 - [ ] **Donjon Fantastic 1.0** (1ecc1de36b): **Jo's own work** (confirmed). Unblock and harvest.
 - [ ] **Project1 (LV4)** (5991b17da3): Jo's own; possibly an early iteration of Antiqua 2003. Harvest, linked to Antiqua.
 - [ ] **Antiqua2003** (dc274c2099): a full game, not a system test. Harvest fully.
-- [ ] **GBCGB** (92a41563b6): a test of GBC presentation on 2k3 that didn't go far. Testbeds page.
+- [x] **GBCGB** (92a41563b6): a test of GBC presentation on 2k3 that didn't go far. Testbeds page.
 - [ ] **Another Card** (be30177b9f) / **DUNGEON CRAWL** (e573393314): likely two versions of one design. One entry, with both cited.
 - [ ] **Bullet** (da0ab729a7), **Silent Gun** (ca8cb4bb4c): likely systems only. Testbeds page, after a full-extract check.
 - [ ] **HallwaySim** (0b3d8b2975): inspired by *RUINA: Fairy Tale of the Forgotten Ruins*; never got far. Testbeds page, noting the inspiration (RUINA is a `work`).
