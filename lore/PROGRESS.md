@@ -710,3 +710,5 @@
 - 2026-11-29. Audited Seraphine against the original Pray draft and the project claims. Moved dated material into its project sections and marked unverified July details unsourced. Continue with the M-Series Quest Giver, Victor, Will and Yumeko.
 
 - 2026-11-29. Audited the M-Series Quest Giver, Victor and Yumeko against their project claims. Preserved the cited role and identity material and marked July interpretation and engine attribution unsourced where the claims do not corroborate them. Will is next, then remaining mixed locations, mechanics and projects.
+
+- 2026-11-29. Audited Will against the RPG Maker memo, Pray draft, script and GDD claims. Preserved the cited project roles, marked unverified July mechanics and metaphysics unsourced, and folded the evidence headings into the appearances. Next audit the mixed location pages, starting with the Graveyard of Monuments.
