@@ -63,35 +63,18 @@ changelog:
 createdAt: '2026-07-05T21:52:30.930Z'
 updatedAt: '2026-07-05T22:05:58.867Z'
 ---
+## Pray to Provolone
+
+Princess wields the ancient Dragon Soul. The draft also includes a Princess The King profile for adaptation, with an antique ceremonial sword named Reliquary Edge and the Rule combat system. Jo considered removing Rules. [Pray to Provolone, lines 86–96](../Raw/PROJECT%20-%20Pray%20to%20Provolone.txt#L86-L96)
+
+The July entry describes a developing bond with Zophia (unsourced).
+
+## Princess The King
+
 Princess is a self-proclaimed royal who operates through a strict, unchanging royal persona that functions as a reality-defining performance. Her character serves as a significant commentary on identity and the trans experience, often exploring the idea that her performative persona is a fundamental truth rather than a facade. She is a recurring figure in the creator's works, often acting as a commanding presence in complex narrative environments.
-
-## Appearances
-
-### Pray to Provolone
-In this project, Princess acts as a primary character wielding the Dragon Soul and an antique ceremonial sword. Her role involves navigating her royal persona within the narrative framework, often alongside her ally Zophia, with whom she develops a notable bond.
-
-### Princess The King
-As the protagonist of the cancelled node-based JRPG, Princess is a central, commanding figure who remains elegant and authoritative even in the face of the tragic events that plague the game's survivors. Within this setting, she maintains a detached, guarded persona and exhibits a resourcefulness that contrasts with her external performative rigidity. Her existence is described as being 'present but othered' in relation to the entity Seraphine, acting as a refracted version of that character viewed through a more mysterious lens.
-
-## Personality
-Princess maintains a rigorous persona of elegance and authority at all times, which acts as a foundational element of her identity and worldview. While she is externally poised and commanding, she is internally resourceful, guarded, and remains largely unfazed by external tragedies or surrounding chaos.
-
-## Abilities & Mechanics
-Princess wields the Dragon Soul and an antique ceremonial sword in combat. Her playstyle is characterized by high flexibility, utilizing a 'Rules' system to manipulate battlefield penalties and advantages, effectively influencing the combat environment through the weight of her presence.
-
-## Design Notes
-Her character design is intended to serve as a commentary on identity and the trans experience, framing her performance as a form of 'truth.' In the context of her appearance in Princess The King, she serves as a thematic echo of the author's other character, Seraphine, though she is specifically presented as a 'refracted' reflection that replaces sincere vulnerability with a guarded, performative lens.
-
-## Per-project canon
-
-### Chronology evidence
-
-**Princess The King**
-
-Princess is a self-proclaimed royal aligned with Free. Her Rule system modifies battlefield conditions. [Chronology 1, ¶52060](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=52060-52662) [v0.31 bible 2026-06-30, ¶52493](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=52493-53095) [Chronology 2, ¶52092](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=52092-52694) [Provolone chronology 2, ¶61900](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=61900-62502) [Provolone chronology 1, ¶56173](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=56173-56775)
 
 The chronology provisionally describes Princess as an othered echo of Seraphine, composed and caretaking but guarded and performative. [Chronology 1, ¶57450](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=57450-58047) [Chronology 2, ¶57482](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=57482-58079) [Provolone chronology 2, ¶67290](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=67290-67887) [Provolone chronology 1, ¶61563](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=61563-62160)
 
-## v0.31 project bible evidence
+The tentative Seraphine parallel emphasizes the royal façade as guarded self-presentation. [v0.31 bible 2026-06-30, ¶57883](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=57883-58415)
 
-- **Princess The King**. The tentative Seraphine parallel emphasizes the royal façade as guarded self-presentation. [v0.31 bible 2026-06-30, ¶57883](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=57883-58415)
+The July entry reads the royal persona as commentary on the trans experience (unsourced).
