@@ -17,17 +17,13 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Pray to Provolone.txt#L162-L164'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:52:56.120Z'
     source: PROJECT - Pray to Provolone.txt
     note: Created from PROJECT - Pray to Provolone.txt.
 createdAt: '2026-07-05T21:52:55.112Z'
 updatedAt: '2026-07-05T21:52:55.112Z'
 ---
-# The Oracle
-
-The Oracle is a recurring character who acts as a guide and service provider to the player. They offer various forms of advice and assistance in exchange for a currency known as 'Real'.
-
-## Appearances
-
-### Pray to Provolone
-The Oracle appears in this project as a service provider, offering guidance and assistance to the player in exchange for 'Real'.
+The Oracle appears several times in Pray to Provolone and offers advice and other services in exchange for Real. (`Raw/PROJECT - Pray to Provolone.txt#L162-L164`.)
