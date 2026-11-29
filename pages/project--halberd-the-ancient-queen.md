@@ -24,6 +24,9 @@ updatedAt: '2026-11-28'
 
 # Halberd: The Ancient Queen
 
+The Unity prototype keeps a scene made from a camera, lighting and planes, alongside a São Paulo sidewalk material. The preserved scene contains no dialogue (`Assets/Scenes/SampleScene.unity#L134`, `Assets/Art/Environment/Material/Sidewalk_SaoPaulo.mat`).
+
+
 Dungeon-crawler concept set in the mountain city of Malmigal.
 
 - **Premise.** Queen Melissa summons the player character. They can restore fallen warriors from artifacts found in the Dungeon and recruit their spirits (draft line 2).
