@@ -600,3 +600,5 @@
 - 2026-11-29. Verified reopened empty seeds Tormenta, gay duel. Complete native event and five-folder graphics checks found no harvestable content. Logged both and cleared their queue rows.
 
 - 2026-11-29. Verified reopened empty seeds heal, newpa. Complete native event and five-folder graphics checks found no harvestable content. Logged both and cleared their queue rows.
+
+- 2026-11-29. Verified the gay cavern and yet another new project are empty native seeds. Cached extracts for the other six reopened rows. Prioritize platformer’s custom movement and Bara Dunque’s event battle, then cite Olá Tio Zé Luis Map001 and inspect the remaining native payloads.

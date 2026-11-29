@@ -76,7 +76,7 @@ This log records what each prototype or fixture was used to try.
 - **vanilla 2k3** (RPG Maker 2000/2003, retained 2019, `cd8c641020`). Vanilla 2k3 base; one map and no dialogue or choices.
 - **vanilla salt** (RPG Maker 2000/2003, retained 2025, `6180d7299b`). One-map vanilla salt fixture; no dialogue or choices.
 - **Walkin Movin** (RPG Maker 2000/2003, retained 2025, `c85bfb64a0`). The CharSet directory preserves Image4.gal, a native GraphicsGale source file. (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/Walkin Movin/CharSet/Image4.gal`).
-- **yet another new project** (RPG Maker 2000/2003, retained 2020, `ed57f8e1f6`). One-map patch fixture by title, stock cast and no sampled event text.
+- **yet another new project** (RPG Maker 2000/2003, retained 2020, `ed57f8e1f6`). The complete extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
 - **All HUD** (RPG Maker MV/MZ, retained 2019, `ea4d031b14`). Plugin HUD fixture, one map, zero dialogue or comments.
 - **ASP - Projectile Erase Timing** (RPG Maker MV/MZ, retained 2023, `2655d1b88f`). Projectile Erase Timing bug reproduction, template title, one map, zero dialogue or comments.
 - **Bara Dunque** (RPG Maker MV/MZ, retained 2019, `7ea36dfd2b`). Three-map equipment fixture with placeholder actors; sampled text gives equipment effects.
@@ -171,3 +171,5 @@ This log records what each prototype or fixture was used to try.
 - **gay duel** (RPG Maker 2003, `efd690b811`). The full extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
 
 - **newpa** (RPG Maker 2003, `2ad150d7ca`). The full extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
+
+- **the gay cavern** (RPG Maker 2003, `c32c81ac91`). The complete extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
