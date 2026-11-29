@@ -528,3 +528,5 @@
 - 2026-11-29. Rechecked legacy skip reasons. EMDEmake has authored quest text and NES Game has a custom event system. Both are blocked on ownership, with folder links and evidence in the questions file.
 
 - 2026-11-29. Rebuilt the One Frame World path-specific cache. Cited the older mayor cutscene, localized Marion opening and Characters map. Dismissed CE97 and Map041 as interface text.
+
+- 2026-11-29. Added 104 previously triaged testbeds and demo copies to the development log and linked each skipped row to it. Updated game triage with the recorded owner dispositions. Ready for the final scan, engine-folder inventory and dialogue audit.
