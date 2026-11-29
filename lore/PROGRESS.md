@@ -552,3 +552,5 @@
 - 2026-11-29. Applied Jo’s RPG Architect, PGMMV Project1 and RPG Paper Maker Goggogg answers to Experiments and testbeds and cleared the three questions. The RPG Maker coverage tool cannot inspect these engines; the test classifications come from Jo and the verified project markers.
 
 - 2026-11-29. RTP Ocean's loose Luna Engine Base extract exposes stock Map002 dialogue. The adjacent Luna Engine Base.rar is readable with Windows tar and contains a parallel Data tree. Compare the archive and loose Data and Graphics files before attributing changes. Mystic Bell Saga has local README.rtf, Crafting Materials and Recipes.rtf and Roles.txt; compare any credited or dated evidence before assigning story text to Jo's rework. Both answers remain unchecked. Reader fixtures are in the queue under Unity, GBStudio, SRPG95 and COLLABORATION/Yodel.
+
+- 2026-11-29. Reconciled RTP Ocean from the loose-only Test Shop map, its parallax/collision pair and the archive comparison. Map002 is byte-identical to the template archive and is dismissed in the queue. Next: Mystic Bell Saga rework provenance, then build and use the engine readers.

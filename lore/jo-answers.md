@@ -75,7 +75,7 @@ The question is where that cancelled plan lives.
 - [x] **Recarol** (84b5d0ebf7): fully Jo's, including Carolyne. Harvest it.
 - [x] **RTP First Person RPG** (430a308c02): fully Jo's work on top of RTP and third-party material. Harvest it, crediting the third-party bases. ("Solais" was the agent's label; check what it refers to before using it.)
 - [x] **Swap In The Middle With You** (397192a6d6): Jo's work. Harvest it.
-- [ ] **RTP Ocean** (c27f5205cf): contains Jo's work. Harvest Jo's parts.
+- [x] **RTP Ocean** (c27f5205cf): contains Jo's work. Harvest Jo's parts.
 - [ ] **Mystic Bell Saga: Drustan Geterix** (e3053c5a20): a *Swap In The Middle With You* game-jam entry made by someone else and **reworked by Jo**. Credit it as a collaboration and attribute only Jo's rework; link it to Swap In The Middle With You.
 - [x] **Subterranean Starfield** (eea4b75563): **Archeia's game**. Skip it as third-party, with credit.
 - [x] **Vagrant Crawler 01 / Luna Engine FPRPG** (5961f95552): Jo's. Harvest it.
