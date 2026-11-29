@@ -48,24 +48,9 @@ changelog:
 createdAt: '2026-07-05T22:06:04.783Z'
 updatedAt: '2026-07-05T22:06:04.783Z'
 ---
-The Church is a small, central location within the Provolone universe that serves as the primary setting for the exploration of organized faith. It is inhabited by a group of friendly yet peculiar nuns who maintain a distinct presence in the region.
+# The Church
 
-## Description
-
-The building serves as a sanctuary for those studying the complexities of belief. Its atmosphere is defined by the unique doctrine practiced by its residents, who believe that all things share a single soul and memory. The nuns within are also noted for being uniquely aware of the presence of otherworldly, fourth-wall-breaking forces.
-
-## Appearances
-
-### Provolone Universe
-This location serves as the primary setting for the exploration of organized faith throughout the Provolone universe.
-
-## Notes
-
-The Church acts as a focal point for metaphysical inquiries, specifically regarding the collective consciousness of all existence and the perception of forces beyond the narrative.
-
-## Additional chronology evidence
-
-**Ruins of Provolone**
+## Ruins of Provolone
 
 A small church with friendly, unusual nuns introduces organized religion to the setting. [Chronology 1, ¶42199](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=42199-42332) [v0.31 bible 2026-06-30, ¶42632](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=42632-42765) [v0.31 bible 2026-06-29, ¶47824](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=47824-47957) [June 28 bible v0.5, ¶5915](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=5915-6048) [June 28 bible v0.15, ¶25459](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=25459-25592) [Chronology 2, ¶42231](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=42231-42364) [Provolone chronology 2, ¶51696](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=51696-51829) [Provolone chronology 1, ¶46299](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=46299-46432)
 
@@ -75,8 +60,6 @@ The Church teaches that everything shares one soul and one memory. [Chronology 1
 
 The Church is aware of some mechanisms and of outside forces it cannot fully explain. [Chronology 1, ¶43800](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=43800-43987) [v0.31 bible 2026-06-30, ¶44233](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=44233-44420) [v0.31 bible 2026-06-29, ¶49425](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=49425-49612) [June 28 bible v0.5, ¶6403](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=6403-6590) [June 28 bible v0.15, ¶27060](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=27060-27247) [Chronology 2, ¶43832](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=43832-44019) [Provolone chronology 2, ¶53297](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=53297-53484) [Provolone chronology 1, ¶47900](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=47900-48087)
 
-## GDD evidence
+## Strangely You
 
-### Strangely You
-
-- The design carries forward the single-soul doctrine and the rotated ꕤ religion. [GDD 2026-07-05, ¶8010](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=8010-8069) [v0.31 bible 2026-06-30, ¶107320](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=107320-107379) [v0.31 bible 2026-06-29, ¶73407](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=73407-73466) [June 28 bible v0.5, ¶19790](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=19790-19849) [June 28 bible v0.15, ¶43104](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=43104-43163) [GDD 2026-06-30, ¶8042](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=8042-8101)
+The design carries forward the single-soul doctrine and the rotated ꕤ religion. [GDD 2026-07-05, ¶8010](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=8010-8069) [v0.31 bible 2026-06-30, ¶107320](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=107320-107379) [v0.31 bible 2026-06-29, ¶73407](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=73407-73466) [June 28 bible v0.5, ¶19790](https://docs.google.com/document/d/1cBStEcnlK3Q-eJmSD9wootuPpR023Os0t9vFp2VRQqk#document-index=19790-19849) [June 28 bible v0.15, ¶43104](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=43104-43163) [GDD 2026-06-30, ¶8042](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=8042-8101)

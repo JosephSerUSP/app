@@ -698,3 +698,5 @@
 - 2026-11-29. Verified the current RPG Maker collection inventory against game/manual-folder rows. All 19 immediate directories are represented, with the same counts as docs/wiki-audit/RECONCILE-RESULT.md. Matched all 28 reopened IDs from 87d499b: 15 reconciled and 13 skipped. The queue currently has 317 reconciled, 289 skipped and four owner-blocked rows (Mystic Bell Saga, 120 degrees, Yodel, and Japanese SRPG95). Continue mixed July source checks and rerun the final scan after those edits.
 
 - 2026-11-29. Audited Forest of Laments, Magic Kingdom and Mellow Forest against native event claims and original scripts. Integrated location, party and ransom citations by project. Continue the mixed July pages.
+
+- 2026-11-29. Audited Sao Vicente, the Church and the City That Sleeps, grouping cited location and doctrine details by project. The July travel-hub, downtown and aerodrome details remain unsourced. A fresh scan found zero added, reopened or missing rows. Continue with the mixed July pages, starting from the remaining evidence headings.
