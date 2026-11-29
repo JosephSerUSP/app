@@ -41,9 +41,9 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~[28ef25cd4e] Goggogg. Is this your prototype or a packaged sample from elsewhere?~~
 - ~~[368ca1a9fd] SRPG95 New Game English. Is this a default project or do its data files contain your work?~~
 - [ba090288e0] `G:/Meu Drive/SeraphCircle - RPG Maker/SRPG95/新規ゲーム/MAP/SMAP_001.DAT` contains “Fort Abelessa” at 0x0, “OPENING” at 0x9f60, and “オープニングイベント” at 0x1d7e0. Did Jo create or adapt this Fort Abelessa build?
-- [618faa185d] Sem título. Which scenes or text did you add to this copy?
+- ~~[618faa185d] Sem título. Which scenes or text did you add to this copy?~~
 - [beb0585188] Sem títuloo. Which scenes or text did you add to this copy?
-- [5d77039127] GB Studio 1st Project. Is there original writing in this project and where should I look?
+- ~~[5d77039127] GB Studio 1st Project. Is there original writing in this project and where should I look?~~
 - ~~[1a75cf6616] [EMDEmake](<G:/Meu Drive/SeraphCircle - RPG Maker/2003/EMDEmake>). “The vicious creature known as the Faegolith” and “disguises itself as a tree.” Did you make this demake or contribute to this copy?~~
 - ~~[63be2e577f] [NES Game](<G:/Meu Drive/SeraphCircle - RPG Maker/MZ/NES Game>). “1 Orb Spells” and “(-1)EMPTY = Fire” appear in the EffectList comments. Is this your original spell-combination prototype or a test or sample from elsewhere?~~
 

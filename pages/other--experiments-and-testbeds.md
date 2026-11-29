@@ -154,3 +154,5 @@ This log records what each prototype or fixture was used to try.
 - **RPG Paper Maker Goggogg** (28ef25cd4e). Jo identified this as an packaged engine test on 2026-11-29 (lore/jo-answers.md). Project marker: `G:/Meu Drive/SeraphCircle - RPG Maker/RPGPaperMaker/Goggogg/game.rpm`.
 
 - **CRTV** (Unity, `3c3355cbac`). The only non-metadata asset is `G:/Meu Drive/SeraphCircle - RPG Maker/Unity/CRTV/Assets/Scenes/SampleScene.unity`. The scene has the default object labels “Directional Light” and “Main Camera”.
+
+- **Sem título** and **1st Project** (GB Studio, `618faa185d` and `5d77039127`). Their event text contains the same 126 distinct lines, including the welcome to GBStudio and the sage’s documentation link. Sources: `G:/Meu Drive/SeraphCircle - RPG Maker/GBStudio/Sem título/project/scenes/path/parallax_example/actors/sign_post.gbsres` and `G:/Meu Drive/SeraphCircle - RPG Maker/GBStudio/_Dormant/1st Project/1st Project.gbsproj`.
