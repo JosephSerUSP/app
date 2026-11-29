@@ -23,6 +23,9 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Resonate.txt#L389'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T21:54:08.127Z'
     source: 'PROJECT - Resonate.txt, PROJECT - Ruins of Provolone.txt'
     note: >-
@@ -31,14 +34,4 @@ changelog:
 createdAt: '2026-07-05T21:54:06.754Z'
 updatedAt: '2026-07-05T21:54:06.754Z'
 ---
-The Protagonist is the main character of Resonate ~Call Out My Angel~. She undergoes a significant psychological journey, struggling to cope with the stresses of daily life as she enters a state of depressive or dissociative stupor.
-
-## Appearances
-
-### Resonate ~Call Out My Angel~
-
-In this title, the Protagonist serves as the central vessel for an internal struggle against her own immature behaviors. Her journey through the game's dungeons represents a concerted effort to overcome specific personal flaws, including impulsivity, paranoia, and dependency, ultimately striving toward personal growth and maturity.
-
-### Ruins of Provolone
-
-The player-controlled character who traverses the game world, interacting with various monuments and NPCs. They are described as experiencing physical reactions to their environment, such as pain near monuments, and possess an awareness of others' changes, noting that individuals like Will and Liza 'don't feel like themselves'.
+In commentary preserved with Resonate, the protagonist begins in a depressive or dissociative stupor. The commentary interprets the gameplay as overcoming impulsivity, paranoia and unhealthy dependency. (`Raw/PROJECT - Resonate.txt#L389`.)

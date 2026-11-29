@@ -668,3 +668,5 @@
 - 2026-11-29. Audited July Guarujá against the original Provolone ferry and castle events. Cited the travel directions, strong monsters, witch rumor and mournful castle wording. Marked final confrontation as unsourced. Continue remaining July entries.
 
 - 2026-11-29. Audited July Coppins Dwellings, Stone Monument and Spell Card System against local drafts and review text. Cited the exact construction, monument dialogue and equipment details. Continue with the Maiden’s Transformation and both Protagonist pages.
+
+- 2026-11-29. Audited the Maiden’s Transformation and both Protagonist pages. Cited the Brasail chronology and the local game texts, and removed the Ruins material from the Resonate protagonist body. Continue the remaining July pages and review partially cited July prose before closure.
