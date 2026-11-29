@@ -566,3 +566,5 @@
 - 2026-11-29. The Japanese SRPG95 extract identifies Fort Abelessa and a native opening event distinct from the English Seraphina opening. Updated the blocked ownership question with three exact strings and byte offsets. GB Studio and Unity extraction/classification continues.
 
 - 2026-11-29. Compared the completed Sem título extract with 1st Project’s embedded JSON and verified all 126 distinct event text lines match the educational example. Logged both on Experiments and testbeds and cleared the superseded questions. Next: Sem títuloo and the Unity Unite projects.
+
+- 2026-11-29. Verified Sem títuloo’s Dream event says “Huh?” and “I guess it was / a dream...”. The same event and lines appear at the same resource locator in the verified Sem título example, so Dream is not evidence of a custom scene. A complete project-resource comparison is still needed. The Unity projects likewise need their complete source extraction before a disposition.
