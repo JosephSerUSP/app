@@ -92,9 +92,9 @@ For each reconciled own game, the files in `Title/` (2k3), `img/titles1/` (MZ/MV
 | Phase | Kind | Owner | State |
 |---|---|---|---|
 | 0 Serving and checks | build | strong model | **done 2026-11-28**: `lore/media.py`, `app/src/app/api/media/[id]/route.ts`, Seraphine seed row. The route was tested: 200 for a manifest id, 404 for unknown, malformed and outside-root ids. The Gallery hadn't yet been seen rendered in the page view. |
-| 1 Catalog art | run | Haiku | waiting on 0 |
+| 1 Catalog art | run | Haiku | **partly done 2026-11-29**: Seraphine gallery has 6 linked images (5 new) and 13 needs-review rows; the other J13 batches point at pages that don't exist yet (logged in `lore/media-missing.md`), and the g3-b1 links are Drive URLs only. Seen rendering in the running app. Batch commits were combined (g2-b1 + seraphine-sources in one commit). `candidates` proposals not run. |
 | 2 Map renderer | build | strong model | not started |
 | 3 Render locations | run | Haiku | waiting on 2 |
-| 4 Titles and UI | run | Haiku | waiting on 0 |
+| 4 Titles and UI | run | Haiku | **title part done 2026-11-29**: `lore/media_titles.py`; 13 project pages have a lead title, checked against the Steam RPG Maker RTP folders. 8 candidates are needs-review (third-party Luna/VX Ace titles, joint works, MZ `Town.png` which is identical in two games, overrides of RTP names). UI art (`System/`, `Picture/`) not done. |
 | 5 Capture tool | build | strong model | not started |
 | 6 Key-scene shots | run | Haiku | waiting on 5 |
