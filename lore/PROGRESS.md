@@ -588,3 +588,5 @@
 - 2026-11-29. Reconciled My Lovely Diary after verifying the map Call Event and CE0002’s Maniac string/picture commands. Added code 3020 strings to the LCF extractor and verified the recovered opening quote through the normal extraction path. Continue the remaining reopened game rows.
 
 - 2026-11-29. Reopened audit cleared 4HOL and harvested 2024maniacs’s authored rendering-test text into the testbeds log. Project2 (LV4) has troop HP/condition commands and Walkin Movin has a native GraphicsGale CharSet source file. Both need claims before closure.
+
+- 2026-11-29. Reconciled Project2 (LV4) and Walkin Movin as development evidence on Experiments and testbeds. Verified Grassland 1 troop HP/condition commands and the native GraphicsGale CharSet header. Continue remaining reopened rows.

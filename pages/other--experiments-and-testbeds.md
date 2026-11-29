@@ -62,7 +62,7 @@ This log records what each prototype or fixture was used to try.
 - **Project1 (LV1)** (RPG Maker 2000/2003, retained 2024, `51cba82278`). One-map seed. The full dump and converted map and database contain no authored text or custom event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
 - **Project1 (RM2K shelf)** (RPG Maker 2000/2003, retained 2021, `be7e1d7dae`). One-map Untitled RM2K seed. The full extract and converted map/database show no authored text or event commands. Picture, CharSet, FaceSet, System and Panorama contain no files.
 - **Project2** (RPG Maker 2000/2003, retained 2026, `3723b9afb4`). One-map Untitled RM2K seed. Full map, common-event and troop inspection found no authored text or evented systems. Picture, CharSet, FaceSet, System and Panorama have no files.
-- **Project2 (LV4)** (RPG Maker 2000/2003, retained 2026, `deb0443f0e`). One-map Untitled LV4 starter with stock cast and no sampled event text.
+- **Project2 (LV4)** (RPG Maker 2000/2003, retained 2026, `deb0443f0e`). The Grassland 1 troop page pairs an HP change with a condition change. (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/Project2 (LV4)/RPG_RT.ldb#Troop0001-p0001`).
 - **rm2003-clean-project-master** (RPG Maker 2000/2003, retained 2023, `510f4eb9a0`). Rm2003-clean-project-master / Clean Project; one map and no dialogue or choices.
 - **SCEdit - Scroll Platformer Template** (RPG Maker 2000/2003, retained 2010, `a92604e018`). Identical game data to G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/_Scroll Platformer Template.
 - **SIMPLE CBS** (RPG Maker 2000/2003, retained 2019, `93f1453eb0`). Two-map SIMPLE CBS fixture; LCF database and maps contain no dialogue or choices.
@@ -75,7 +75,7 @@ This log records what each prototype or fixture was used to try.
 - **Tutorial - MapAsBattleback** (RPG Maker 2000/2003, retained 2021, `ce073edb4e`). MapAsBattleback tutorial; one map and no dialogue or choices.
 - **vanilla 2k3** (RPG Maker 2000/2003, retained 2019, `cd8c641020`). Vanilla 2k3 base; one map and no dialogue or choices.
 - **vanilla salt** (RPG Maker 2000/2003, retained 2025, `6180d7299b`). One-map vanilla salt fixture; no dialogue or choices.
-- **Walkin Movin** (RPG Maker 2000/2003, retained 2025, `c85bfb64a0`). One-map movement fixture by title, stock cast and no sampled event text.
+- **Walkin Movin** (RPG Maker 2000/2003, retained 2025, `c85bfb64a0`). The CharSet directory preserves Image4.gal, a native GraphicsGale source file. (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/Walkin Movin/CharSet/Image4.gal`).
 - **yet another new project** (RPG Maker 2000/2003, retained 2020, `ed57f8e1f6`). One-map patch fixture by title, stock cast and no sampled event text.
 - **All HUD** (RPG Maker MV/MZ, retained 2019, `ea4d031b14`). Plugin HUD fixture, one map, zero dialogue or comments.
 - **ASP - Projectile Erase Timing** (RPG Maker MV/MZ, retained 2023, `2655d1b88f`). Projectile Erase Timing bug reproduction, template title, one map, zero dialogue or comments.
