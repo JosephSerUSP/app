@@ -702,3 +702,5 @@
 - 2026-11-29. Audited Sao Vicente, the Church and the City That Sleeps, grouping cited location and doctrine details by project. The July travel-hub, downtown and aerodrome details remain unsourced. A fresh scan found zero added, reopened or missing rows. Continue with the mixed July pages, starting from the remaining evidence headings.
 
 - 2026-11-29. Audited Coeur, Fate and Fiel. Integrated the project-specific chronology and GDD citations, checked original Pray drafts for Coeur and Fiel, and marked unverified July mechanics or character descriptions unsourced. Continue with Frei and the remaining mixed July pages.
+
+- 2026-11-29. Audited Frei, Liza and Lydia against the original Pray and Records in Blue notes and the indexed chronology and GDD. Integrated the citations by title and separated Lydia's introductory-letter age from the dated game’s age. Continue the mixed July pages from Morgana.
