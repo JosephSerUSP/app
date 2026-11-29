@@ -16,18 +16,15 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Provolone 3 -Pray to Heart-.txt#L192-L197'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T22:06:52.184Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
 createdAt: '2026-07-05T22:06:50.686Z'
 updatedAt: '2026-07-05T22:06:50.686Z'
 ---
-The R-Series is a group of charming men who possess the ability to breach the world's core while remaining entirely unaware of their own nature. They serve as a narrative commentary on the creator's past beliefs regarding the inherent harm caused by men. Their potential inclusion in the project Strangely You remains currently uncertain, and their specific role in other projects requires further review.
+In the Pray to Heart draft, R-Series are rare organo-synth individuals able to disarm barriers and gain restricted access. They can threaten the world’s Heart by lowering its guard. Jo describes most as proxies for former partners or crushes. (`Raw/PROJECT - Provolone 3 -Pray to Heart-.txt#L192-L197`.)
 
-## Appearances
-
-### Unspecified Project
-The R-Series function as a group capable of breaching the world's core, though they lack self-awareness concerning their own origins and nature.
-
-## Design Notes
-The characters were designed as a thematic commentary on the creator's past belief in the inherent harm caused by men.
+The R-Series are unaware of their nature, and their inclusion in Strangely You remains undecided (unsourced).

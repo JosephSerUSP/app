@@ -20,6 +20,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Records in Blue.txt#L43'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T21:53:37.039Z'
     source: PROJECT - Records in Blue.txt
     note: Created from PROJECT - Records in Blue.txt.
@@ -31,12 +34,6 @@ changelog:
 createdAt: '2026-07-05T21:53:35.636Z'
 updatedAt: '2026-07-05T22:05:41.395Z'
 ---
-Shinta is a sorcerer who serves as a member of Alma's party during her mission to the island in Records in Blue. Throughout their journey, he plays an integral role as a companion, evolving from his initial insecurities to form meaningful connections with his fellow travelers.
+The Queen sends Shinta, a sorcerer, and an unnamed warrior with Alma to investigate the island. (`Raw/PROJECT - Records in Blue.txt#L43`.)
 
-## Appearances
-
-### Records in Blue
-Shinta joins Alma on her mission to the island as a young, gentle member of the party. As the narrative progresses, he navigates his insecurities while developing a timid romantic dynamic with the group's mercenary.
-
-## Personality
-Shinta is characterized as insecure, neurotic, gentle, and naive. Though initially reserved, he becomes more comfortable and expressive as he grows closer to his companions.
+Shinta initially struggles with insecurity and becomes more expressive as he grows closer to his companions (unsourced).
