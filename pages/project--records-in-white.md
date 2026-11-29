@@ -53,26 +53,17 @@ updatedAt: '2026-07-05T22:05:45.284Z'
 ---
 # Records in White
 
-Records in White is a spinoff prequel title to the series, set 15 years before the events of Records in Blue. The story centers on the journey of an apprentice witch navigating a world filled with familiar locations from the original title, albeit presented in a different aesthetic register.
+The chronology proposes Records in White as a prequel set fifteen years before Records in Blue, in the same starting town with returning NPCs. [Chronology 1, ¶30645](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30645-31218) [Chronology 2, ¶30686](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30686-31259) [Provolone chronology 2, ¶38657](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=38657-39230) [Provolone chronology 1, ¶34731](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=34731-35304)
 
-## Gameplay and Mechanics
-The game features a unique visual approach that experiments with deliberate distortion. By stretching native 320x240 assets to fit a 16:9 widescreen aspect ratio, the title creates a distinct look that contrasts with its predecessor.
+## Visuals and battle interface
 
-## Narrative and Themes
-The narrative follows an apprentice witch as she explores the familiar town locations featured in Records in Blue, providing players with a look at the history of the world 15 years prior to the events of the original game.
+The game stretches its 320×240 artwork to 16:9, producing uneven pixel sizing. [Provolone chronology 2, ¶39231](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=39231-39607)
 
-## Chronology evidence
+A screenshot caption identifies a Field Element gauge during a battle against two Dual Horns. [Provolone chronology 2, ¶40446](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=40446-40520)
 
- [Chronology 1, ¶30645](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=30645-31218) [Chronology 2, ¶30686](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=30686-31259) [Provolone chronology 2, ¶38657](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=38657-39230) [Provolone chronology 1, ¶34731](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=34731-35304)
+## Themes
 
-## June 28 bible evidence
-
-- **Records in White**. The early bible describes the Records projects through diaspora and cultural drift, thematically adjacent to frottage. [June 28 bible v0.15, ¶8666](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=8666-9023)
-
-## Provolone chronology evidence
-
-- **Records in White**. A screenshot caption identifies a Field Element gauge during a battle against two Dual Horns. [Provolone chronology 2, ¶40446](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=40446-40520)
-- **Records in White**. The game stretches its 320×240 artwork to 16:9, producing uneven pixel sizing. [Provolone chronology 2, ¶39231](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=39231-39607)
+The early bible describes the Records projects through diaspora and cultural drift, thematically adjacent to frottage. [June 28 bible v0.15, ¶8666](https://docs.google.com/document/d/1PyjMFsUulp6PGbLDfBhvCR2udJUL32nmvZi0svil3Tw#document-index=8666-9023)
 
 ## Forest expedition and endings
 

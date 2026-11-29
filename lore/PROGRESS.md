@@ -722,3 +722,5 @@
 - 2026-11-29. Audited Diary and FRONTIER, integrating the chronology into format, continuity, roster and chapter sections. Cross-checked Punch against FRONTIER’s gameplay draft locator and corrected its status on C-Drive. Continue with Princess The King and Project ROSE.
 
 - 2026-11-29. Audited Princess The King, Project ROSE and the Provolone Series, using existing native build locators and original chronology claims. Folded citations into gameplay, story, cast and cosmology sections. Continue with Provolone and Records in White.
+
+- 2026-11-29. Audited Provolone and Records in White against the chronology and native build material. Corrected the Provolone protagonist in the summary, moved the alternate ending into development history, and restored the missing Records in White chronology statement from its claim. Continue with Resonate and Resonate 2.
