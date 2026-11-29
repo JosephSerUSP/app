@@ -576,3 +576,5 @@
 - 2026-11-29. Recorded the native Unity 120 degrees campaign inventory and the limits of the local SSSS baseline. Set the row to await Jo’s attribution with quoted event evidence. Applied the engine-reader inspection answer. Next: audit the original 28 reopened game rows from commit 87d499b, starting with 2000/2000 and 2000/Project2.
 
 - 2026-11-29. Rechecked the reopened 2000/Project2 row against the complete dump, native convertible maps/database, coverage and the five required graphics folders. Confirmed an empty seed. Sibling 2000/2000 has custom FaceSet art, including fighter1.png and FaceSet.blend, and remains pending for an evidence-backed art harvest.
+
+- 2026-11-29. Reconciled reopened 2000/2000 from native non-RTP FaceSet evidence, including Blender and OBJ file headers and PNG dimensions. Coverage found no dialogue gaps. Next: 2000/_Dormant/Project1 (298aa01bab), then the remaining rows identified by 87d499b.
