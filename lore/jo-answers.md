@@ -42,8 +42,8 @@ The question is where that cancelled plan lives.
 - [x] **Mystic Sunrise** (7edb0520dd): **Ocean's work**, which Jo worked on; not related to Forgotten Sunrise. Treat it like Rubi: a collaboration, credit Ocean, attribute only Jo's identifiable changes.
 - [x] **Dungeon Quest** (77fcfdee99): **the third-party RM2k game that Crawling Quest reimagines** (Jo, 2026-11-28). Skip it as third-party. Record it as Crawling Quest's source (a `work` page if a title or credit is found in it), and link Crawling Quest INSPIRED_BY it.
 - [x] **Donjon Fantastic 1.0** (1ecc1de36b): **Jo's own work** (confirmed). Unblock and harvest.
-- [ ] **Project1 (LV4)** (5991b17da3): Jo's own; possibly an early iteration of Antiqua 2003. Harvest, linked to Antiqua.
-- [ ] **Antiqua2003** (dc274c2099): a full game, not a system test. Harvest fully.
+- [x] **Project1 (LV4)** (5991b17da3): Jo's own; possibly an early iteration of Antiqua 2003. Harvest, linked to Antiqua.
+- [x] **Antiqua2003** (dc274c2099): a full game, not a system test. Harvest fully.
 - [x] **GBCGB** (92a41563b6): a test of GBC presentation on 2k3 that didn't go far. Testbeds page.
 - [x] **Another Card** (be30177b9f) / **DUNGEON CRAWL** (e573393314): likely two versions of one design. One entry, with both cited.
 - [x] **Bullet** (da0ab729a7), **Silent Gun** (ca8cb4bb4c): likely systems only. Testbeds page, after a full-extract check.

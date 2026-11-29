@@ -522,3 +522,5 @@
 - 2026-11-29. Reconciled the Fabula Dracula and Halberd jam builds, including Milder, Queen Melissa and the Portuguese vendor scene.
 
 - 2026-11-29. Reconciled Jo’s Breath of Fire MV3D fan draft and the tentatively attributed SaGa1 Continent reinterpretation.
+
+- 2026-11-29. Reconciled Antiqua 2003 and the possibly earlier LV4 build from their full database, events and cutscenes. The authored pending queue is now ready for a final scan and retrospective testbed audit.
