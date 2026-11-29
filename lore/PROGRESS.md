@@ -568,3 +568,5 @@
 - 2026-11-29. Compared the completed Sem título extract with 1st Project’s embedded JSON and verified all 126 distinct event text lines match the educational example. Logged both on Experiments and testbeds and cleared the superseded questions. Next: Sem títuloo and the Unity Unite projects.
 
 - 2026-11-29. Verified Sem títuloo’s Dream event says “Huh?” and “I guess it was / a dream...”. The same event and lines appear at the same resource locator in the verified Sem título example, so Dream is not evidence of a custom scene. A complete project-resource comparison is still needed. The Unity projects likewise need their complete source extraction before a disposition.
+
+- 2026-11-29. Compared Sem títuloo’s 193 project resources with the verified GB Studio example. All 126 distinct event text lines match. Logged the sample and closed its question. Unity source inventories include 5,552 matching files in 120 degrees and 1,670 in SSSS; inspect the RPGMaker project payloads within those trees before disposition.
