@@ -3,67 +3,87 @@ id: 34af922f-ddb1-4895-9f82-6f21bca52fa2
 type: project
 title: Provolone 3 -Pray to Heart-
 aliases:
-  - Pray to Heart
-  - Provolone 3
-  - Pray to Provolone
+- Pray to Heart
+- Provolone 3
+- Pray to Provolone
+- 'Provolone 3: Pray to Heart'
+- 'Provolone3: ~Pray To Heart~'
 projects: []
 tags:
-  - exploration-focused
-  - jrpg
-  - metaphysical
-  - meta-narrative
+- exploration-focused
+- jrpg
+- metaphysical
+- meta-narrative
+- exploration-game
+- nonlinear-narrative
+- introspective
 links:
-  - target: Ruins of Provolone
-    relation: SEQUEL_TO
-  - target: Fiel
-    relation: FEATURES_CHARACTER
-  - target: Seraphine
-    relation: FEATURES_CHARACTER
+- target: Ruins of Provolone
+  relation: SEQUEL_TO
+- target: Fiel
+  relation: FEATURES_CHARACTER
+- target: Seraphine
+  relation: FEATURES_CHARACTER
+- target: Coeur
+  relation: FEATURES_CHARACTER
+- target: Princess
+  relation: FEATURES_CHARACTER
+- target: Zophia
+  relation: FEATURES_CHARACTER
+- target: Queen Machina
+  relation: FEATURES_CHARACTER
 sources:
-  - PROJECT - Provolone 3 -Pray to Heart-.txt
-  - G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/data
-  - Raw/PROJECT - Pray to Provolone.txt
-  - Raw/PROJECT - Provolone 3 -Pray to Heart-.txt
-  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesign.txt"
-  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesignOld.txt"
-  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/Jo_SphereGridGuide.txt"
-  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesOld.txt"
-  - "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypes_Old3.txt"
+- PROJECT - Provolone 3 -Pray to Heart-.txt
+- G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/data
+- Raw/PROJECT - Pray to Provolone.txt
+- Raw/PROJECT - Provolone 3 -Pray to Heart-.txt
+- G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesign.txt
+- G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesignOld.txt
+- G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/Jo_SphereGridGuide.txt
+- G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesOld.txt
+- G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypes_Old3.txt
+- PROJECT - Pray to Provolone.txt
 status: unverified
 confidence: 60
 canonicity: own-work
 role: null
 subtype: null
 changelog:
-  - date: '2026-07-05T21:53:25.746Z'
-    source: PROJECT - Provolone 3 -Pray to Heart-.txt
-    note: Tidied up article structure.
-  - date: '2026-11-28'
-    source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/data
-    note: Added build scenes, places and mechanics.
-  - date: '2026-11-28'
-    source: Raw/PROJECT - Pray to Provolone.txt
-    note: Reconciled design notes and cross-checked draft citations.
-  - date: '2026-11-28'
-    source: Raw/PROJECT - Provolone 3 -Pray to Heart-.txt
-    note: Reconciled design notes and cross-checked draft citations.
-  - date: '2026-11-28'
-    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesign.txt"
-    note: Cited the original design draft.
-  - date: '2026-11-28'
-    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesignOld.txt"
-    note: Documented the progression design and its draft status.
-  - date: '2026-11-28'
-    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/Jo_SphereGridGuide.txt"
-    note: Documented the progression design and its draft status.
-  - date: '2026-11-28'
-    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesOld.txt"
-    note: Cited the draft Archetype roster.
-  - date: '2026-11-28'
-    source: "G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypes_Old3.txt"
-    note: Cited the draft Archetype roster.
+- date: '2026-07-05T21:53:25.746Z'
+  source: PROJECT - Provolone 3 -Pray to Heart-.txt
+  note: Tidied up article structure.
+- date: '2026-11-28'
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/data
+  note: Added build scenes, places and mechanics.
+- date: '2026-11-28'
+  source: Raw/PROJECT - Pray to Provolone.txt
+  note: Reconciled design notes and cross-checked draft citations.
+- date: '2026-11-28'
+  source: Raw/PROJECT - Provolone 3 -Pray to Heart-.txt
+  note: Reconciled design notes and cross-checked draft citations.
+- date: '2026-11-28'
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesign.txt
+  note: Cited the original design draft.
+- date: '2026-11-28'
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesPluginDesignOld.txt
+  note: Documented the progression design and its draft status.
+- date: '2026-11-28'
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/Jo_SphereGridGuide.txt
+  note: Documented the progression design and its draft status.
+- date: '2026-11-28'
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypesOld.txt
+  note: Cited the draft Archetype roster.
+- date: '2026-11-28'
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/Pray to Provolone/Idea/Text/ATypes_Old3.txt
+  note: Cited the draft Archetype roster.
+- date: '2026-07-05T21:52:23.649Z'
+  source: PROJECT - Pray to Provolone.txt
+  note: Tidied up article structure.
+- date: '2026-11-29'
+  source: Jo decision recorded in lore/jo-answers.md
+  note: Merged the Pray to Provolone wiki entry and linked the separate cancelled plan.
 createdAt: '2026-07-05T21:53:24.080Z'
-updatedAt: '2026-11-28'
+updatedAt: '2026-11-29'
 ---
 Provolone 3 -Pray to Heart- is an exploratory JRPG that moves away from traditional, singular linear plots in favor of observing and unfolding smaller, interconnected stories. The game creates an immersive, onirical environment that serves as the backdrop for player discovery. It serves as a creative vehicle for the author to explore personal reflections on memory, love, and the cyclical nature of crises.
 
@@ -74,9 +94,13 @@ The game features a distinctive combat system that centers on the use of 'A-Type
 - **Sing.** Fiel’s actor note gives Sing a modest party-wide heal (`Actors.json#1`).
 
 ## Narrative and Themes
+
+The smaller stories and the relationship between Fiel and Coeur unfold against a warm, vibrant world, with themes of love, peace and returning crisis.
 The narrative framework is built around the existence of manufactured identities, utilizing recurring proxies such as Fiel and Seraphine to navigate its thematic depth. These characters act as lenses through which the player experiences the author’s meditations on recurring existential crises and the human condition.
 
 ## Scenes
+
+In the draft cast quotes, a speaker addressing Fiel offers an open invitation to hug and says the city makes them fall in love whenever they go out. A recurring Pub vendor line wonders why food has been tasting blander lately (`Map041.json#ev2-p0`, `Map062.json#ev2-p0`).
 
 - **Castle Pallachia.** At Castle Pallachia, a queen asks what brings the visitors there (`Map023.json#ev1-p0`).
 - **Guild letter.** Coeur learns about Fiel’s Guild invitation and offers to come along. Fiel admits the letter makes him anxious (`Map026.json#ev1-p0`).
@@ -166,3 +190,7 @@ The narrative framework is built around the existence of manufactured identities
 - **Megaflare.** The October roster draft gives the Megaflare Archetype very low Compatibility for most of the party, except Edgar and PePi (ATypes_Old3.txt, line 48).
 - **Pure Light.** Pure Light grants Regen and Reflect to the party (ATypes_Old3.txt, line 96).
 - **Judgement Bolt.** The October roster draft assigns Thunder to Judgement Bolt, superseding the September draft’s Fire variant (ATypes_Old3.txt, line 112).
+
+## Development history
+
+An earlier standalone plan was cancelled and absorbed into Strangely You. See [[Pray to Provolone (scrapped)]].

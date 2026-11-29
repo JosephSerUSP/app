@@ -5,7 +5,7 @@ title: Will
 aliases:
   - Wilson
 projects:
-  - Pray to Provolone
+  - Provolone 3 -Pray to Heart-
   - Provolone
   - Ruins of Provolone
   - Strangely You

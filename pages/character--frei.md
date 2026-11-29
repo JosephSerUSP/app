@@ -6,7 +6,6 @@ aliases:
   - Innkeeper
   - Frei
 projects:
-  - Pray to Provolone
   - Provolone 3 -Pray to Heart-
   - Records in Blue
 tags:

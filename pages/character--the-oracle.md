@@ -4,7 +4,7 @@ type: character
 title: The Oracle
 aliases: []
 projects:
-  - Pray to Provolone
+  - Provolone 3 -Pray to Heart-
 tags:
   - merchant
   - advisor

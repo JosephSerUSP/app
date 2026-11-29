@@ -466,3 +466,5 @@
 - 2026-11-29. Applied the separate Maria identities and recorded the undecided project status of Knife and Prince Ghoulash with a PSX appearance citation.
 
 - 2026-11-29. Created the separate FRONTIER Gabriel and linked the scholar citations to it. The possible connection to Gabrie remains unanswered.
+
+- 2026-11-29. Merged the active Pray to Provolone wiki entries and archived the duplicate. Created a separate page for the cancelled plan that fed into Strangely You.

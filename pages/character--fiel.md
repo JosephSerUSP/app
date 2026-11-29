@@ -5,7 +5,6 @@ title: Fiel
 aliases:
   - Seraphine at 16
 projects:
-  - Pray to Provolone
   - Provolone 3 -Pray to Heart-
   - Strangely You
   - Provolone 3

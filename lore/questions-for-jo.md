@@ -62,7 +62,7 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~**Maria** (chronology §2.8): Is Wanedhu’s Laboratory keeper a variant of Silencio’s librarian, or should they have separate character pages?~~ Answered 2026-11-28: see jo-answers.md
 - ~~**Gabriel (FRONTIER) / Gabriel (Strangely You)**~~ Answered 2026-11-28: see jo-answers.md.
 - **Gabriel / Gabrie** (chronology §2.9 and Project Underground). Is Gabrie related to either Gabriel?
-- **Provolone 3** (chronology §2.10): Which existing project page, if either, should own the canceled Fiel-led plan that the chronology says was absorbed into Strangely You?
+- ~~**Provolone 3** (chronology §2.10)~~ Answered 2026-11-28: see jo-answers.md
 - **Strangely You raising sim opening** (GDD §§7.1 and 7.6): Should the first encounter be a hatching scene, or should the creature already be alive when the player first sees it?
 - ~~**Var23 display** (June 29 v0.31 bible and June 30 chronology): Which Ruins of Provolone demo/build, if any, shows the unresolved Var23 string in the graveyard NPC dialogue?~~ Answered 2026-11-28: see jo-answers.md
 - ~~**BLEEDING BLOOD** (ideas source c89bcc53c8): Did you write this design and dialogue, or is this a reference copy? If it is shared work, which parts are yours?~~ Answered 2026-11-28: see jo-answers.md

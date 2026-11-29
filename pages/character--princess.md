@@ -4,7 +4,7 @@ type: character
 title: Princess
 aliases: []
 projects:
-  - Pray to Provolone
+  - Provolone 3 -Pray to Heart-
   - Princess The King
 tags:
   - royal-persona

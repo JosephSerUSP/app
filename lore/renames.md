@@ -42,3 +42,5 @@ _doc: Asset links (Catalog J13, G:/Meu Drive/Catalog/assets/canon/links/) key on
 - 2026-11-28: character--talos → project--hichaukitoden (roster consolidation, archived as pages/_archive/character--talos.hichaukitoden-roster-2026-11-28.md)
 - 2026-11-28: character--undine → project--hichaukitoden (roster consolidation, archived as pages/_archive/character--undine.hichaukitoden-roster-2026-11-28.md)
 - 2026-11-28: character--white-dragon → project--hichaukitoden (roster consolidation, archived as pages/_archive/character--white-dragon.hichaukitoden-roster-2026-11-28.md)
+
+- 2026-11-29: project--pray-to-provolone → project--provolone-3-pray-to-heart (merged by Jo's decision, archived as pages/_archive/project--pray-to-provolone.merged-2026-11-29.md)

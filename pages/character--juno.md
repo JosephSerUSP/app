@@ -4,7 +4,6 @@ type: character
 title: Juno
 aliases: []
 projects:
-  - Pray to Provolone
   - Provolone 3 -Pray to Heart-
 tags:
   - mother-figure

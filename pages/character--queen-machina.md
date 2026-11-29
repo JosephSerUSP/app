@@ -4,7 +4,7 @@ type: character
 title: Queen Machina
 aliases: []
 projects:
-  - Pray to Provolone
+  - Provolone 3 -Pray to Heart-
 tags:
   - m-series-type
   - ruler

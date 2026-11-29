@@ -4,7 +4,7 @@ type: mechanic
 title: M-Series
 aliases: []
 projects:
-  - Pray to Provolone
+  - Provolone 3 -Pray to Heart-
 tags:
   - android
   - archetype

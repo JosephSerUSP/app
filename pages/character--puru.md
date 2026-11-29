@@ -5,7 +5,7 @@ title: Puru
 aliases:
   - Pri
 projects:
-  - Pray to Provolone
+  - Provolone 3 -Pray to Heart-
 tags:
   - pixie
 links: []

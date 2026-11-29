@@ -4,7 +4,6 @@ type: mechanic
 title: R-Series
 aliases: []
 projects:
-  - Pray to Provolone
   - Provolone 3 -Pray to Heart-
 tags:
   - android

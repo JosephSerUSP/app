@@ -5,7 +5,7 @@ title: Tifa
 aliases:
   - Tiffany
 projects:
-  - Pray to Provolone
+  - Provolone 3 -Pray to Heart-
 tags:
   - pixie
   - artist

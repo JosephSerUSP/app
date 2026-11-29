@@ -7,7 +7,7 @@ aliases:
   - Elizandra
   - Liza
 projects:
-  - Pray to Provolone
+  - Provolone 3 -Pray to Heart-
   - Provolone
   - Ruins of Provolone
   - Strangely You

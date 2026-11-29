@@ -9,9 +9,8 @@ aliases:
 - the vessel
 - protagonist
 projects:
-- Pray to Provolone
-- Provolone
 - Provolone 3 -Pray to Heart-
+- Provolone
 - Ruins of Provolone
 - Strangely You
 tags:

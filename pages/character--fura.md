@@ -5,7 +5,7 @@ title: Fura
 aliases:
   - Flavio
 projects:
-  - Pray to Provolone
+  - Provolone 3 -Pray to Heart-
 tags:
   - pixie
   - inventor

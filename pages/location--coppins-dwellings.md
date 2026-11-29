@@ -4,7 +4,7 @@ type: location
 title: Coppins Dwellings
 aliases: []
 projects:
-  - Pray to Provolone
+  - Provolone 3 -Pray to Heart-
 tags:
   - post-industrial
 links: []

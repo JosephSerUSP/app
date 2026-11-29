@@ -4,7 +4,6 @@ type: character
 title: Coeur
 aliases: []
 projects:
-  - Pray to Provolone
   - Provolone 3 -Pray to Heart-
   - Strangely You
   - Provolone 3

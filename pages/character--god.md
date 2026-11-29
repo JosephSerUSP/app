@@ -4,7 +4,7 @@ type: character
 title: God
 aliases: []
 projects:
-  - Pray to Provolone
+  - Provolone 3 -Pray to Heart-
 tags:
   - meta
   - author-proxy
