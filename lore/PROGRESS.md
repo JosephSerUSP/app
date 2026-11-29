@@ -480,3 +480,5 @@
 - 2026-11-29. Reconciled the retained Halberd and Parasite Ribbon Unity prototypes from their scene and interaction assets.
 
 - 2026-11-29. Reconciled the Stillnight HTML cartridges, distinct cutscene drafts and Unity battle sandbox.
+
+- 2026-11-29. Reconciled the ten Parasite Mystery Dungeon HTML builds, including the alternate opening of Stillnight: Eve of the Stack.
