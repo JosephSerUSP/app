@@ -680,3 +680,5 @@
 - 2026-11-29. Began the mixed July audit with Charl and Daniel. Verified original chronology paragraphs 308–309, scoped both to Project Underground and folded evidence into the project sections while preserving links. Continue with mixed pages, including Alma and the remaining evidence headings.
 
 - 2026-11-29. Fresh scan found 610 sources and reopened two live MEMORIA rows. Rechecked the updated game and guide, ran coverage, and reconciled both. Next: continue mixed July prose starting with Alma and verify the engine-folder inventory before closure.
+
+- 2026-11-29. Audited mixed July Alma, Gladys and Lazarus prose against the original notes and the existing source citations. Folded chronology and outline links into the appropriate project sections. Continue the mixed July pages.
