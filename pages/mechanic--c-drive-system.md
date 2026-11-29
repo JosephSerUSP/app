@@ -49,4 +49,4 @@ Equip a Command Drive for actions other than items. Assigning it to one of five 
 
 The chronology tentatively reads the Japanese sound of C-Drive as Death Drive. [Provolone chronology 2, ¶75826](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=75826-76233)
 
-The July entry gives Punch and Phoenix as examples of the equipped options (unsourced).
+An empty slot offers Punch (original FRONTIER gameplay draft, 6.Gameplay.txt, line 8). The July entry mentions Phoenix as a recovery command (unsourced).

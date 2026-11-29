@@ -54,17 +54,15 @@ updatedAt: "2026-11-28"
 ---
 # Diary
 
-Diary is an ongoing, private RPG Maker 2003 project under development since 2019 that serves as a chronological record of the creator's life. The project remains unreleased, with its public availability currently uncertain due to ethical concerns regarding the archiving of the lives of non-consenting individuals. 
+Diary is a private, unreleased RPG Maker 2003 project that makes Jo’s life chronologically explorable. The July entry dates development to 2019 and attributes the uncertain release to concerns about documenting people without consent (unsourced).
 
-## Gameplay and Mechanics
-The project utilizes an architectural system to structure its content, where individual rooms correspond to specific years in the creator's life. These rooms are further organized into floors, which represent distinct multi-year eras.
-
-## Narrative and Themes
-Diary functions as a direct expression of the 'frottage' cosmology at zero fictional distance. By eschewing fictional transformation, the work presents intimate, unvarnished details about real people within a 'soul-as-world' framework.
-
-## Chronology evidence
+## Architecture and themes
 
 Each room contains a year’s entries, and stairs connect floors with four years apiece. The building makes the chronology of the self explorable, with reading tied to entering the space for that year. [Chronology 1, ¶2322](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=2322-2422) [v0.31 bible 2026-06-30, ¶2874](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=2874-2974) [v0.31 bible 2026-06-29, ¶9005](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=9005-9105) [Chronology 2, ¶2413](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=2413-2513) [Provolone chronology 2, ¶2754](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=2754-2854) [Provolone chronology 1, ¶2322](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=2322-2422) [Chronology 1, ¶31791](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=31791-32263) [v0.31 bible 2026-06-30, ¶32289](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=32289-32761) [v0.31 bible 2026-06-29, ¶37586](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=37586-38058) [Chronology 2, ¶31828](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=31828-32300) [Provolone chronology 2, ¶40562](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=40562-41034) [Provolone chronology 1, ¶35888](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=35888-36360) [Chronology 1, ¶32264](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=32264-33088) [v0.31 bible 2026-06-30, ¶32762](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=32762-33586) [v0.31 bible 2026-06-29, ¶38059](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=38059-38883) [Chronology 2, ¶32301](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=32301-33125) [Provolone chronology 2, ¶41035](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=41035-41859) [Provolone chronology 1, ¶36361](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=36361-37185)
+
+The July entry reads this as ‘frottage’ at zero fictional distance (unsourced).
+
+## Related projects
 
 The chronology distinguishes Diary from the separate Game Boy Color raising sim described in the Strangely You GDD. [Chronology 1, ¶33884](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=33884-34469) [Chronology 2, ¶33921](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=33921-34506) [Provolone chronology 2, ¶42655](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=42655-43240) [Provolone chronology 1, ¶37981](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=37981-38566)
 

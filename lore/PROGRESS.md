@@ -718,3 +718,5 @@
 - 2026-11-29. Audited the Ruins of Gargantua, Sewers, Shadow Realm and Wanedhu. Scoped their chronology and outline citations to the source projects and marked unverified July interpretation and atmosphere unsourced. Continue with the remaining mixed mechanic and project pages.
 
 - 2026-11-29. Audited the C-Drive System, Inherited Memory Dungeon, M-Series and R-Series against project claims and the original Pray to Heart draft. Corrected C-Drive's project scope and integrated the other citations into project sections. Continue the mixed July project pages.
+
+- 2026-11-29. Audited Diary and FRONTIER, integrating the chronology into format, continuity, roster and chapter sections. Cross-checked Punch against FRONTIER’s gameplay draft locator and corrected its status on C-Drive. Continue with Princess The King and Project ROSE.
