@@ -678,3 +678,5 @@
 - 2026-11-29. Audited Frottage, Zophia and Coliseum Tournament against their original documents. The July-only uncited heuristic is now exhausted. Next verify the mixed July pages and run the required final queue and engine-folder audit before declaring completion.
 
 - 2026-11-29. Began the mixed July audit with Charl and Daniel. Verified original chronology paragraphs 308–309, scoped both to Project Underground and folded evidence into the project sections while preserving links. Continue with mixed pages, including Alma and the remaining evidence headings.
+
+- 2026-11-29. Fresh scan found 610 sources and reopened two live MEMORIA rows. Rechecked the updated game and guide, ran coverage, and reconciled both. Next: continue mixed July prose starting with Alma and verify the engine-folder inventory before closure.
