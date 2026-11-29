@@ -720,3 +720,5 @@
 - 2026-11-29. Audited the C-Drive System, Inherited Memory Dungeon, M-Series and R-Series against project claims and the original Pray to Heart draft. Corrected C-Drive's project scope and integrated the other citations into project sections. Continue the mixed July project pages.
 
 - 2026-11-29. Audited Diary and FRONTIER, integrating the chronology into format, continuity, roster and chapter sections. Cross-checked Punch against FRONTIER’s gameplay draft locator and corrected its status on C-Drive. Continue with Princess The King and Project ROSE.
+
+- 2026-11-29. Audited Princess The King, Project ROSE and the Provolone Series, using existing native build locators and original chronology claims. Folded citations into gameplay, story, cast and cosmology sections. Continue with Provolone and Records in White.
