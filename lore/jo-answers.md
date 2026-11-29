@@ -40,7 +40,7 @@ The question is where that cancelled plan lives.
 - [x] **pe-day4** (77834d00cc): all Jo's, but the dialogue is AI-generated, non-canon and story-irrelevant; it's a tech demo. Log it on the testbeds page only, with no lore claims.
 - [ ] **Apocalyptica** (c15883ca5a) + **Gaypocaliptica** (cd21201bcd): one project. Harvest Apocalyptica, and diff Gaypocaliptica as a branch of the same project.
 - [ ] **Mystic Sunrise** (7edb0520dd): **Ocean's work**, which Jo worked on; not related to Forgotten Sunrise. Treat it like Rubi: a collaboration, credit Ocean, attribute only Jo's identifiable changes.
-- [ ] **Dungeon Quest** (77fcfdee99): **the third-party RM2k game that Crawling Quest reimagines** (Jo, 2026-11-28). Skip it as third-party. Record it as Crawling Quest's source (a `work` page if a title or credit is found in it), and link Crawling Quest INSPIRED_BY it.
+- [x] **Dungeon Quest** (77fcfdee99): **the third-party RM2k game that Crawling Quest reimagines** (Jo, 2026-11-28). Skip it as third-party. Record it as Crawling Quest's source (a `work` page if a title or credit is found in it), and link Crawling Quest INSPIRED_BY it.
 - [ ] **Donjon Fantastic 1.0** (1ecc1de36b): **Jo's own work** (confirmed). Unblock and harvest.
 - [ ] **Project1 (LV4)** (5991b17da3): Jo's own; possibly an early iteration of Antiqua 2003. Harvest, linked to Antiqua.
 - [ ] **Antiqua2003** (dc274c2099): a full game, not a system test. Harvest fully.
@@ -49,7 +49,7 @@ The question is where that cancelled plan lives.
 - [ ] **Bullet** (da0ab729a7), **Silent Gun** (ca8cb4bb4c): likely systems only. Testbeds page, after a full-extract check.
 - [ ] **HallwaySim** (0b3d8b2975): inspired by *RUINA: Fairy Tale of the Forgotten Ruins*; never got far. Testbeds page, noting the inspiration (RUINA is a `work`).
 - [ ] **thing** (e6b014ab61): a **very early draft of Records in Blue** (Jo). Philia's custom battle and menu system, with lots of custom graphics and a custom presentation style. Harvest it into Records in Blue's development history (an early prototype). Note the custom art and presentation as a design fact, even though the event text is mostly UI.
-- [ ] **Crawling Quest** (620e615987): a Jo fan game / reimagining of an RM2k game whose name Jo has forgotten. The cast (Albert, Vance, Craise, Zack, Arthur, Ardis, Fey-Lin, Alyssa, Mia) is the **RM2k3 default cast**, so it is not evidence of a link to *thing*. Harvest briefly as a fan reimagining (class-select opening, princess rescue). Add a question to `questions-for-jo.md` only if the source game can be identified from in-game text.
+- [x] **Crawling Quest** (620e615987): a Jo fan game / reimagining of an RM2k game whose name Jo has forgotten. The cast (Albert, Vance, Craise, Zack, Arthur, Ardis, Fey-Lin, Alyssa, Mia) is the **RM2k3 default cast**, so it is not evidence of a link to *thing*. Harvest briefly as a fan reimagining (class-select opening, princess rescue). Add a question to `questions-for-jo.md` only if the source game can be identified from in-game text.
 - [ ] **Lessons for triage:**
   - Learn the RM2000/2003 default actor names (Albert, Vance, Craise, Zack, Arthur, Ardis, Fey-Lin, Alyssa, Mia, and others in RPG_RT's stock database), so a shared stock cast is never read as a link between projects.
   - Event text misses visual work. Check `Picture/`, `CharSet/`, `FaceSet/`, `System/` and `Panorama/` for non-RTP files. Custom graphics and presentation are evidence of an authored project, and a design fact worth recording.
