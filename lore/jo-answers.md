@@ -36,7 +36,7 @@ The question is where that cancelled plan lives.
 - [x] **Full Frontal SaGa / RPG Maker Mystic Quest** (256ee7ec40): fully original Jo project; the name is a cheeky nod, and it is *not* a fan game. Harvest.
 - [ ] **SaGa1** (2724f63824): Jo leans yes (reinterpreted that game several times). Harvest the authored layer, marked "reinterpretation".
 - [ ] **MV3D-master** (b0cc391d2f): a Jo Breath of Fire fan game. Harvest as a fan game.
-- [ ] **Parasite Ribbon Turn Based Game** (35145f2863): both a fan project and a mechanics test. Harvest briefly, and log it on the testbeds page.
+- [x] **Parasite Ribbon Turn Based Game** (35145f2863): both a fan project and a mechanics test. Harvest briefly, and log it on the testbeds page.
 - [x] **pe-day4** (77834d00cc): all Jo's, but the dialogue is AI-generated, non-canon and story-irrelevant; it's a tech demo. Log it on the testbeds page only, with no lore claims.
 - [x] **Apocalyptica** (c15883ca5a) + **Gaypocaliptica** (cd21201bcd): one project. Harvest Apocalyptica, and diff Gaypocaliptica as a branch of the same project.
 - [ ] **Mystic Sunrise** (7edb0520dd): **Ocean's work**, which Jo worked on; not related to Forgotten Sunrise. Treat it like Rubi: a collaboration, credit Ocean, attribute only Jo's identifiable changes.
@@ -47,7 +47,7 @@ The question is where that cancelled plan lives.
 - [x] **GBCGB** (92a41563b6): a test of GBC presentation on 2k3 that didn't go far. Testbeds page.
 - [x] **Another Card** (be30177b9f) / **DUNGEON CRAWL** (e573393314): likely two versions of one design. One entry, with both cited.
 - [x] **Bullet** (da0ab729a7), **Silent Gun** (ca8cb4bb4c): likely systems only. Testbeds page, after a full-extract check.
-- [ ] **HallwaySim** (0b3d8b2975): inspired by *RUINA: Fairy Tale of the Forgotten Ruins*; never got far. Testbeds page, noting the inspiration (RUINA is a `work`).
+- [x] **HallwaySim** (0b3d8b2975): inspired by *RUINA: Fairy Tale of the Forgotten Ruins*; never got far. Testbeds page, noting the inspiration (RUINA is a `work`).
 - [x] **thing** (e6b014ab61): a **very early draft of Records in Blue** (Jo). Philia's custom battle and menu system, with lots of custom graphics and a custom presentation style. Harvest it into Records in Blue's development history (an early prototype). Note the custom art and presentation as a design fact, even though the event text is mostly UI.
 - [x] **Crawling Quest** (620e615987): a Jo fan game / reimagining of an RM2k game whose name Jo has forgotten. The cast (Albert, Vance, Craise, Zack, Arthur, Ardis, Fey-Lin, Alyssa, Mia) is the **RM2k3 default cast**, so it is not evidence of a link to *thing*. Harvest briefly as a fan reimagining (class-select opening, princess rescue). Add a question to `questions-for-jo.md` only if the source game can be identified from in-game text.
 - [ ] **Lessons for triage:**
