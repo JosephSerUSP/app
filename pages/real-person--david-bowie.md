@@ -16,18 +16,13 @@ canonicity: inspiration
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Ruins of Provolone.txt#L29'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T22:05:56.939Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
 createdAt: '2026-07-05T22:05:55.812Z'
 updatedAt: '2026-07-05T22:05:55.812Z'
 ---
-David Bowie was a musician whose work has served as a key atmospheric element in the author's creative projects.
-
-## Connection to the Work
-
-Bowie's track 'Warszawa' is featured in the opening of the project Ruins of Provolone, where it is used to establish the work's somber and abstract register.
-
-## Notes
-
-No additional information recorded.
+The opening of Ruins of Provolone calls a music asset named `Bowie_Warzawa`. (`Raw/PROJECT - Ruins of Provolone.txt#L29`.) Its identification as a recording or arrangement of “Warszawa” and the intended mood are (unsourced).

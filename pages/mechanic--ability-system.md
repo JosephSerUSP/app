@@ -18,10 +18,13 @@ canonicity: own-work
 role: null
 subtype: progression
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Provolone.txt#L17135'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T22:05:07.666Z'
     source: PROJECT - Provolone.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T22:05:06.670Z'
 updatedAt: '2026-07-05T22:05:06.670Z'
 ---
-The Ability System is a progression mechanic that allows players to discover or unlock a variety of distinct skills to expand their repertoire. These abilities, which include Peep, Spare Change, Sing, Blue Magic, and Health, are typically acquired by the player as loot or through hidden rewards discovered throughout the game world.
+Provolone includes ability pickups for Lv.0 Peep, Spare Change and Blue Magic. (`Raw/PROJECT - Provolone.txt#L17135`, `Raw/PROJECT - Provolone.txt#L17189`, `Raw/PROJECT - Provolone.txt#L17299`.)

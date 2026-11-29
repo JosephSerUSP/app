@@ -18,6 +18,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Pray to Provolone.txt#L132'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:52:45.180Z'
     source: 'PROJECT - Pray to Provolone.txt, PROJECT - Provolone 3 -Pray to Heart-.txt'
     note: >-
@@ -26,10 +29,4 @@ changelog:
 createdAt: '2026-07-05T21:52:44.161Z'
 updatedAt: '2026-07-05T21:52:44.161Z'
 ---
-# Arthur
-
-Arthur is the brother of the author.
-
-## Connection to the Work
-
-Arthur serves as the real-life inspiration and proxy for the character Agni. He has been cited as the basis for the character across multiple projects, including *Pray to Provolone* and *Provolone 3 -Pray to Heart-*.
+Jo identifies Arthur as Jo’s brother and Agni as Arthur’s proxy in both drafts. (`Raw/PROJECT - Pray to Provolone.txt#L132`, `Raw/PROJECT - Provolone 3 -Pray to Heart-.txt#L166`.)
