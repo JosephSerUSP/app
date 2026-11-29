@@ -55,7 +55,7 @@ This log records what each prototype or fixture was used to try.
 - **CHTW** (RPG Maker 2000/2003, retained 2024, `2e587cb03f`). One-map seed. The full dump and converted map and database contain no authored text or custom event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
 - **Custom Battle UI** (RPG Maker 2000/2003, retained 2023, `77e1301c96`). One-map Custom Battle UI fixture; only four variable-display message lines.
 - **DrawCards** (RPG Maker 2000/2003, retained 2021, `0d3b989d1d`). One-map DrawCards / Custom Battle UI fixture; only four variable-display message lines.
-- **heal** (RPG Maker 2000/2003, retained 2018, `b6074fbd61`). One-map Untitled heal fixture with stock cast and no sampled event text.
+- **heal** (RPG Maker 2000/2003, retained 2018, `b6074fbd61`). The full extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
 - **maniacs javascript** (RPG Maker 2000/2003, retained 2024, `79d38c3254`). Two-map Maniacs JavaScript fixture; no dialogue or choices.
 - **maniacs oct 2024** (RPG Maker 2000/2003, retained 2024, `21408f6a47`). One-map Maniacs version fixture; no dialogue or choices.
 - **Project1** (RPG Maker 2000/2003, retained 2021, `298aa01bab`). One-map Untitled RM2K seed. The full extract and converted map/database show no authored text or event commands. Picture, CharSet, FaceSet, System and Panorama contain no files.
@@ -169,3 +169,5 @@ This log records what each prototype or fixture was used to try.
 - **Tormenta** (RPG Maker 2003, `0e4479b46a`). The full extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
 
 - **gay duel** (RPG Maker 2003, `efd690b811`). The full extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
+
+- **newpa** (RPG Maker 2003, `2ad150d7ca`). The full extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.

@@ -598,3 +598,5 @@
 - 2026-11-29. Reconciled Project2 (LV2) with the Reina/Theo opening, Xabio outline, prophecy and mechanics notes. Map0004 now passes coverage. Confirmed BR Animation II as an empty fixture after native command and art checks. Continue remaining reopened rows.
 
 - 2026-11-29. Verified reopened empty seeds Tormenta, gay duel. Complete native event and five-folder graphics checks found no harvestable content. Logged both and cleared their queue rows.
+
+- 2026-11-29. Verified reopened empty seeds heal, newpa. Complete native event and five-folder graphics checks found no harvestable content. Logged both and cleared their queue rows.
