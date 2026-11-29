@@ -19,6 +19,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-29'
+  source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project
+  note: Reconciled the old mayor event and Characters map.
 - date: '2026-11-27'
   source: G:/Meu Drive/SeraphCircle - RPG Maker/2003/Frontier Star
   note: Documented the Japanese-language game scenes and actor names.
@@ -63,7 +66,11 @@ In Dungeon1 and Dungeon2, Ｐ０８e warns that acting alone greatly reduces the
 - The datalog calls the mayor Roushi, says he has known Eir since childhood, and says he took office after his predecessor died in an accident (`CommonEvents.json#411`).
 - The editor labels Map003 St. Myriam, and its NPC events use Meera localization keys (`MapInfos.json#3`).
 
+An older cutscene on the same map calls the town St. Myriam and says that nature reclaimed its altar. The visitor can ask about the fallen object, the town’s name or ice cream. It ends with an invitation to go to the impact site together (`Map009.json#ev5-p0`).
+
 ## Roster
+
+The Characters map includes background notes for the Marion’s service unit, Phau, a scholar from Griselda, and Aie von Verseburg. The unit processes data and later becomes corrupted. Investigating the comet motivates Phau and the scholar, who is following a prophecy. Aie comes from a wealthy noble family, practices several arts, and investigates out of duty to Brasail (`Map042.json#ev1–4`).
 
 The first four actor records list ファウ, Ｐ０８e, エール, and ニーノ (`RPG_RT.ldb#Actor0001–0004`).
 
