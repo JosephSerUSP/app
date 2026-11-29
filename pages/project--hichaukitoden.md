@@ -107,6 +107,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: lore/jo-answers.md
+    note: Recorded the live Summoner Mana rule and dated its earlier traversal design.
   - date: '2026-11-28'
     source: Hichaukitoden native unit definitions
     note: Consolidated single-source creature profiles into the roster.
@@ -282,11 +285,11 @@ Source: lore.json lines 2–8, key `second_rite`.
 
 Manifested creatures draw from a shared pool of summoner mana. In the current exploration flow, ordinary travel is free and expedition mana pressure comes from channeling the party into battle. An expedition starts when the party leaves a safe map for a dangerous one and counts as one trip across floors. (`D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/exploration.json#/step/1/text`, `D:/Antigravity/Hichaukitoden/projects/hichaukitoden-game/data/flows/exploration.json#/expedition_start/0/text`)
 
-The unlocked lore entry describes a stronger battle bond and a mana cost for steps beyond safe ground. The current exploration flow supersedes the per-step cost.
-
 The victory flow reaps spirits still down at battle end. Survivors gain a battle in their history, while a reaped creature's record is closed. (`flows/battle.json#/victory`)
 
-Source: lore.json lines 9–15, key `summoner_mana`.
+### Design history
+
+- **2026-08-17.** The unlocked lore entry described a stronger bond in battle and mana charged for every step beyond safe ground (`data/lore.json#/summoner_mana/body`). The Contract Seam encounter also describes that traversal cost.
 
 **Battle Strain.** Manifestations flare into battle at an MP cost. Ordinary rounds do not spend MP through Strain. Once a fight lasts past five rounds, Strain begins taxing the summoning and increases at rounds ten and fifteen. (`troops.json#/base/events/2/note`)
 
@@ -389,7 +392,7 @@ On the first floor, an iron lever hidden behind a stone slab opens a passage to 
 Wind howls across a broken bridge on floor two. The Wandering Merchant sells supplies, warns of higher prices deeper down, and advises leaving one summon slot free and turning back before MP runs low. Daphne calls herself the part of the dungeon that learned to speak politely. She says it wants to convince people so they will pray, and likens town to a room full of mirrors where people look for an angle that makes them forgivable.
 
 - **Table Set for One.** Warm bread sits on a plate with St. Maria's old blue border. The player can gather Bell Salt or take the chapel reliquary. On return, a ring of salt remains.
-- **Contract Seam.** Beside a worn cord collar stands Cerberus, a gray hound with a blue flame mane and a serpentine tail. It appears to recognize the Summoner's coat and scent. It can seal a dual Black and White contract, or the player can step back. Once sealed, blue warmth remains on the stone. The encounter text describes a per-step traversal cost, which the current exploration flow supersedes.
+- **Contract Seam.** Beside a worn cord collar stands Cerberus, a gray hound with a blue flame mane and a serpentine tail. It appears to recognize the Summoner's coat and scent. It can seal a dual Black and White contract, or the player can step back. Once sealed, blue warmth remains on the stone. The encounter preserves the older traversal rule documented under Design history.
 
 (`maps/3.json#/intro`, `maps/3.json#/events`)
 

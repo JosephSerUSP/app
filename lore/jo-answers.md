@@ -62,11 +62,11 @@ The question is where that cancelled plan lives.
 - [x] **For future questions:** always link the folder (full path) and quote a few lines of evidence. Jo shouldn't have to scroll up to answer.
 
 ### Answers 2026-11-29
-- [ ] **Gabrie** is unrelated to either Gabriel. Keep three separate entries; no merge.
-- [ ] **Strangely You raising-sim opening:** neither is canon. The game was never settled, so both are possible openings; Jo leans towards hatching. Keep both under design notes as alternatives, with hatching noted as Jo's preference. Close the conflict.
-- [ ] **Frontier Star mayor:** both names are right. **Roushi** is the "original Japanese name" and **Rohden** the "localized name", part of the game's meta "HD remaster" concept. Record both, explaining that conceit. Also fix this question's queue link: it pointed to `MZ/One Frame World/VisuMZ_Sample_Game_Project`; find the real Frontier Star source row.
-- [ ] **Judgement Bolt is Thunder.** Fire is superseded; no separate build.
-- [ ] **Hichaukitoden Summoner Mana:** the entry's description follows the **live** design (free travel, expedition mana spent in battle). Add a **"Design history"** section that keeps every earlier version (per-step mana cost and so on), each dated and cited. **Make this the general rule for design facts that changed over time: live version as the description, history in its own section.**
+- [x] **Gabrie** is unrelated to either Gabriel. Keep three separate entries; no merge.
+- [x] **Strangely You raising-sim opening:** neither is canon. The game was never settled, so both are possible openings; Jo leans towards hatching. Keep both under design notes as alternatives, with hatching noted as Jo's preference. Close the conflict.
+- [x] **Frontier Star mayor:** both names are right. **Roushi** is the "original Japanese name" and **Rohden** the "localized name", part of the game's meta "HD remaster" concept. Record both, explaining that conceit. Also fix this question's queue link: it pointed to `MZ/One Frame World/VisuMZ_Sample_Game_Project`; find the real Frontier Star source row.
+- [x] **Judgement Bolt is Thunder.** Fire is superseded; no separate build.
+- [x] **Hichaukitoden Summoner Mana:** the entry's description follows the **live** design (free travel, expedition mana spent in battle). Add a **"Design history"** section that keeps every earlier version (per-step mana cost and so on), each dated and cited. **Make this the general rule for design facts that changed over time: live version as the description, history in its own section.**
 - [ ] **EMDEmake** (1a75cf6616): Jo's own. Harvest it.
 - [ ] **NES Game** (63be2e577f): Jo's own spell-combination prototype. Harvest it.
 - [ ] **Real Time Phantasia / LMBS_0_8B** (3c97341774): Jo's own scenes. Harvest them, crediting the LMBS engine base.

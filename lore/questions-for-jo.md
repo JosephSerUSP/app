@@ -16,11 +16,11 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~**newpa** (`2ad150d7ca`): Newpa is untitled, one map and stock cast; does it belong to an authored project?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
 - ~~**platformer** (`dc06c2aafb`): Platformer has one map and separator comments under the title Hmm; is it a pure template or an authored project?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
 - ~~**the gay cavern** (`c32c81ac91`): The Gay Cavern has one map, stock cast and no sampled text; is it your project?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
-- **Gabriel / Gabrie** (chronology §2.9 and Project Underground). Is Gabrie related to either Gabriel?
-- **Strangely You raising sim opening** (GDD §§7.1 and 7.6): Should the first encounter be a hatching scene, or should the creature already be alive when the player first sees it?
-- **Frontier Star** (216ea0a899): Should the MZ mayor be called Rohden (English dialogue) or Roushi (common event 411 datalog)?
-- **Pray to Heart — Judgement Bolt** (fb1adb098d, 2cdd725bd7): The September roster assigns Fire and the October roster assigns Thunder. The wiki uses Thunder as the later draft choice. Should the Fire variant be retained for a separate build?
-- Hichaukitoden (30a30903b8): Should the unlocked Summoner Mana lore entry retain its per-step cost as an in-world account, or should it reflect the current exploration flow, which makes ordinary travel free and charges expedition mana in battle?
+- ~~**Gabriel / Gabrie** (chronology §2.9 and Project Underground). Is Gabrie related to either Gabriel?~~ Answered 2026-11-29: see jo-answers.md.
+- ~~**Strangely You raising sim opening** (GDD §§7.1 and 7.6): Should the first encounter be a hatching scene, or should the creature already be alive when the player first sees it?~~ Answered 2026-11-29: see jo-answers.md.
+- ~~**Frontier Star** (`73364c4d10`, [Frontier Star](<G:/Meu Drive/SeraphCircle - RPG Maker/2003/Frontier Star>)): Should the MZ mayor be called Rohden (English dialogue) or Roushi (common event 411 datalog)?~~ Answered 2026-11-29: see jo-answers.md.
+- ~~**Pray to Heart — Judgement Bolt** (fb1adb098d, 2cdd725bd7): The September roster assigns Fire and the October roster assigns Thunder. The wiki uses Thunder as the later draft choice. Should the Fire variant be retained for a separate build?~~ Answered 2026-11-29: see jo-answers.md.
+- ~~Hichaukitoden (30a30903b8): Should the unlocked Summoner Mana lore entry retain its per-step cost as an in-world account, or should it reflect the current exploration flow, which makes ordinary travel free and charges expedition mana in battle?~~ Answered 2026-11-29: see jo-answers.md.
 - [3c97341774] Real Time Phantasia. Did you author those scenes or adapt them from the LMBS sample?
 - [5a684a400f] Star Island. Is this one of your projects or a sample from someone else?
 - [84b5d0ebf7] Recarol. Did you write or adapt Carolyne or any of the scenes in this copy?

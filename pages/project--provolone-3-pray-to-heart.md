@@ -49,6 +49,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+- date: '2026-11-29'
+  source: lore/jo-answers.md
+  note: Confirmed Judgement Bolt is Thunder and retained the earlier Fire draft.
 - date: '2026-07-05T21:53:25.746Z'
   source: PROJECT - Provolone 3 -Pray to Heart-.txt
   note: Tidied up article structure.
@@ -182,14 +185,17 @@ In the draft cast quotes, a speaker addressing Fiel offers an open invitation to
 ## Archetype roster drafts
 
 - **Stat inheritance.** The September roster draft assumes Archetypes have high base stats and inherit only a small fraction through slot and Compatibility multipliers (ATypesOld.txt, line 2).
-- **Judgement Bolt.** The September roster draft assigns Fire to Judgement Bolt (ATypesOld.txt, line 77).
 - **Triangle Wind.** The September roster draft has Triangle Wind strike one enemy, heal hasted allies, then apply party Haste (ATypesOld.txt, line 87).
 - **Healing Horn.** Healing Horn restores party HP and clears status ailments (ATypesOld.txt, line 95).
 - **Summon growth.** The October roster draft gives Summon MAG a personalized unlock condition (ATypes_Old3.txt, line 16).
 - **Siren.** The October roster draft gives Siren unusually high Compatibility with Fiel (ATypes_Old3.txt, line 28).
 - **Megaflare.** The October roster draft gives the Megaflare Archetype very low Compatibility for most of the party, except Edgar and PePi (ATypes_Old3.txt, line 48).
 - **Pure Light.** Pure Light grants Regen and Reflect to the party (ATypes_Old3.txt, line 96).
-- **Judgement Bolt.** The October roster draft assigns Thunder to Judgement Bolt, superseding the September draft’s Fire variant (ATypes_Old3.txt, line 112).
+- **Judgement Bolt** is Thunder (ATypes_Old3.txt, line 112; Jo, 2026-11-29).
+
+### Design history
+
+- **September roster draft.** Judgement Bolt was Fire (ATypesOld.txt, line 77). The October roster changed it to Thunder.
 
 ## Development history
 

@@ -20,6 +20,9 @@ role: null
 subtype: null
 changelog:
 - date: '2026-11-29'
+  source: lore/jo-answers.md
+  note: Explained the two mayor names in the HD remaster conceit.
+- date: '2026-11-29'
   source: G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project
   note: Reconciled the old mayor event and Characters map.
 - date: '2026-11-27'
@@ -61,7 +64,7 @@ In Dungeon1 and Dungeon2, Ｐ０８e warns that acting alone greatly reduces the
 - Eir asks Phau to investigate the impact site with him (`Map009.json#ev4-p0`, `languages/eng/main.json#Story.meetEir.dialogue.016.a.7`).
 - The mayor offers to reserve a room before the group leaves at first light (`Map009.json#ev4-p0`, `languages/eng/main.json#Story.meetEir.dialogue.021`).
 - Meera serves seasonal Sea Plums as a local delicacy (`Map009.json#ev4-p0`, `languages/eng/main.json#Story.meetEir.dialogue.023`).
-- The English localization names the mayor of Meera Mayor Rohden (`Map009.json#ev2-p0`, `Map009.json#ev4-p0`, `languages/eng/main.json#Lore.place.meera.mayor`).
+- The game's fictional HD remaster presents **Roushi** as the original Japanese name and **Rohden** as the localized name (Jo, 2026-11-29). The English localization names the mayor of Meera Mayor Rohden (`Map009.json#ev2-p0`, `Map009.json#ev4-p0`, `languages/eng/main.json#Lore.place.meera.mayor`).
 - A woman in Meera says her sister works for the Patrol and needs time off despite the threat of monsters (`Map003.json#ev11-p0`, `languages/eng/main.json#Place.meera.npc.004.001`).
 - The datalog calls the mayor Roushi, says he has known Eir since childhood, and says he took office after his predecessor died in an accident (`CommonEvents.json#411`).
 - The editor labels Map003 St. Myriam, and its NPC events use Meera localization keys (`MapInfos.json#3`).

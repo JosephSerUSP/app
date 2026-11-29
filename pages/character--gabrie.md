@@ -28,6 +28,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: lore/jo-answers.md
+    note: Recorded Jo's decision to keep the three identities separate.
   - date: '2026-11-27'
     source: 'https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY'
     note: Added original Underground outline evidence.
@@ -70,3 +73,7 @@ The mysterious Labyrinth warrior becomes the third party member. The town counts
 ## Original Project Underground outline
 
 When she returns to town, Gabrie is shown with dyed blonde hair and visible roots. [Design outline](https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY#document-index=784-898)
+
+## Identity
+
+Jo confirmed that Gabrie is distinct from [[Gabriel]] and [[Gabriel (FRONTIER)]] (2026-11-29).
