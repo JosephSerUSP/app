@@ -50,7 +50,7 @@ This log records what each prototype or fixture was used to try.
 - **4HOL TRUE DBS** (RPG Maker 2000/2003, retained 2024, `9548bf4169`). One-map 4HOL TRUE DBS fixture; LCF database and map contain no dialogue or choices.
 - **_Scroll Platformer Template** (RPG Maker 2000/2003, retained 2010, `22f1345b8e`). Scroll Platformer Template; only message gives platformer controls.
 - **Another CBS Again** (RPG Maker 2000/2003, retained 2026, `2afb51134a`). One-map Another CBS Again fixture; LCF database and map contain no dialogue or choices.
-- **BR Animation II** (RPG Maker 2000/2003, retained 2023, `f59c84bfa4`). One-map battle animation fixture by title, with stock cast and no sampled event text.
+- **BR Animation II** (RPG Maker 2000/2003, retained 2023, `f59c84bfa4`). One-map fixture. The complete extract and converted map/database show no authored dialogue or event commands. The five checked graphics folders contain no files.
 - **cbs again** (RPG Maker 2000/2003, retained 2026, `66869ba3ff`). One-map cbs again fixture; no dialogue or choices.
 - **CHTW** (RPG Maker 2000/2003, retained 2024, `2e587cb03f`). One-map seed. The full dump and converted map and database contain no authored text or custom event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
 - **Custom Battle UI** (RPG Maker 2000/2003, retained 2023, `77e1301c96`). One-map Custom Battle UI fixture; only four variable-display message lines.
