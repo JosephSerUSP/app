@@ -17,16 +17,13 @@ canonicity: own-work
 role: protagonist
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Pray to Provolone.txt#L148-L149'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:52:47.943Z'
     source: PROJECT - Pray to Provolone.txt
     note: Created from PROJECT - Pray to Provolone.txt.
 createdAt: '2026-07-05T21:52:46.815Z'
 updatedAt: '2026-07-05T21:52:46.815Z'
 ---
-The Mute Man is a traveling bard who serves as the protagonist of the game Ruins of Provolone. As the main character of this title, he journeys through the game's setting while navigating his experiences.
-
-## Appearances
-
-### Ruins of Provolone
-
-The Mute Man features as the primary playable protagonist, acting as a traveling bard throughout the narrative.
+The Mute Man is a traveling bard and the protagonist of Ruins of Provolone. (`Raw/PROJECT - Pray to Provolone.txt#L148-L149`.)

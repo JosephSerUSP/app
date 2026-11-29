@@ -16,14 +16,15 @@ canonicity: own-work
 role: npc
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Provolone.txt#L9129-L9139'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T22:04:50.369Z'
     source: PROJECT - Provolone.txt
     note: Created from PROJECT - Provolone.txt.
 createdAt: '2026-07-05T22:04:49.170Z'
 updatedAt: '2026-07-05T22:04:49.170Z'
 ---
-Chloe is an individual whose name is associated with a rare item found within the game world. This artifact, known as the 'Bracelets of Chloe,' can be offered to the gods.
+In Provolone, the player finds the Bracelets of Chloe and is asked whether to offer them to the gods. (`Raw/PROJECT - Provolone.txt#L9129-L9139`.)
 
-## Appearances
-
-### Provolone In Provolone, Chloe is referenced through the existence of the 'Bracelets of Chloe,' a rare item players can discover and offer to the deities of the game world.
+The bracelets are rare (unsourced).

@@ -18,18 +18,15 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Pray to Provolone.txt#L171-L172'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:52:58.533Z'
     source: PROJECT - Pray to Provolone.txt
     note: Created from PROJECT - Pray to Provolone.txt.
 createdAt: '2026-07-05T21:52:57.330Z'
 updatedAt: '2026-07-05T21:52:57.330Z'
 ---
-# Fura
+Fura is a studious pixie, tinkerer and inventor who looks for unconventional solutions. (`Raw/PROJECT - Pray to Provolone.txt#L171-L172`.)
 
-Fura is a studious Hymenopteran pixie who works as an inventor and tinkerer. He is known for his creative approach to problem-solving, which is often described as acting "outside the box."
-
-## Appearances
-
-### Pray to Provolone
-
-Fura appears as a studious tinkerer and inventor who utilizes his unique mindset to approach tasks in unconventional ways.
+Fura is Hymenopteran (unsourced).
