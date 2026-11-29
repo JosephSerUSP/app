@@ -19,6 +19,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Records in Blue.txt#L78-L108'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:53:41.130Z'
     source: PROJECT - Records in Blue.txt
     note: Created from PROJECT - Records in Blue.txt.
@@ -30,16 +33,4 @@ changelog:
 createdAt: '2026-07-05T21:53:40.042Z'
 updatedAt: '2026-07-05T22:05:39.825Z'
 ---
-Heirukichi is a contributor to the author's projects.
-
-## Connection to the Work
-Heirukichi has contributed to the project Records in Blue by providing structured lists of character concepts, specifically outlining archetypes such as the Hunter, the Pharmacist, and the Tailor.
-
-## Notes
-There are no additional notes at this time.
-
-## Appearances
-
-### Records in Blue
-
-A collaborator on Records in Blue. The developer noted that working with them induced feelings of inhibition regarding the disclosure of personal truths, though the developer clarified this was due to their own internal fragility at the time rather than any action by the collaborator.
+The Records in Blue notes credit Heirukichi with character concepts that include the Hunter, Pharmacist and Tailor. (`Raw/PROJECT - Records in Blue.txt#L78-L108`.)

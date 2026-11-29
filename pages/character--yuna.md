@@ -21,6 +21,9 @@ canonicity: inspiration
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-99'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:56:42.940Z'
     source: Strangely_You — Game Design Document.docx
     note: Created from Strangely_You — Game Design Document.docx.
@@ -32,16 +35,4 @@ changelog:
 createdAt: '2026-07-05T21:56:41.667Z'
 updatedAt: '2026-07-05T22:05:20.430Z'
 ---
-Yuna is a prominent character from the Final Fantasy X series. She is recognized for her significant influence on the development of other iconic characters within the gaming medium.
-
-## Appearances
-
-### Final Fantasy X Series
-In the Final Fantasy X series, Yuna serves as a central protagonist whose journey and narrative arc anchor the series' exploration of fate and duty.
-
-## Design Notes
-Alongside Aerith, Yuna served as a foundational model for the archetype of the character Seraphine.
-
-### (unspecified project — needs review)
-
-A character from Final Fantasy X whose staff design was directly referenced for Will's weapon in 'Ruins of Provolone'.
+Jo’s design document names Yuna and Aerith as formative models for Seraphine’s archetype. (`Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-99`.) The alleged use of Yuna’s staff as a visual reference for Will’s weapon in Ruins of Provolone is (unsourced).

@@ -23,6 +23,9 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-36'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:52:51.944Z'
     source: PROJECT - Pray to Provolone.txt
     note: Created from PROJECT - Pray to Provolone.txt.
@@ -35,12 +38,4 @@ changelog:
 createdAt: '2026-07-05T21:52:50.917Z'
 updatedAt: '2026-07-05T22:05:11.457Z'
 ---
-Misery is a character who serves as a narrative proxy for Nicoly, an acquaintance the author has not seen in over 15 years. Within her fictional roles, she often acts as a contrasting presence to more harsh or aggressive figures.
-
-## Appearances
-
-### Project ROSE
-In Project ROSE, Misery is established as one of Rose's friends, identifiable by her location in the game's menu. She is a member of a central trio that functions similarly to the Powerpuff Girls, serving as a softer, contrasting element to Rose's harsh personality.
-
-## Design Notes
-Misery is partially based on a real-life friend of the creator named Nicoly/Ninnie, whom the author has not seen in over 15 years.
+The Project ROSE chronology describes Misery as one of Rose’s friends and says the location-select menu names Misery’s bedroom. It tentatively identifies Nicoly as a partial inspiration and compares the trio to the Powerpuff Girls. (`Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-36`, `Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-53`.) The Pray to Heart draft calls Misery a student and a proxy for Nicoly/Ninnie. (`Raw/PROJECT - Provolone 3 -Pray to Heart-.txt#L135-L136`.) Misery’s role as the softer member of the trio is (unsourced).

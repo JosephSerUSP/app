@@ -644,3 +644,5 @@
 - 2026-11-29. Audited July Pallachia, Marina Manor, Santos Aerodome and Teleportation Crystal against the original drafts, events and chronology. Continue with Soul Magic and the other uncited July pages.
 
 - 2026-11-29. Audited the July Soul Magic page against the original event text and chronology. Cited the life-force cost and Lisa’s role in the escape, and marked the claim of world-scale destruction as unsourced. Continue the remaining July entries.
+
+- 2026-11-29. Audited July Yuna, Heirukichi and Misery using local original notes. Cited the archetype, contributor credit and Project ROSE references. Continue with Innkeeper, Tristram and Burdened Woman.
