@@ -478,3 +478,5 @@
 - 2026-11-29. Reconciled the Ace Resonate 0.9.1.1 story and hospital epilogue. Coverage reports zero uncited scenes above threshold.
 
 - 2026-11-29. Reconciled the retained Halberd and Parasite Ribbon Unity prototypes from their scene and interaction assets.
+
+- 2026-11-29. Reconciled the Stillnight HTML cartridges, distinct cutscene drafts and Unity battle sandbox.
