@@ -670,3 +670,5 @@
 - 2026-11-29. Audited July Coppins Dwellings, Stone Monument and Spell Card System against local drafts and review text. Cited the exact construction, monument dialogue and equipment details. Continue with the Maiden’s Transformation and both Protagonist pages.
 
 - 2026-11-29. Audited the Maiden’s Transformation and both Protagonist pages. Cited the Brasail chronology and the local game texts, and removed the Ruins material from the Resonate protagonist body. Continue the remaining July pages and review partially cited July prose before closure.
+
+- 2026-11-29. Audited July Juno and Caela Vessels against the original Pray to Provolone and FRONTIER setting notes. Next: read the exact source for the Bouba/Kiki Framework, check Miss Welma in the chronology, then finish the remaining July entries and audit partially sourced pages.

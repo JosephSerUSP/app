@@ -24,6 +24,9 @@ canonicity: own-work
 role: null
 subtype: landmark
 changelog:
+  - date: '2026-11-29'
+    source: 'G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/3.Setting.txt#L60-L62'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T22:06:36.669Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
@@ -35,17 +38,6 @@ changelog:
 createdAt: '2026-07-05T22:06:35.110Z'
 updatedAt: '2026-07-05T22:19:20.691Z'
 ---
-# Caela Vessels
+The FRONTIER setting notes identify the Caela as O’Neill cylinders presented as overworld maps. Kimura is the smallest Caela, with 200,000 people, an arts community and a lively entertainment scene. It generates weather and energy without an artificial sun. (`G:/Meu Drive/SeraphCircle - RPG Maker/MZ/One Frame World/VisuMZ_Sample_Game_Project/Documents/3.Setting.txt#L60-L62`.)
 
-The Caela Vessels are a series of massive O'Neill Cylinders that serve as the primary overworld maps for the game. As a recurring type of location visited by the protagonist Phau throughout their journey, these colossal rotating structures house diverse environments and societies, ranging from bustling urban centers to desolate, abandoned ruins. Narrative records specifically identify the existence of at least a second vessel within this series.
-
-## Description
-The vessels vary significantly in their current state and habitation. Some, such as Kimorgis and Kimura, are heavily populated metropolitan hubs. Others, like Sephira, are characterized by dimly lit, abandoned corridors, while Titania remains in a nascent, unfinished state of construction.
-
-## Appearances
-
-### The Game
-The Caela Vessels function as the core overworld maps explored throughout the game's progression, representing key waypoints in Phau's journey.
-
-## Notes
-These structures utilize O'Neill Cylinder physics to provide habitable gravity and atmosphere for their populations.
+The precise mechanisms that provide gravity and atmosphere are (unsourced).
