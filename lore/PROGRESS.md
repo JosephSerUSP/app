@@ -604,3 +604,5 @@
 - 2026-11-29. Verified the gay cavern and yet another new project are empty native seeds. Cached extracts for the other six reopened rows. Prioritize platformer’s custom movement and Bara Dunque’s event battle, then cite Olá Tio Zé Luis Map001 and inspect the remaining native payloads.
 
 - 2026-11-29. Reconciled platformer’s coordinate/tile/picture movement system and Bara Dunque’s Daredevil Suit and evented battle menu. Both pass coverage and are cited in Experiments and testbeds. Next: Olá Tio Zé Luis Map001 and the remaining three reopened games.
+
+- 2026-11-29. Reconciled Olá Tio Zé Luis’s Map001 dialogue and the MV Project1 Scene StateMachine. Both pass coverage. The last two reopened rows are the mz3d-rewrite preview and metroidvania-25d.
