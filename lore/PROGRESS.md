@@ -494,3 +494,5 @@
 - 2026-11-29. Compared identical Another Card and DUNGEON CRAWL extracts and documented the shared card-driven design.
 
 - 2026-11-29. Reconciled ProjectTABUA and RM2k3MVFF, including the EVILGOD introduction, town nod and walkthrough notes.
+
+- 2026-11-29. Reopened Rubi and Rubi Type-S per Jo's ownership decision. Queue-ID extracts are ready for a native before/after comparison.

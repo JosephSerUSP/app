@@ -35,8 +35,8 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~**Mystic Sunrise** (`7edb0520dd`): Mystic Sunrise has a custom Myra/Gideon cast plus ATB comments; is it an authored Forgotten Sunrise relative?~~ Answered 2026-11-28: see jo-answers.md
 - ~~**Parasite Ribbon Turn Based Game** (`35145f2863`): Parasite Ribbon Turn Based Game has ATB and positioning comments; is it your fan project or a mechanics-only test?~~ Answered 2026-11-28: see jo-answers.md
 - **Project2 (LV2)** (`6b915c6813`): Untitled LV2 has stock actors and no early text in four maps; is this a template or linked to an authored project?
-- **Rubi** (`6a7abe0284`): Rubi has 51 maps and custom equipment, but lacks a verified author credit; is this your project?
-- **Rubi Type-S** (`1f18a0a59d`): Rubi Type-S shares Rubi’s 51-map structure and early text; is this your variant?
+- ~~**Rubi** (`6a7abe0284`): Rubi has 51 maps and custom equipment, but lacks a verified author credit; is this your project?~~ Answered 2026-11-28: see jo-answers.md
+- ~~**Rubi Type-S** (`1f18a0a59d`): Rubi Type-S shares Rubi’s 51-map structure and early text; is this your variant?~~ Answered 2026-11-28: see jo-answers.md
 - **SDEZVA** (`6fdd23b7f6`): SDEZVA has two maps, stock actors and no sampled text; is it a Jo project or a test?
 - **Tormenta** (`0e4479b46a`): Tormenta has a single map, stock cast and no sampled text; is it your project?
 - **gay duel** (`efd690b811`): Gay duel has one map with stock actors and no sampled text; is it a Jo project or a test?
