@@ -227,7 +227,7 @@ def cmd_set(args: list[str]) -> None:
     items = load_queue()
     row = items[iid]
     row["status"] = status
-    if status in ("harvested", "reconciled") and not row["harvested_hash"]:
+    if status in ("harvested", "reconciled"):
         row["harvested_hash"] = row["hash"]
     if "--note" in args:
         row["note"] = args[args.index("--note") + 1]
