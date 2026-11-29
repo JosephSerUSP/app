@@ -29,6 +29,9 @@ role: major
 subtype: null
 changelog:
   - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-307'
+    note: Verified the original chronology and integrated the July citations.
+  - date: '2026-11-29'
     source: lore/jo-answers.md
     note: Recorded Jo's decision to keep the three identities separate.
   - date: '2026-11-27'
@@ -51,28 +54,9 @@ changelog:
 createdAt: '2026-07-05T22:06:15.846Z'
 updatedAt: '2026-07-05T22:06:15.846Z'
 ---
-Gabrie is a mysterious warrior and the third member of the Project Underground team. She is a tan woman with dyed blonde hair who famously went missing from her town for three years, although her personal experience of that time lasted only a few days.
+## Project Underground
 
-## Appearances
-
-### Project Underground
-Gabrie serves as the third party member of the team. Her central narrative arc involves her sudden disappearance from the town for three years, a duration she experienced as only a few days.
-
-### Strangely You
-
-A mysterious warrior encountered by Lazarus and Machina within the Labyrinth. She is a tan woman with dyed blonde hair. Her presence is a mystery as she claims to have only been away for a few days despite three years passing in town.
-
-## Per-project canon
-
-### Chronology evidence
-
-**Project Underground**
-
-The mysterious Labyrinth warrior becomes the third party member. The town counts her absence in years, though it felt much shorter to her. [Chronology 1, ¶60664](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=60664-60984) [v0.31 bible 2026-06-30, ¶61032](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=61032-61352) [Chronology 2, ¶60696](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=60696-61016) [Provolone chronology 2, ¶70900](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=70900-71220) [Provolone chronology 1, ¶64795](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=64795-65115)
-
-## Original Project Underground outline
-
-When she returns to town, Gabrie is shown with dyed blonde hair and visible roots. [Design outline](https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY#document-index=784-898)
+Lazarus and Machina encounter Gabrie in the Labyrinth. The party’s third and final member is a tan warrior with dyed blonde hair and visible roots. Three years have passed in town since her descent, though she experienced only a few days. (`Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-307`.) [Chronology 1, ¶60664](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=60664-60984) [v0.31 bible 2026-06-30, ¶61032](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=61032-61352) [Chronology 2, ¶60696](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=60696-61016) [Provolone chronology 2, ¶70900](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=70900-71220) [Provolone chronology 1, ¶64795](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=64795-65115) [Design outline](https://docs.google.com/document/d/1dO2jFJalHXmuQbabso10G-KkIaLtEKOoECaZA6cUDgY#document-index=784-898)
 
 ## Identity
 

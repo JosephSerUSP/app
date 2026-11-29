@@ -690,3 +690,5 @@
 - 2026-11-29. Audited Monche, Oswald and Rose against the local chronology, drafts and preserved review. Folded citations into project sections and retained Rose’s open Strangely You appearance. Continue the mixed July entries.
 
 - 2026-11-29. Audited P08e, Phau and Pablo against the local chronology. Scoped the first two to FRONTIER and Pablo to Project Underground, and folded source links and combat details into topic sections. Continue the mixed audit.
+
+- 2026-11-29. Audited Gabrie and Marina Eargrave against chronology paragraphs 307 and 76. Scoped the events to their source projects, retained the owner-confirmed Gabrie identity distinction, and folded cited evidence into the topics. Continue the mixed July pages.
