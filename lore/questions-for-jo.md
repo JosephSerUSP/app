@@ -33,14 +33,14 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~[eea4b75563] Subterranean Starfield. Is this your project or somebody else's?~~
 - ~~[e3053c5a20] Mystic Bell Saga Drustan Geterix. Is this build yours?~~
 - ~~[32b4d87123] RPG Architect. Which RPG Architect project is this and did you author its contents?~~
-- [fe62498eb3] `G:/Meu Drive/SeraphCircle - RPG Maker/Unity/120 degrees/Assets/RPGMaker/Storage/Event/JSON/Event/00022032-b469-4ac3-aa38-f2a1d04fa18e-0.json` contains “Team Craft VS I Love My Sister!” and “We can’t lose here! Let’s do this!” in the Presenter/Miguel scene. Is this campaign a bundled Unite sample or did Jo adapt it?
+- [fe62498eb3] `G:/Meu Drive/SeraphCircle - RPG Maker/Unity/120 degrees/Assets/RPGMaker/Storage/Event/JSON/Event/00022032-b469-4ac3-aa38-f2a1d04fa18e-0.json` contains “Team Craft VS I Love My Sister!” and “We can’t lose here! Let’s do this!” in the Presenter/Miguel scene. Is this campaign a bundled Unite sample or did Jo adapt it? Jo believes this is a sample (2026-11-29). Ownership remains open pending corroborating evidence.
 - ~~[9cb2b084d5] SSSS. Did you add original game text to this Unite project?~~
 - ~~[3c3355cbac] CRTV. Is this a project with intended lore or a rendering test?~~
-- [62ed211312] `G:/Meu Drive/SeraphCircle - RPG Maker/COLLABORATION/Yodel` contains “RedunCard1.wav” and “RedunCard2.wav” alongside “25pcnt.zip”, whose entries are artwork. What credit should the wiki give Jo for those recordings?
+- ~~[62ed211312] `G:/Meu Drive/SeraphCircle - RPG Maker/COLLABORATION/Yodel` contains “RedunCard1.wav” and “RedunCard2.wav” alongside “25pcnt.zip”, whose entries are artwork. What credit should the wiki give Jo for those recordings?~~ Answered 2026-11-29.
 - ~~[4e4410a97a] PGMMV Project1. What game is represented by this Pixel Game Maker MV project?~~
 - ~~[28ef25cd4e] Goggogg. Is this your prototype or a packaged sample from elsewhere?~~
 - ~~[368ca1a9fd] SRPG95 New Game English. Is this a default project or do its data files contain your work?~~
-- [ba090288e0] `G:/Meu Drive/SeraphCircle - RPG Maker/SRPG95/新規ゲーム/MAP/SMAP_001.DAT` contains “Fort Abelessa” at 0x0, “OPENING” at 0x9f60, and “オープニングイベント” at 0x1d7e0. Did Jo create or adapt this Fort Abelessa build?
+- [ba090288e0] `G:/Meu Drive/SeraphCircle - RPG Maker/SRPG95/新規ゲーム/MAP/SMAP_001.DAT` contains “Fort Abelessa” at 0x0, “OPENING” at 0x9f60, and “オープニングイベント” at 0x1d7e0. Did Jo create or adapt this Fort Abelessa build? Jo believes this is a sample (2026-11-29). Ownership remains open pending corroborating evidence.
 - ~~[618faa185d] Sem título. Which scenes or text did you add to this copy?~~
 - ~~[beb0585188] Sem títuloo. Which scenes or text did you add to this copy?~~
 - ~~[5d77039127] GB Studio 1st Project. Is there original writing in this project and where should I look?~~
@@ -105,4 +105,4 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~**Heat Gate** (6602dadf70): Did you write or adopt any part of the Aethel and Furnace Town outline?~~ Answered 2026-11-28: see jo-answers.md
 
 - ~~Batch of 30 questions~~ Answered 2026-11-29: see `lore/jo-answers.md` ("Answers 2026-11-29"). Still open: XP Project1, plus anything the per-engine readers can't settle.
-- [e3053c5a20] `G:/Meu Drive/SeraphCircle - RPG Maker/Ace/_Dormant/mystic bell saga drustan geterix/README.rtf` (lines 214, 221) says “SYF Party Swap Fix” and “Crafting Customize Section”. The surviving build has no pre-rework baseline in the folder. Which changes were Jo’s rework?
+- ~~[e3053c5a20] `G:/Meu Drive/SeraphCircle - RPG Maker/Ace/_Dormant/mystic bell saga drustan geterix/README.rtf` (lines 214, 221) says “SYF Party Swap Fix” and “Crafting Customize Section”. The surviving build has no pre-rework baseline in the folder. Which changes were Jo’s rework?~~ Answered 2026-11-29.

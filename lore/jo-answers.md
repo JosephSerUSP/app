@@ -95,3 +95,10 @@ The question is where that cancelled plan lives.
 
   Add each reader to `lore/extract_game.py` (or as `lore/extract_<engine>.py`), with a docstring. Then decide from the evidence: harvest, log as a test, or ask Jo **with quoted lines and the path**.
 - [x] **XP Project1** (2edaead279): **Jo's own, but silly** (Jo's word). Harvest it briefly as a lighthearted project, and don't build canon on it.
+
+## Follow-up answers — 2026-11-29
+
+- [x] [e3053c5a20] Mystic Bell Saga is a joint project. Jo does not recall which individual changes were Jo’s.
+- [x] [fe62498eb3] Jo believes 120 degrees is a bundled sample and is unsure.
+- [x] [62ed211312] Jo does not think Jo did audio on Yodel. Leave the audio uncredited in the wiki.
+- [x] [ba090288e0] Jo thinks the Japanese SRPG95 Fort Abelessa build is a sample.

@@ -35,4 +35,4 @@ Jo confirmed ownership of this RPG Maker VX Ace jam build. (lore/jo-answers.md, 
 
 ## Related jam entry
 
-Jo reworked another entrant’s Mystic Bell Saga: Drustan Geterix (lore/jo-answers.md, 2026-11-29).
+Mystic Bell Saga: Drustan Geterix is a joint jam project. Jo confirmed the collaboration and does not recall which individual changes were Jo’s (lore/jo-answers.md, 2026-11-29).
