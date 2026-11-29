@@ -534,3 +534,5 @@
 - 2026-11-29. Corrected completion audit recorded in docs/wiki-audit/RECONCILE-RESULT.md. The final scan found 610 sources and zero pending. Verified all 19 engine directories, every original coverage finding and every blocked question. Resume at the session checklist when new sources or owner answers arrive.
 
 - 2026-11-29. Applied the five canon and design answers, established dated Design history, and corrected the Frontier Star question to the named RM2003 row. Next are the owner-confirmed games, including Owl's Nest and Star Island.
+
+- 2026-11-29. Credited Subterranean Starfield to Archeia, skipped the row and explicitly dismissed its 33 coverage findings as third-party. Generated path-verified extracts for Owl's Nest and Star Island. Their harvest remains open with 12 uncited scenes across both builds.
