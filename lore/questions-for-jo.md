@@ -2,7 +2,7 @@
 
 _doc: One line per question from lore-reconcile. Defaults already applied are marked; answer inline or in chat and the next run applies it._
 
-- **Knife / Prince Ghoulash** (`idea/Canon/Characters/Knife/overview.md`): which project is this four-disc Empire story? Pages created with no project.
+- ~~**Knife / Prince Ghoulash** (`idea/Canon/Characters/Knife/overview.md`): which project is this four-disc Empire story? Pages created with no project.~~ Answered 2026-11-28: see jo-answers.md
 
 - ~~**game** (`2724f63824`): SaGa1 build contains race fixtures and a reset console; is there an authored fan-game layer to harvest?~~ Answered 2026-11-28: see jo-answers.md
 - ~~**FINAL FANTASY 1** (`97dae4032d`): FINAL FANTASY 1 has four stock Harold actors and a short original-sounding scene; did Jo author that scene?~~ Answered 2026-11-28: see jo-answers.md
@@ -59,7 +59,7 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~**music video** (`f804f5b5fc`): Music Video uses stock MZ3D dungeon dialogue and default cast; does it contain a Jo-authored scene?~~ Answered 2026-11-28: see jo-answers.md
 
 - ~~**Provolone ending** (Strangely You chronology 4c8672d8b0, §§2.2 and 2.6): §2.2 describes Lisa destroying the world as the complete ending. §2.6 calls that ending a non-canonical draft unreachable in the release. Which build and canon status should the wiki assign to the scene?~~ Answered 2026-11-28: see jo-answers.md
-- **Maria** (chronology §2.8): Is Wanedhu’s Laboratory keeper a variant of Silencio’s librarian, or should they have separate character pages?
+- ~~**Maria** (chronology §2.8): Is Wanedhu’s Laboratory keeper a variant of Silencio’s librarian, or should they have separate character pages?~~ Answered 2026-11-28: see jo-answers.md
 - **Gabriel** (chronology §2.9): Is Eir’s scholar friend in FRONTIER the same characterization currently indexed under Strangely You, and is either connected to Project Underground’s Gabrie?
 - **Provolone 3** (chronology §2.10): Which existing project page, if either, should own the canceled Fiel-led plan that the chronology says was absorbed into Strangely You?
 - **Strangely You raising sim opening** (GDD §§7.1 and 7.6): Should the first encounter be a hatching scene, or should the creature already be alive when the player first sees it?

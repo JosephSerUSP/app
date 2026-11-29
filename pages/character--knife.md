@@ -24,7 +24,7 @@ changelog:
 createdAt: '2026-11-27T10:39:23.893Z'
 updatedAt: '2026-11-27T10:39:23.893Z'
 ---
-Knife is the alter ego of Prince Ghoulash (Source: `idea/Canon/Characters/Knife/overview.md`.). Project not yet identified; see `lore/questions-for-jo.md`.
+Knife is the alter ego of Prince Ghoulash (Source: `idea/Canon/Characters/Knife/overview.md`.).
 
 ## Abilities & Mechanics
 
@@ -39,3 +39,7 @@ A Red Mage / Thief hybrid, highly agile but physically weak. In Disc 2 a seeming
 ## Design Notes
 
 Jo's own note on the Disc 2 twist: "That sounded better before typing it out." Treat the twist as tentative.
+
+## Project status
+
+Project not yet settled (Jo, 2026-11-28). It is possibly Provolone-related. Knife appears as Outlaw Diva in the provolone-psx build (`V:/Projects/testbeds/scenarios/provolone-psx/data/Actors.json#2`).

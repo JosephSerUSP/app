@@ -24,3 +24,7 @@ createdAt: '2026-11-27T10:39:23.893Z'
 updatedAt: '2026-11-27T10:39:23.893Z'
 ---
 Prince Ghoulash is the middle prince of the Empire and Knife's true identity (Source: `idea/Canon/Characters/Knife/overview.md`.). Plotting against the Empire and his father, he drifts from the Imperial Palace while supplying intel to Resistance groups.
+
+## Project status
+
+Project not yet settled (Jo, 2026-11-28). It is possibly Provolone-related. Knife appears as Outlaw Diva in the provolone-psx build (`V:/Projects/testbeds/scenarios/provolone-psx/data/Actors.json#2`).

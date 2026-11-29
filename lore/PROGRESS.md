@@ -462,3 +462,5 @@
 - 2026-11-29. Applied Jo's newly recorded ownership decisions to the queue. Six Craze documents were skipped as third-party. Confirmed and tentative game ownership rows moved to pending for source-specific handling. Other owner decisions still need application.
 
 - 2026-11-29. Applied Jo's Provolone ending and Var23 decisions. The Ruins ending and the original game's unreachable draft are scoped to their own projects.
+
+- 2026-11-29. Applied the separate Maria identities and recorded the undecided project status of Knife and Prince Ghoulash with a PSX appearance citation.
