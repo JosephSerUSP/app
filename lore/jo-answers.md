@@ -60,3 +60,38 @@ The question is where that cancelled plan lives.
 - [x] **MZ3D 1.0** (e09cd3265a), **NIS Ameraph Circle** (c2f28447a0), **Bara Odyssey** (48b6fda1ea), **HIKARI TO YAMI NA SENSHI** (4f05845ed3), **music video** (f804f5b5fc): various original Jo things on the MZ3D base. Harvest what's original; document briefly at least.
 - [x] **Odd Roguelike** (1807f9934b), **RPG MAKER GACHA** (1bbd769744), **Mothersea** (49aade5740), **craze 2025** (585d6de570): various original Jo things. "Craze games" is Jo's own label for many projects (Craze is a big inspiration), so the name does **not** mean Craze authored it. Harvest.
 - [x] **For future questions:** always link the folder (full path) and quote a few lines of evidence. Jo shouldn't have to scroll up to answer.
+
+### Answers 2026-11-29
+- [ ] **Gabrie** is unrelated to either Gabriel. Keep three separate entries; no merge.
+- [ ] **Strangely You raising-sim opening:** neither is canon. The game was never settled, so both are possible openings; Jo leans towards hatching. Keep both under design notes as alternatives, with hatching noted as Jo's preference. Close the conflict.
+- [ ] **Frontier Star mayor:** both names are right. **Roushi** is the "original Japanese name" and **Rohden** the "localized name", part of the game's meta "HD remaster" concept. Record both, explaining that conceit. Also fix this question's queue link: it pointed to `MZ/One Frame World/VisuMZ_Sample_Game_Project`; find the real Frontier Star source row.
+- [ ] **Judgement Bolt is Thunder.** Fire is superseded; no separate build.
+- [ ] **Hichaukitoden Summoner Mana:** the entry's description follows the **live** design (free travel, expedition mana spent in battle). Add a **"Design history"** section that keeps every earlier version (per-step mana cost and so on), each dated and cited. **Make this the general rule for design facts that changed over time: live version as the description, history in its own section.**
+- [ ] **EMDEmake** (1a75cf6616): Jo's own. Harvest it.
+- [ ] **NES Game** (63be2e577f): Jo's own spell-combination prototype. Harvest it.
+- [ ] **Real Time Phantasia / LMBS_0_8B** (3c97341774): Jo's own scenes. Harvest them, crediting the LMBS engine base.
+- [ ] **Star Island** (5a684a400f): an early version of **Owl's Nest**. Harvest it into Owl's Nest's development history.
+- [ ] **Owl's Nest** (783cd74c47): a collaboration between **Jo and Rafael Farinha**. Credit both (canonicity `collaboration`), and give no real-person page beyond the name.
+- [ ] **Recarol** (84b5d0ebf7): fully Jo's, including Carolyne. Harvest it.
+- [ ] **RTP First Person RPG** (430a308c02): fully Jo's work on top of RTP and third-party material. Harvest it, crediting the third-party bases. ("Solais" was the agent's label; check what it refers to before using it.)
+- [ ] **Swap In The Middle With You** (397192a6d6): Jo's work. Harvest it.
+- [ ] **RTP Ocean** (c27f5205cf): contains Jo's work. Harvest Jo's parts.
+- [ ] **Mystic Bell Saga: Drustan Geterix** (e3053c5a20): a *Swap In The Middle With You* game-jam entry made by someone else and **reworked by Jo**. Credit it as a collaboration and attribute only Jo's rework; link it to Swap In The Middle With You.
+- [ ] **Subterranean Starfield** (eea4b75563): **Archeia's game**. Skip it as third-party, with credit.
+- [ ] **Vagrant Crawler 01 / Luna Engine FPRPG** (5961f95552): Jo's. Harvest it.
+- [ ] **RPG Architect** (32b4d87123): Jo's engine test. Testbeds page only.
+- [ ] **PGMMV Project1** (4e4410a97a) and **RPG Paper Maker Goggogg** (28ef25cd4e): engine tests. Testbeds page only.
+- [ ] **SRPG95 [New Game]** (368ca1a9fd): Jo's work. Harvest it.
+- [ ] **Still to inspect yourself — Jo expects the system to read these, not ask:**
+  - Unity 120 degrees, SSSS and CRTV ("worth a look");
+  - Yodel and SRPG95 新規ゲーム (Jo is unsure);
+  - all GB Studio projects (Sem título, Sem títuloo, 1st Project).
+
+  Build or use a text reader per engine, as follows:
+  - **GB Studio:** `project.gbsproj` plus `project/scenes/**/*.gbsres` and `*.gbsres` scripts are JSON. Pull every `text` / dialogue argument of event commands (EVENT_TEXT, EVENT_CHOICE and so on), the scene names and the actor names.
+  - **Unity:** `Assets/**/*.unity` and `*.prefab` (YAML: TextMesh and TMP `m_text`, `m_Name`), `*.cs` string literals, and `*.txt`/`*.json` TextAssets. Skip the Library/ and Packages/ folders.
+  - **SRPG95:** look for its data and script files; if they're binary, report what format they're in.
+  - **Yodel:** list the folder and read any text, script, subtitle or design files.
+
+  Add each reader to `lore/extract_game.py` (or as `lore/extract_<engine>.py`), with a docstring. Then decide from the evidence: harvest, log as a test, or ask Jo **with quoted lines and the path**.
+- [ ] **XP Project1** (2edaead279): not answered yet. Inspect it the same way, then ask with evidence if it's still unclear.

@@ -103,3 +103,5 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~**Arcane Mist** (fe75ca817f): Did you write the Ven and Kayla plot outline, or is it a reference copy?~~ Answered 2026-11-28: see jo-answers.md
 - ~~**MAGE (RM2003)**~~ Answered 2026-11-27: `2003/MAGE` is the original third-party game (skipped). `2003/MAGE-b` is Jo's own remake, an original spiritual successor and light on lore (pending).
 - ~~**Heat Gate** (6602dadf70): Did you write or adopt any part of the Aethel and Furnace Town outline?~~ Answered 2026-11-28: see jo-answers.md
+
+- ~~Batch of 30 questions~~ Answered 2026-11-29: see `lore/jo-answers.md` ("Answers 2026-11-29"). Still open: XP Project1, plus anything the per-engine readers can't settle.
