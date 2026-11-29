@@ -622,3 +622,5 @@
 - 2026-11-29. Audited July Flavio, Mute Man, Fura, Tifa and Chloe against original Provolone drafts and event text. Added precise citations and marked tentative rarity and character ancestry as unsourced. Continue with the next July entries, including Sigrid, Personal Crystal and the Oracle.
 
 - 2026-11-29. Audited July Sigrid, the Oracle and Personal Crystal using the original draft and menu text. Verified the character descriptions, payment currency and menu contents. Marked the Personal Crystal design-intent interpretation as unsourced. Continue the July pages.
+
+- 2026-11-29. Audited July Puru, Zellus, Mimic and Shop System against original Provolone drafts and event text. Added exact citations and marked unverified design interpretations. Continue with Wither and Character Creation Sequence.

@@ -17,15 +17,13 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Pray to Provolone.txt#L166-L170'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:52:57.308Z'
     source: PROJECT - Pray to Provolone.txt
     note: Created from PROJECT - Pray to Provolone.txt.
 createdAt: '2026-07-05T21:52:56.140Z'
 updatedAt: '2026-07-05T21:52:56.140Z'
 ---
-Puru is a studious Hymenopteran pixie who balances a corporate career with a deep longing for a different life. Despite her aspirations, she is often described as acting 'inside the box'.
-
-## Appearances
-
-### Pray to Provolone
-In this project, Puru appears as a studious Hymenopteran pixie navigating the constraints of a corporate job while desiring a different path for herself.
+The Pray to Provolone draft lists Puru among the Coppins, described as Hymenopteran pixie-like beings. Puru is studious, thinks inside the box, and works a boring but well-paying corporate job while dreaming of another life. (`Raw/PROJECT - Pray to Provolone.txt#L166-L170`.)

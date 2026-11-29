@@ -17,10 +17,13 @@ canonicity: own-work
 role: null
 subtype: systemic
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Provolone.txt#L9505'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T22:04:52.789Z'
     source: PROJECT - Provolone.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T22:04:51.585Z'
 updatedAt: '2026-07-05T22:04:51.585Z'
 ---
-The Shop System is a core mechanic featured in the city center, providing players access to a diverse array of vendors. The available merchants offer a wide range of wares, including rare attack items, strange books, and a variety of 'homemade' goods. Because the quality of these shops varies, players must exercise careful judgment when selecting where to spend their resources.
+Provolone shop dialogue describes some wares as homemade (`Raw/PROJECT - Provolone.txt#L9505`) and another shop’s books as strange (`Raw/PROJECT - Provolone.txt#L9649`). The claim that shop quality varies and calls for careful spending is (unsourced).

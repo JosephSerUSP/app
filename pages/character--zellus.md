@@ -18,18 +18,13 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Pray to Provolone.txt#L180-L181'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:53:00.862Z'
     source: PROJECT - Pray to Provolone.txt
     note: Created from PROJECT - Pray to Provolone.txt.
 createdAt: '2026-07-05T21:52:59.747Z'
 updatedAt: '2026-07-05T21:52:59.747Z'
 ---
-Zellus is a character who serves as a fatherly or brotherly presence within Fiel's dreams. He functions as a surrogate figure, representing a specific personal connection to the author. 
-
-## Appearances
-
-### Pray to Provolone
-Zellus appears as a manifestation within Fiel's dreams, acting in a fatherly or brotherly capacity.
-
-## Design Notes
-Zellus serves as a proxy for the author's uncle, Zé Luiz.
+In Pray to Provolone, Zellus appears in some of Fiel’s dreams as a fatherly or brotherly presence. Jo describes Zellus as a proxy for Jo’s uncle, Zé Luiz. (`Raw/PROJECT - Pray to Provolone.txt#L180-L181`.)

@@ -17,10 +17,15 @@ canonicity: own-work
 role: null
 subtype: combat
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Provolone.txt#L7721'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T22:05:00.768Z'
     source: PROJECT - Provolone.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T22:04:59.348Z'
 updatedAt: '2026-07-05T22:04:59.348Z'
 ---
-A mimic is a classic trap-style enemy that disguises itself as a treasure chest to surprise players upon interaction. By appearing as a stationary, rewarding object, the mimic forces players to remain cautious even when they believe they have successfully reached a loot-filled objective. While the concept is a staple of dungeon-crawling media, it serves as a quintessential example of subversive design meant to subvert the expectation of safety in treasure rooms.
+In Provolone, interacting with an apparent treasure chest can reveal a Mimic. The event announces “The chest is a Mimic!” (`Raw/PROJECT - Provolone.txt#L7721`.)
+
+The trap is intended to make players question the safety of treasure chests (unsourced).
