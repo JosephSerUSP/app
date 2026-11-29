@@ -36,15 +36,7 @@ changelog:
 createdAt: '2026-07-05T21:54:23.493Z'
 updatedAt: '2026-11-28'
 ---
-RunTime Paradigm 2000 is a JRPG developed using the RPG Maker 2000 engine. It centers on an ensemble cast of eight adventurers exploring a mysterious, shifting labyrinth located deep beneath the ruins of the city of Pocane. The project serves as an exploration of the interplay between dreams and reality, woven together through a narrative focused on hope and loss.
-
-## Gameplay and Mechanics
-
-The game utilizes the standard turn-based JRPG systems characteristic of the RPG Maker 2000 engine. Players navigate a dungeon environment that is designed to be ever-changing.
-
-## Narrative and Themes
-
-The story follows eight distinct adventurers as they delve into the depths of Pocane. Central to the narrative are themes of loss, hope, and the profound influence that dreams exert upon the physical world.
+## Setting and story
 
 - The opening presents Pocane as a ruined city whose labyrinth still sustains it (walkthrough lines 10–16).
 - Eight adventurers gather to challenge the labyrinth for their own reasons (walkthrough lines 18–22).

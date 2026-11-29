@@ -73,13 +73,9 @@ updatedAt: '2026-11-29'
 ---
 # Records in Blue
 
-Records in Blue is an ambitious, cancelled commercial JRPG centered on the life of a village and its inhabitants. The project served as an exploration of themes including festivity, death, and loneliness, tasking players with managing community life while navigating personal struggles within a dangerous world.
+The project’s native builds and drafts describe village life, island expeditions and branching endings. See the source locators below.
 
-## Gameplay and Mechanics
-The gameplay experience combined exploration-based dungeon core mechanics with monster management. Players were required to balance the needs and development of the village alongside expeditions into dangerous ruins, navigating multi-path narrative endings that involved the ultimate resolution of a looming cataclysm.
-
-## Narrative and Themes
-Set on a mysterious island, the narrative focused on a cataclysmic history and the importance of community and the festive spirit. Although the developer considered the work a success in terms of thematic depth, the project was ultimately curtailed by commercial constraints. These limitations forced the removal of intimate themes regarding sexuality and identity, a creative restriction that led to significant personal exhaustion for the author.
+The July summary attributes the cancellation and removal of personal themes to commercial pressures (unsourced).
 
 ## Notes
 

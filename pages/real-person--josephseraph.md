@@ -42,7 +42,7 @@ changelog:
 createdAt: '2026-07-05T21:53:59.029Z'
 updatedAt: '2026-11-27T10:56:57.487Z'
 ---
-JosephSeraph is a game developer known for creating projects such as 'Resonate'. JosephSeraph is recognized for skill in producing visually spectacular work.
+JosephSeraph is a game developer known for creating projects such as 'Resonate'. JosephSeraph is recognized for skill in producing visually spectacular work. [Resonate announcement, line 1](../Raw/PROJECT%20-%20Resonate.txt#L1)
 
 ## Connection to the WorkJosephSeraph is the creator of the game 'Resonate' and has contributed development expertise to various other projects.
 

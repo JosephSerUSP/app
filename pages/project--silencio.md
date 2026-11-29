@@ -47,7 +47,7 @@ updatedAt: '2026-11-28'
 ---
 # Silencio
 
-Silencio is a narrative-heavy project set in a remote island town. The story explores the intersecting lives of five distinct characters—a bard, a dancer, a scholar, a guard, and a witch—as they grapple with hidden histories and supernatural omens.
+The draft follows a dancer, a guard, a scholar, a bard and a witch in an island town affected by a past disaster. It assigns each character Id, Ego or Superego in the notes. [Original Silencio notes, lines 16–34](../Raw/PROJECT%20-%20Silencio.txt#L16-L34)
 
 ## Narrative and Themes
 

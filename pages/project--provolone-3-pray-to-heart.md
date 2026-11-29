@@ -88,10 +88,9 @@ changelog:
 createdAt: '2026-07-05T21:53:24.080Z'
 updatedAt: '2026-11-29'
 ---
-Provolone 3 -Pray to Heart- is an exploratory JRPG that moves away from traditional, singular linear plots in favor of observing and unfolding smaller, interconnected stories. The game creates an immersive, onirical environment that serves as the backdrop for player discovery. It serves as a creative vehicle for the author to explore personal reflections on memory, love, and the cyclical nature of crises.
+## Gameplay and mechanics
 
-## Gameplay and Mechanics
-The game features a distinctive combat system that centers on the use of 'A-Types' (Archetypes), allowing for deep party customization throughout the experience. Gameplay focuses on exploration and the careful observation of the world, prioritizing player agency within its surreal setting.
+The draft introduces equippable A-Types. Compatibility determines which portion of an archetype’s stats the character receives. [Original draft, line 53](../Raw/PROJECT%20-%20Provolone%203%20-Pray%20to%20Heart-.txt#L53)
 
 - **Via Alma.** The Via Alma return event offers Return or Stay and remarks that the traveller returned alive (`CommonEvents.json#48`).
 - **Sing.** Fiel’s actor note gives Sing a modest party-wide heal (`Actors.json#1`).

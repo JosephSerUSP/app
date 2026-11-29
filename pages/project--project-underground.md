@@ -52,10 +52,10 @@ updatedAt: '2026-11-28'
 ---
 # Project Underground
 
-Project Underground is a cancelled or dormant JRPG dungeon crawler that draws inspiration from seminal titles such as Shin Megami Tensei, Wizardry, and Diablo. It is defined by a distinct world-design philosophy known as 'Safety in Dread.'
+Project Underground is a dungeon crawler set in the Labyrinth beneath Wanedhu. [June 30 v0.31 bible, ¶3264](https://docs.google.com/document/d/106iUl9jJ6xIH0r9L6sG8J7G9qOiutv6Kpib4NL-oWc4#document-index=3264-3462) The July entry names Shin Megami Tensei, Wizardry and Diablo as inspirations (unsourced).
 
 ## Gameplay and Mechanics
-The core gameplay loop of Project Underground revolves around a town-and-labyrinth structure. Players manage their progress from the central settlement of Wanedhu before venturing into a mysterious dungeon environment to engage in classic dungeon-crawling exploration.
+The events document a town-and-labyrinth structure, with lodging, guards and treatment in town.
 
 The gate guard and Maxime watch the route to the Labyrinth beneath town, where creatures occasionally come up to invade (gaymak `Map023.json#ev1-p0`).
 The player can rest in a sparsely furnished apartment to recover (gaymak `Map023.json#ev3-p0`).

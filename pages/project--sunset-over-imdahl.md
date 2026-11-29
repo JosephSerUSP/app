@@ -27,4 +27,6 @@ changelog:
 createdAt: '2026-07-05T21:54:11.517Z'
 updatedAt: '2026-11-27T10:57:09.496Z'
 ---
-Sunset over Imdahl is an RPG Maker classic celebrated for its distinctive visual presentation. The project is recognized for its unique artistic direction, which has notably influenced the hand-drawn style found in the game Resonate.
+## Resonate reception
+
+A reviewer compared Resonate’s hand-drawn backgrounds and objects to Sunset over Imdahl. [Resonate review collection, line 382](../Raw/PROJECT%20-%20Resonate.txt#L382) Jo’s direct use of it as a visual reference remains (unsourced).

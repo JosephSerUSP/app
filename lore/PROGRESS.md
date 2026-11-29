@@ -736,3 +736,5 @@
 - 2026-11-29. Cross-checked and cited surviving July passages for Ayaka, Eve, Jo, Marco, Maria and Raphael using the original Silencio notes and the Please Don't Cry event. Preserved Maria's owner-confirmed naming note. Continue with Princess and System-Tight Minimalist Scope, then the remaining baseline matches.
 
 - 2026-11-29. Reviewed surviving July statements on Princess, System-Tight Minimalist Scope, Diablo, Parasite Eve, Silent Hill 2, Chrono Cross and Last Scenario. Corrected Last Scenario’s attribution by citing it as a reviewer comparison. Next review Project Underground, Pray to Heart, Records in Blue, Runtime Paradigm 2000, Silencio, Sunset Over Imdahl and JosephSeraph.
+
+- 2026-11-29. Reviewed the seven remaining long-paragraph baseline candidates using project claims, original drafts and the Resonate review collection. Cited the JosephSeraph lead under the real-person citations-only rule; the qualitative appraisal remains July prose. Next run a shorter-passage baseline comparison and verify the final queue and engine inventory.
