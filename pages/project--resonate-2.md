@@ -33,12 +33,9 @@ changelog:
 createdAt: '2026-11-27'
 updatedAt: '2026-11-28'
 ---
-
 # Resonate 2
 
-## Provolone chronology evidence
-
-- **Resonate 2**. An RPG Maker MZ follow-up attempt built for IGMC 2022 under the Rebirth theme. [Provolone chronology 2, ¶43593](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=43593-44004)
+An RPG Maker MZ follow-up attempt built for IGMC 2022 under the Rebirth theme. [Provolone chronology 2, ¶43593](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=43593-44004)
 
 ## Reverber design outline
 
