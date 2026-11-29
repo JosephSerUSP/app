@@ -32,6 +32,9 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-75'
+    note: Checked July prose against the original chronology.
   - date: '2026-07-05T21:53:14.312Z'
     source: PROJECT - Provolone (AI Reorganized).txt
     note: Created from PROJECT - Provolone (AI Reorganized).txt.
@@ -43,13 +46,4 @@ changelog:
 createdAt: '2026-07-05T21:53:12.995Z'
 updatedAt: '2026-07-05T22:04:37.395Z'
 ---
-Miss Welma is a wealthy and domineering woman who serves as Will's mother. She maintains strict control over her household and family, acting as a significant source of conflict that ultimately drives Will away from home. Beyond her personal demands, she possesses an affinity for freezing witchcraft.
-
-## Appearances
-
-### Provolone
-In Provolone, Miss Welma is the mistress of a large, mansion-like estate, where she is known for her gruesome sensibilities and poor taste in interior design. She enforces a series of bizarre household rules, most notably a firm prohibition on the commerce of chocolate. This stance serves as a major point of contention in her relationship with Will, ultimately resulting in a violent argument that led to his expulsion from the household.
-
-### Ruins of Provolone
-
-Will's mother, described as an overwhelming, dragon-like figure who is 'mightier than any Norse God.' She never appears directly in-game, but her presence is felt through her Escher-like, 'wrong' mansion in Humaita.
+Jo’s Provolone chronology calls Will’s mother Wilma Kings and describes her mansion-like house in Humaitá as Escher-like. It says she does not appear directly and that Will was expelled from home over a chocolate dessert (`Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-75`). The game script calls her Miss Welma and mentions her freezing witchcraft (`Raw/PROJECT - Provolone.txt#L4203`, `Raw/PROJECT - Provolone.txt#L4577`). A house-wide ban on chocolate commerce and a violent argument are (unsourced).
