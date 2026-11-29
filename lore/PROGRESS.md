@@ -502,3 +502,5 @@
 - 2026-11-29. Reconciled Jo’s Donjon Fantastic and Full Frontal SaGa, including the Forzena route, cave scenes and Guild City setup.
 
 - 2026-11-29. Reconciled Ocean’s Rubi as a collaboration and compared Type-S against it. Only the verified battle initialization changes are attributed to Jo.
+
+- 2026-11-29. The full Bullet and Silent Gun extracts revealed authored story scenes despite the tentative system-only classification. Reconciled both projects with separate source evidence.

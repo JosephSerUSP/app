@@ -46,7 +46,7 @@ The question is where that cancelled plan lives.
 - [ ] **Antiqua2003** (dc274c2099): a full game, not a system test. Harvest fully.
 - [x] **GBCGB** (92a41563b6): a test of GBC presentation on 2k3 that didn't go far. Testbeds page.
 - [x] **Another Card** (be30177b9f) / **DUNGEON CRAWL** (e573393314): likely two versions of one design. One entry, with both cited.
-- [ ] **Bullet** (da0ab729a7), **Silent Gun** (ca8cb4bb4c): likely systems only. Testbeds page, after a full-extract check.
+- [x] **Bullet** (da0ab729a7), **Silent Gun** (ca8cb4bb4c): likely systems only. Testbeds page, after a full-extract check.
 - [ ] **HallwaySim** (0b3d8b2975): inspired by *RUINA: Fairy Tale of the Forgotten Ruins*; never got far. Testbeds page, noting the inspiration (RUINA is a `work`).
 - [x] **thing** (e6b014ab61): a **very early draft of Records in Blue** (Jo). Philia's custom battle and menu system, with lots of custom graphics and a custom presentation style. Harvest it into Records in Blue's development history (an early prototype). Note the custom art and presentation as a design fact, even though the event text is mostly UI.
 - [x] **Crawling Quest** (620e615987): a Jo fan game / reimagining of an RM2k game whose name Jo has forgotten. The cast (Albert, Vance, Craise, Zack, Arthur, Ardis, Fey-Lin, Alyssa, Mia) is the **RM2k3 default cast**, so it is not evidence of a link to *thing*. Harvest briefly as a fan reimagining (class-select opening, princess rescue). Add a question to `questions-for-jo.md` only if the source game can be identified from in-game text.
