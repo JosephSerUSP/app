@@ -24,6 +24,9 @@ canonicity: own-work
 role: null
 subtype: core-loop
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Provolone.txt#L455-L477'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:53:16.882Z'
     source: PROJECT - Provolone (AI Reorganized).txt
     note: Tidied up article structure.
@@ -35,8 +38,4 @@ changelog:
 createdAt: '2026-07-05T21:53:15.713Z'
 updatedAt: '2026-07-05T22:04:27.967Z'
 ---
-Fields are randomized gameplay zones found on the World Map that function as repeatable mini-dungeons. They serve as a primary source for high-tier weapons and the game's best accessories, providing a necessary alternative to the finite resources found in standard dungeons. Each Field features procedurally generated layouts, monsters, and treasure chests that refresh after every visit, making these areas essential for farming gear.
-
-## Notes
-
-Fields are the game's core repeatable content loop, designed to allow for continuous character progression through monster respawning and chest replenishment.
+In Provolone, tutorial dialogue says that some rare items, including the best weapons and accessories, can only be found in Fields. It contrasts this with standard dungeons, where defeated monsters stay gone. (`Raw/PROJECT - Provolone.txt#L455-L477`.) Procedurally generated layouts are (unsourced).
