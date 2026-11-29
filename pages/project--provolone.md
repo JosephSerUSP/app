@@ -96,6 +96,9 @@ changelog:
   - date: "2026-11-28"
     source: "Raw/Strangely_You — Creative Chronology_1.docx"
     note: Cited the local Creative Chronology variant.
+  - date: '2026-11-29'
+    source: lore/media.jsonl
+    note: Added title screen and gallery line from the Phase 4 title pass (lore/media_titles.py).
 createdAt: '2026-07-05T21:53:09.430Z'
 updatedAt: "2026-11-28"
 ---
@@ -303,3 +306,8 @@ This build’s actor records include Seraphine, Will, Morgana, Lisa, Lumalk, San
 - Will’s staff directly references Yuna’s staff. The later Church symbolism postdates the game (local chronology, nonblank paragraph 71).
 - The chronology identifies Morgana as playable alongside Seraphine, Lisa and Will (local chronology, nonblank paragraph 74).
 - The chronology describes a save-slot portrait showing Morgana in the party (local chronology, nonblank paragraph 114).
+
+## Gallery
+
+![Title screen, Provolone](/api/media/33e94b97ff)
+*source: 2003/Provolone2k3 UnDyn/Title/provolone.png*

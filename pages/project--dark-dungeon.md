@@ -19,6 +19,9 @@ changelog:
 - date: '2026-11-27'
   source: G:/Meu Drive/SeraphCircle - RPG Maker/MV/_Dormant/Dark Dungeon/data
   note: Documented the dungeon and domestic scenes in the surviving build.
+- date: '2026-11-29'
+  source: lore/media.jsonl
+  note: Added title screen and gallery line from the Phase 4 title pass (lore/media_titles.py).
 createdAt: '2026-11-27'
 updatedAt: '2026-11-27'
 ---
@@ -40,3 +43,8 @@ In Dungeon 2 the speaker encounters something they do not remember killing (`Map
 ## Roster
 
 The actor database lists Haroldo (`Actors.json#1`).
+
+## Gallery
+
+![Title screen, Dark Dungeon](/api/media/6e966b32c3)
+*source: MV/_Dormant/Dark Dungeon/img/titles1/title.png*

@@ -21,6 +21,9 @@ changelog:
 - date: '2026-11-29'
   source: G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/Rubi
   note: Reconciled the surviving project extract.
+- date: '2026-11-29'
+  source: lore/media.jsonl
+  note: Added title screen and gallery line from the Phase 4 title pass (lore/media_titles.py).
 createdAt: '2026-11-29'
 updatedAt: '2026-11-29'
 ---
@@ -38,3 +41,8 @@ Rubi finds two dogs and later thinks one blames himself for the other freezing. 
 ## Type-S changes identified in the extract
 
 The Type-S copy renames the first battle’s opening event to clarify that it initializes the battle. It expands the comments into per-enemy notes and describes deriving attack type from equipped armor. The extracted story and tutorial dialogue match Ocean’s copy (`Rubi Type-S/Map0005.lmu#ev0003-p0001`).
+
+## Gallery
+
+![Title screen, Rubi](/api/media/2f53607157)
+*source: 2003/_Dormant/Rubi/Title/Title.png*

@@ -33,6 +33,9 @@ changelog:
   - date: "2026-11-28"
     source: "Raw/Strangely_You — Creative Chronology_1.docx"
     note: Cited the local Creative Chronology variant.
+  - date: '2026-11-29'
+    source: lore/media.jsonl
+    note: Added title screen and gallery line from the Phase 4 title pass (lore/media_titles.py).
 createdAt: '2026-07-05T22:05:23.935Z'
 updatedAt: "2026-11-28"
 ---
@@ -49,3 +52,8 @@ The Hellevator offers a changing set of floors (`Map0003.lmu#ev0001`). A later D
 ## Development notes
 
 - The chronology reports that Love is an RPG Maker 2003 horror game semi-released the year after Provolone (local chronology, nonblank paragraph 117).
+
+## Gallery
+
+![Title screen, Love](/api/media/6850be73d8)
+*source: 2003/Love/Title/Love1.png*

@@ -36,6 +36,9 @@ changelog:
 - date: "2026-11-28"
   source: "Raw/Strangely_You — Creative Chronology_1.docx"
   note: Cited the local Creative Chronology variant.
+- date: '2026-11-29'
+  source: lore/media.jsonl
+  note: Added title screen and gallery line from the Phase 4 title pass (lore/media_titles.py).
 createdAt: '2026-11-27'
 updatedAt: "2026-11-28"
 ---
@@ -66,3 +69,8 @@ Misery and Melody are Rose’s friends; the source cites the location-selection 
 The chronology tentatively recalls a post-apocalyptic edge influenced by Final Fantasy VIII. [Provolone chronology 1, ¶5046](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=5046-5196) [Provolone chronology 2, ¶5650](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=5650-5800)
 
 An early build screenshot identifies the game as Meu Jogo. [Provolone chronology 1, ¶9068](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=9068-9161) [Provolone chronology 2, ¶9673](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=9673-9766)
+
+## Gallery
+
+![Title screen, ProjectROSE](/api/media/5d0cb3e1c3)
+*source: 2003/ProjectROSE/Title/Rose1.png*

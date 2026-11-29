@@ -101,6 +101,9 @@ changelog:
   - date: '2026-11-28'
     source: Raw/PROJECT - Ruins of Provolone.txt
     note: Cross-checked scene summaries against the original dialogue extract.
+  - date: '2026-11-29'
+    source: lore/media.jsonl
+    note: Added title screen and gallery line from the Phase 4 title pass (lore/media_titles.py).
 createdAt: '2026-07-05T21:54:12.604Z'
 updatedAt: '2026-11-28'
 ---
@@ -161,3 +164,8 @@ At the Church, one speaker asks Seraphine about the stranger she brings. Another
 ### Database and menu
 
 The database gives the first four actor slots the names You, Seraphine, Child, and Craise. Other slots supply the place names Solace, Rimsala, and The City That Sleeps used by the map events (`RPG_RT.ldb#Actor0001–0004`, `#Actor0021–0023`). The custom menu offers Party, Enhance, an entry marked with question marks, and System (`RPG_RT.ldb#CE0101`).
+
+## Gallery
+
+![Title screen, Ruins of Provolone](/api/media/a43ac18040)
+*source: 2003/Ruins of Provolone/Title/Title.png*

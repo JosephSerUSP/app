@@ -53,6 +53,9 @@ changelog:
     note: >-
       Integrated detailed gameplay mechanics and stylistic descriptions from
       Creative Chronology_1 into the main body.
+  - date: '2026-11-29'
+    source: lore/media.jsonl
+    note: Added title screen and gallery line from the Phase 4 title pass (lore/media_titles.py).
 createdAt: '2026-07-05T22:05:56.962Z'
 updatedAt: '2026-07-05T22:05:56.962Z'
 ---
@@ -81,3 +84,8 @@ In Town2_2, dialogue attributed to actor 3, Zophia, addresses Princess as royalt
 ## Roster
 
 The build lists Princess, Oswald, Zophia, and Zack in the actor database (`RPG_RT.ldb#Actor0001–0004`).
+
+## Gallery
+
+![Title screen, PrincessKing](/api/media/ccc37cf350)
+*source: 2003/PrincessKing/Title/TITLE.png*

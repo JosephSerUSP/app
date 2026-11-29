@@ -26,6 +26,9 @@ changelog:
 - date: '2026-11-28'
   source: "V:/Projects/testbeds/scenarios/provolone-ninth-intermission/docs/CHARACTER-DESIGN-SHEET.md"
   note: Cited project development evidence.
+- date: '2026-11-29'
+  source: lore/media.jsonl
+  note: Added title screen and gallery line from the Phase 4 title pass (lore/media_titles.py).
 createdAt: '2026-11-27'
 updatedAt: '2026-11-27'
 ---
@@ -54,3 +57,8 @@ Arena gates require a full party. Each member needs Attend on their active Anima
 - Coeur has tan skin, dark plum hair, a close beard, a pale blue and silver eye circlet, and a blue pendant (CHARACTER-DESIGN-SHEET.md, line 22).
 
 The identity guide uses Seraphine's first face set as costume reference and the second for expressions. Seraphine gestures quickly and pauses before casting. Fiel's hands cue a beat and relax after recovery. Coeur uses a steady close-range guard and takes a moment to recover after a heavy hit. These are design directions for the scenario. (`CHARACTER-IDENTITY.md`, Seraphine, Fiel and Coeur sections.)
+
+## Gallery
+
+![Title screen, Provolone: The Ninth Intermission](/api/media/576aab51f0)
+*source: testbeds/scenarios/provolone-ninth-intermission/img/titles1/ProvoloneNinth.png*

@@ -27,6 +27,9 @@ changelog:
 - date: '2026-11-27'
   source: V:/Projects/games/MEMORIA/data
   note: Documented the current game build and the First Vault expedition.
+- date: '2026-11-29'
+  source: lore/media.jsonl
+  note: Added title screen and gallery line from the Phase 4 title pass (lore/media_titles.py).
 createdAt: '2026-11-27'
 updatedAt: '2026-11-27'
 ---
@@ -80,3 +83,8 @@ In the Board build's PALETTE encounters, a self-proclaimed hero follows a fairy'
 The Guild Chronicler names four tactical roles: Ravager, Sentinel, Synergist, and Commando. Personal techniques include Vane’s Mug and Cedric’s Tea Service. (`Map005.json#ev4`).
 
 The project guide assigns Valerie to Ravager, Garrick to Sentinel, Cedric to Synergist and Vane to Commando. The broader role vocabulary also includes Saboteur and Medic. (`MEMORIA/CLAUDE.md`, Current state and map layout.)
+
+## Gallery
+
+![Title screen, MEMORIA](/api/media/b7450f9bca)
+*source: games/MEMORIA/img/titles1/MEMORIA_Foundation.png*

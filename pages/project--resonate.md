@@ -91,6 +91,9 @@ changelog:
   - date: '2026-11-28'
     source: Raw/PROJECT - Resonate.txt
     note: Cited Jo’s original jam announcement.
+  - date: '2026-11-29'
+    source: lore/media.jsonl
+    note: Added title screen and gallery line from the Phase 4 title pass (lore/media_titles.py).
 createdAt: '2026-07-05T21:53:46.326Z'
 updatedAt: '2026-11-28'
 ---
@@ -127,3 +130,8 @@ The chronology treats Resonate as a parallel work in the same creative lineage. 
 SaGa and Shinta Kameoka’s art helped inspire multiple smaller scenarios, informing the three children’s segments. [Provolone chronology 2, ¶25288](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=25288-25870)
 
 The July entry compares the game with Chrono Cross and describes a critical consensus about sparse dialogue and difficult bosses (unsourced).
+
+## Gallery
+
+![Title screen, Resonate](/api/media/82920cb926)
+*source: Ace/_Dormant/Resonate 0.9.1.1/Resonate 0.9.1.1/Graphics/Titles1/Title Screen.png*
