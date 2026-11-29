@@ -21,15 +21,17 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-173'
+    note: Cited the state-machine design and aligned the opening with Jo’s answer.
   - date: '2026-07-05T21:56:48.528Z'
     source: Strangely_You — Game Design Document.docx
     note: Created from Strangely_You — Game Design Document.docx.
 createdAt: '2026-07-05T21:56:47.318Z'
 updatedAt: '2026-07-05T21:56:47.318Z'
 ---
-The Creature is a central, state-based entity featured in the GB Studio raising simulator portion of Strangely You. It serves as a phenomenological bridge between deterministic mechanical states and the player's experience of intimacy, acting as a representation of the 'other' that the player interacts with and learns over time.
+The Creature is the focus of the proposed GB Studio raising sim for Strangely You. The design uses a state machine to create the feeling that the Creature has its own moods and decisions. Some regions of its possible states are qualitatively different from others. The design calls these regions paradigms. (`Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-165`, `Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-173`.)
 
-## Appearances
+## Design notes
 
-### Strangely You
-In this title, the entity exists mid-contact with no formal origin or ending. It exhibits autonomy and evolves through varied 'paradigms' of being as the player progresses.
+The player may see the Creature hatch or first encounter it already alive. Jo confirmed the opening remains undecided and prefers hatching. (`Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-158`, `lore/jo-answers.md#answers-2026-11-29`.)
