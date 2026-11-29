@@ -18,14 +18,13 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-36'
+    note: Verified the existing inspiration citation.
   - date: '2026-07-05T22:05:16.493Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
 createdAt: '2026-07-05T22:05:15.336Z'
 updatedAt: '2026-07-05T22:05:15.336Z'
 ---
-Nicoly is a real-life friend of the creator.
-
-## Connection to the Work
-
-Nicoly served as a partial inspiration for the character Misery in Project ROSE.
+The chronology tentatively identifies Nicoly, a friend of Jo, as a partial inspiration for Misery in Project ROSE. (`Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-36`.)

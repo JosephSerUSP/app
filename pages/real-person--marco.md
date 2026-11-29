@@ -19,13 +19,13 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Provolone 3 -Pray to Heart-.txt#L81'
+    note: Verified the existing inspiration citation.
   - date: '2026-07-05T21:53:29.229Z'
     source: PROJECT - Provolone 3 -Pray to Heart-.txt
     note: Created from PROJECT - Provolone 3 -Pray to Heart-.txt.
 createdAt: '2026-07-05T21:53:28.170Z'
 updatedAt: '2026-07-05T21:53:28.170Z'
 ---
-Marco is a university colleague and friend of the author.
-
-## Connection to the Work
-Marco is identified as the real-life inspiration for the character Frei in the work Provolone 3 -Pray to Heart-.
+Marco, a university colleague and friend of Jo, inspired Frei in Provolone 3 -Pray to Heart-. (`Raw/PROJECT - Provolone 3 -Pray to Heart-.txt#L81`.)

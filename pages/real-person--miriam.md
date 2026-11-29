@@ -22,6 +22,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Records in Blue.txt#L160'
+    note: Verified the existing inspiration citation.
   - date: '2026-07-05T21:53:45.248Z'
     source: PROJECT - Records in Blue.txt
     note: Created from PROJECT - Records in Blue.txt.
@@ -33,10 +36,4 @@ changelog:
 createdAt: '2026-07-05T21:53:44.054Z'
 updatedAt: '2026-07-05T22:05:45.253Z'
 ---
-Miriam is the author's aunt. She served as a character inspiration for the figure of Frei in the work Records in Blue.
-
-## Appearances
-
-### Records in Blue
-
-The creator's aunt, serving as the inspiration for the NPC Frei in Records in Blue.
+Jo’s aunt Miriam inspired the innkeeper Frei in Records in Blue. (`Raw/PROJECT - Records in Blue.txt#L160`, `Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-173`.)
