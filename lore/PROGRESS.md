@@ -608,3 +608,5 @@
 - 2026-11-29. Reconciled Olá Tio Zé Luis’s Map001 dialogue and the MV Project1 Scene StateMachine. Both pass coverage. The last two reopened rows are the mz3d-rewrite preview and metroidvania-25d.
 
 - 2026-11-29. Reconciled the MZ3D perspective/collision prototype and metroidvania-25d traversal and Warden events. No original reopened audit rows remain pending. Next: sentence-level July citation audit and other pending sources, including MEMORIA.
+
+- 2026-11-29. Began the July sentence audit with Ambrosia and Santos Ferry. Checked the original Provolone text and claims. Marked the unsupported interpretation about Ambrosia as unsourced and corrected Santos Ferry to the sale of a ticket, not the ferry. A first-pass heuristic found 92 July-only pages with no inline link or source marker before this batch; include partially sourced July pages in the broader review. Next candidate: Pau, after checking the chronology source and the Project Underground claim.

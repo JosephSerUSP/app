@@ -16,10 +16,15 @@ canonicity: own-work
 role: null
 subtype: progression
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Provolone.txt#L4859'
+    note: Verified the original item pickup and marked the interpretation as unsourced.
   - date: '2026-07-05T22:04:44.561Z'
     source: PROJECT - Provolone.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T22:04:43.465Z'
 updatedAt: '2026-07-05T22:04:43.465Z'
 ---
-Ambrosia is a collectible item found within the game world. It serves as an object of interest for players exploring the game's environment.
+In Provolone, the player can collect Ambrosia. A pickup event says “You found Ambrosia!” (`Raw/PROJECT - Provolone.txt#L4859`).
+
+Ambrosia serves as an object of interest for players exploring the game world (unsourced).
