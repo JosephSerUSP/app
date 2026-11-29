@@ -570,3 +570,5 @@
 - 2026-11-29. Verified Sem títuloo’s Dream event says “Huh?” and “I guess it was / a dream...”. The same event and lines appear at the same resource locator in the verified Sem título example, so Dream is not evidence of a custom scene. A complete project-resource comparison is still needed. The Unity projects likewise need their complete source extraction before a disposition.
 
 - 2026-11-29. Compared Sem títuloo’s 193 project resources with the verified GB Studio example. All 126 distinct event text lines match. Logged the sample and closed its question. Unity source inventories include 5,552 matching files in 120 degrees and 1,670 in SSSS; inspect the RPGMaker project payloads within those trees before disposition.
+
+- 2026-11-29. Verified SSSS has no native episode or authored event payload and logged the blank Unite fixture. For 120 degrees, native storage contains 10 chapters, 23 sections and 3,521 event-page files with campaign dialogue, including Presenter/Miguel tournament lines. The concrete attribution question now names the event JSON. Continue checking for a local sample baseline and scope the text harvest before closing 120 degrees.

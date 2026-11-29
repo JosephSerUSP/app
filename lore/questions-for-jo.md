@@ -33,8 +33,8 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~[eea4b75563] Subterranean Starfield. Is this your project or somebody else's?~~
 - ~~[e3053c5a20] Mystic Bell Saga Drustan Geterix. Is this build yours?~~
 - ~~[32b4d87123] RPG Architect. Which RPG Architect project is this and did you author its contents?~~
-- [fe62498eb3] 120 degrees. Did you add original game text to this Unite project?
-- [9cb2b084d5] SSSS. Did you add original game text to this Unite project?
+- [fe62498eb3] `G:/Meu Drive/SeraphCircle - RPG Maker/Unity/120 degrees/Assets/RPGMaker/Storage/Event/JSON/Event/00022032-b469-4ac3-aa38-f2a1d04fa18e-0.json` contains “Team Craft VS I Love My Sister!” and “We can’t lose here! Let’s do this!” in the Presenter/Miguel scene. Is this campaign a bundled Unite sample or did Jo adapt it?
+- ~~[9cb2b084d5] SSSS. Did you add original game text to this Unite project?~~
 - ~~[3c3355cbac] CRTV. Is this a project with intended lore or a rendering test?~~
 - [62ed211312] `G:/Meu Drive/SeraphCircle - RPG Maker/COLLABORATION/Yodel` contains “RedunCard1.wav” and “RedunCard2.wav” alongside “25pcnt.zip”, whose entries are artwork. What credit should the wiki give Jo for those recordings?
 - ~~[4e4410a97a] PGMMV Project1. What game is represented by this Pixel Game Maker MV project?~~

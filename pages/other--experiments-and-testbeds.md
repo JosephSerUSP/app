@@ -158,3 +158,5 @@ This log records what each prototype or fixture was used to try.
 - **Sem título** and **1st Project** (GB Studio, `618faa185d` and `5d77039127`). Their event text contains the same 126 distinct lines, including the welcome to GBStudio and the sage’s documentation link. Sources: `G:/Meu Drive/SeraphCircle - RPG Maker/GBStudio/Sem título/project/scenes/path/parallax_example/actors/sign_post.gbsres` and `G:/Meu Drive/SeraphCircle - RPG Maker/GBStudio/_Dormant/1st Project/1st Project.gbsproj`.
 
 - **Sem títuloo** (GB Studio, `beb0585188`). The project has the same 126 distinct event text lines as Sem título and 1st Project. The Dream scene, including “Huh?” and “I guess it was a dream…”, also appears in the sample (`G:/Meu Drive/SeraphCircle - RPG Maker/GBStudio/Sem títuloo/project/scenes/dream/scene.gbsres`).
+
+- **SSSS** (Unity RPG Maker Unite, `9cb2b084d5`). Chapter, section, battle-event and common-event indexes are empty. The only map event contains a terminator and no text commands (`G:/Meu Drive/SeraphCircle - RPG Maker/Unity/SSSS/Assets/RPGMaker/Storage/Event/JSON/Event/8fe6beea-a67d-42b1-a648-f0d508f7bb69-0.json`).
