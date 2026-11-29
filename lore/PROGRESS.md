@@ -542,3 +542,5 @@
 - 2026-11-29. Reconciled EMDEmake and NES Game after Jo confirmed ownership. Both EMDEmake pub maps and the NES EffectList are cited; NES battle placeholder text is dismissed explicitly. Continue the remaining owner answers, including Real Time Phantasia and the Owl’s Nest / Star Island pair.
 
 - 2026-11-29. Reconciled Real Time Phantasia with LMBS engine credit and Recarol with Jo's ownership, including Carolyne. Both pass dialogue coverage. Continue with Owl's Nest and Star Island, then the remaining owner answers.
+
+- 2026-11-29. Reconciled Owl's Nest v0.1.6, credited equal co-direction by Jo and Rafael Farinha, and merged Star Island as its early development history. All demo coverage scenes have claims. Star Island Map002 is explicitly dismissed as test-bed prompts. Resume with RTP First Person RPG, Swap In The Middle With You and the other remaining owner answers.
