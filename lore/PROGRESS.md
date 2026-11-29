@@ -716,3 +716,5 @@
 - 2026-11-29. Audited the Graveyard of Monuments, the Forest and the Lily Palace against their project claims and moved the citations into project sections. Continue with the Ruins of Gargantua, the Sewers and the Shadow Realm.
 
 - 2026-11-29. Audited the Ruins of Gargantua, Sewers, Shadow Realm and Wanedhu. Scoped their chronology and outline citations to the source projects and marked unverified July interpretation and atmosphere unsourced. Continue with the remaining mixed mechanic and project pages.
+
+- 2026-11-29. Audited the C-Drive System, Inherited Memory Dungeon, M-Series and R-Series against project claims and the original Pray to Heart draft. Corrected C-Drive's project scope and integrated the other citations into project sections. Continue the mixed July project pages.

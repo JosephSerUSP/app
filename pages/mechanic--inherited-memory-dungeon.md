@@ -30,17 +30,8 @@ changelog:
 createdAt: '2026-07-05T21:56:42.964Z'
 updatedAt: '2026-07-05T21:56:42.964Z'
 ---
-The Inherited Memory Dungeon is an optional, absurdist, and challenging dungeon featured in the JRPG component of Strangely You. Designed to manifest the psychological concept of the collective unconscious and cross-soul inherited memory, the dungeon serves as a surreal test of the player's progression and mechanical mastery. While the dungeon's existence within the game's lore is confirmed, its final form and definitive tonal presentation remain open design questions.
+## Strangely You
 
-## Examples
+The inherited-memory dungeon is confirmed in the MZ game’s structure, with its tone undetermined. [GDD 2026-07-05, ¶14353](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=14353-14681) [GDD 2026-06-30, ¶14385](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=14385-14713)
 
-* **Strangely You**: This dungeon acts as a high-difficulty, optional area that explores themes of inherited trauma and memory through surreal, absurdist gameplay encounters.
-
-## Notes
-Development is ongoing, as the specific aesthetic and thematic tone of the dungeon are subject to future design iterations.
-
-## GDD evidence
-
-### Strangely You
-
-- The inherited-memory dungeon is confirmed in the MZ game’s structure, with its tone undetermined. [GDD 2026-07-05, ¶14353](https://docs.google.com/document/d/1pgvpy6QyzKQTEY8dG_VqoBprKkNm09VxRaU9tXWq5mY#document-index=14353-14681) [GDD 2026-06-30, ¶14385](https://docs.google.com/document/d/1GSULReFj_yz5CDkagUTkXmJB6Mdk6mvZ8jlQPmvRpHM#document-index=14385-14713)
+The July entry describes the dungeon as optional, difficult and absurdist, and interprets it through the collective unconscious and inherited trauma (unsourced).
