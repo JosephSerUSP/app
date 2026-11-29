@@ -71,7 +71,7 @@ The question is where that cancelled plan lives.
 - [ ] **NES Game** (63be2e577f): Jo's own spell-combination prototype. Harvest it.
 - [ ] **Real Time Phantasia / LMBS_0_8B** (3c97341774): Jo's own scenes. Harvest them, crediting the LMBS engine base.
 - [ ] **Star Island** (5a684a400f): an early version of **Owl's Nest**. Harvest it into Owl's Nest's development history.
-- [ ] **Owl's Nest** (783cd74c47): a collaboration between **Jo and Rafael Farinha**. Credit both (canonicity `collaboration`), and give no real-person page beyond the name.
+- [ ] **Owl's Nest** (783cd74c47): a **major collaboration with equal ownership**. Jo was **co-director**, and the game is as much Jo's as Rafael Farinha's. Credit both as co-directors (canonicity `collaboration`). Treat it as a first-class Jo project: full harvest, its own project page with prominent credits, and Star Island as its development history. Rafael Farinha gets no real-person page beyond the name in credits.
 - [ ] **Recarol** (84b5d0ebf7): fully Jo's, including Carolyne. Harvest it.
 - [ ] **RTP First Person RPG** (430a308c02): fully Jo's work on top of RTP and third-party material. Harvest it, crediting the third-party bases. ("Solais" was the agent's label; check what it refers to before using it.)
 - [ ] **Swap In The Middle With You** (397192a6d6): Jo's work. Harvest it.
@@ -94,4 +94,4 @@ The question is where that cancelled plan lives.
   - **Yodel:** list the folder and read any text, script, subtitle or design files.
 
   Add each reader to `lore/extract_game.py` (or as `lore/extract_<engine>.py`), with a docstring. Then decide from the evidence: harvest, log as a test, or ask Jo **with quoted lines and the path**.
-- [ ] **XP Project1** (2edaead279): not answered yet. Inspect it the same way, then ask with evidence if it's still unclear.
+- [ ] **XP Project1** (2edaead279): **Jo's own, but silly** (Jo's word). Harvest it briefly as a lighthearted project, and don't build canon on it.
