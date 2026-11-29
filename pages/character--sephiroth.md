@@ -21,8 +21,8 @@ role: minor
 subtype: null
 changelog:
   - date: '2026-11-29'
-    source: 'Raw/PROJECT - Pray to Provolone.txt#L53'
-    note: Checked July wording against the original source.
+    source: 'Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-99'
+    note: Verified the Aerith inspiration and separated the Sephiroth review reference.
   - date: '2026-07-05T21:54:09.317Z'
     source: PROJECT - Resonate.txt
     note: Created from PROJECT - Resonate.txt.
@@ -34,4 +34,6 @@ changelog:
 createdAt: '2026-07-05T21:54:08.174Z'
 updatedAt: '2026-07-05T21:56:41.634Z'
 ---
-The Pray to Provolone draft compares a possible scene involving Coeur and Seraphine to Sephiroth killing Aerith in Final Fantasy VII (`Raw/PROJECT - Pray to Provolone.txt#L53`). A reviewer quoted in the Resonate notes also jokes about fighting Sephiroth (`Raw/PROJECT - Resonate.txt#L352`).
+Jo’s design document identifies Aerith Gainsborough and Yuna as formative models for Seraphine. It calls Seraphine “This world’s Aerith” and connects the archetype with a sacred part of the self to protect. (`Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-98`, `Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-99`.)
+
+The Pray to Provolone draft compares a possible scene involving Coeur and Seraphine to Sephiroth killing Aerith (`Raw/PROJECT - Pray to Provolone.txt#L53`).
