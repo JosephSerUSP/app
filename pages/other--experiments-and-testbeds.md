@@ -61,7 +61,7 @@ This log records what each prototype or fixture was used to try.
 - **Project1** (RPG Maker 2000/2003, retained 2021, `298aa01bab`). One-map Untitled RM2K seed with Alex and no sampled event text.
 - **Project1 (LV1)** (RPG Maker 2000/2003, retained 2024, `51cba82278`). One-map Untitled LV1 starter with stock cast and no sampled event text.
 - **Project1 (RM2K shelf)** (RPG Maker 2000/2003, retained 2021, `be7e1d7dae`). One-map Untitled RM2K shelf seed with stock cast and no sampled event text.
-- **Project2** (RPG Maker 2000/2003, retained 2026, `3723b9afb4`). One-map Untitled RM2K seed with stock cast and no sampled event text.
+- **Project2** (RPG Maker 2000/2003, retained 2026, `3723b9afb4`). One-map Untitled RM2K seed. Full map, common-event and troop inspection found no authored text or evented systems. Picture, CharSet, FaceSet, System and Panorama have no files.
 - **Project2 (LV4)** (RPG Maker 2000/2003, retained 2026, `deb0443f0e`). One-map Untitled LV4 starter with stock cast and no sampled event text.
 - **rm2003-clean-project-master** (RPG Maker 2000/2003, retained 2023, `510f4eb9a0`). Rm2003-clean-project-master / Clean Project; one map and no dialogue or choices.
 - **SCEdit - Scroll Platformer Template** (RPG Maker 2000/2003, retained 2010, `a92604e018`). Identical game data to G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/_Scroll Platformer Template.
