@@ -54,7 +54,7 @@ The draft follows a dancer, a guard, a scholar, a bard and a witch in an island 
 In the opening cutscene, the group enters a damp ruin that they remember opening years earlier. One explorer recalls their mother calling that the worst time of her life. They hope this expedition will stave off the Mist and make plans to share a meal and watch the stars from Mt. Carlo if the sky clears. The first find is an unusual-looking rock (`data/CommonEvents.json#CE12` in both the SILENCIO and VISAGE builds).
 
 
-The central plot revolves around a past disaster that is poised to repeat, forcing the ensemble cast to confront their pasts. The game explores deep thematic throughlines, specifically regarding human psychology through the lens of the Id, Ego, and Superego, as well as the overarching nature of mortality.
+Marco returns to stop the past disaster from happening again. Eve is connected to the disaster without knowing it. [Original Silencio notes, lines 28–34](../Raw/PROJECT%20-%20Silencio.txt#L28-L34) The July summary also frames the story as an inquiry into mortality (unsourced).
 
 ## Draft tavern opening
 
