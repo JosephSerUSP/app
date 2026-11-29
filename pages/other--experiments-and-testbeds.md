@@ -45,7 +45,7 @@ This log records what each prototype or fixture was used to try.
 - **Sem título3** (GB Studio, `9b2fd1448f`). The GB Studio resource tree contains a single Scene 1 and the only text command match is in user settings.
 - **puro--dungeon-under-mind** (Godot, retained 2025, `f8f516368c`). The local Godot project contains settings and the stock icon. It declares no main scene and has no source scene or script files.
 - **LavosBattle** (HTML/JavaScript, `4f7e5ac16b`). Read index.html and script.js. The only player-facing strings are combat controls, hit and healing logs, and win or loss messages.
-- **2024maniacs** (RPG Maker 2000/2003, retained 2024, `d793538138`). One-map Maniacs fixture. The sampled message explicitly tests text rendering.
+- **2024maniacs** (RPG Maker 2000/2003, retained 2024, `d793538138`). One-map Maniacs text-rendering test. The message calls out “Yasuragi Thundaga, Thundaga!” and asks “I think I'll test this out. Doth it vvorketh?” (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/2024maniacs/Map0001.lmu#ev0001-p0001`).
 - **4HOL - DBS** (RPG Maker 2000/2003, retained 2021, `c99a755f54`). 4HOL - DBS / Custom Battle UI fixture; only four variable-display message lines.
 - **4HOL TRUE DBS** (RPG Maker 2000/2003, retained 2024, `9548bf4169`). One-map 4HOL TRUE DBS fixture; LCF database and map contain no dialogue or choices.
 - **_Scroll Platformer Template** (RPG Maker 2000/2003, retained 2010, `22f1345b8e`). Scroll Platformer Template; only message gives platformer controls.
@@ -160,3 +160,5 @@ This log records what each prototype or fixture was used to try.
 - **Sem títuloo** (GB Studio, `beb0585188`). The project has the same 126 distinct event text lines as Sem título and 1st Project. The Dream scene, including “Huh?” and “I guess it was a dream…”, also appears in the sample (`G:/Meu Drive/SeraphCircle - RPG Maker/GBStudio/Sem títuloo/project/scenes/dream/scene.gbsres`).
 
 - **SSSS** (Unity RPG Maker Unite, `9cb2b084d5`). Chapter, section, battle-event and common-event indexes are empty. The only map event contains a terminator and no text commands (`G:/Meu Drive/SeraphCircle - RPG Maker/Unity/SSSS/Assets/RPGMaker/Storage/Event/JSON/Event/8fe6beea-a67d-42b1-a648-f0d508f7bb69-0.json`).
+
+- **4HOL** (RPG Maker 2003, `b3d50d8d3c`). The native map and database inspection found no authored text, event commands or files in the five checked graphics folders (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/4HOL`).
