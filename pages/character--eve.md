@@ -36,20 +36,9 @@ changelog:
 createdAt: '2026-07-05T21:54:36.720Z'
 updatedAt: '2026-11-28'
 ---
-Eve is a young woman who is actually an otherworldly spirit occupying a human vessel. Though currently unaware of her true origins or nature, she is fundamentally tied to the mysterious incident plaguing her island. 
+## Silencio
 
-## Appearances
-
-### Silencio
-In Silencio, Eve serves as a central figure caught in the island's mysterious incident. Throughout the story, she is portrayed as a curious and wonder-filled individual who is navigating her circumstances while remaining oblivious to her true identity.
-
-- Eve is an otherworldly spirit born into a human vessel, unaware of what she is or how she is connected to the island’s disaster (project notes, line 34).
-
-## Personality
-She demonstrates a ravenous, childlike hunger for knowledge and maintains a curious, wonder-filled outlook on the world.
-
-## Abilities & Mechanics
-Eve possesses an uncanny form of luck that protects her from bizarre accidents.
+Eve is a curious witch whose uncanny luck shields her from bizarre accidents. She is an otherworldly spirit in a human vessel, unaware of her nature and of her connection to the island’s disaster. [Original Silencio notes, lines 32–34](../Raw/PROJECT%20-%20Silencio.txt#L32-L34)
 
 ## Silencio datalog design
 

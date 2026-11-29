@@ -38,16 +38,9 @@ changelog:
 createdAt: '2026-07-05T21:54:33.914Z'
 updatedAt: '2026-11-28'
 ---
-Maria is a religious scholar who has relocated to the town to work in the local library. She is deeply invested in devouring arcane scriptures and apocryphal texts, often acting as a secretive and scholarly counterpart to Ayaka.
+## Silencio
 
-Occupation: Librarian
-
-## Appearances
-
-### Silencio
-In Silencio, Maria works in the local library while conducting secretive research into arcane and apocryphal texts. Though she believes her prayers are intended to protect humanity, she is unaware that they are actually directed toward the very deity she seeks to guard against.
-
-- Maria secretly studies apocryphal texts and unknowingly prays to the god she seeks to protect humanity from (project notes, line 26).
+Maria is a religious scholar who makes the town library her home and studies apocryphal scriptures in secret. She unknowingly prays to the same god she seeks to protect humanity from. [Original Silencio notes, lines 24–26](../Raw/PROJECT%20-%20Silencio.txt#L24-L26)
 
 ## Silencio datalog design
 

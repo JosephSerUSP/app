@@ -36,14 +36,9 @@ changelog:
 createdAt: '2026-07-05T21:54:35.175Z'
 updatedAt: '2026-11-28'
 ---
-Marco is a charismatic, pansexual traveling bard who has returned to his hometown after decades of absence. He utilizes a carefree and flirtatious demeanor to mask his hyper-vigilance and a secret, vast knowledge of a traumatic incident that occurred in the town when he was a teenager. Upon his return, his primary goal is to prevent that past tragedy from repeating itself.
+## Silencio
 
-## Appearances
-
-### Silencio
-In Silencio, Marco returns to his hometown after an absence of several decades. He navigates a complex camaraderie with Ayaka, recognizing her hidden nature while maintaining their public dynamic as fellow artists.
-
-- Marco returns decades after surviving a terrible incident as a teenager. He wants to prevent a recurrence and keeps his knowledge of the incident secret (project notes, line 30).
+Marco is a pansexual traveling bard. He returns decades after surviving a terrible incident as a teenager, hoping to stop it happening again. He keeps his knowledge secret, and the draft contrasts his flirtatious warmth with his alertness to his surroundings. [Original Silencio notes, lines 28–30](../Raw/PROJECT%20-%20Silencio.txt#L28-L30)
 
 ## Silencio datalog design
 

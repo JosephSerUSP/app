@@ -32,11 +32,6 @@ changelog:
 createdAt: '2026-07-05T21:52:13.944Z'
 updatedAt: '2026-11-27T10:56:57.487Z'
 ---
-Jo is the player-controlled protagonist of 'Please Don't Cry'. As a student living with a profound sense of inevitability regarding their identity and circumstances, Jo often remarks that there is 'no choice at all' in the end before departing for class.
+## Please Don't Cry
 
-Occupation: Student
-
-## Appearances
-
-### Please Don't Cry
 The opening asks about perceived gender, height and family background. In the surviving build's recap, Jo is perceived as a man, is of average height, and comes from the Deceased family, whose associated burden is Ignorance. Jo concludes there is no choice in the end and leaves for class (`RPG_RT.ldb#CE0001`).
