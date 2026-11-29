@@ -642,3 +642,5 @@
 - 2026-11-29. The surviving Sephiroth-named file is titled Aerith Gainsborough after a July merge. Restored the Aerith-focused prose with direct GDD citations, preserved the page ID and filename, and removed the unrelated review joke from this page.
 
 - 2026-11-29. Audited July Pallachia, Marina Manor, Santos Aerodome and Teleportation Crystal against the original drafts, events and chronology. Continue with Soul Magic and the other uncited July pages.
+
+- 2026-11-29. Audited the July Soul Magic page against the original event text and chronology. Cited the life-force cost and Lisa’s role in the escape, and marked the claim of world-scale destruction as unsourced. Continue the remaining July entries.
