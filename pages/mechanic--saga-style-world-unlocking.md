@@ -20,18 +20,15 @@ canonicity: own-work
 role: null
 subtype: core-loop
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-130'
+    note: Checked July prose against the original design document.
   - date: '2026-07-05T21:56:54.804Z'
     source: Strangely_You — Game Design Document.docx
     note: Tidied up article structure.
 createdAt: '2026-07-05T21:56:53.273Z'
 updatedAt: '2026-07-05T21:56:53.273Z'
 ---
-SaGa-style World-Unlocking is a non-linear exploration mechanic characterized by a world that opens up through descriptions and rumors rather than traditional map progression. While this concept has appeared in previous entries like P2, the author is currently evaluating whether to implement the system fully in Strangely You or keep it exclusive to its past iterations.
+The Strangely You design document identifies SaGa-style world unlocking as a mechanic carried forward from P2. It leaves open whether the mechanic will return in the main Strangely You RPG. (`Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-130`.)
 
-## Examples
-* **P2**: Features this mechanic as a core part of its exploration, allowing players to navigate the world based on information gathered through rumors and descriptions.
-* **Strangely You**: The developer is currently considering the potential implementation of this system within the game's world-building architecture.
-
-## Notes
-
-The mechanic emphasizes player agency by replacing guided map markers with narrative-driven discovery.
+In this implementation, descriptions and rumors replace guided map markers (unsourced).

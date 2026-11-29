@@ -19,14 +19,13 @@ canonicity: own-work
 role: null
 subtype: systemic
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-147-149'
+    note: Checked July prose against the original design document.
   - date: '2026-07-05T21:56:47.281Z'
     source: Strangely_You — Game Design Document.docx
     note: Tidied up article structure.
 createdAt: '2026-07-05T21:56:45.835Z'
 updatedAt: '2026-07-05T21:56:45.835Z'
 ---
-Raising Sim Stats is a mechanics-driven system wherein the accumulation of numerical data acts as the literal residue of player interaction with a creature. Rather than treating stats as mere spreadsheet-based legibility, the system emphasizes the creature's autonomy; players risk having their inputs rejected or inducing a 'hollowed' state if their optimization choices prioritize cold numbers over the creature's internal responses. This design subverts traditional genre expectations by placing a mechanical barrier between the player's desire for growth and the creature's willingness to receive it.
-
-## Examples
-
-* **Raising Sim Stats**: The system functions as a core mechanic where numeric growth reflects the impact of player contact, allowing the creature to resist optimization attempts to preserve its own agency.
+The Strangely You raising-sim design treats each stat as a trace of a kind of player contact. The creature can refuse a request even when the stat check passes. Optimizing the numbers can leave it hollowed, a state the player can reverse by changing how they interact with it. (`Raw/Strangely_You — Game Design Document.docx#nonblank-paragraph-147-149`.)

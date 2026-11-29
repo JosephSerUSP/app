@@ -660,3 +660,5 @@
 - 2026-11-29. Rechecked both changed MEMORIA sources, refreshed guide citation locators and ran game coverage. Current live edits concern presentation and did not change existing story or cast claims. Fixed queue set so a reharvest records the current hash. July sentence audit still open.
 
 - 2026-11-29. Audited July Post-Industrial Anxiety, Chris’ Barracks and the Heart using original Provolone notes and events. Marked unsupported survival and residence details. Continue with Mismatched Rendering, SaGa-style World-Unlocking and Raising Sim Stats.
+
+- 2026-11-29. Audited three July design entries against the local Strangely You GDD. Verified rendering precedents, the open decision about world unlocking and the reversible hollowing concept. Continue the July audit.
