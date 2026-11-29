@@ -22,14 +22,13 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-515'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T22:06:59.476Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
 createdAt: '2026-07-05T22:06:58.120Z'
 updatedAt: '2026-07-05T22:06:58.120Z'
 ---
-Understated Dark Aesthetics is a recurring visual and tonal register across the author's work defined by grave, melancholic darkness. Rather than relying on lurid spectacle, the philosophy utilizes a restrained, earthy palette to communicate dread through texture and atmosphere, aiming for a sense of civic or grounded fear.
-
-## Notes
-
-The focus on grounded fear distinguishes this aesthetic from traditional horror tropes, prioritizing a lingering sense of unease over sudden shock or explicit imagery.
+Jo’s chronology describes Kyuuketsuki Densetsu as grave and melancholic, with a restrained, earthy palette that conveys dread through understatement. (`Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-515`.) The broader claim about a recurring civic fear aesthetic is (unsourced).

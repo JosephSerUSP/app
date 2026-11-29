@@ -18,10 +18,13 @@ canonicity: own-work
 role: null
 subtype: progression
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Provolone.txt#L6029-L6039'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:53:22.365Z'
     source: PROJECT - Provolone (AI Reorganized).txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T21:53:20.957Z'
 updatedAt: '2026-07-05T21:53:20.957Z'
 ---
-The Divine Offering System is a collection-based mechanic utilized within the game, challenging players to gather rare historical treasures scattered throughout the world, such as the Collar of Anastasia and the Blade of Beasts. Upon acquiring these artifacts, the player is presented with a critical binary choice: sacrifice the item as an offering to the gods in exchange for unique rewards, or retain the treasure for personal use. By forcing this trade-off between power and sentimentality, the system serves as a central engine for inventory management and risk-reward decision-making.
+In Provolone, the player can offer the Collar of Anastasia or the Blade of Beasts to the gods or keep the item. (`Raw/PROJECT - Provolone.txt#L6029-L6039`, `Raw/PROJECT - Provolone.txt#L7395-L7413`.) The claim that the system is designed around a choice between power and sentimentality is (unsourced).

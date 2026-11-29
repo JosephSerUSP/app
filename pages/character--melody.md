@@ -21,18 +21,13 @@ canonicity: own-work
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-36'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T22:05:14.299Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Created from Strangely_You — Creative Chronology_1.docx.
 createdAt: '2026-07-05T22:05:12.996Z'
 updatedAt: '2026-07-05T22:05:12.996Z'
 ---
-Melody is a friend of Rose, known for her vibrant and sensitive nature. She serves as a key member of the trio of friends surrounding Rose, providing significant emotional contrast to the more stoic protagonist.
-
-## Appearances
-
-### Project ROSE
-In Project ROSE, Melody is established as one of Rose's friends and is noted for being found at her bedroom location.
-
-## Personality
-Melody is described as bright, bubbly, and sensitive, acting as an emotional counterbalance to the stoic temperament of her friend Rose.
+The Project ROSE chronology describes Melody as Rose’s friend and as bright, bubbly and sensitive. The location-select menu names Melody’s bedroom. (`Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-36`, `Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-53`.) Melody’s role as a deliberate emotional counterbalance to Rose is (unsourced).
