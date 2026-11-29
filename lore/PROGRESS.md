@@ -590,3 +590,5 @@
 - 2026-11-29. Reopened audit cleared 4HOL and harvested 2024maniacs’s authored rendering-test text into the testbeds log. Project2 (LV4) has troop HP/condition commands and Walkin Movin has a native GraphicsGale CharSet source file. Both need claims before closure.
 
 - 2026-11-29. Reconciled Project2 (LV4) and Walkin Movin as development evidence on Experiments and testbeds. Verified Grassland 1 troop HP/condition commands and the native GraphicsGale CharSet header. Continue remaining reopened rows.
+
+- 2026-11-29. Extracted the next four audit rows. BR Animation II has no native event commands or graphics in the five checked folders. Brave Change has Hero_Class and custom Picture/CharSet files. Project2 (LV2) contains the Reina/Theo opening and Map0004 character and plot notes; cover Map0004 explicitly. SDEZVA has monster-step variables; inspect its native commands before classifying. All four extracts are cached by ID.
