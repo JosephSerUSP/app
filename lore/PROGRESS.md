@@ -540,3 +540,5 @@
 - 2026-11-29. Rescan found 610 rows, with zero added, reopened or missing. Reconciled XP Project1 as a lighthearted project with three scene claims and zero coverage gaps. The owner-confirmed game harvest continues.
 
 - 2026-11-29. Reconciled EMDEmake and NES Game after Jo confirmed ownership. Both EMDEmake pub maps and the NES EffectList are cited; NES battle placeholder text is dismissed explicitly. Continue the remaining owner answers, including Real Time Phantasia and the Owl’s Nest / Star Island pair.
+
+- 2026-11-29. Reconciled Real Time Phantasia with LMBS engine credit and Recarol with Jo's ownership, including Carolyne. Both pass dialogue coverage. Continue with Owl's Nest and Star Island, then the remaining owner answers.
