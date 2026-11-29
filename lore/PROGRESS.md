@@ -676,3 +676,5 @@
 - 2026-11-29. Audited Miss Welma and the Bouba/Kiki Framework against exact chronology and game dialogue locators. Corrected the scope of the symbolism and Welma’s chocolate-related conflict. Continue with the remaining July-only entries, including Frottage.
 
 - 2026-11-29. Audited Frottage, Zophia and Coliseum Tournament against their original documents. The July-only uncited heuristic is now exhausted. Next verify the mixed July pages and run the required final queue and engine-folder audit before declaring completion.
+
+- 2026-11-29. Began the mixed July audit with Charl and Daniel. Verified original chronology paragraphs 308–309, scoped both to Project Underground and folded evidence into the project sections while preserving links. Continue with mixed pages, including Alma and the remaining evidence headings.
