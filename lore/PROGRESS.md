@@ -728,3 +728,5 @@
 - 2026-11-29. Audited Resonate and Resonate 2 using Jo’s jam announcement, Ace event locators and existing chronology citations. Placed the version, mechanics, plot and design influences with their sources. Continue with Ruins of Provolone and Strangely You.
 
 - 2026-11-29. Audited the Ruins of Provolone July summary against the project chronology and Jo’s 2026-11-28 ending answer. Retained the surviving-build event locators and put the earlier GDD account with design history. Continue with Strangely You, Timeless City and the remaining theme pages.
+
+- 2026-11-29. Audited Strangely You, Timeless City and the four remaining theme pages with evidence appendices. Integrated their citations by topic and project and kept earlier raising-sim versions in Design history. Next reconcile the July baseline inventory against tracked changes and run the final source and engine-folder checks.
