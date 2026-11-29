@@ -20,6 +20,9 @@ canonicity: inspiration
 role: minor
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Pray to Provolone.txt#L53'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:54:09.317Z'
     source: PROJECT - Resonate.txt
     note: Created from PROJECT - Resonate.txt.
@@ -31,13 +34,4 @@ changelog:
 createdAt: '2026-07-05T21:54:08.174Z'
 updatedAt: '2026-07-05T21:56:41.634Z'
 ---
-Sephiroth is a character from the Final Fantasy franchise. He is recognized as a notable figure within the series, occasionally appearing in critical discussions regarding the implementation of traditional role-playing game tropes.
-
-## Appearances
-
-### Unspecified Project
-Sephiroth is mentioned by a reviewer in a dismissive context regarding the game's perceived lack of generic RPG tropes.
-
-### (unspecified project — needs review)
-
-A character from the Final Fantasy VII series who served as a formative influence on the creation of Seraphine. She is recognized as a model of sacred selfhood.
+The Pray to Provolone draft compares a possible scene involving Coeur and Seraphine to Sephiroth killing Aerith in Final Fantasy VII (`Raw/PROJECT - Pray to Provolone.txt#L53`). A reviewer quoted in the Resonate notes also jokes about fighting Sephiroth (`Raw/PROJECT - Resonate.txt#L352`).

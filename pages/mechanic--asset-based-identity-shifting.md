@@ -20,13 +20,13 @@ canonicity: own-work
 role: null
 subtype: narrative-device
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Ruins of Provolone.txt#L1447'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:54:20.220Z'
     source: PROJECT - Ruins of Provolone (AI Reorganized).txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T21:54:18.885Z'
 updatedAt: '2026-07-05T21:54:18.885Z'
 ---
-Asset-based Identity Shifting is a core game mechanic that forcibly replaces the protagonist's visual sprite sheet, most notably cycling between the identities of 'Seraphine', 'Victor', and potentially others. Used as a narrative tool, this mechanic destabilizes the player's sense of self and triggers unique, often disorienting reactions from NPCs within the game world.
-
-## Examples
-* **[The Project]**: The mechanic functions as a central narrative device, forcing players into different character sprites to disrupt established relationships and player identity throughout the gameplay experience.
+The Ruins of Provolone script sets the body graphic to Seraphine and Victor at different points (`Raw/PROJECT - Ruins of Provolone.txt#L1447`, `Raw/PROJECT - Ruins of Provolone.txt#L1619`, `Raw/PROJECT - Ruins of Provolone.txt#L1755`, `Raw/PROJECT - Ruins of Provolone.txt#L1883`). The claim that the swap is designed to disrupt the player’s identity or change NPC reactions is (unsourced).

@@ -23,6 +23,9 @@ canonicity: own-work
 role: null
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-56'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T22:05:15.299Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: >-
@@ -31,18 +34,4 @@ changelog:
 createdAt: '2026-07-05T22:05:14.325Z'
 updatedAt: '2026-07-05T22:05:14.325Z'
 ---
-Wilson is an ex-partner of the creator.
-
-## Connection to the Work
-
-Wilson served as the primary narrative inspiration for the game Provolone, in which he is fictionalized as the character 'Will'.
-
-## Appearances
-
-### Love
-
-An ex-partner of the creator whose relationship and meeting served as the primary narrative inspiration for the game Provolone. He is fictionalized as the character 'Will' within the narrative.
-
-### (unspecified project — needs review)
-
-A significant figure in the creator's life, whose relationship serves as the subject matter for both Provolone and Love.
+Jo’s chronology identifies Wilson as a former partner and the basis for Will in Provolone, which recounts their meeting. It describes Love as an indirect retelling of the relationship through horror. (`Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-56`, `Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-117`.)
