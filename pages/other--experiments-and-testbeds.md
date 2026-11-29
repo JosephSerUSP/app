@@ -165,3 +165,7 @@ This log records what each prototype or fixture was used to try.
 
 - **Brave Change** (RPG Maker 2003, `8f31f56d1f`). The evented class panel previews Cleric and Adventurer stats and loads custom job and UI pictures. (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/Brave Change/Map0002.lmu#ev0001`). A separate event uses successive string-picture commands and waits to animate an examination of the floor. (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/Brave Change/Map0002.lmu#ev0002`).
 - **SDEZVA** (RPG Maker 2003, `6fdd23b7f6`). Five map events named MON call into a monster movement setup. (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/SDEZVA/Map0002.lmu#ev0001-0005`). The MonCEV common event combines variable control, event movement and a wait. The database also names individual monster ID and step variables. (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/SDEZVA/RPG_RT.ldb#CE0011`).
+
+- **Tormenta** (RPG Maker 2003, `0e4479b46a`). The full extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
+
+- **gay duel** (RPG Maker 2003, `efd690b811`). The full extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
