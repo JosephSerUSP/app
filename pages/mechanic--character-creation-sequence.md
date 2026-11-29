@@ -19,10 +19,13 @@ canonicity: own-work
 role: null
 subtype: narrative-device
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Please Don''t Cry.txt#L11-L82'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:52:22.076Z'
     source: PROJECT - Please Don't Cry.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T21:52:20.789Z'
 updatedAt: '2026-07-05T21:52:20.789Z'
 ---
-The Character Creation Sequence is a system utilized at the start of the game that allows the player to define the protagonist's identity through a series of inputs and selections. This process requires the player to determine various physical and narrative traits, including appearance—selected via mirror reflection—gender identity, and height, as well as the character's family lineage. The sequence concludes with the player finalizing the protagonist's name.
+Please Don’t Cry opens with an identity sequence that uses the mirror to frame the player’s appearance. The script asks about gender, height and family background before opening name entry. (`Raw/PROJECT - Please Don't Cry.txt#L11-L82`.)
