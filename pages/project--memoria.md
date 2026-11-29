@@ -45,14 +45,25 @@ In the current RPG Maker MZ game build, four explorers set out from Haven Refuge
 
 ## First Vault
 
-- In the Outer Wards, a carved tablet explains that the lever beyond the northeast cistern opens the southwest armory. It also identifies cracked brickwork concealing an arcane armory. (`Map001.json#ev10`).
-- A Skeleton Guardian blocks the Spiral Descent. (`Map001.json#ev20`).
-- The Catacomb inscription places the Eastern Scriptorium beyond the Miasma Crossing and says the Archive Coven holds the key to the Inner Sanctum. (`Map003.json#ev2`).
-- The Hollow Magus challenges those who would claim the Inner Sanctum’s Brass Seal. (`Map003.json#ev7`).
-- The Sanctum Brass Key opens the sealed door. (`Map003.json#ev9`).
-- The Vault Warden rises from a gilded dais and bars the way. (`Map004.json#ev6`).
-- The Sanctum Reliquary yields the Vault Relic. (`Map004.json#ev7`).
-- The Triumphal Sigil returns the party to Haven Refuge. (`Map004.json#ev8`).
+Haven’s expedition board directs explorers to the Sovereign to chart a fresh layout (`Map002.json#ev6`). The Vault Prefabs editor map supplies events for the following encounters and mechanisms.
+
+- The cistern lever opens an iron portcullis. (`Map008.json#ev11`).
+- A hidden ossuary chest yields the Astral Scepter. (`Map008.json#ev15`).
+- The Archive Coven guards the Sanctum Brass Key. (`Map008.json#ev19`).
+- The Inner Sanctum reliquary yields the Vault Relic. (`Map008.json#ev25`).
+
+## Design history
+
+### 2026-11-25 — earlier fixed-map First Vault extract
+
+- In the Outer Wards, a carved tablet explains that the lever beyond the northeast cistern opens the southwest armory. It also identifies cracked brickwork concealing an arcane armory. (archived extract, `Map001.json#ev10`).
+- A Skeleton Guardian blocks the Spiral Descent. (archived extract, `Map001.json#ev20`).
+- The Catacomb inscription places the Eastern Scriptorium beyond the Miasma Crossing and says the Archive Coven holds the key to the Inner Sanctum. (archived extract, `Map003.json#ev2`).
+- The Hollow Magus challenges those who would claim the Inner Sanctum’s Brass Seal. (archived extract, `Map003.json#ev7`).
+- The Sanctum Brass Key opens the sealed door. (archived extract, `Map003.json#ev9`).
+- The Vault Warden rises from a gilded dais and bars the way. (archived extract, `Map004.json#ev6`).
+- The Sanctum Reliquary yields the Vault Relic. (archived extract, `Map004.json#ev7`).
+- The Triumphal Sigil returns the party to Haven Refuge. (archived extract, `Map004.json#ev8`).
 
 ## Roster
 
