@@ -688,3 +688,5 @@
 - 2026-11-29. Audited mixed July Eir, Machina and Master Alex against the local chronology. Corrected Eir’s project scope in prose, verified Machina’s outline and cited Alex’s São Vicente role. Continue the remaining evidence appendices and July text.
 
 - 2026-11-29. Audited Monche, Oswald and Rose against the local chronology, drafts and preserved review. Folded citations into project sections and retained Rose’s open Strangely You appearance. Continue the mixed July entries.
+
+- 2026-11-29. Audited P08e, Phau and Pablo against the local chronology. Scoped the first two to FRONTIER and Pablo to Project Underground, and folded source links and combat details into topic sections. Continue the mixed audit.
