@@ -562,3 +562,5 @@
 - 2026-11-29. Applied Jo’s SRPG95 [New Game] answer and harvested Seraphina’s opening from native map bytes. RPG Maker coverage is inapplicable to the SRPG95 binary. Next: verify the Japanese SRPG95 counterpart and finish the other-engine classifications.
 
 - 2026-11-29. Checked CRTV’s complete Assets inventory and logged the empty Unity fixture. Inspected Yodel’s loose assets and ZIP contents; no text source was found. Replaced the broad Yodel question with a specific credit question citing the two files. The GB Studio Sem título dump completed; compare its event text against the remaining GB Studio dumps before disposition.
+
+- 2026-11-29. The Japanese SRPG95 extract identifies Fort Abelessa and a native opening event distinct from the English Seraphina opening. Updated the blocked ownership question with three exact strings and byte offsets. GB Studio and Unity extraction/classification continues.

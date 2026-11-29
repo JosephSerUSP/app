@@ -40,7 +40,7 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~[4e4410a97a] PGMMV Project1. What game is represented by this Pixel Game Maker MV project?~~
 - ~~[28ef25cd4e] Goggogg. Is this your prototype or a packaged sample from elsewhere?~~
 - ~~[368ca1a9fd] SRPG95 New Game English. Is this a default project or do its data files contain your work?~~
-- [ba090288e0] SRPG95 New Game Japanese. Is this a sample or one of your SRPG95 projects?
+- [ba090288e0] `G:/Meu Drive/SeraphCircle - RPG Maker/SRPG95/新規ゲーム/MAP/SMAP_001.DAT` contains “Fort Abelessa” at 0x0, “OPENING” at 0x9f60, and “オープニングイベント” at 0x1d7e0. Did Jo create or adapt this Fort Abelessa build?
 - [618faa185d] Sem título. Which scenes or text did you add to this copy?
 - [beb0585188] Sem títuloo. Which scenes or text did you add to this copy?
 - [5d77039127] GB Studio 1st Project. Is there original writing in this project and where should I look?
