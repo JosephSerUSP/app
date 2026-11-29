@@ -584,3 +584,5 @@
 - 2026-11-29. Reopened audit confirmed CHTW and Project1 (LV1) are empty seeds after complete event/database and five-folder art checks. Half Gate has Town1 dialogue, menu events and custom graphics. My Lovely Diary has no dialogue but its native Map0001 contains command 12330; inspect that command’s payload before deciding the row.
 
 - 2026-11-29. Reconciled Half Gate from the Town1 events, init menu and non-RTP art. My Lovely Diary’s native command 12330 has the string “start” and arguments 5 5; identify that command and its context before disposition.
+
+- 2026-11-29. Reconciled My Lovely Diary after verifying the map Call Event and CE0002’s Maniac string/picture commands. Added code 3020 strings to the LCF extractor and verified the recovered opening quote through the normal extraction path. Continue the remaining reopened game rows.

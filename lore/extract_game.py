@@ -94,7 +94,7 @@ def extract_json(game: Path, out: list):
                     dump_commands(pg.get("list"), f'[{mp.stem} "{infos.get(mid, "")}" ev{ev["id"]} {ev.get("name", "")} p{pi}]', out)
 
 
-LCF_TEXT = {10110: "", 20110: "", 10140: "[choice] ", 20140: "[option] ", 12410: "[comment] ", 22410: "[comment] "}
+LCF_TEXT = {10110: "", 20110: "", 10140: "[choice] ", 20140: "[option] ", 12410: "[comment] ", 22410: "[comment] ", 3020: "[string] "}
 LCF_DB = [("Actor", ["name", "title"]), ("Class", ["name"]), ("Skill", ["name", "description"]),
           ("Item", ["name", "description"]), ("Enemy", ["name"]), ("State", ["name"]), ("Troop", ["name"]),
           ("Switch", ["name"]), ("Variable", ["name"])]
