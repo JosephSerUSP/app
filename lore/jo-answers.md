@@ -39,7 +39,7 @@ The question is where that cancelled plan lives.
 - [x] **Parasite Ribbon Turn Based Game** (35145f2863): both a fan project and a mechanics test. Harvest briefly, and log it on the testbeds page.
 - [x] **pe-day4** (77834d00cc): all Jo's, but the dialogue is AI-generated, non-canon and story-irrelevant; it's a tech demo. Log it on the testbeds page only, with no lore claims.
 - [x] **Apocalyptica** (c15883ca5a) + **Gaypocaliptica** (cd21201bcd): one project. Harvest Apocalyptica, and diff Gaypocaliptica as a branch of the same project.
-- [ ] **Mystic Sunrise** (7edb0520dd): **Ocean's work**, which Jo worked on; not related to Forgotten Sunrise. Treat it like Rubi: a collaboration, credit Ocean, attribute only Jo's identifiable changes.
+- [x] **Mystic Sunrise** (7edb0520dd): **Ocean's work**, which Jo worked on; not related to Forgotten Sunrise. Treat it like Rubi: a collaboration, credit Ocean, attribute only Jo's identifiable changes.
 - [x] **Dungeon Quest** (77fcfdee99): **the third-party RM2k game that Crawling Quest reimagines** (Jo, 2026-11-28). Skip it as third-party. Record it as Crawling Quest's source (a `work` page if a title or credit is found in it), and link Crawling Quest INSPIRED_BY it.
 - [x] **Donjon Fantastic 1.0** (1ecc1de36b): **Jo's own work** (confirmed). Unblock and harvest.
 - [ ] **Project1 (LV4)** (5991b17da3): Jo's own; possibly an early iteration of Antiqua 2003. Harvest, linked to Antiqua.

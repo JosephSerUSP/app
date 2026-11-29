@@ -506,3 +506,5 @@
 - 2026-11-29. The full Bullet and Silent Gun extracts revealed authored story scenes despite the tentative system-only classification. Reconciled both projects with separate source evidence.
 
 - 2026-11-29. Logged HallwaySim and its RUINA inspiration, and reconciled the RPG Maker 2003 Parasite Ribbon mechanics prototype.
+
+- 2026-11-29. Reconciled Mystic Sunrise separately from Forgotten Sunrise. Its native credits identify Ocean’s Dream as developer and Jo as animator.
