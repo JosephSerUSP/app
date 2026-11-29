@@ -45,7 +45,7 @@ The question is where that cancelled plan lives.
 - [ ] **Project1 (LV4)** (5991b17da3): Jo's own; possibly an early iteration of Antiqua 2003. Harvest, linked to Antiqua.
 - [ ] **Antiqua2003** (dc274c2099): a full game, not a system test. Harvest fully.
 - [x] **GBCGB** (92a41563b6): a test of GBC presentation on 2k3 that didn't go far. Testbeds page.
-- [ ] **Another Card** (be30177b9f) / **DUNGEON CRAWL** (e573393314): likely two versions of one design. One entry, with both cited.
+- [x] **Another Card** (be30177b9f) / **DUNGEON CRAWL** (e573393314): likely two versions of one design. One entry, with both cited.
 - [ ] **Bullet** (da0ab729a7), **Silent Gun** (ca8cb4bb4c): likely systems only. Testbeds page, after a full-extract check.
 - [ ] **HallwaySim** (0b3d8b2975): inspired by *RUINA: Fairy Tale of the Forgotten Ruins*; never got far. Testbeds page, noting the inspiration (RUINA is a `work`).
 - [ ] **thing** (e6b014ab61): a **very early draft of Records in Blue** (Jo). Philia's custom battle and menu system, with lots of custom graphics and a custom presentation style. Harvest it into Records in Blue's development history (an early prototype). Note the custom art and presentation as a design fact, even though the event text is mostly UI.
