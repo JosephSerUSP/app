@@ -658,3 +658,5 @@
 - 2026-11-29. Audited Shinta, R-Series and Ancient Site against the original Records in Blue and Pray to Heart drafts. Cited the island mission, barrier access and layered dungeon, and marked unsupported details. Continue the July audit. Queue still has two pending MEMORIA sources.
 
 - 2026-11-29. Rechecked both changed MEMORIA sources, refreshed guide citation locators and ran game coverage. Current live edits concern presentation and did not change existing story or cast claims. Fixed queue set so a reharvest records the current hash. July sentence audit still open.
+
+- 2026-11-29. Audited July Post-Industrial Anxiety, Chris’ Barracks and the Heart using original Provolone notes and events. Marked unsupported survival and residence details. Continue with Mismatched Rendering, SaGa-style World-Unlocking and Raising Sim Stats.

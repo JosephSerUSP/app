@@ -16,26 +16,13 @@ canonicity: own-work
 role: null
 subtype: landmark
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Pray to Provolone.txt#L219'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T21:53:09.394Z'
     source: PROJECT - Pray to Provolone.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T21:53:07.761Z'
 updatedAt: '2026-07-05T21:53:07.761Z'
 ---
-# The Heart
-
-The Heart is a metaphysical nexus located at the very center of the author's being. It serves as a focal point for the narrative's central mysteries, existing as an essential, protected space within the internal cosmology.
-
-## Description
-
-The area is defined by its metaphysical nature, acting as a protected sanctuary. It is shielded from intrusion by the powerful prayers of Seraphine, which maintain the integrity and sanctity of the nexus.
-
-## Appearances
-
-### R-Series Androids
-
-Within this project, R-Series androids demonstrate an inexplicable and unconscious drive to travel toward The Heart, suggesting an intrinsic connection between their programming and this location.
-
-## Notes
-
-The Heart remains a central element of the author's metaphysical architecture.
+The Pray to Provolone notes describe the Heart as the metaphysical center of Provolone and of Jo’s being. The R-Series feel an unconscious urge to approach it. Seraphine’s prayers protect it, though the notes suggest that protection may have harmful consequences. (`Raw/PROJECT - Pray to Provolone.txt#L219`.)

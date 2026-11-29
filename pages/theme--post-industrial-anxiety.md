@@ -17,17 +17,15 @@ canonicity: own-work
 role: null
 subtype: central-theme
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Pray to Provolone.txt#L166-L167'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T21:53:32.231Z'
     source: PROJECT - Provolone 3 -Pray to Heart-.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T21:53:30.699Z'
 updatedAt: '2026-07-05T21:53:30.699Z'
 ---
-Post-Industrial Anxiety is a thematic undercurrent explored through the Coppins, a race of small beings who rely entirely on human architecture and technology. Within this context, the concept serves as a reflection of isolation, mirroring the crushing pressures of modern labor and the deteriorating state of industrial infrastructure on those living in its shadow.
+The Pray to Provolone notes connect the Coppins’ reliance on human-like architecture, technology and labor to post-industrial anxiety and isolation. They live in small city dwellings, including holes in old structures and homes built with cement-like materials. (`Raw/PROJECT - Pray to Provolone.txt#L166-L167`.)
 
-## Examples
-* **The Coppins**: These creatures navigate a world defined by their reliance on human-made systems, utilizing cast-off technology to survive while embodying the existential dread brought on by a post-industrial landscape.
-
-## Notes
-
-The theme specifically highlights the friction between biological survival and the cold, mechanical nature of the environments the Coppins occupy.
+The Coppins subsist on cast-off technology (unsourced).
