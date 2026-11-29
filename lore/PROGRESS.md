@@ -492,3 +492,5 @@
 - 2026-11-29. Compared the full Apocalyptica and Gaypocaliptica dumps and reconciled both copies into one project entry.
 
 - 2026-11-29. Compared identical Another Card and DUNGEON CRAWL extracts and documented the shared card-driven design.
+
+- 2026-11-29. Reconciled ProjectTABUA and RM2k3MVFF, including the EVILGOD introduction, town nod and walkthrough notes.

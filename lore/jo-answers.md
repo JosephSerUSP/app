@@ -32,7 +32,7 @@ The question is where that cancelled plan lives.
 ### Game answers (Jo, 2026-11-28)
 - [ ] **Correction to the test rule: a stock cast is not evidence.** Jo's games often bypass the default cast with common events and evented systems. A project is a test only when the **full** extract (maps, common events and troops) has no authored text *and* no custom evented systems. Read the whole extract, not a sample. Example: triage called Crawling Quest "only a lock prompt", but its Intro map has a class-selection opening ("You have selected the brave knight! … go forth and save our princess!").
 - [ ] **FINAL FANTASY 1** (97dae4032d): a custom spiritual retelling of FF1 with fully original graphics and setting. **Jo's own work**: harvest it.
-- [ ] **ProjectTABUA** (907e5430f6), **RM2k3MVFF** (c3e2fb3030): Jo's own text. EVILGOD is RPG Maker canon (a nod), and "Mystic Town Mysidia" is a nod too. Harvest.
+- [x] **ProjectTABUA** (907e5430f6), **RM2k3MVFF** (c3e2fb3030): Jo's own text. EVILGOD is RPG Maker canon (a nod), and "Mystic Town Mysidia" is a nod too. Harvest.
 - [ ] **Full Frontal SaGa / RPG Maker Mystic Quest** (256ee7ec40): fully original Jo project; the name is a cheeky nod, and it is *not* a fan game. Harvest.
 - [ ] **SaGa1** (2724f63824): Jo leans yes (reinterpreted that game several times). Harvest the authored layer, marked "reinterpretation".
 - [ ] **MV3D-master** (b0cc391d2f): a Jo Breath of Fire fan game. Harvest as a fan game.
