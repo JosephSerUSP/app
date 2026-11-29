@@ -4,7 +4,7 @@ Usage (repo root): python -X utf8 -B lore/lint.py [--quiet] [files...]
 
 ERRORS (exit 1) break the app or the index:
   unparseable YAML, missing id/type/title, duplicate id, wrong field types,
-  status/canonicity/role outside the app's enums (app/src/lib/pages.ts).
+  status/canonicity/role outside the wiki schema.
 WARNINGS (exit 0) are ontology debt from the 2026-11-27 audit
 (docs/audit/2026-11-27-architecture-ontology.md): unresolved or ambiguous link
 targets, alias collisions, filename/title drift, project names with no project
@@ -17,7 +17,7 @@ import yaml
 
 ENUMS = {
     "status": {"unverified", "flagged", "confirmed"},
-    "canonicity": {"own-work", "inspiration", "non-canon-reference"},
+    "canonicity": {"own-work", "collaboration", "inspiration", "non-canon-reference"},
     "role": {"protagonist", "major", "minor", "npc", None},
 }
 LISTS = ("aliases", "projects", "tags", "links", "sources", "changelog")

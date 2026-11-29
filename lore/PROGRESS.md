@@ -484,3 +484,7 @@
 - 2026-11-29. Reconciled the ten Parasite Mystery Dungeon HTML builds, including the alternate opening of Stillnight: Eve of the Stack.
 
 - 2026-11-29. Recorded the third-party Dungeon Quest as Crawling Quest’s inspiration and reconciled all four authored class introductions.
+
+- 2026-11-29. Reconciled Royal Thief Pratima and the cached Mana’s Story outline as Jo’s EasyRPG RTP collaboration.
+
+- 2026-11-29. Extended lint for Jo's collaboration classification. The SQLite index preserves it. The viewer's existing fallback badge still needs a collaboration label; app presentation is outside this lore pass.
