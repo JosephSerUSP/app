@@ -24,18 +24,13 @@ canonicity: own-work
 role: major
 subtype: null
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Records in Blue.txt#L163-L169'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T21:53:42.583Z'
     source: PROJECT - Records in Blue.txt
     note: Created from PROJECT - Records in Blue.txt.
 createdAt: '2026-07-05T21:53:41.148Z'
 updatedAt: '2026-07-05T21:53:41.148Z'
 ---
-Cook is a 25-year-old chef who serves as the primary cook for his town, where his culinary skills are considered the heart of local festivities and essential to maintaining morale. Beyond his professional life, he is a private individual who enjoys painting on the terrace he built with the help of his friends. He is the son of a skilled mercenary who died in a dungeon expedition alongside Frei's sister.
-
-Occupation: Chef
-Age: 25
-
-## Appearances
-
-### Records in Blue
-In this story, Cook is depicted as a young man struggling with depression and dissociation. He harbors unexpressed feelings for Shea, who remains oblivious to his affection, while he is supported and cared for by his friend, Frei.
+The Cook is 25. The villagers prize his cooking, and he spends much of his time alone cooking or painting on the old terrace at his house. He never met his father. His mother, a skilled mercenary, died in a dungeon expedition alongside Frei’s sister. Frei looked after him afterward. He has feelings for Shea, who is unaware of them. (`Raw/PROJECT - Records in Blue.txt#L163-L169`.)

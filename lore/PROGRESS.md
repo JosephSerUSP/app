@@ -652,3 +652,5 @@
 - 2026-11-29. Audited July Dream-Influence, Santos Municipal Theatre and Dining Centre. Cited original walkthrough and event lines, and marked unsupported geometry and design claims. The uncited July-only heuristic identified 34 candidates before this batch. Continue with Growth and Thanatophobia.
 
 - 2026-11-29. Audited July Growth and Thanatophobia against the Resonate and Records in Blue theme notes. Cited direct thematic statements and marked broader interpretations. Continue the remaining July pages.
+
+- 2026-11-29. Audited the Cook and Lich King against original Records in Blue notes and the review preserved in Resonate. Corrected which parent died and attributed the fight description to the reviewer. Continue with Shinta, R-Series and Ancient Site.
