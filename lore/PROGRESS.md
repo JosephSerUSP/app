@@ -606,3 +606,5 @@
 - 2026-11-29. Reconciled platformer’s coordinate/tile/picture movement system and Bara Dunque’s Daredevil Suit and evented battle menu. Both pass coverage and are cited in Experiments and testbeds. Next: Olá Tio Zé Luis Map001 and the remaining three reopened games.
 
 - 2026-11-29. Reconciled Olá Tio Zé Luis’s Map001 dialogue and the MV Project1 Scene StateMachine. Both pass coverage. The last two reopened rows are the mz3d-rewrite preview and metroidvania-25d.
+
+- 2026-11-29. Reconciled the MZ3D perspective/collision prototype and metroidvania-25d traversal and Warden events. No original reopened audit rows remain pending. Next: sentence-level July citation audit and other pending sources, including MEMORIA.
