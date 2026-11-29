@@ -39,7 +39,7 @@ The Pensive Lady is a wandering soul encountered in the graveyard who observes t
 
 ### Ruins of Provolone
 
-In Ruins of Provolone, the Pensive Lady interacts with the protagonist by noting their physical transformations and offering guidance regarding 'Var23'. She suggests that the protagonist travel to a specific location, though she declines any offer to join them, maintaining that the journey must be solitary. Her visual sprite is identified in the engine scripts under the internal label 'NPC1'.
+In Ruins of Provolone, the Pensive Lady interacts with the protagonist by noting their physical transformations and offering guidance about the City That Sleeps. She suggests that the protagonist travel to a specific location, though she declines any offer to join them, maintaining that the journey must be solitary. Her visual sprite is identified in the engine scripts under the internal label 'NPC1'.
 
 ## Personality
 

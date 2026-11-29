@@ -58,12 +58,12 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~**halberd** (`e375f594a6`): Halberd has a custom Milder lead with early MZ3D sample dialogue; is there a Jo-authored layer?~~ Answered 2026-11-28: see jo-answers.md
 - ~~**music video** (`f804f5b5fc`): Music Video uses stock MZ3D dungeon dialogue and default cast; does it contain a Jo-authored scene?~~ Answered 2026-11-28: see jo-answers.md
 
-- **Provolone ending** (Strangely You chronology 4c8672d8b0, §§2.2 and 2.6): §2.2 describes Lisa destroying the world as the complete ending. §2.6 calls that ending a non-canonical draft unreachable in the release. Which build and canon status should the wiki assign to the scene?
+- ~~**Provolone ending** (Strangely You chronology 4c8672d8b0, §§2.2 and 2.6): §2.2 describes Lisa destroying the world as the complete ending. §2.6 calls that ending a non-canonical draft unreachable in the release. Which build and canon status should the wiki assign to the scene?~~ Answered 2026-11-28: see jo-answers.md
 - **Maria** (chronology §2.8): Is Wanedhu’s Laboratory keeper a variant of Silencio’s librarian, or should they have separate character pages?
 - **Gabriel** (chronology §2.9): Is Eir’s scholar friend in FRONTIER the same characterization currently indexed under Strangely You, and is either connected to Project Underground’s Gabrie?
 - **Provolone 3** (chronology §2.10): Which existing project page, if either, should own the canceled Fiel-led plan that the chronology says was absorbed into Strangely You?
 - **Strangely You raising sim opening** (GDD §§7.1 and 7.6): Should the first encounter be a hatching scene, or should the creature already be alive when the player first sees it?
-- **Var23 display** (June 29 v0.31 bible and June 30 chronology): Which Ruins of Provolone demo/build, if any, shows the unresolved Var23 string in the graveyard NPC dialogue?
+- ~~**Var23 display** (June 29 v0.31 bible and June 30 chronology): Which Ruins of Provolone demo/build, if any, shows the unresolved Var23 string in the graveyard NPC dialogue?~~ Answered 2026-11-28: see jo-answers.md
 - ~~**BLEEDING BLOOD** (ideas source c89bcc53c8): Did you write this design and dialogue, or is this a reference copy? If it is shared work, which parts are yours?~~ Answered 2026-11-28: see jo-answers.md
 - ~~**Ghosted** (b077d5bc14): Did you write the zodiac-party and dungeon outline, or is it a reference copy?~~ Answered 2026-11-28: see jo-answers.md
 - ~~**Heroing** (3dbbb53d4a): Did you write the character designs in this copy, or should it be treated as a reference?~~ Answered 2026-11-28: see jo-answers.md

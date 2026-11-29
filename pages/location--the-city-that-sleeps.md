@@ -64,4 +64,4 @@ The chronology identifies Var23 as a code-level name for the City That Sleeps, w
 
 ## v0.31 project bible evidence
 
-- **Ruins of Provolone**. The June 29 draft says the graveyard NPC in a demo exposes the unresolved variable Var23 when directing the Vessel to the City That Sleeps. The later chronology says the display resolves in play, so the discrepancy may be build-specific. [v0.31 bible 2026-06-29, ¶46408](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=46408-46927)
+- **Ruins of Provolone**. The graveyard NPC directs the Vessel to the City That Sleeps. Var23 is the variable that holds the location name as a string (Jo, 2026-11-28). [v0.31 bible 2026-06-29, ¶46408](https://docs.google.com/document/d/19obujNKYtnrwp04i2WtqZhRFYbWTRXbksGVREoh1yH0#document-index=46408-46927)
