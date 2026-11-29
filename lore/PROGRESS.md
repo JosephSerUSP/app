@@ -700,3 +700,5 @@
 - 2026-11-29. Audited Forest of Laments, Magic Kingdom and Mellow Forest against native event claims and original scripts. Integrated location, party and ransom citations by project. Continue the mixed July pages.
 
 - 2026-11-29. Audited Sao Vicente, the Church and the City That Sleeps, grouping cited location and doctrine details by project. The July travel-hub, downtown and aerodrome details remain unsourced. A fresh scan found zero added, reopened or missing rows. Continue with the mixed July pages, starting from the remaining evidence headings.
+
+- 2026-11-29. Audited Coeur, Fate and Fiel. Integrated the project-specific chronology and GDD citations, checked original Pray drafts for Coeur and Fiel, and marked unverified July mechanics or character descriptions unsourced. Continue with Frei and the remaining mixed July pages.
