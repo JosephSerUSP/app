@@ -52,14 +52,14 @@ This log records what each prototype or fixture was used to try.
 - **Another CBS Again** (RPG Maker 2000/2003, retained 2026, `2afb51134a`). One-map Another CBS Again fixture; LCF database and map contain no dialogue or choices.
 - **BR Animation II** (RPG Maker 2000/2003, retained 2023, `f59c84bfa4`). One-map battle animation fixture by title, with stock cast and no sampled event text.
 - **cbs again** (RPG Maker 2000/2003, retained 2026, `66869ba3ff`). One-map cbs again fixture; no dialogue or choices.
-- **CHTW** (RPG Maker 2000/2003, retained 2024, `2e587cb03f`). One-map CHTW fixture with stock cast and no sampled event text.
+- **CHTW** (RPG Maker 2000/2003, retained 2024, `2e587cb03f`). One-map seed. The full dump and converted map and database contain no authored text or custom event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
 - **Custom Battle UI** (RPG Maker 2000/2003, retained 2023, `77e1301c96`). One-map Custom Battle UI fixture; only four variable-display message lines.
 - **DrawCards** (RPG Maker 2000/2003, retained 2021, `0d3b989d1d`). One-map DrawCards / Custom Battle UI fixture; only four variable-display message lines.
 - **heal** (RPG Maker 2000/2003, retained 2018, `b6074fbd61`). One-map Untitled heal fixture with stock cast and no sampled event text.
 - **maniacs javascript** (RPG Maker 2000/2003, retained 2024, `79d38c3254`). Two-map Maniacs JavaScript fixture; no dialogue or choices.
 - **maniacs oct 2024** (RPG Maker 2000/2003, retained 2024, `21408f6a47`). One-map Maniacs version fixture; no dialogue or choices.
 - **Project1** (RPG Maker 2000/2003, retained 2021, `298aa01bab`). One-map Untitled RM2K seed. The full extract and converted map/database show no authored text or event commands. Picture, CharSet, FaceSet, System and Panorama contain no files.
-- **Project1 (LV1)** (RPG Maker 2000/2003, retained 2024, `51cba82278`). One-map Untitled LV1 starter with stock cast and no sampled event text.
+- **Project1 (LV1)** (RPG Maker 2000/2003, retained 2024, `51cba82278`). One-map seed. The full dump and converted map and database contain no authored text or custom event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
 - **Project1 (RM2K shelf)** (RPG Maker 2000/2003, retained 2021, `be7e1d7dae`). One-map Untitled RM2K seed. The full extract and converted map/database show no authored text or event commands. Picture, CharSet, FaceSet, System and Panorama contain no files.
 - **Project2** (RPG Maker 2000/2003, retained 2026, `3723b9afb4`). One-map Untitled RM2K seed. Full map, common-event and troop inspection found no authored text or evented systems. Picture, CharSet, FaceSet, System and Panorama have no files.
 - **Project2 (LV4)** (RPG Maker 2000/2003, retained 2026, `deb0443f0e`). One-map Untitled LV4 starter with stock cast and no sampled event text.
