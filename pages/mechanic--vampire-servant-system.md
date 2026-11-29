@@ -5,7 +5,7 @@ title: Vampire Servant System
 aliases:
   - NPC vampire conversion
 projects:
-  - Strangely You
+  - Kyuuketsuki Densetsu
 tags:
   - combat
   - minion-mechanic
@@ -19,10 +19,13 @@ canonicity: own-work
 role: null
 subtype: combat
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-515'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T22:06:58.104Z'
     source: Strangely_You — Creative Chronology_1.docx
     note: Tidied up article structure.
 createdAt: '2026-07-05T22:06:57.129Z'
 updatedAt: '2026-07-05T22:06:57.129Z'
 ---
-The Vampire Servant System is a core gameplay mechanic centered on the protagonist's ability to transform NPCs into loyal vampire thralls. These converted servants serve as active combatants, fighting against opposing vampires on the protagonist's behalf.
+In the Kyuuketsuki Densetsu concept, the protagonist turns NPCs into vampire servants who fight other vampires on the protagonist’s behalf. (`Raw/Strangely_You — Creative Chronology_1.docx#nonblank-paragraph-515`.)
