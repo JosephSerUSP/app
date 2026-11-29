@@ -648,3 +648,5 @@
 - 2026-11-29. Audited July Yuna, Heirukichi and Misery using local original notes. Cited the archetype, contributor credit and Project ROSE references. Continue with Innkeeper, Tristram and Burdened Woman.
 
 - 2026-11-29. Audited July Innkeeper, Tristram and Burdened Woman against local originals and the cemetery event claim. Corrected the encounter location and marked the broader interpretations as unsourced. Continue remaining July entries.
+
+- 2026-11-29. Audited July Dream-Influence, Santos Municipal Theatre and Dining Centre. Cited original walkthrough and event lines, and marked unsupported geometry and design claims. The uncited July-only heuristic identified 34 candidates before this batch. Continue with Growth and Thanatophobia.

@@ -19,24 +19,13 @@ canonicity: own-work
 role: null
 subtype: building
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Provolone.txt#L13501-L13503'
+    note: Checked July prose against the original source.
   - date: '2026-07-05T22:04:59.321Z'
     source: PROJECT - Provolone.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T22:04:57.862Z'
 updatedAt: '2026-07-05T22:04:57.862Z'
 ---
-The Santos Municipal Theatre is a public venue located in the city of Santos. While the building is currently not hosting any events, it remains accessible to players as a functional location within the game.
-
-## Description
-
-As a prominent public venue, the theatre stands as an architectural landmark in Santos. Although the venue is presently inactive regarding performances, its interior remains open for public access.
-
-## Appearances
-
-### Game
-
-In the game, the Santos Municipal Theatre serves as the primary location where players can purchase the official original soundtrack, which was composed by JosephSeraph.
-
-## Notes
-
-The theatre is currently closed for live events.
+In Provolone, the Santos Municipal Theatre greets visitors and says there are no events at that time (`Raw/PROJECT - Provolone.txt#L13501-L13503`). The theatre also offers songs for 1,000 Gil (`Raw/PROJECT - Provolone.txt#L13533-L13535`).
