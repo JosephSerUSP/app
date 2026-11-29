@@ -152,3 +152,5 @@ This log records what each prototype or fixture was used to try.
 - **RPG Architect** (32b4d87123). Jo identified this as an engine test on 2026-11-29 (lore/jo-answers.md). Project marker: `G:/Meu Drive/SeraphCircle - RPG Maker/RPGArchitect/RPG.project`.
 - **Pixel Game Maker MV Project1** (4e4410a97a). Jo identified this as an engine test on 2026-11-29 (lore/jo-answers.md). Project marker: `G:/Meu Drive/SeraphCircle - RPG Maker/PGMMV/_Dormant/Project1/Game.pgmproject`.
 - **RPG Paper Maker Goggogg** (28ef25cd4e). Jo identified this as an packaged engine test on 2026-11-29 (lore/jo-answers.md). Project marker: `G:/Meu Drive/SeraphCircle - RPG Maker/RPGPaperMaker/Goggogg/game.rpm`.
+
+- **CRTV** (Unity, `3c3355cbac`). The only non-metadata asset is `G:/Meu Drive/SeraphCircle - RPG Maker/Unity/CRTV/Assets/Scenes/SampleScene.unity`. The scene has the default object labels “Directional Light” and “Main Camera”.

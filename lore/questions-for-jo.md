@@ -35,8 +35,8 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~[32b4d87123] RPG Architect. Which RPG Architect project is this and did you author its contents?~~
 - [fe62498eb3] 120 degrees. Did you add original game text to this Unite project?
 - [9cb2b084d5] SSSS. Did you add original game text to this Unite project?
-- [3c3355cbac] CRTV. Is this a project with intended lore or a rendering test?
-- [62ed211312] Yodel. Which materials here contain your contributions, and are there scripts or transcripts for them?
+- ~~[3c3355cbac] CRTV. Is this a project with intended lore or a rendering test?~~
+- [62ed211312] `G:/Meu Drive/SeraphCircle - RPG Maker/COLLABORATION/Yodel` contains “RedunCard1.wav” and “RedunCard2.wav” alongside “25pcnt.zip”, whose entries are artwork. What credit should the wiki give Jo for those recordings?
 - ~~[4e4410a97a] PGMMV Project1. What game is represented by this Pixel Game Maker MV project?~~
 - ~~[28ef25cd4e] Goggogg. Is this your prototype or a packaged sample from elsewhere?~~
 - ~~[368ca1a9fd] SRPG95 New Game English. Is this a default project or do its data files contain your work?~~
