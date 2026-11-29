@@ -81,7 +81,7 @@ The question is where that cancelled plan lives.
 - [x] **Vagrant Crawler 01 / Luna Engine FPRPG** (5961f95552): Jo's. Harvest it.
 - [x] **RPG Architect** (32b4d87123): Jo's engine test. Testbeds page only.
 - [x] **PGMMV Project1** (4e4410a97a) and **RPG Paper Maker Goggogg** (28ef25cd4e): engine tests. Testbeds page only.
-- [ ] **SRPG95 [New Game]** (368ca1a9fd): Jo's work. Harvest it.
+- [x] **SRPG95 [New Game]** (368ca1a9fd): Jo's work. Harvest it.
 - [ ] **Still to inspect yourself — Jo expects the system to read these, not ask:**
   - Unity 120 degrees, SSSS and CRTV ("worth a look");
   - Yodel and SRPG95 新規ゲーム (Jo is unsure);

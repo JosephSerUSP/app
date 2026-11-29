@@ -39,7 +39,7 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - [62ed211312] Yodel. Which materials here contain your contributions, and are there scripts or transcripts for them?
 - ~~[4e4410a97a] PGMMV Project1. What game is represented by this Pixel Game Maker MV project?~~
 - ~~[28ef25cd4e] Goggogg. Is this your prototype or a packaged sample from elsewhere?~~
-- [368ca1a9fd] SRPG95 New Game English. Is this a default project or do its data files contain your work?
+- ~~[368ca1a9fd] SRPG95 New Game English. Is this a default project or do its data files contain your work?~~
 - [ba090288e0] SRPG95 New Game Japanese. Is this a sample or one of your SRPG95 projects?
 - [618faa185d] Sem título. Which scenes or text did you add to this copy?
 - [beb0585188] Sem títuloo. Which scenes or text did you add to this copy?
