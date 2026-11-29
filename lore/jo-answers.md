@@ -67,8 +67,8 @@ The question is where that cancelled plan lives.
 - [x] **Frontier Star mayor:** both names are right. **Roushi** is the "original Japanese name" and **Rohden** the "localized name", part of the game's meta "HD remaster" concept. Record both, explaining that conceit. Also fix this question's queue link: it pointed to `MZ/One Frame World/VisuMZ_Sample_Game_Project`; find the real Frontier Star source row.
 - [x] **Judgement Bolt is Thunder.** Fire is superseded; no separate build.
 - [x] **Hichaukitoden Summoner Mana:** the entry's description follows the **live** design (free travel, expedition mana spent in battle). Add a **"Design history"** section that keeps every earlier version (per-step mana cost and so on), each dated and cited. **Make this the general rule for design facts that changed over time: live version as the description, history in its own section.**
-- [ ] **EMDEmake** (1a75cf6616): Jo's own. Harvest it.
-- [ ] **NES Game** (63be2e577f): Jo's own spell-combination prototype. Harvest it.
+- [x] **EMDEmake** (1a75cf6616): Jo's own. Harvest it.
+- [x] **NES Game** (63be2e577f): Jo's own spell-combination prototype. Harvest it.
 - [ ] **Real Time Phantasia / LMBS_0_8B** (3c97341774): Jo's own scenes. Harvest them, crediting the LMBS engine base.
 - [ ] **Star Island** (5a684a400f): an early version of **Owl's Nest**. Harvest it into Owl's Nest's development history.
 - [ ] **Owl's Nest** (783cd74c47): a **major collaboration with equal ownership**. Jo was **co-director**, and the game is as much Jo's as Rafael Farinha's. Credit both as co-directors (canonicity `collaboration`). Treat it as a first-class Jo project: full harvest, its own project page with prominent credits, and Star Island as its development history. Rafael Farinha gets no real-person page beyond the name in credits.
