@@ -508,3 +508,5 @@
 - 2026-11-29. Logged HallwaySim and its RUINA inspiration, and reconciled the RPG Maker 2003 Parasite Ribbon mechanics prototype.
 
 - 2026-11-29. Reconciled Mystic Sunrise separately from Forgotten Sunrise. Its native credits identify Ocean’s Dream as developer and Jo as animator.
+
+- 2026-11-29. Recorded NIS Ameraph Circle and Bara Odyssey as Jo’s MZ3D-based prototypes, with the exact shared map and the observed asset differences.
