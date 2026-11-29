@@ -31,8 +31,4 @@ updatedAt: '2026-11-27T10:57:09.496Z'
 ---
 # Silent Hill 2
 
-Silent Hill 2 is a seminal survival horror game that serves as a primary tonal and conceptual influence for the Provolone series.
-
-## Conceptual Distinction
-
-The author of the Provolone series distinguishes their work from Silent Hill 2 through the specific mechanism of world-building. While Silent Hill 2 relies on the concept of 'unconscious authorship'—a state where the protagonist is unaware that they are the source of the world's distortion—the Provolone series utilizes 'conscious authorship.' In this approach, the creator intentionally projects their internal world-state into the narrative reality.
+The July entry calls it a tonal influence and contrasts its protagonist’s unwitting distortion of the world with Jo’s conscious use of the author’s interior in Provolone (unsourced).

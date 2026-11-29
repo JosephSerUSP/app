@@ -71,7 +71,7 @@ The July entry describes a developing bond with Zophia (unsourced).
 
 ## Princess The King
 
-Princess is a self-proclaimed royal who operates through a strict, unchanging royal persona that functions as a reality-defining performance. Her character serves as a significant commentary on identity and the trans experience, often exploring the idea that her performative persona is a fundamental truth rather than a facade. She is a recurring figure in the creator's works, often acting as a commanding presence in complex narrative environments.
+Princess is a self-proclaimed royal aligned with Free. Her Rule system modifies battlefield conditions. [Provolone chronology 2, ¶61900](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=61900-62502)
 
 The chronology provisionally describes Princess as an othered echo of Seraphine, composed and caretaking but guarded and performative. [Chronology 1, ¶57450](https://docs.google.com/document/d/1yKUbJWUuu0mqTFwjUxq_vRCoJN87lCHU1mtfi6pi50U#document-index=57450-58047) [Chronology 2, ¶57482](https://docs.google.com/document/d/1yFnB1i_UGsNHwuGwZRXcsbSEUURJuSdwMRGb69Fphd8#document-index=57482-58079) [Provolone chronology 2, ¶67290](https://docs.google.com/document/d/1Hs_tWXrOsErPrhSMOVoTlUxSc31gCeaxmwiONoVuHS0#document-index=67290-67887) [Provolone chronology 1, ¶61563](https://docs.google.com/document/d/1encPcWdGPs2Gr2iBBba10Se89tAI1tOU073RsH-VTac#document-index=61563-62160)
 

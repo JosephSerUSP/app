@@ -29,7 +29,6 @@ updatedAt: '2026-11-27T10:57:09.496Z'
 ---
 # Last Scenario
 
-Last Scenario is a project developed by the creator. It is notable for featuring a spellcard system that shares similarities with the mechanics found in the game Resonate.
+## Resonate reception
 
-## Gameplay and Mechanics
-The game utilizes a spellcard system that is directly referenced as being similar to the one implemented in Resonate.
+A reviewer compares Resonate’s Spell Cards to those in Last Scenario. [Resonate review collection, line 378](../Raw/PROJECT%20-%20Resonate.txt#L378)

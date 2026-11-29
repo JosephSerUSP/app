@@ -28,8 +28,4 @@ updatedAt: '2026-11-27T10:57:09.496Z'
 ---
 # Parasite Eve
 
-Parasite Eve is a 1998 survival horror role-playing game developed and published by Squaresoft for the PlayStation. 
-
-## Influence
-
-The title is a major influence on the author's work, who specifically admires the game's sense of civic dread. The developer’s ability to transform familiar real-world settings into dangerous, surreal spaces while maintaining a delicate balance between horror and personal intimacy remains a hallmark of the experience.
+The July entry identifies the Squaresoft PlayStation game and attributes Jo’s interest to its civic dread and its juxtaposition of familiar locations, horror and intimacy (unsourced).

@@ -32,11 +32,8 @@ changelog:
 createdAt: '2026-07-05T22:07:02.728Z'
 updatedAt: "2026-11-28"
 ---
-System-Tight Minimalist Scope is a design philosophy rooted in the developer's early work with RPG Maker engines. It centers on the creation of small-scale, highly focused experiences constructed around a single protagonist and a custom battle system, treating a constrained scope as an intentional artistic choice rather than a mere technical limitation.
-
-## Examples
-* **Early RPG Maker Projects**: These titles define the philosophy by utilizing limited, intentionally narrowed scopes to emphasize the mechanics of a single character and a custom battle system.
-
 ## RPG Maker influences
 
 - The chronology groups Helen’s Mysterious Castle, Standstill Girl, and M.A.G.E. as influences on Jo’s approach to small RPG Maker projects with custom systems (local chronology, nonblank paragraph 518).
+
+The July entry presents single-protagonist scope as a deliberate artistic rule across Jo’s early work (unsourced).

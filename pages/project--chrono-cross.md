@@ -28,4 +28,6 @@ changelog:
 createdAt: '2026-07-05T21:54:10.456Z'
 updatedAt: '2026-11-27T10:57:09.496Z'
 ---
-Chrono Cross is a 32-bit RPG that serves as a notable entry in the genre. It is frequently cited as a primary influence on both the art direction and gameplay mechanics found in the creator's own work, Resonate.
+## Resonate reception
+
+A reviewer compares Resonate’s Spell Cards to the Elements in Chrono Cross. [Resonate review collection, line 378](../Raw/PROJECT%20-%20Resonate.txt#L378) Another reviewer recalls Chrono Cross when hearing the first dungeon’s music. [Resonate review collection, line 334](../Raw/PROJECT%20-%20Resonate.txt#L334) Jo’s direct use of Chrono Cross as a design or art reference remains (unsourced).
