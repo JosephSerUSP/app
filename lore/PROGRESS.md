@@ -468,3 +468,5 @@
 - 2026-11-29. Created the separate FRONTIER Gabriel and linked the scholar citations to it. The possible connection to Gabrie remains unanswered.
 
 - 2026-11-29. Merged the active Pray to Provolone wiki entries and archived the duplicate. Created a separate page for the cancelled plan that fed into Strangely You.
+
+- 2026-11-29. Logged Saraba, LoRezCBS 2k3 as owner-confirmed testbeds. Continue the source queue and the retrospective testbed review.

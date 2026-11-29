@@ -53,8 +53,8 @@ The question is where that cancelled plan lives.
 - [ ] **Lessons for triage:**
   - Learn the RM2000/2003 default actor names (Albert, Vance, Craise, Zack, Arthur, Ardis, Fey-Lin, Alyssa, Mia, and others in RPG_RT's stock database), so a shared stock cast is never read as a link between projects.
   - Event text misses visual work. Check `Picture/`, `CharSet/`, `FaceSet/`, `System/` and `Panorama/` for non-RTP files. Custom graphics and presentation are evidence of an authored project, and a design fact worth recording.
-- [ ] **Saraba** (25603a3d62): a **Thestra Studio test project** (Jo). It's not RPG Maker: `TS/` is the Thestra Studio engine folder. Log it on the testbeds page (engine Thestra Studio), along with LoRezCBS 2k3's link to it. No lore harvest.
-- [ ] **LoRezCBS 2k3** (95926560ed): a test connected to Saraba. Testbeds page.
+- [x] **Saraba** (25603a3d62): a **Thestra Studio test project** (Jo). It's not RPG Maker: `TS/` is the Thestra Studio engine folder. Log it on the testbeds page (engine Thestra Studio), along with LoRezCBS 2k3's link to it. No lore harvest.
+- [x] **LoRezCBS 2k3** (95926560ed): a test connected to Saraba. Testbeds page.
 - [ ] **Fabula Dracula** (685347ba0e), **halberd** (e375f594a6): fully Jo's, a jam game. Harvest.
 - [ ] **DUNGEON EXPLORE** (ee477d1ed4): likely fully Jo's. Harvest, marked "attribution likely".
 - [ ] **MZ3D 1.0** (e09cd3265a), **NIS Ameraph Circle** (c2f28447a0), **Bara Odyssey** (48b6fda1ea), **HIKARI TO YAMI NA SENSHI** (4f05845ed3), **music video** (f804f5b5fc): various original Jo things on the MZ3D base. Harvest what's original; document briefly at least.
