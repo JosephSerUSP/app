@@ -25,8 +25,8 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - ~~[5a684a400f] Star Island. Is this one of your projects or a sample from someone else?~~
 - ~~[84b5d0ebf7] Recarol. Did you write or adapt Carolyne or any of the scenes in this copy?~~
 - ~~[2edaead279] XP Project1. Is this your XP project or a third-party game?~~
-- [430a308c02] RTP First Person RPG. Is the Solais material your work?
-- [397192a6d6] Swap In The Middle With You. Did you author this build or adapt its dialogue from a template?
+- ~~[430a308c02] RTP First Person RPG. Is the Solais material your work?~~
+- ~~[397192a6d6] Swap In The Middle With You. Did you author this build or adapt its dialogue from a template?~~
 - [c27f5205cf] RTP Ocean Luna Engine Base. Does this copy contain any of your own work?
 - [5961f95552] Vagrant Crawler 01. Is this your game or a downloaded project?
 - ~~[783cd74c47] Owl's Nest. Did you write or adapt any of this demo?~~
