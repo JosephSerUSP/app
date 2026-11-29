@@ -16,26 +16,13 @@ canonicity: own-work
 role: null
 subtype: region
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Pray to Provolone.txt#L137'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T21:53:06.190Z'
     source: PROJECT - Pray to Provolone.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T21:53:04.740Z'
 updatedAt: '2026-07-05T21:53:04.740Z'
 ---
-# Pallachia
-
-Pallachia is an underground layer located beneath the city of São Paulo. This subterranean domain functions as a seat of power, housing the throne of Queen Machina.
-
-## Description
-
-Pallachia is characterized by its deep subterranean placement and its complex political climate. It operates under a parallel government structure, distinct from the surface world above.
-
-## Appearances
-
-### General Lore
-
-Pallachia serves as the primary base of operations for Queen Machina.
-
-## Notes
-
-The existence of this location remains a significant geopolitical secret, given its influence and proximity to a major metropolitan area.
+Pallachia lies beneath São Paulo and has a parallel government. Queen Machina’s throne stands at its heart. A frozen robotic figure of Jo looms behind the throne. (`Raw/PROJECT - Pray to Provolone.txt#L137`.)

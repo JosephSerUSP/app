@@ -640,3 +640,5 @@
 - 2026-11-29. Audited three July pages against the local chronology and original Provolone/Resonate scripts. Corrected Sephiroth’s conflated character claim and cited the exact Seraphine/Victor body swaps. Continue July candidate review.
 
 - 2026-11-29. The surviving Sephiroth-named file is titled Aerith Gainsborough after a July merge. Restored the Aerith-focused prose with direct GDD citations, preserved the page ID and filename, and removed the unrelated review joke from this page.
+
+- 2026-11-29. Audited July Pallachia, Marina Manor, Santos Aerodome and Teleportation Crystal against the original drafts, events and chronology. Continue with Soul Magic and the other uncited July pages.

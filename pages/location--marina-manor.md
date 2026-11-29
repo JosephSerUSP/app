@@ -18,26 +18,15 @@ canonicity: own-work
 role: null
 subtype: building
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Provolone.txt#L4359-L4361'
+    note: Checked July wording against the original source.
   - date: '2026-07-05T22:04:43.438Z'
     source: PROJECT - Provolone.txt
     note: Tidied up article structure.
 createdAt: '2026-07-05T22:04:41.998Z'
 updatedAt: '2026-07-05T22:04:41.998Z'
 ---
-# Marina Manor
+In Provolone, the party refers back to a rescue attempt at Marina Manor. Another line places the manor near Canal 2 (`Raw/PROJECT - Provolone.txt#L931`). (`Raw/PROJECT - Provolone.txt#L4359-L4361`.)
 
-Marina Manor is a location notable for being the site of the player's previous attempt to rescue Will. It is deeply associated with the erratic behavior displayed by Marina.
-
-## Description
-
-The manor serves as a central setting tied to Marina's unpredictable actions and the ongoing narrative concerning the rescue of Will.
-
-## Appearances
-
-### Main Story
-
-Marina Manor is the primary location where the player carries out the attempted rescue mission for Will.
-
-## Notes
-
-The location remains significant due to its direct connection to the character arc of Marina and the complications surrounding the rescue effort.
+Marina’s erratic behavior is central to the manor’s narrative role (unsourced).
