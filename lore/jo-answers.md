@@ -56,7 +56,7 @@ The question is where that cancelled plan lives.
 - [x] **Saraba** (25603a3d62): a **Thestra Studio test project** (Jo). It's not RPG Maker: `TS/` is the Thestra Studio engine folder. Log it on the testbeds page (engine Thestra Studio), along with LoRezCBS 2k3's link to it. No lore harvest.
 - [x] **LoRezCBS 2k3** (95926560ed): a test connected to Saraba. Testbeds page.
 - [ ] **Fabula Dracula** (685347ba0e), **halberd** (e375f594a6): fully Jo's, a jam game. Harvest.
-- [ ] **DUNGEON EXPLORE** (ee477d1ed4): likely fully Jo's. Harvest, marked "attribution likely".
+- [x] **DUNGEON EXPLORE** (ee477d1ed4): likely fully Jo's. Harvest, marked "attribution likely".
 - [ ] **MZ3D 1.0** (e09cd3265a), **NIS Ameraph Circle** (c2f28447a0), **Bara Odyssey** (48b6fda1ea), **HIKARI TO YAMI NA SENSHI** (4f05845ed3), **music video** (f804f5b5fc): various original Jo things on the MZ3D base. Harvest what's original; document briefly at least.
 - [ ] **Odd Roguelike** (1807f9934b), **RPG MAKER GACHA** (1bbd769744), **Mothersea** (49aade5740), **craze 2025** (585d6de570): various original Jo things. "Craze games" is Jo's own label for many projects (Craze is a big inspiration), so the name does **not** mean Craze authored it. Harvest.
 - [ ] **For future questions:** always link the folder (full path) and quote a few lines of evidence. Jo shouldn't have to scroll up to answer.

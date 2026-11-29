@@ -512,3 +512,5 @@
 - 2026-11-29. Recorded NIS Ameraph Circle and Bara Odyssey as Jo’s MZ3D-based prototypes, with the exact shared map and the observed asset differences.
 
 - 2026-11-29. Reconciled MZ3D 1.0’s original Alyssa story and cast comments and Hikari’s added maps and Crawler Dungeon route.
+
+- 2026-11-29. Reconciled Dungeon Explore’s likely authored cast and dungeon interactions and RPG Maker Gacha’s roster and map structure.
