@@ -578,3 +578,5 @@
 - 2026-11-29. Rechecked the reopened 2000/Project2 row against the complete dump, native convertible maps/database, coverage and the five required graphics folders. Confirmed an empty seed. Sibling 2000/2000 has custom FaceSet art, including fighter1.png and FaceSet.blend, and remains pending for an evidence-backed art harvest.
 
 - 2026-11-29. Reconciled reopened 2000/2000 from native non-RTP FaceSet evidence, including Blender and OBJ file headers and PNG dimensions. Coverage found no dialogue gaps. Next: 2000/_Dormant/Project1 (298aa01bab), then the remaining rows identified by 87d499b.
+
+- 2026-11-29. Audited both dormant RM2K Project1 folders (298aa01bab and be7e1d7dae) against complete extracts, converted native map/database commands and the five required graphics folders. Confirmed empty seeds and updated their testbed notes. Continue the remaining reopened rows.
