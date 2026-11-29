@@ -100,3 +100,5 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 - [618faa185d] Sem título. Which scenes or text did you add to this copy?
 - [beb0585188] Sem títuloo. Which scenes or text did you add to this copy?
 - [5d77039127] GB Studio 1st Project. Is there original writing in this project and where should I look?
+- [1a75cf6616] [EMDEmake](<G:/Meu Drive/SeraphCircle - RPG Maker/2003/EMDEmake>). “The vicious creature known as the Faegolith” and “disguises itself as a tree.” Did you make this demake or contribute to this copy?
+- [63be2e577f] [NES Game](<G:/Meu Drive/SeraphCircle - RPG Maker/MZ/NES Game>). “1 Orb Spells” and “(-1)EMPTY = Fire” appear in the EffectList comments. Is this your original spell-combination prototype or a test or sample from elsewhere?

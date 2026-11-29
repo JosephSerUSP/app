@@ -524,3 +524,5 @@
 - 2026-11-29. Reconciled Jo’s Breath of Fire MV3D fan draft and the tentatively attributed SaGa1 Continent reinterpretation.
 
 - 2026-11-29. Reconciled Antiqua 2003 and the possibly earlier LV4 build from their full database, events and cutscenes. The authored pending queue is now ready for a final scan and retrospective testbed audit.
+
+- 2026-11-29. Rechecked legacy skip reasons. EMDEmake has authored quest text and NES Game has a custom event system. Both are blocked on ownership, with folder links and evidence in the questions file.
