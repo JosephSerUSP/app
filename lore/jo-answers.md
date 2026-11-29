@@ -94,4 +94,4 @@ The question is where that cancelled plan lives.
   - **Yodel:** list the folder and read any text, script, subtitle or design files.
 
   Add each reader to `lore/extract_game.py` (or as `lore/extract_<engine>.py`), with a docstring. Then decide from the evidence: harvest, log as a test, or ask Jo **with quoted lines and the path**.
-- [ ] **XP Project1** (2edaead279): **Jo's own, but silly** (Jo's word). Harvest it briefly as a lighthearted project, and don't build canon on it.
+- [x] **XP Project1** (2edaead279): **Jo's own, but silly** (Jo's word). Harvest it briefly as a lighthearted project, and don't build canon on it.

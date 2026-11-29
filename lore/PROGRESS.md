@@ -536,3 +536,5 @@
 - 2026-11-29. Applied the five canon and design answers, established dated Design history, and corrected the Frontier Star question to the named RM2003 row. Next are the owner-confirmed games, including Owl's Nest and Star Island.
 
 - 2026-11-29. Credited Subterranean Starfield to Archeia, skipped the row and explicitly dismissed its 33 coverage findings as third-party. Generated path-verified extracts for Owl's Nest and Star Island. Their harvest remains open with 12 uncited scenes across both builds.
+
+- 2026-11-29. Rescan found 610 rows, with zero added, reopened or missing. Reconciled XP Project1 as a lighthearted project with three scene claims and zero coverage gaps. The owner-confirmed game harvest continues.
