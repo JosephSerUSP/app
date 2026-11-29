@@ -682,3 +682,5 @@
 - 2026-11-29. Fresh scan found 610 sources and reopened two live MEMORIA rows. Rechecked the updated game and guide, ran coverage, and reconciled both. Next: continue mixed July prose starting with Alma and verify the engine-folder inventory before closure.
 
 - 2026-11-29. Audited mixed July Alma, Gladys and Lazarus prose against the original notes and the existing source citations. Folded chronology and outline links into the appropriate project sections. Continue the mixed July pages.
+
+- 2026-11-29. Audited mixed July Agni, Bell and Devil Lord. Verified native Resonate design notes and the existing Princess The King forms claim, retained citation links and folded them into topic sections. Continue the remaining evidence appendices and July prose.
