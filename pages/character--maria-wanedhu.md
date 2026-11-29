@@ -32,4 +32,4 @@ Maria keeps the laboratory in Wanedhu in Project Underground. [Creative Chronolo
 
 ## Naming
 
-Maria is a name with personal significance to Jo. It is his mother's name.
+Maria is a name with personal significance to Jo. It is Jo's mother's name.

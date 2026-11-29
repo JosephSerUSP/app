@@ -26,4 +26,4 @@ updatedAt: '2026-11-29'
 
 # Dungeon Explore
 
-Jo considers this MZ3D-based prototype likely his. Its actors include Crua, Robert, Sylva, Alice, Richard, Nadia, Ellen and Talon. The dungeon has locked doors with a difficulty check. Its Master of Unlocking event uses a parameter, a bonus and a die, and refers to skeleton keys. One partially open chest contains money (`data/Actors.json#2–9`, `data/Map022.json#ev4–7`, `data/CommonEvents.json#CE10`).
+Jo considers this MZ3D-based prototype likely Jo's own. Its actors include Crua, Robert, Sylva, Alice, Richard, Nadia, Ellen and Talon. The dungeon has locked doors with a difficulty check. Its Master of Unlocking event uses a parameter, a bonus and a die, and refers to skeleton keys. One partially open chest contains money (`data/Actors.json#2–9`, `data/Map022.json#ev4–7`, `data/CommonEvents.json#CE10`).

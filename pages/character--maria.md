@@ -55,4 +55,4 @@ In Silencio, Maria works in the local library while conducting secretive researc
 
 ## Naming
 
-Maria is a name with personal significance to Jo. It is his mother's name.
+Maria is a name with personal significance to Jo. It is Jo's mother's name.

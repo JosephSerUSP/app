@@ -26,6 +26,6 @@ updatedAt: '2026-11-29'
 
 # SaGa1 (Jo's reinterpretation)
 
-Jo tentatively identifies this build as one of his SaGa reinterpretations. The authored Continent route asks the party to reunite the King Sword, Armor and Shield at the Hero Memorial. The armor is a reward for rescuing a maiden from bandits led by a Poison Toad. The shield comes from defeating a treacherous steward, and the sword from facing its king in a duel (`data/Map004.json#ev7–8`, `data/Map007.json#ev2`, `data/Map012.json#ev3`, `data/Map014.json#ev2`).
+Jo tentatively identifies this build as one of Jo's SaGa reinterpretations. The authored Continent route asks the party to reunite the King Sword, Armor and Shield at the Hero Memorial. The armor is a reward for rescuing a maiden from bandits led by a Poison Toad. The shield comes from defeating a treacherous steward, and the sword from facing its king in a duel (`data/Map004.json#ev7–8`, `data/Map007.json#ev2`, `data/Map012.json#ev3`, `data/Map014.json#ev2`).
 
 The Black Sphere opens the Great Tower. Its scholar says it links four worlds and leads to paradise. At the fifth floor, the sphere opens a portal to the Ocean World. The build also has a separate mechanics laboratory that tests party recruitment and battle systems (`data/Map003.json#ev7–8`, `data/Map017.json#ev3`, `data/Map021.json#ev2–3`, `data/Map001.json`).

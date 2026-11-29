@@ -29,4 +29,6 @@ From `app/`, use `npm run dev` (webpack; **don't** use Turbopack's `npm run dev:
 - Images (2026-11-28): the plan is `docs/goals/2026-11-28-wiki-images.md`. Build phases (serving, map renderer, capture) go to a strong model, and run phases (catalog art, renders, titles, shots) to Haiku. Images are kept out of git (`media/`, plus `lore/media.jsonl` as the manifest).
 - Next: apply new answers in [jo-answers.md](lore/jo-answers.md), then scan the queue for changes. [PROGRESS.md](lore/PROGRESS.md) records the latest verified state.
 
+**Refer to Jo by name, not by pronoun.** Jo hasn't stated pronouns, so pages and docs say "Jo" or "Jo's" and never he/she. Seraphine is described in the sources as a gender-reaffirmed self-insert, so a guess here can easily be wrong.
+
 The wiki is private. Canon and chronology questions stay open until Jo resolves them. Catalog decision J13 keeps asset links in `G:/Meu Drive/Catalog/assets/canon/links/`, keyed by wiki filename. Keep those filenames stable and record merge renames. The [wiki rebuild brief](docs/goals/2026-11-19-sol-wiki-rebuild.md) describes the citation audit, duplicate review and owner questions.

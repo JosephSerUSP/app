@@ -60,6 +60,7 @@ There are about 180 game projects. Some are **not Jo's**: third-party games Jo o
 - A result report saying "complete" must include a fresh `queue.py scan` *and* a check that every engine folder in `G:/Meu Drive/SeraphCircle - RPG Maker` (Ace, VX, XP, WolfRPG, GBStudio, Godot, Unity, SRPG95, RPGPaperMaker, RPGArchitect, TS, HTML, COLLABORATION) is represented in the queue.
 
 ## Hard rules
+- Refer to Jo by name, never by a gendered pronoun (Jo hasn't stated pronouns). Lint for it before committing.
 - Edit pages directly as files. The app is a read-only viewer: never run its Gemini ingest, and never send lore to any outside API or model.
 - Never delete pages. Merges archive the old file in `pages/_archive/` and log it in `lore/renames.md`. Filenames are stable ids.
 - Never edit sources (Jo's documents, game projects, other repos). They are read-only.

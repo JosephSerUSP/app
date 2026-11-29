@@ -38,4 +38,4 @@ The samurai challenges one traveler to a friendly duel and can reward or heal th
 
 ## Possible early build
 
-Jo identifies *Project1 (LV4)* as his and possibly an early Antiqua build. It has the same awakening, Guild, samurai duel and pub stories under different event numbers. It identifies shopkeepers Earnest, Ceifa and Augusta (`Project1 (LV4)/RPG_RT.ldb#CE0043,CE0046,CE0051–0053`).
+Jo identifies *Project1 (LV4)* as Jo's own and possibly an early Antiqua build. It has the same awakening, Guild, samurai duel and pub stories under different event numbers. It identifies shopkeepers Earnest, Ceifa and Augusta (`Project1 (LV4)/RPG_RT.ldb#CE0043,CE0046,CE0051–0053`).

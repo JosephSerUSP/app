@@ -4,18 +4,18 @@ _doc: One line per question from lore-reconcile. Defaults already applied are ma
 
 ## Open questions
 
-- **2000** (`b9eb8e01f8`): Two-map RM2K folder named 2000 with stock actors; is this a Jo project with content beyond the starter?
-- **Half Gate** (`026bc2a887`): Half Gate has a custom menu, stock cast and two maps; is this a system test or an authored project?
-- **My Lovely Diary** (`cf2de65c14`): My Lovely Diary has one silent map and stock cast; is there a relationship to Diary?
-- **4HOL** (`b3d50d8d3c`): Two silent maps with stock cast; does 4HOL contain lore distinct from its DBS test variants?
-- **Brave Change** (`8f31f56d1f`): Brave Change has two silent maps and stock cast; is it a pure test?
-- **Project2 (LV2)** (`6b915c6813`): Untitled LV2 has stock actors and no early text in four maps; is this a template or linked to an authored project?
-- **SDEZVA** (`6fdd23b7f6`): SDEZVA has two maps, stock actors and no sampled text; is it a Jo project or a test?
-- **Tormenta** (`0e4479b46a`): Tormenta has a single map, stock cast and no sampled text; is it your project?
-- **gay duel** (`efd690b811`): Gay duel has one map with stock actors and no sampled text; is it a Jo project or a test?
-- **newpa** (`2ad150d7ca`): Newpa is untitled, one map and stock cast; does it belong to an authored project?
-- **platformer** (`dc06c2aafb`): Platformer has one map and separator comments under the title Hmm; is it a pure template or an authored project?
-- **the gay cavern** (`c32c81ac91`): The Gay Cavern has one map, stock cast and no sampled text; is it your project?
+- ~~**2000** (`b9eb8e01f8`): Two-map RM2K folder named 2000 with stock actors; is this a Jo project with content beyond the starter?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
+- ~~**Half Gate** (`026bc2a887`): Half Gate has a custom menu, stock cast and two maps; is this a system test or an authored project?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
+- ~~**My Lovely Diary** (`cf2de65c14`): My Lovely Diary has one silent map and stock cast; is there a relationship to Diary?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
+- ~~**4HOL** (`b3d50d8d3c`): Two silent maps with stock cast; does 4HOL contain lore distinct from its DBS test variants?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
+- ~~**Brave Change** (`8f31f56d1f`): Brave Change has two silent maps and stock cast; is it a pure test?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
+- ~~**Project2 (LV2)** (`6b915c6813`): Untitled LV2 has stock actors and no early text in four maps; is this a template or linked to an authored project?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
+- ~~**SDEZVA** (`6fdd23b7f6`): SDEZVA has two maps, stock actors and no sampled text; is it a Jo project or a test?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
+- ~~**Tormenta** (`0e4479b46a`): Tormenta has a single map, stock cast and no sampled text; is it your project?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
+- ~~**gay duel** (`efd690b811`): Gay duel has one map with stock actors and no sampled text; is it a Jo project or a test?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
+- ~~**newpa** (`2ad150d7ca`): Newpa is untitled, one map and stock cast; does it belong to an authored project?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
+- ~~**platformer** (`dc06c2aafb`): Platformer has one map and separator comments under the title Hmm; is it a pure template or an authored project?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
+- ~~**the gay cavern** (`c32c81ac91`): The Gay Cavern has one map, stock cast and no sampled text; is it your project?~~ Covered by Jo's test rule (2026-11-28): the agent verifies the full extract and art, then skips or harvests.
 - **Gabriel / Gabrie** (chronology §2.9 and Project Underground). Is Gabrie related to either Gabriel?
 - **Strangely You raising sim opening** (GDD §§7.1 and 7.6): Should the first encounter be a hatching scene, or should the creature already be alive when the player first sees it?
 - **Frontier Star** (216ea0a899): Should the MZ mayor be called Rohden (English dialogue) or Roushi (common event 411 datalog)?
