@@ -31,7 +31,7 @@ The question is where that cancelled plan lives.
 
 ### Game answers (Jo, 2026-11-28)
 - [ ] **Correction to the test rule: a stock cast is not evidence.** Jo's games often bypass the default cast with common events and evented systems. A project is a test only when the **full** extract (maps, common events and troops) has no authored text *and* no custom evented systems. Read the whole extract, not a sample. Example: triage called Crawling Quest "only a lock prompt", but its Intro map has a class-selection opening ("You have selected the brave knight! … go forth and save our princess!").
-- [ ] **FINAL FANTASY 1** (97dae4032d): a custom spiritual retelling of FF1 with fully original graphics and setting. **Jo's own work**: harvest it.
+- [x] **FINAL FANTASY 1** (97dae4032d): a custom spiritual retelling of FF1 with fully original graphics and setting. **Jo's own work**: harvest it.
 - [x] **ProjectTABUA** (907e5430f6), **RM2k3MVFF** (c3e2fb3030): Jo's own text. EVILGOD is RPG Maker canon (a nod), and "Mystic Town Mysidia" is a nod too. Harvest.
 - [ ] **Full Frontal SaGa / RPG Maker Mystic Quest** (256ee7ec40): fully original Jo project; the name is a cheeky nod, and it is *not* a fan game. Harvest.
 - [ ] **SaGa1** (2724f63824): Jo leans yes (reinterpreted that game several times). Harvest the authored layer, marked "reinterpretation".
@@ -48,7 +48,7 @@ The question is where that cancelled plan lives.
 - [x] **Another Card** (be30177b9f) / **DUNGEON CRAWL** (e573393314): likely two versions of one design. One entry, with both cited.
 - [ ] **Bullet** (da0ab729a7), **Silent Gun** (ca8cb4bb4c): likely systems only. Testbeds page, after a full-extract check.
 - [ ] **HallwaySim** (0b3d8b2975): inspired by *RUINA: Fairy Tale of the Forgotten Ruins*; never got far. Testbeds page, noting the inspiration (RUINA is a `work`).
-- [ ] **thing** (e6b014ab61): a **very early draft of Records in Blue** (Jo). Philia's custom battle and menu system, with lots of custom graphics and a custom presentation style. Harvest it into Records in Blue's development history (an early prototype). Note the custom art and presentation as a design fact, even though the event text is mostly UI.
+- [x] **thing** (e6b014ab61): a **very early draft of Records in Blue** (Jo). Philia's custom battle and menu system, with lots of custom graphics and a custom presentation style. Harvest it into Records in Blue's development history (an early prototype). Note the custom art and presentation as a design fact, even though the event text is mostly UI.
 - [x] **Crawling Quest** (620e615987): a Jo fan game / reimagining of an RM2k game whose name Jo has forgotten. The cast (Albert, Vance, Craise, Zack, Arthur, Ardis, Fey-Lin, Alyssa, Mia) is the **RM2k3 default cast**, so it is not evidence of a link to *thing*. Harvest briefly as a fan reimagining (class-select opening, princess rescue). Add a question to `questions-for-jo.md` only if the source game can be identified from in-game text.
 - [ ] **Lessons for triage:**
   - Learn the RM2000/2003 default actor names (Albert, Vance, Craise, Zack, Arthur, Ardis, Fey-Lin, Alyssa, Mia, and others in RPG_RT's stock database), so a shared stock cast is never read as a link between projects.
