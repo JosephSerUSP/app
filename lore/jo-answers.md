@@ -34,8 +34,8 @@ The question is where that cancelled plan lives.
 - [x] **FINAL FANTASY 1** (97dae4032d): a custom spiritual retelling of FF1 with fully original graphics and setting. **Jo's own work**: harvest it.
 - [x] **ProjectTABUA** (907e5430f6), **RM2k3MVFF** (c3e2fb3030): Jo's own text. EVILGOD is RPG Maker canon (a nod), and "Mystic Town Mysidia" is a nod too. Harvest.
 - [x] **Full Frontal SaGa / RPG Maker Mystic Quest** (256ee7ec40): fully original Jo project; the name is a cheeky nod, and it is *not* a fan game. Harvest.
-- [ ] **SaGa1** (2724f63824): Jo leans yes (reinterpreted that game several times). Harvest the authored layer, marked "reinterpretation".
-- [ ] **MV3D-master** (b0cc391d2f): a Jo Breath of Fire fan game. Harvest as a fan game.
+- [x] **SaGa1** (2724f63824): Jo leans yes (reinterpreted that game several times). Harvest the authored layer, marked "reinterpretation".
+- [x] **MV3D-master** (b0cc391d2f): a Jo Breath of Fire fan game. Harvest as a fan game.
 - [x] **Parasite Ribbon Turn Based Game** (35145f2863): both a fan project and a mechanics test. Harvest briefly, and log it on the testbeds page.
 - [x] **pe-day4** (77834d00cc): all Jo's, but the dialogue is AI-generated, non-canon and story-irrelevant; it's a tech demo. Log it on the testbeds page only, with no lore claims.
 - [x] **Apocalyptica** (c15883ca5a) + **Gaypocaliptica** (cd21201bcd): one project. Harvest Apocalyptica, and diff Gaypocaliptica as a branch of the same project.
