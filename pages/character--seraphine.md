@@ -161,6 +161,9 @@ changelog:
 - date: '2026-11-28T22:20:02.582Z'
   source: lore/media.jsonl
   note: Added Gallery with the first catalog-linked image (Phase 0 of the image brief).
+- date: '2026-11-29'
+  source: lore/media.jsonl
+  note: Added gallery images from catalog links g2-b1.json and seraphine-sources.json.
 createdAt: '2026-07-05T21:52:45.198Z'
 updatedAt: '2026-11-28T22:20:02.582Z'
 ---
@@ -212,3 +215,18 @@ The July entry attributes further influences to Aerith, Yuna and Jo’s later em
 
 ![Seraphine casting, RM2k3 battle animation sheet (Provolone)](/api/media/7653f6fdcb)
 *source: Provolone2k3 UnDyn/Battle/Seraphine.png (catalog link g2-b1)*
+
+![Seraphine face set, 15 RM2k3 portrait expressions (Provolone)](/api/media/48cf0f7283)
+*source: Provolone2k3 UnDyn/FaceSet/Seraphine.png (catalog link g2-b1)*
+
+![Seraphine face set, 70% size variant (Provolone)](/api/media/09ea70a5b7)
+*source: Provolone2k3 UnDyn/FaceSet/Seraphine2.png (catalog link g2-b1)*
+
+![Seraphine close-up face crops, eight expressions (Provolone PSX)](/api/media/e4470d7936)
+*source: Provolone PSX assets/characters/seraphine/outputs/seraphine-face-colour.png (catalog link seraphine-sources)*
+
+![Seraphine battle charset, idle and walking poses (Provolone)](/api/media/553abecda2)
+*source: Provolone2k3 UnDyn/BattleCharSet/Seraphine A.png (catalog link g2-b1)*
+
+![Seraphine map charset, four-direction walking sprites (Ruins of Provolone)](/api/media/0aedca9526)
+*source: Ruins of Provolone/CharSet/Seraphine.png (catalog link g2-b1)*
