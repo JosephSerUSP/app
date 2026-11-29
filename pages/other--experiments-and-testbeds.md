@@ -79,7 +79,7 @@ This log records what each prototype or fixture was used to try.
 - **yet another new project** (RPG Maker 2000/2003, retained 2020, `ed57f8e1f6`). The complete extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
 - **All HUD** (RPG Maker MV/MZ, retained 2019, `ea4d031b14`). Plugin HUD fixture, one map, zero dialogue or comments.
 - **ASP - Projectile Erase Timing** (RPG Maker MV/MZ, retained 2023, `2655d1b88f`). Projectile Erase Timing bug reproduction, template title, one map, zero dialogue or comments.
-- **Bara Dunque** (RPG Maker MV/MZ, retained 2019, `7ea36dfd2b`). Three-map equipment fixture with placeholder actors; sampled text gives equipment effects.
+- **Bara Dunque** (RPG Maker MV/MZ, retained 2019, `7ea36dfd2b`). The Daredevil Suit offers 4 DEF and 4 INT, with increased damage at low HP. A map event prompts the player to equip it. (`G:/Meu Drive/SeraphCircle - RPG Maker/MV/_Dormant/Bara Dunque/data/Map001.json#ev1`). A map event presents a battle menu and illustrates an exchange of damage through event text. (`G:/Meu Drive/SeraphCircle - RPG Maker/MV/_Dormant/Bara Dunque/data/Map001.json#ev2`).
 - **BC - Battleback Scaling is ignored** (RPG Maker MV/MZ, retained 2023, `1dd5403a7a`). Battleback Scaling bug reproduction; one map and only three plugin-condition commands.
 - **ChronoEngine** (RPG Maker MV/MZ, retained 2023, `fab6b1c0b1`). MOG Chrono Engine sample with bundled credits and terms.
 - **Crystal Portraiture** (RPG Maker MV/MZ, retained 2023, `b769459eb8`). One-map portrait test with three lorem ipsum lines.
@@ -173,3 +173,5 @@ This log records what each prototype or fixture was used to try.
 - **newpa** (RPG Maker 2003, `2ad150d7ca`). The full extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
 
 - **the gay cavern** (RPG Maker 2003, `c32c81ac91`). The complete extract and converted native map/database contain no authored dialogue or event commands. No files in Picture, CharSet, FaceSet, System or Panorama.
+
+- **platformer** (RPG Maker 2003, `dc06c2aafb`). The platformer implements jumping through conditional common-event commands and coordinate variables. (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/platformer/RPG_RT.ldb#CE0003`). Separate common events read tiles below, above, right and left. Other events handle movement, stances and picture frame timing. (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/platformer/RPG_RT.ldb#CE0005-CE0008`). The project preserves a Water character sheet and numbered picture frames. (`G:/Meu Drive/SeraphCircle - RPG Maker/2003/_Dormant/platformer/CharSet/Water.png`).
