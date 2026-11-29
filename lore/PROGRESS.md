@@ -546,3 +546,5 @@
 - 2026-11-29. Reconciled Owl's Nest v0.1.6, credited equal co-direction by Jo and Rafael Farinha, and merged Star Island as its early development history. All demo coverage scenes have claims. Star Island Map002 is explicitly dismissed as test-bed prompts. Resume with RTP First Person RPG, Swap In The Middle With You and the other remaining owner answers.
 
 - 2026-11-29. Reconciled RTP First Person RPG with RTP/FPLE credit and identified Solais as the tavern's place name. Reconciled the Swap In The Middle With You opening and world-map text. Both pass coverage. Next are RTP Ocean, Mystic Bell Saga, Vagrant Crawler and the engine-test answers, followed by the local engine readers, reopened games and July pages.
+
+- 2026-11-29. Reconciled Vagrant Crawler 01 from the village and Ruins of Nagille events, with zero coverage gaps. Next: check RTP Ocean assets and Mystic Bell Saga rework provenance before closing either answer.

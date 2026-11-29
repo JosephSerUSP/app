@@ -78,7 +78,7 @@ The question is where that cancelled plan lives.
 - [ ] **RTP Ocean** (c27f5205cf): contains Jo's work. Harvest Jo's parts.
 - [ ] **Mystic Bell Saga: Drustan Geterix** (e3053c5a20): a *Swap In The Middle With You* game-jam entry made by someone else and **reworked by Jo**. Credit it as a collaboration and attribute only Jo's rework; link it to Swap In The Middle With You.
 - [x] **Subterranean Starfield** (eea4b75563): **Archeia's game**. Skip it as third-party, with credit.
-- [ ] **Vagrant Crawler 01 / Luna Engine FPRPG** (5961f95552): Jo's. Harvest it.
+- [x] **Vagrant Crawler 01 / Luna Engine FPRPG** (5961f95552): Jo's. Harvest it.
 - [ ] **RPG Architect** (32b4d87123): Jo's engine test. Testbeds page only.
 - [ ] **PGMMV Project1** (4e4410a97a) and **RPG Paper Maker Goggogg** (28ef25cd4e): engine tests. Testbeds page only.
 - [ ] **SRPG95 [New Game]** (368ca1a9fd): Jo's work. Harvest it.
