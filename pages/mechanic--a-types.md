@@ -31,11 +31,9 @@ updatedAt: '2026-07-05T21:53:26.845Z'
 ---
 # A-Types
 
-A-Types are summoned entities that can be equipped by party members to channel supplemental power. Within the game's mechanics, these beings possess their own independent statistics, which are translated to the user through a 'Compatibility' system that determines the efficiency of the shared power.
+## Provolone 3 – Pray to Heart–
 
-## Notes
-
-The efficacy of an A-Type's influence on a character is strictly dictated by the Compatibility score, representing the synergy between the summon and the wielder.
+A-Types (Archetypes) are summoned beings that party members can equip to channel their power. They have their own stats and share a portion with the equipped character through Compatibility. [Pray to Heart draft, line 53](../Raw/PROJECT%20-%20Provolone%203%20-Pray%20to%20Heart-.txt#L53)
 
 ## Siren in Pray to Provolone
 
