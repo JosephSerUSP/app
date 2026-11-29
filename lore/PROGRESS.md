@@ -664,3 +664,5 @@
 - 2026-11-29. Audited three July design entries against the local Strangely You GDD. Verified rendering precedents, the open decision about world unlocking and the reversible hollowing concept. Continue the July audit.
 
 - 2026-11-29. Audited July Pensive Lady, the Labyrinth, Queen Machina and Pocane. Cited native dialogue, the gameplay walkthrough and the original Pray to Provolone draft. Continue the remaining July pages, starting with Guarujá.
+
+- 2026-11-29. Audited July Guarujá against the original Provolone ferry and castle events. Cited the travel directions, strong monsters, witch rumor and mournful castle wording. Marked final confrontation as unsourced. Continue remaining July entries.

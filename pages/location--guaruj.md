@@ -18,6 +18,9 @@ canonicity: own-work
 role: null
 subtype: region
 changelog:
+  - date: '2026-11-29'
+    source: 'Raw/PROJECT - Provolone.txt#L2483-L2489'
+    note: Checked July wording against the original ferry and castle dialogue.
   - date: '2026-07-05T21:53:20.928Z'
     source: PROJECT - Provolone (AI Reorganized).txt
     note: Tidied up article structure.
@@ -29,17 +32,6 @@ changelog:
 createdAt: '2026-07-05T21:53:19.751Z'
 updatedAt: '2026-07-05T22:05:03.535Z'
 ---
-# Guarujá
+In Provolone, a traveler directs the party to the Santos ferry for Guarujá and warns of strong monsters and a dark castle (`Raw/PROJECT - Provolone.txt#L2483-L2489`). Another conversation places the castle near the area spelled “Mohrinho” in the script and reports a rumor about a witch spreading chaos there (`Raw/PROJECT - Provolone.txt#L10147-L10153`). A later line describes the castle as mournful (`Raw/PROJECT - Provolone.txt#L13767-L13769`).
 
-Guarujá is an island accessible by ferry from Santos, known for housing a mournful castle and the Morrinho area. It is a location characterized by its unsettling atmosphere and the presence of significantly stronger monsters than other early-game areas. It serves as a significant location where rumors of a chaotic witch draw the main cast for a final confrontation.
-
-## Description
-The island is characterized by its unsettling atmosphere, headlined by the presence of a dark, mournful castle. In addition to its distinct Morrinho region, the island presents a higher difficulty level to explorers compared to other nearby areas due to the strength of its local monsters.
-
-## Appearances
-
-### Main Narrative
-Guarujá is the site of the final confrontation involving the main cast, who are drawn to the island by rumors regarding a witch spreading chaos.
-
-## Notes
-None.
+The island is the setting of the final confrontation (unsourced).
