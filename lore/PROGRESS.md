@@ -696,3 +696,5 @@
 - 2026-11-29. Audited mixed July Shea, Sophia and Talita against the original Records in Blue notes and local chronology. Integrated the citations into project sections, with Sophia’s introduction timing marked unsourced. Continue mixed-page review.
 
 - 2026-11-29. Verified the current RPG Maker collection inventory against game/manual-folder rows. All 19 immediate directories are represented, with the same counts as docs/wiki-audit/RECONCILE-RESULT.md. Matched all 28 reopened IDs from 87d499b: 15 reconciled and 13 skipped. The queue currently has 317 reconciled, 289 skipped and four owner-blocked rows (Mystic Bell Saga, 120 degrees, Yodel, and Japanese SRPG95). Continue mixed July source checks and rerun the final scan after those edits.
+
+- 2026-11-29. Audited Forest of Laments, Magic Kingdom and Mellow Forest against native event claims and original scripts. Integrated location, party and ransom citations by project. Continue the mixed July pages.
