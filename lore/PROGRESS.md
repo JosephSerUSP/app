@@ -626,3 +626,5 @@
 - 2026-11-29. Audited July Puru, Zellus, Mimic and Shop System against original Provolone drafts and event text. Added exact citations and marked unverified design interpretations. Continue with Wither and Character Creation Sequence.
 
 - 2026-11-29. Audited July Wither and Character Creation Sequence. The original Resonate text makes one narrative-puzzle comparison, and the Please Don’t Cry script supports the sequence of identity prompts. The broader Wither influence remains unsourced. Continue through July pages.
+
+- 2026-11-29. Audited July Lei, Santos and Breathing Sequence against the original Provolone drafts and event text. Marked regional hub status and breathing interaction interpretations as unsourced. Next: C-Drive wording and the other July candidates.
