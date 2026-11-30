@@ -1,0 +1,141 @@
+# Retired July review-queue questions
+
+_doc: 137 questions the retired July 2026 Gemini ingest pipeline generated into the app's `questions` table (data/index.sqlite). Retired 2026-11-30 (status `retired`, reversible) because the live question list is lore/questions-for-jo.md and the lore-reconcile run re-derived the wiki from sources. Kept here so nothing is lost; an agent may promote any still-relevant one into questions-for-jo.md with evidence._
+
+- `2882f7cd` (2026-07-05) Does the 'Family of the Deceased' choice have long-term narrative consequences for Jo's story, or is it primarily for flavor?
+- `6003c612` (2026-07-05) Are there other playable scenarios in 'Please Don't Cry', or is the game centered entirely around Jo's perspective as a student?
+- `569581a6` (2026-07-05) You mention that 'Princess' and 'Zophia' are adapted from 'Princess The King'. Is 'Princess The King' a standalone project you intend to finish, or has its content been fully absorbed into the development of 'Pray to Provolone'?
+- `675dc5b2` (2026-07-05) You noted that the 'Rules' mechanic for Princess is frustrating and you want to remove it. Are there other systemic mechanics in 'Pray to Provolone' that you are currently re-evaluating or considering for removal?
+- `c113d69b` (2026-07-05) Could you clarify the distinction between the 'M-Series' and 'R-Series' types mentioned in your notes? Is this an in-world classification system for artificial beings?
+- `4a3774fd` (2026-07-05) Are 'Will' and 'Liza' derived from specific real-life figures from the author's past, given their explicit link to the author's memories of Wilson and Elizandra?
+- `535122ae` (2026-07-05) Does the character 'Fiel' serve as the primary protagonist across all versions of the Provolone project, or do other projects feature different POV characters?
+- `4fcd9f85` (2026-07-05) Is the 'M-Series' and 'R-Series' classification system used for the mechanical player-party members, or is it exclusively reserved for NPCs and antagonistic forces?
+- `40b10536` (2026-07-05) Are the 'System Messages' in the game's script meant to represent a fourth-wall-breaking entity, or are they purely meta-narrative flavor?
+- `fc60ac40` (2026-07-05) Does the 'Personal Crystal' menu have expanded functionality beyond just viewing artwork and music as the game progresses?
+- `74283921` (2026-07-05) How do the 'Fields' mechanics interact with the main narrative pacing, or are they strictly an optional endgame/grinding feature?
+- `a94325b5` (2026-07-05) Is 'Provolone' the final name of this project, or is it a development codename for the RPG mentioned in the text?
+- `4f324092` (2026-07-05) Does the 'Soul Magic' system appear in other projects as a recurring narrative device, or is it exclusive to the existential collapse of this specific world?
+- `6d5346e9` (2026-07-05) Are the various 'Maps' referenced in the text (e.g., Map0003.txt) part of a larger, unified world-building document that I should look for in other files?
+- `67ccc1d5` (2026-07-05) Is 'Provolone' the intended final title of this project, or is it a placeholder project name for the source documentation?
+- `cd471904` (2026-07-05) Do Seraphine and Will function as the primary player-controlled characters, or are they NPCs in a larger party-based system?
+- `83c17e27` (2026-07-05) Is the 'outwardly energy' associated with Seraphine a core narrative mystery, or is it a minor world-building detail?
+- `29c10b27` (2026-07-05) Are the M-Series and R-Series types defined by specific narrative differences beyond the 'Queen Machina' and 'Coeur' examples?
+- `955b3b78` (2026-07-05) How do the 'A-Types' connect to the meta-thematic idea of characters realizing they don't exist?
+- `59326371` (2026-07-05) Does the 'flower watering' minigame mentioned in Note 8 have any mechanical impact on the 'Encroaching Shadow' or other systemic mechanics?
+- `9d97ada2` (2026-07-05) Are the M-Series and R-Series intended to function as recurring mechanical systems across the entire Provolone series, or are they specific to the narrative of 'Pray to Heart'?
+- `151f24b5` (2026-07-05) You mention 'God' is the author; is this intended to be a fourth-wall-breaking narrative device where the protagonist encounters the author as an in-game entity?
+- `82ea67e3` (2026-07-05) Regarding the 'Ancient Site' and its relation to the collective unconscious: does this location serve as a bridge between the different projects in your portfolio, implying a shared cosmology?
+- `42161ba8` (2026-07-05) Is 'Unnamed1' intended to be a fixed party member with a proper name to be decided, or a generic placeholder for a player-chosen slot?
+- `bb13e031` (2026-07-05) Are the character concepts by 'Heirukichi' and 'Jo' intended to represent the same set of characters, or are they competing design drafts for the same narrative roles?
+- `28b8d85f` (2026-07-05) Does the 'merge' ending between the protagonist and antagonist imply they are two halves of the same soul, or is this a thematic metaphor?
+- `67d3af4e` (2026-07-05) Are there any other key characters in Records in Blue, specifically the 'Innkeeper' mentioned in the Cook's backstory, that need formal entries?
+- `dd9cbf59` (2026-07-05) Should the 'Mercenaries' mentioned alongside Shea and the Cook be considered a collective faction entity, or are they meant to be treated as individual NPCs as they appear in the game?
+- `b6ee2579` (2026-07-05) How much of the 'Records in White' lore is considered canon-aligned with the main Records in Blue plotline versus separate conceptual testing?
+- `efdc7297` (2026-07-05) Are the 'Shadows' and 'Mystics' mentioned in the wiki segment considered unique entities to be tracked, or are they exclusively ambient NPCs?
+- `4ad2dab1` (2026-07-05) Does the 'Real World' location (???/Real World) have a specific narrative role outside of the intro/outro, or is it purely symbolic?
+- `c9416647` (2026-07-05) Are there specific, canon names for the entity Monche confronts, or is it intentionally left abstract?
+- `24e77bf8` (2026-07-05) Are the characters 'Agni' and 'Monche' intended to have backstory planned in a different project, or were they intentionally kept vague to emphasize the dreamlike nature of the game world?
+- `463584a9` (2026-07-05) Does 'Resonate' share a universe with any other projects, or is it intended to be a standalone, enclosed experience?
+- `df7a2b6d` (2026-07-05) Are the musical artists 'HMIX' and 'Presence Of Music' licensed contributors, or is their work utilized via asset libraries?
+- `e8a5cf72` (2026-07-05) Does the 'Resonate' project have a planned sequel or expansion, as suggested by the reviewer?
+- `9013eb56` (2026-07-05) Are the 'Stalwart' and 'Health' abilities unique to the Lich King encounter, or are they accessible to the player throughout the broader game?
+- `1af95132` (2026-07-05) Are the 'three characters' story arcs' mentioned by Professor_Q referring to distinct party members the protagonist encounters, or are they different manifestations of the protagonist herself?
+- `1bd90051` (2026-07-05) Does the 'Miracle Water' serve as a recurring motif in other projects, or is its symbolic weight specific to the thematic resolution of Resonate?
+- `b4bb2384` (2026-07-05) Is 'Var23' an intentional placeholder for a character or location, or is it a specific meta-reference to a variable index?
+- `3d18a7ec` (2026-07-05) Does the character 'Victor' have a distinct personality independent of the protagonist, or is he strictly a vessel for the player?
+- `d89f02ca` (2026-07-05) Are the various 'Wandering Souls' meant to be remnants of past players or inhabitants of this world, given their preoccupation with identity and monuments?
+- `6f1d9295` (2026-07-05) Is 'NPC1' (the speaker who introduces the player to the house) the same character as the 'Burdened Woman', or are they distinct NPCs?
+- `3c521795` (2026-07-05) Does the 'wax sculpture' mentioned in the script have narrative significance beyond the immediate scene?
+- `8f1ba0f4` (2026-07-05) Is 'Seraphine' and 'Victor' intended as the name of the protagonist, or are these variable names for different body states/models in the engine?
+- `2c016f7b` (2026-07-05) Are the NPCs identified only as 'Burdened woman', 'Stern-looking woman', and 'Green-haired man' intended to be distinct entities, or are they placeholders for future character designs?
+- `061d328d` (2026-07-05) Does the 'hollowing' mentioned by Liza relate to a specific systemic mechanic in the game?
+- `533a94d9` (2026-07-05) Are the names 'Stern-looking woman', 'Green-haired man', and 'Pensive lady' intended to be the final names of these characters, or are they descriptive labels used during development?
+- `066e84fb` (2026-07-05) Does the variable '\n[23]' refer to a specific location in the game world that should be documented as a unique entity?
+- `78c47388` (2026-07-05) Is the 'unnamed vessel' moniker a formal title for the protagonist, or is it a temporary descriptor used during the early scripting phase?
+- `e9863a84` (2026-07-05) Are the 'eight adventurers' mentioned in the intro meant to be a pre-set party of playable characters, or does the player recruit them throughout the game?
+- `f0546f44` (2026-07-05) Is the Innkeeper's lover intended to be a specific character the player can encounter or interact with within the Labyrinth's dream-scape?
+- `9f7f82a0` (2026-07-05) Does the 'shifting' of the Labyrinth function as a procedural generation mechanic, or is it a narrative-driven change triggered by plot milestones?
+- `79fff202` (2026-07-05) Are the Freudian psychological types (Id, Ego, Superego, Thanatos, Libido) meant to be a hidden mechanical system (like a alignment or morality stat) or strictly a narrative thematic guide?
+- `dd2e18cd` (2026-07-05) Is the 'horrible incident' affecting the island the primary driver for the game's central conflict, or is it a background lore piece for one specific character's arc?
+- `a4711c25` (2026-07-05) Does the player have the ability to switch between these characters, or is the narrative framed from a single perspective?
+- `9f47afa3` (2026-07-05) Which project does "Arthur" belong to? None of the source material stated it confidently.
+- `05e1f7a9` (2026-07-05) Does the 'Provolone Series' document indicate if Fiel and Fate are indeed a direct 'Elza Walker vs. Claire Redfield' type of evolution, or are they being treated as distinct entities within the current draft?
+- `324086ba` (2026-07-05) How does the GB Studio raising sim's 'domestic space' specifically instantiate the 'Safety in Dread' principle compared to the JRPG's dungeons?
+- `3e43d159` (2026-07-05) You mention 'The Lily Palace' as a confirmed carried element; does this location serve the same narrative purpose in Strangely You as it did in the previous entries?
+- `b7c52aa8` (2026-07-05) Are Fiel and Fate intended to share the same 'essential soul' as other characters like the Vessel, or is the lineage strictly confined to the Seraphine-related archetypes?
+- `8d070dc2` (2026-07-05) Does the 'hollowing' mechanic in the raising sim provide a unique narrative path or ending for Fate/the creature, or does it primarily influence flavor text and aesthetic 'texture'?
+- `da2e1449` (2026-07-05) Should the references to Calunio's games and Ganbare Neo Poke-Kun be categorized as primary design inspirations for the 'Strangely You' raising sim, or are they tertiary stylistic touchstones?
+- `d6c5aad9` (2026-07-05) Are the 'Provolone series' and 'Strangely You' different names for the same body of work, or is Strangely You a component of a larger Provolone project?
+- `77f35cff` (2026-07-05) How does the concept of 'the God-statue' mentioned in the art direction notes function within the cosmology of Strangely You?
+- `29ae33de` (2026-07-05) Is the 'main RPG' mentioned in section 7.6 officially titled 'Strangely You', or is it a separate title within the same cosmology?
+- `22fbfbaa` (2026-07-05) How does the GBC raising sim specifically encode the 'television ending' of NGE compared to the MZ game's 'End of Evangelion' approach?
+- `1b34389c` (2026-07-05) Could you elaborate on how Winnicott's object relations theory maps onto the 'safety in dread' principle you mentioned?
+- `669ab199` (2026-07-05) Are there specific 'axes' or 'care categories' already drafted for the raising sim mechanics?
+- `4941111e` (2026-07-05) Is 'Provolone' the intended final title of this project, or is it a placeholder for an internal codename?
+- `7915d8b5` (2026-07-05) Does the character of 'Mistress Malloo' or 'Wilma Kings' represent a significant faction or recurring antagonist force beyond their mention in these event files?
+- `8e25de92` (2026-07-05) Are the various travel hubs like 'Santos Aerodome' and 'Humaita' part of a unified central region, or distinct isolated districts?
+- `644a898c` (2026-07-05) Is 'JosephSeraph' the primary persona of the author, or a distinct collaborator?
+- `684e8270` (2026-07-05) Does the 'amnesia' mentioned by Seraphine signify a core plot point regarding her history, or is it an incidental event in the early game?
+- `dcd9cedb` (2026-07-05) How do the locations mentioned (Humaita, Saint Vincent, Gonzaga) relate to the broader world-building of Provolone?
+- `376084e3` (2026-07-05) Is the protagonist a specific character separate from the perspective seen in the 'talking chicken' transformation sequence, or is that transformation part of the player character's baseline state?
+- `60f1f709` (2026-07-05) Are 'The Killers' a recurring antagonist group or a one-off entity specific to this ransom plot?
+- `916b4518` (2026-07-05) Does the 'Vampire Minion' have an identity independent of Marina, or is it a summoned entity under her control?
+- `02a9e54b` (2026-07-05) Are Marina Eargrave and Miss Welma intended to be separate antagonists, or are they connected in a way that suggests a hierarchy of influence over Will?
+- `774f87c7` (2026-07-05) Does the 'offering items to the gods' mechanic provide specific mechanical buffs, or is it purely a narrative/score-based system?
+- `1d85ba6d` (2026-07-05) Is there a specific internal hierarchy for the tournament system that will be expanded in future versions, or is the 'BUGGED' sequential battle mode intended to be a permanent feature?
+- `d8437054` (2026-07-05) Are the various characters exchanging dialogue in the opening scene party members, and if so, how many are typically in the active party?
+- `d19839e7` (2026-07-05) Do 'Chloe' and 'Celia' appear as active NPCs in the game, or are they exclusively historical figures associated with rare relics?
+- `3358bdff` (2026-07-05) Is the 'mama's bedroom' shopkeeper a recurring vendor or a specific narrative character with a larger role?
+- `daa30c9c` (2026-07-05) Is 'Provolone' the final title for the game, or is it an internal working name given the variety of references to real-world Brazilian locations like Guaruja and São Vicente?
+- `90bd7b90` (2026-07-05) Does the 'Sixpence None the Richer' reference function as a thematic musical motif within the game, or is it intended as a non-canon reference for a specific scene's atmosphere?
+- `6ee2f3b8` (2026-07-05) Is Lisa the primary antagonist of Provolone, or is her role meant to be sympathetic?
+- `6ae7b8cd` (2026-07-05) Does 'Provolone' share world-building elements with other projects, given the recurring 'Santos' references?
+- `12b65726` (2026-07-05) Are the various 'Exit' events placeholder functions or specific design choices for exploration?
+- `23c059af` (2026-07-05) Is the unnamed protagonist who speaks to Lisa and travels with Seraphine the same character throughout all the provided map files?
+- `cbb28701` (2026-07-05) Do 'Fields' have a specific narrative origin, or are they purely a gameplay-driven feature?
+- `1160d465` (2026-07-05) Are the names 'Guaruja', 'Santos', 'Gonzaga', and 'Sao Vicente' meant to be interpreted as regional districts within a single, cohesive world?
+- `2e1fe495` (2026-07-05) Is 'Chris' a character the player travels with, and is there an established list of party companions for 'Provolone'?
+- `7a2da294` (2026-07-05) Are the various 'Map' files part of a single consistent world-map system, or are they distinct separate regions?
+- `91bc6fca` (2026-07-05) Does the 'Coliseum' function as a repeatable gameplay loop or a singular narrative event?
+- `4996c2f6` (2026-07-05) Are there any other characters from the cancelled projects like 'Princess The King' or 'Project Underground' that should be documented beyond the list provided?
+- `8717477b` (2026-07-05) Does the 'goddess' mention in Provolone represent a distinct entity from the 'Church's single-soul doctrine' later developed, or should they be linked as early iterations of the same concept?
+- `50479d5d` (2026-07-05) Does the 'Personal Crystal' item serve any mechanical function beyond accessing the soundtrack, or is it purely a narrative device?
+- `9bfdc64e` (2026-07-05) How do the 'Killers' (who demand a ransom for Will) relate to the broader cosmology of the world-ending threat later in the game?
+- `fe510032` (2026-07-05) Are there specific, documented design similarities between the 'Mournful Castle' in Provolone and any locations in your later projects?
+- `fb61abf4` (2026-07-05) Does the 'frottage cosmology' mentioned in the context of Resonate imply a recurring mechanical way that you map psychological interiority to game geography in your other projects?
+- `c027f148` (2026-07-05) You noted that the assumption of the protagonist being male in Provolone is progressively complicated in later series entries—could you identify which specific projects represent the most significant pivots in this thematic evolution?
+- `20cbe2b5` (2026-07-05) How much of the 'broken' mechanics in Provolone were actually accidental versus deliberate 'parody' design, and how has that balance shifted in your more recent works?
+- `9a2671c4` (2026-07-05) Could you elaborate on the 'three-children' mechanics in Resonate and how they influence player decision-making during moments of conflict?
+- `9d323b24` (2026-07-05) In the Records series, are there specific narrative clues that link the 'cataclysm' on the island to the later Provolone soul-world cosmology, or is the connection purely mechanical/thematic?
+- `3cadbabf` (2026-07-05) How does the navigation in 'Diary' handle transitions between the yearly 'rooms'—do players move through physical space that suggests the passage of time?
+- `409c09fd` (2026-07-05) Are there other instances in your work where an internal engine variable name has been mistaken by players or yourself for intentional lore?
+- `fa3e60b5` (2026-07-05) How does the 'safety in dread' design principle mentioned in Section 9 manifest in the physical architecture of Seraphine's house?
+- `85fea9e9` (2026-07-05) Given the diary game's goal of documenting unmediated imprints, how do you manage the technical line between 'archiving' and 'game design' in that project?
+- `2669b179` (2026-07-05) Is 'The City That Sleeps' intended to be a specific location within the Provolone series, or is it a conceptual destination for the protagonist?
+- `b76d2080` (2026-07-05) Could you clarify the distinction between the 'Private Diary Game' mentioned in your reply to the review and the GBC raising sim mentioned as a future possibility?
+- `5461721f` (2026-07-05) Does the 'Devil Lord' in Princess The King share any direct lineage with the 'extraneous forces' that the Church in the Provolone universe is aware of?
+- `71df9593` (2026-07-05) Are the 'blue-haired men' in Project Underground and FRONTIER intended to be the same character in different iterations, or is this simply a recurring aesthetic motif?
+- `915ac73f` (2026-07-05) How does the 'Safety in Dread' design philosophy found in Princess The King and Project Underground tie into the broader 'Provolone' cosmology, if at all?
+- `fb5f66e8` (2026-07-05) Does the 'Adam' figure mentioned in Princess The King serve as a literal link to the Adam in your other projects, or is it more of a conceptual echo?
+- `0b29d397` (2026-07-05) Are there any specific mechanical connections between the Labyrinth's 'Safety in Dread' principle in Strangely You and the 'C-Drive' system in FRONTIER, or are they distinct explorations of impermanence?
+- `9d7ef65b` (2026-07-05) You mentioned 'Caela Sephira' and 'Caela Kimorgis' have important meanings behind their names; can you expand on how these names relate to the narrative role of the generation ships?
+- `a42ad577` (2026-07-05) Is 'Machina' (mentioned as accompanying Lazarus and Gabrie) a distinct character who should be cataloged, or is this a reference to a mechanic/entity?
+- `ea466bfa` (2026-07-05) Is the 'Nameless Planet' where Phau crashes the same celestial body that the Maidens are tasked with protecting, or are they distinct locations?
+- `322cc86c` (2026-07-05) Does the 'The Creator' figure in the final sequence hold a specific relation to the Maiden's transformation process, or are they a separate entity of cosmological origin?
+- `06d14325` (2026-07-05) To what extent does the 'C-Drive' mechanic allow for players to customize Phau's base stats, or are the characters strictly limited by their initial growth trends?
+- `b7b1e5ef` (2026-07-05) Is the 'fake game' blog format part of the intended player experience of Strangely You, or is it a separate piece of creative writing?
+- `55da1803` (2026-07-05) Does the 'author as God' 3D scan concept appear in the game as a meta-narrative element, or is it purely a symbolic expression of your creative process?
+- `c49fd7d3` (2026-07-05) How do the 'R-Series' and 'M-Series' classifications function mechanically or narratively within the soul-texture cosmology?
+- `6643f951` (2026-07-05) Does the 'R-Series' have a distinct mechanical function in previous projects that justifies their potential carry-over into Strangely You?
+- `8295f84d` (2026-07-05) Is 'The Lily Palace' considered a single location or a macro-region containing multiple 'Safety in Dread' zones?
+- `81434371` (2026-07-05) How does the doctrine of the Church—that all share one soul—interact with the 'Frottage' mechanic on a systemic level?
+- `bfe53886` (2026-07-05) Are there specific NPCs within Strangely You that are intended to be converted, or is this a systemic, repeatable mechanic for any inhabitant?
+- `7216a23f` (2026-07-05) Does the 'GBC raising sim' project mentioned in relation to the Helen lineage differ mechanically from the main Strangely You vampire-servant project, or are they the same work?
+- `349cc17d` (2026-07-05) Could you elaborate on the 'Wanedhu' location mentioned regarding Project Underground and how its hub-town evolution compares to the Tristram model?
+- `8bde744a` (2026-07-05) While ingesting Strangely_You — Creative Chronology_1.docx, "The City That Sleeps" was extracted with an uncertain match: The name Var23 is an engine artifact; The City That Sleeps is the actual in-game name.
+- `3c84ca71` (2026-07-05) While ingesting Strangely_You — Creative Chronology_1.docx, "FRONTIER" was extracted with an uncertain match: Cold open blue-haired man is compared to Lazarus from Project Underground.
+- `585411d2` (2026-07-05) Which project does "Fate" belong to? None of the source material stated it confidently.
+- `25b4ccd9` (2026-07-05) Which project does "R-Series" belong to? None of the source material stated it confidently.
+- `ff03a190` (2026-07-05) Is 'Caela vessel' a literal ship, a metaphorical space, or a specific type of building/region within the game's world?
+- `01ab1ec3` (2026-07-05) Does 'the Creator' refer to a diegetic character within the game's lore, or is it a meta-commentary on the game developer themselves?
+- `b6002c54` (2026-07-05) Is 'Test Wanderer' a placeholder name for a character that will be renamed later, or is that their final title?
