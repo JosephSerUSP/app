@@ -1,3 +1,4 @@
+import { errMsg } from "@/lib/errmsg";
 import { NextResponse } from "next/server";
 import { applyInterviewAnswer, EditToApply } from "@/lib/interviewPlan";
 
@@ -12,7 +13,7 @@ export async function POST(req: Request) {
   try {
     const applied = await applyInterviewAnswer(questionId, answer, edits ?? [], newQuestions ?? []);
     return NextResponse.json({ ok: true, applied });
-  } catch (err: any) {
-    return NextResponse.json({ error: err?.message ?? String(err) }, { status: 502 });
+  } catch (err) {
+    return NextResponse.json({ error: errMsg(err) }, { status: 502 });
   }
 }

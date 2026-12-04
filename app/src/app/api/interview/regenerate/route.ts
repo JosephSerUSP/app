@@ -1,3 +1,4 @@
+import { errMsg } from "@/lib/errmsg";
 import { NextResponse } from "next/server";
 import { regenerateInterviewEdit } from "@/lib/interviewPlan";
 
@@ -11,7 +12,7 @@ export async function POST(req: Request) {
   try {
     const edit = await regenerateInterviewEdit(questionId, answer, entityId, guidance);
     return NextResponse.json({ edit });
-  } catch (err: any) {
-    return NextResponse.json({ error: err?.message ?? String(err) }, { status: 502 });
+  } catch (err) {
+    return NextResponse.json({ error: errMsg(err) }, { status: 502 });
   }
 }

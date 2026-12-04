@@ -1,5 +1,6 @@
 "use client";
 
+import { errMsg } from "@/lib/errmsg";
 import { useEffect, useState } from "react";
 import type { InterviewAnswerPlan, InterviewQuestion, Page, ProposedEdit } from "./types";
 import { STATUS_STYLES } from "./types";
@@ -151,14 +152,16 @@ export function ReviewView({
       const data = await res.json();
       setQuestion(data.question ?? null);
       setAnswer("");
-    } catch (err: any) {
-      setError(err?.message ?? String(err));
+    } catch (err) {
+      setError(errMsg(err));
     } finally {
       setBusy(null);
     }
   }
 
   useEffect(() => {
+    // Initial load from the API on mount; fetchNext sets state only to reset the loading UI.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     fetchNext();
   }, []);
 
@@ -177,8 +180,8 @@ export function ReviewView({
       setLastResult({ kind: "skipped" });
       onAnswered();
       await fetchNext();
-    } catch (err: any) {
-      setError(err?.message ?? String(err));
+    } catch (err) {
+      setError(errMsg(err));
       setBusy(null);
     }
   }
@@ -200,8 +203,8 @@ export function ReviewView({
       setEditContents(Object.fromEntries(p.edits.map((e) => [e.entityId, e.newContent])));
       setEditAccepted(Object.fromEntries(p.edits.map((e) => [e.entityId, true])));
       setIncludedQuestions(new Set(p.newQuestions.map((_, i) => i)));
-    } catch (err: any) {
-      setError(err?.message ?? String(err));
+    } catch (err) {
+      setError(errMsg(err));
     } finally {
       setBusy(null);
     }
@@ -222,8 +225,8 @@ export function ReviewView({
       const edit: ProposedEdit = data.edit;
       setPlan((p) => (p ? { ...p, edits: p.edits.map((e) => (e.entityId === entityId ? edit : e)) } : p));
       setEditContents((c) => ({ ...c, [entityId]: edit.newContent }));
-    } catch (err: any) {
-      setError(err?.message ?? String(err));
+    } catch (err) {
+      setError(errMsg(err));
     } finally {
       setRegeneratingId(null);
     }
@@ -254,12 +257,12 @@ export function ReviewView({
       const data = await res.json();
       if (!res.ok) throw new Error(data.error ?? "Request failed");
       setLastResult(
-        editsToApply.length > 0 ? { kind: "updated", titles: data.applied.map((a: any) => a.title) } : { kind: "noted" }
+        editsToApply.length > 0 ? { kind: "updated", titles: data.applied.map((a: { title: string }) => a.title) } : { kind: "noted" }
       );
       onAnswered();
       await fetchNext();
-    } catch (err: any) {
-      setError(err?.message ?? String(err));
+    } catch (err) {
+      setError(errMsg(err));
       setBusy(null);
     }
   }

@@ -1,4 +1,5 @@
-import { GoogleGenerativeAI, SchemaType } from "@google/generative-ai";
+import { GoogleGenerativeAI, SchemaType, type GenerationConfig } from "@google/generative-ai";
+import { errMsg } from "./errmsg";
 import type { RelatedEntry } from "./related";
 
 let _client: GoogleGenerativeAI | null = null;
@@ -10,7 +11,7 @@ function client() {
 // Rate limits, transient 5xx, and network hiccups are the dominant failure mode for long
 // ingestion runs — a single 429 shouldn't cost the user an entire batch of extractions.
 function isTransientLLMError(err: unknown): boolean {
-  const msg = String((err as any)?.message ?? err).toLowerCase();
+  const msg = errMsg(err).toLowerCase();
   return ["429", "500", "503", "rate limit", "quota", "overloaded", "fetch failed", "timeout", "internal error", "unavailable"].some((s) =>
     msg.includes(s)
   );
@@ -19,11 +20,16 @@ function isTransientLLMError(err: unknown): boolean {
 // Specifically a rate/quota limit (as opposed to a 5xx/network blip) — this is the case where
 // retrying the SAME model is pointless and switching to a model with more headroom helps instead.
 function isRateLimitError(err: unknown): boolean {
-  const msg = String((err as any)?.message ?? err).toLowerCase();
+  const msg = errMsg(err).toLowerCase();
   return ["429", "rate limit", "quota", "resource_exhausted", "resource has been exhausted"].some((s) => msg.includes(s));
 }
 
-type FallbackSpec = { model: string; generationConfig?: any };
+// The schemas below are plain literals sent to Gemini as-is. The SDK's Schema type wants
+// `format: "enum"` on enum strings, which would change the request body, so we cast once here
+// instead of annotating every literal.
+const asResponseSchema = (schema: object) => schema as NonNullable<GenerationConfig["responseSchema"]>;
+
+type FallbackSpec = { model: string; generationConfig?: GenerationConfig };
 
 const RETRY_ATTEMPTS = 3;
 
@@ -347,7 +353,7 @@ export async function extractEntities(
     model: MODEL,
     generationConfig: {
       responseMimeType: "application/json",
-      responseSchema: EXTRACTION_SCHEMA as any,
+      responseSchema: asResponseSchema(EXTRACTION_SCHEMA),
     },
   });
 
@@ -558,7 +564,7 @@ export async function focusedEntityChatTurn(
 ): Promise<FocusedChatTurn> {
   const model = client().getGenerativeModel({
     model: MODEL,
-    generationConfig: { responseMimeType: "application/json", responseSchema: FOCUSED_CHAT_SCHEMA as any },
+    generationConfig: { responseMimeType: "application/json", responseSchema: asResponseSchema(FOCUSED_CHAT_SCHEMA) },
   });
 
   const historyText = history.map((h) => `${h.role === "user" ? "Author" : "You"}: ${h.text}`).join("\n");
@@ -616,7 +622,7 @@ export async function resolveQuestionEntity(
   if (candidates.length === 0) return null;
   const model = client().getGenerativeModel({
     model: MODEL,
-    generationConfig: { responseMimeType: "application/json", responseSchema: RESOLVE_QUESTION_ENTITY_SCHEMA as any },
+    generationConfig: { responseMimeType: "application/json", responseSchema: asResponseSchema(RESOLVE_QUESTION_ENTITY_SCHEMA) },
   });
 
   const listing = candidates.map((c) => `id: ${c.id}\ntitle: ${c.title} (${c.type})\nsummary: ${c.summary}`).join("\n---\n");
@@ -691,7 +697,7 @@ export async function mergeInterviewAnswer(
 ): Promise<InterviewMerge> {
   const model = client().getGenerativeModel({
     model: MODEL,
-    generationConfig: { responseMimeType: "application/json", responseSchema: INTERVIEW_MERGE_SCHEMA as any },
+    generationConfig: { responseMimeType: "application/json", responseSchema: asResponseSchema(INTERVIEW_MERGE_SCHEMA) },
   });
 
   const prompt = `You are helping maintain a creator's personal wiki. During an interview session, they were asked a clarifying question about one of their wiki entries, and just answered it in chat.
@@ -753,7 +759,7 @@ export async function scopeInterviewAnswer(
   if (candidates.length === 0) return { affectedEntityIds: [], newQuestions: [] };
   const model = client().getGenerativeModel({
     model: MODEL,
-    generationConfig: { responseMimeType: "application/json", responseSchema: INTERVIEW_SCOPE_SCHEMA as any },
+    generationConfig: { responseMimeType: "application/json", responseSchema: asResponseSchema(INTERVIEW_SCOPE_SCHEMA) },
   });
 
   const listing = candidates.map((c) => `id: ${c.id}\ntitle: ${c.title} (${c.type})\nsummary: ${c.summary}`).join("\n---\n");
@@ -797,7 +803,7 @@ export async function rewriteArticle(
 ): Promise<ArticleRewrite> {
   const model = client().getGenerativeModel({
     model: MODEL,
-    generationConfig: { responseMimeType: "application/json", responseSchema: ARTICLE_REWRITE_SCHEMA as any },
+    generationConfig: { responseMimeType: "application/json", responseSchema: asResponseSchema(ARTICLE_REWRITE_SCHEMA) },
   });
 
   const prompt = newInformation.trim()
@@ -894,7 +900,7 @@ const RECLASSIFY_SCHEMA = {
 export async function reclassifyEntities(entities: ReclassifyInput[]): Promise<ReclassifyResult[]> {
   const model = client().getGenerativeModel({
     model: MODEL,
-    generationConfig: { responseMimeType: "application/json", responseSchema: RECLASSIFY_SCHEMA as any },
+    generationConfig: { responseMimeType: "application/json", responseSchema: asResponseSchema(RECLASSIFY_SCHEMA) },
   });
 
   const listing = entities
@@ -916,8 +922,8 @@ ${listing}`;
   const parsed = await generateJsonWithRetry<{ results: ReclassifyResult[] }>(model, prompt);
   return parsed.results.map((r) => ({
     ...r,
-    role: r.role === ("none" as any) ? null : r.role,
-    subtype: r.subtype === ("none" as any) ? null : r.subtype,
+    role: r.role === ("none" as string) ? null : r.role,
+    subtype: r.subtype === ("none" as string) ? null : r.subtype,
     duplicate_of_id: r.duplicate_of_id || null,
   }));
 }
@@ -962,7 +968,7 @@ export async function consolidateCandidates(
   if (candidates.length === 0) return [];
   const model = client().getGenerativeModel({
     model: MODEL,
-    generationConfig: { responseMimeType: "application/json", responseSchema: CONSOLIDATION_SCHEMA as any },
+    generationConfig: { responseMimeType: "application/json", responseSchema: asResponseSchema(CONSOLIDATION_SCHEMA) },
   });
 
   const candidateListing = candidates.map((c) => `tempId: ${c.tempId}\ntitle: ${c.title}\nsummary: ${c.summary}`).join("\n---\n");
@@ -1030,7 +1036,7 @@ export async function runContinuityCheck(entities: ContinuityInput[]): Promise<C
   if (entities.length === 0) return [];
   const model = client().getGenerativeModel({
     model: LIGHT_MODEL,
-    generationConfig: { responseMimeType: "application/json", responseSchema: CONTINUITY_SCHEMA as any },
+    generationConfig: { responseMimeType: "application/json", responseSchema: asResponseSchema(CONTINUITY_SCHEMA) },
   });
 
   const listing = entities.map((e) => `id: ${e.id}\ntitle: ${e.title}\ntype: ${e.type}\ncontent:\n"""\n${e.content}\n"""`).join("\n---\n");
@@ -1045,7 +1051,7 @@ ${listing}`;
 
   const parsed = await generateJsonWithRetry<{ results: { id: string; issues: string[] }[] }>(model, prompt, {
     model: LIGHT_MODEL_FALLBACK,
-    generationConfig: { responseMimeType: "application/json", responseSchema: CONTINUITY_SCHEMA as any },
+    generationConfig: { responseMimeType: "application/json", responseSchema: asResponseSchema(CONTINUITY_SCHEMA) },
   });
   const out: ContinuityIssue[] = [];
   for (const r of parsed.results) {

@@ -1,3 +1,4 @@
+import { errMsg } from "@/lib/errmsg";
 import { NextResponse } from "next/server";
 import { planMerge } from "@/lib/merge";
 
@@ -9,7 +10,7 @@ export async function POST(req: Request) {
   try {
     const plan = await planMerge(sourceId, targetId);
     return NextResponse.json({ plan });
-  } catch (err: any) {
-    return NextResponse.json({ error: err?.message ?? String(err) }, { status: 502 });
+  } catch (err) {
+    return NextResponse.json({ error: errMsg(err) }, { status: 502 });
   }
 }

@@ -8,6 +8,7 @@
 // - chunks: re-embedded only for pages whose chunked text changed (local model, no API);
 // - the questions and raw_files tables are left alone.
 // Entry points: `npm run reindex` (scripts/reindex.ts) and POST /api/wiki/reindex.
+import { errMsg } from "./errmsg";
 import path from "path";
 import { listPageFiles, readPage } from "./pages";
 import { getDb, upsertEntity, listEntities, insertChunk, deleteChunksForEntity } from "./db";
@@ -66,11 +67,11 @@ export async function reindexFromPages(opts: { embed?: boolean; log?: (s: string
         role: d.role ?? null,
         subtype: d.subtype ?? null,
         updated_at: d.updatedAt ?? new Date().toISOString(),
-      } as any);
+      });
       report.upserted++;
       pages.push({ id: d.id, title: d.title, aliases: d.aliases ?? [], filePath, links: d.links ?? [], content: page.content });
-    } catch (err: any) {
-      report.errors.push({ file, error: err?.message ?? String(err) });
+    } catch (err) {
+      report.errors.push({ file, error: errMsg(err) });
     }
   }
   report.pages = pages.length;
@@ -131,8 +132,8 @@ export async function reindexFromPages(opts: { embed?: boolean; log?: (s: string
         for (let c = 0; c < want.length; c++) insertChunk(`${p.filePath}::${c}`, p.filePath, p.id, want[c], await embedText(want[c]));
         report.reembedded++;
         log(`embedded ${p.title} (${i + 1}/${pages.length})`);
-      } catch (err: any) {
-        report.errors.push({ file: path.basename(p.filePath), error: `embed: ${err?.message ?? err}` });
+      } catch (err) {
+        report.errors.push({ file: path.basename(p.filePath), error: `embed: ${errMsg(err)}` });
       }
     }
   }

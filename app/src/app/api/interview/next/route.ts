@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { nextInterviewQuestion, pendingQuestionCount, getEntityById } from "@/lib/db";
 
 export async function GET() {
-  const question = nextInterviewQuestion() as any;
+  const question = nextInterviewQuestion();
   const remaining = pendingQuestionCount();
   if (!question) return NextResponse.json({ question: null, remaining });
 

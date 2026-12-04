@@ -1,5 +1,6 @@
 "use client";
 
+import { errMsg } from "@/lib/errmsg";
 import { useState } from "react";
 
 export type OpEvent = { file: string; status: string; detail?: string; phase?: string; current?: number; total?: number };
@@ -47,8 +48,8 @@ export function useOperation() {
           onEvent?.(e);
         }
       }
-    } catch (err: any) {
-      setEvents((prev) => [...prev, { file: name, status: "error", detail: err?.message ?? String(err) }]);
+    } catch (err) {
+      setEvents((prev) => [...prev, { file: name, status: "error", detail: errMsg(err) }]);
     } finally {
       setRunning(null);
     }

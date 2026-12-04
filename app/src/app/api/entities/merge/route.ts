@@ -1,3 +1,4 @@
+import { errMsg } from "@/lib/errmsg";
 import { NextResponse } from "next/server";
 import { mergeEntities, applyMerge, MergePlan } from "@/lib/merge";
 
@@ -16,7 +17,7 @@ export async function POST(req: Request) {
     if (!sourceId || !targetId) return NextResponse.json({ error: "Missing sourceId or targetId" }, { status: 400 });
     const keptId = await mergeEntities(sourceId, targetId);
     return NextResponse.json({ ok: true, keptId });
-  } catch (err: any) {
-    return NextResponse.json({ error: err?.message ?? String(err) }, { status: 400 });
+  } catch (err) {
+    return NextResponse.json({ error: errMsg(err) }, { status: 400 });
   }
 }

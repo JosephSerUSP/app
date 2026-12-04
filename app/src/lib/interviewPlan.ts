@@ -39,7 +39,7 @@ export type InterviewAnswerPlan = {
 // the same shape as merge preview: propose, let a human look at it, only commit on confirmation.
 export async function planInterviewAnswer(questionId: string, answer: string): Promise<InterviewAnswerPlan> {
   assertWritable("interview edit planning (Gemini)");
-  const question = getQuestion(questionId) as any;
+  const question = getQuestion(questionId);
   if (!question) throw new Error("Question not found");
 
   let primaryId: string | null = question.related_entity_id ?? null;
@@ -94,7 +94,7 @@ export async function planInterviewAnswer(questionId: string, answer: string): P
 // (resolve + scope + every other entity's rewrite) just to fix one page's proposal.
 export async function regenerateInterviewEdit(questionId: string, answer: string, entityId: string, guidance: string): Promise<ProposedEdit> {
   assertWritable("interview edit planning (Gemini)");
-  const question = getQuestion(questionId) as any;
+  const question = getQuestion(questionId);
   if (!question) throw new Error("Question not found");
   const entity = getEntityById(entityId);
   if (!entity) throw new Error("Entity not found");
@@ -146,7 +146,7 @@ export async function applyInterviewAnswer(
   edits: EditToApply[],
   newQuestions: string[]
 ): Promise<AppliedEntity[]> {
-  const question = getQuestion(questionId) as any;
+  const question = getQuestion(questionId);
   if (!question) throw new Error("Question not found");
 
   const applied: AppliedEntity[] = [];

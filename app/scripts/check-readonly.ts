@@ -7,6 +7,6 @@ try {
   writePage(f, p.data, p.content);
   console.log("FAIL: page write was allowed");
   process.exit(1);
-} catch (e: any) {
-  console.log("ok: " + e.message);
+} catch (e) {
+  console.log("ok: " + (e instanceof Error ? e.message : String(e)));
 }

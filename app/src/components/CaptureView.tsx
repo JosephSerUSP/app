@@ -69,7 +69,7 @@ export function CaptureView({
 
       {summary && (
         <div className="mt-4 rounded border border-zinc-200 dark:border-zinc-800 p-4 text-sm space-y-2">
-          <div className="font-medium">Here's what I understood:</div>
+          <div className="font-medium">Here&apos;s what I understood:</div>
           {summary.written.length > 0 ? (
             <div>
               <span className="text-zinc-500">Updated or created: </span>

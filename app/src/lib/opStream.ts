@@ -1,3 +1,4 @@
+import { errMsg } from "./errmsg";
 import { NextResponse } from "next/server";
 import { tryAcquireOperation, getActiveOperation, IngestLogEntry } from "./ingest";
 
@@ -29,8 +30,8 @@ export function operationResponse(
       };
       try {
         await runner(onLog);
-      } catch (err: any) {
-        onLog({ file: name, status: "error", detail: err?.message ?? String(err) });
+      } catch (err) {
+        onLog({ file: name, status: "error", detail: errMsg(err) });
       } finally {
         release();
         try {

@@ -1,5 +1,6 @@
 "use client";
 
+import { errMsg } from "@/lib/errmsg";
 import { useEffect, useMemo, useState } from "react";
 import ReactMarkdown from "react-markdown";
 import type { ChangelogEntry, EntityLink, EntityStatus, Page } from "./types";
@@ -179,7 +180,17 @@ function ChangelogPanel({ entries }: { entries: ChangelogEntry[] }) {
   );
 }
 
-function EditForm({ page, onSave, onCancel }: { page: Page; onSave: (fields: any) => Promise<void>; onCancel: () => void }) {
+type EditFields = {
+  title: string;
+  aliases: string[];
+  tags: string[];
+  projects: string[];
+  role: string | null;
+  subtype: string | null;
+  content: string;
+};
+
+function EditForm({ page, onSave, onCancel }: { page: Page; onSave: (fields: EditFields) => Promise<void>; onCancel: () => void }) {
   const [title, setTitle] = useState(page.title);
   const [tags, setTags] = useState(page.tags.join(", "));
   const [projects, setProjects] = useState(page.projects.join(", "));
@@ -359,8 +370,8 @@ function MergePreviewModal({
         const data = await res.json();
         if (!res.ok) throw new Error(data.error ?? "Preview failed");
         if (!cancelled) setPlan(data.plan);
-      } catch (err: any) {
-        if (!cancelled) setError(err?.message ?? String(err));
+      } catch (err) {
+        if (!cancelled) setError(errMsg(err));
       }
     })();
     return () => {
@@ -381,8 +392,8 @@ function MergePreviewModal({
       const data = await res.json();
       if (!res.ok) throw new Error(data.error ?? "Merge failed");
       await onDone();
-    } catch (err: any) {
-      setError(err?.message ?? String(err));
+    } catch (err) {
+      setError(errMsg(err));
       setConfirming(false);
     }
   }
@@ -477,6 +488,8 @@ export function WikiView({
   const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
   useEffect(() => {
     try {
+      // Read after mount (not in useState's initializer) so server and client first renders match.
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setSidebarCollapsed(localStorage.getItem("sb-wiki-sidebar-collapsed") === "1");
     } catch {}
   }, []);
@@ -490,11 +503,15 @@ export function WikiView({
     });
   }
 
-  useEffect(() => {
+  // Reset per-page edit/merge state when the selected page changes (adjust state during render,
+  // the pattern React recommends over a setState-in-effect).
+  const [lastPageId, setLastPageId] = useState(selectedPage?.id);
+  if (lastPageId !== selectedPage?.id) {
+    setLastPageId(selectedPage?.id);
     setEditing(false);
     setMergeTarget("");
     setPreviewingMerge(false);
-  }, [selectedPage?.id]);
+  }
 
   const allProjects = useMemo(() => {
     const set = new Set<string>();
@@ -562,7 +579,7 @@ export function WikiView({
     }
   }
 
-  async function saveEdit(fields: any) {
+  async function saveEdit(fields: EditFields) {
     if (!selectedPage) return;
     await fetch("/api/entities/update", {
       method: "POST",

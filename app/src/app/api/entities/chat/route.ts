@@ -1,3 +1,4 @@
+import { errMsg } from "@/lib/errmsg";
 import { NextResponse } from "next/server";
 import { getEntityById, updateEntityFidelity, updateEntitySummary } from "@/lib/db";
 import { readPage, writePage, appendChangelog } from "@/lib/pages";
@@ -41,7 +42,7 @@ export async function POST(req: Request) {
     }
 
     return NextResponse.json({ reply: turn.reply, updatedEntity });
-  } catch (err: any) {
-    return NextResponse.json({ error: err?.message ?? String(err) }, { status: 502 });
+  } catch (err) {
+    return NextResponse.json({ error: errMsg(err) }, { status: 502 });
   }
 }

@@ -1,3 +1,4 @@
+import { errMsg } from "@/lib/errmsg";
 import { NextResponse } from "next/server";
 import { allChunks, getEntityById } from "@/lib/db";
 import { embedText, cosineSimilarity } from "@/lib/embeddings";
@@ -90,8 +91,8 @@ export async function POST(req: Request) {
 
         const answer = await chatAnswer(question, withEntities, { ...DEFAULT_CHAT_SETTINGS, ...settings }, history ?? []);
         send({ stage: "answer", answer, sources, citations });
-      } catch (err: any) {
-        send({ stage: "error", error: err?.message ?? String(err) });
+      } catch (err) {
+        send({ stage: "error", error: errMsg(err) });
       } finally {
         controller.close();
       }

@@ -1,3 +1,4 @@
+import { errMsg } from "./errmsg";
 import { assertWritable } from "./readonly";
 import fs from "fs";
 import path from "path";
@@ -230,8 +231,8 @@ export async function runIngestion(onLog?: (e: IngestLogEntry) => void): Promise
         current: fileIdx + 1,
         total: files.length,
       });
-    } catch (err: any) {
-      emit({ file: rel, status: "error", detail: err?.message ?? String(err), phase: "extract", current: fileIdx + 1, total: files.length });
+    } catch (err) {
+      emit({ file: rel, status: "error", detail: errMsg(err), phase: "extract", current: fileIdx + 1, total: files.length });
     }
   }
 
@@ -302,8 +303,8 @@ export async function runIngestion(onLog?: (e: IngestLogEntry) => void): Promise
           if (r.matchExistingId) existingMatch.set(r.tempId, r.matchExistingId);
           if (r.matchCandidateTempId) union(r.tempId, r.matchCandidateTempId);
         }
-      } catch (err: any) {
-        emit({ file: `consolidate:${type}`, status: "error", detail: err?.message ?? String(err), phase: "consolidate" });
+      } catch (err) {
+        emit({ file: `consolidate:${type}`, status: "error", detail: errMsg(err), phase: "consolidate" });
       }
     }
   }
@@ -334,8 +335,8 @@ export async function runIngestion(onLog?: (e: IngestLogEntry) => void): Promise
       emit({ file: group[0].entity.title, status: "writing", phase: "write", current: groupIdx + 1, total: groupList.length });
       writtenId = await writeConsolidatedEntity(group, finalExistingId);
       entitiesWritten++;
-    } catch (err: any) {
-      emit({ file: group[0].entity.title, status: "error", detail: err?.message ?? String(err), phase: "write", current: groupIdx + 1, total: groupList.length });
+    } catch (err) {
+      emit({ file: group[0].entity.title, status: "error", detail: errMsg(err), phase: "write", current: groupIdx + 1, total: groupList.length });
       // The hash for these files was recorded during extraction — clear it so the next run
       // re-processes them instead of permanently skipping the entity this write failed for.
       for (const c of group) resetFileHash(path.join(RAW_DIR, c.sourceFile));
@@ -613,8 +614,8 @@ export async function backfillEmbeddings(onLog?: (e: IngestLogEntry) => void): P
       } else {
         emit({ file: entity.title, status: "error", detail: "page file missing", phase: "embed", current: idx + 1, total: all.length });
       }
-    } catch (err: any) {
-      emit({ file: entity.title, status: "error", detail: err?.message ?? String(err), phase: "embed", current: idx + 1, total: all.length });
+    } catch (err) {
+      emit({ file: entity.title, status: "error", detail: errMsg(err), phase: "embed", current: idx + 1, total: all.length });
     }
   }
 
@@ -634,7 +635,7 @@ export async function runReclassification(onLog?: (e: IngestLogEntry) => void): 
   const all = listEntities();
   const byType = new Map<string, typeof all>();
   for (const e of all) {
-    if (!byType.has(e.type)) byType.set(e.type, [] as any);
+    if (!byType.has(e.type)) byType.set(e.type, []);
     byType.get(e.type)!.push(e);
   }
 
@@ -690,8 +691,8 @@ export async function runReclassification(onLog?: (e: IngestLogEntry) => void): 
             }
           }
         }
-      } catch (err: any) {
-        emit({ file: type, status: "error", detail: err?.message ?? String(err), phase: "reclassify" });
+      } catch (err) {
+        emit({ file: type, status: "error", detail: errMsg(err), phase: "reclassify" });
       }
     }
   }
@@ -739,8 +740,8 @@ export async function runContinuityScan(onLog?: (e: IngestLogEntry) => void): Pr
         addQuestion(`Continuity check on "${entity?.title ?? issue.id}": ${issue.issue}`, "Flagged by continuity scan", issue.id);
         issuesFound++;
       }
-    } catch (err: any) {
-      emit({ file: "continuity", status: "error", detail: err?.message ?? String(err), phase: "check" });
+    } catch (err) {
+      emit({ file: "continuity", status: "error", detail: errMsg(err), phase: "check" });
     }
   }
 

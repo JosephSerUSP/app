@@ -1,5 +1,6 @@
 "use client";
 
+import { errMsg } from "@/lib/errmsg";
 import { useEffect, useRef, useState } from "react";
 import type { ChatMessage, ChatSettings, ChatSource, FocusedEntity, Page, View } from "@/components/types";
 import { DEFAULT_CHAT_SETTINGS } from "@/components/types";
@@ -137,8 +138,8 @@ export default function Home() {
           ]);
           refreshPages();
         }
-      } catch (err: any) {
-        setMessages((m) => [...m, { role: "assistant", text: `Something went wrong: ${err?.message ?? String(err)}`, kind: "error" }]);
+      } catch (err) {
+        setMessages((m) => [...m, { role: "assistant", text: `Something went wrong: ${errMsg(err)}`, kind: "error" }]);
       } finally {
         setThinking(null);
         setLoading(false);
@@ -186,8 +187,8 @@ export default function Home() {
         }
       }
       if (!answered) throw new Error("The response ended before an answer arrived");
-    } catch (err: any) {
-      setMessages((m) => [...m, { role: "assistant", text: `Something went wrong: ${err?.message ?? String(err)}`, kind: "error" }]);
+    } catch (err) {
+      setMessages((m) => [...m, { role: "assistant", text: `Something went wrong: ${errMsg(err)}`, kind: "error" }]);
     } finally {
       setThinking(null);
       setLoading(false);

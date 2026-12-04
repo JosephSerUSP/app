@@ -65,7 +65,7 @@ export function getDb(): Database.Database {
     );
   `);
 
-  const existingCols = new Set((db.prepare(`PRAGMA table_info(entities)`).all() as any[]).map((c) => c.name));
+  const existingCols = new Set((db.prepare(`PRAGMA table_info(entities)`).all() as { name: string }[]).map((c) => c.name));
   if (!existingCols.has("status")) db.exec(`ALTER TABLE entities ADD COLUMN status TEXT NOT NULL DEFAULT 'unverified'`);
   if (!existingCols.has("confidence")) db.exec(`ALTER TABLE entities ADD COLUMN confidence INTEGER NOT NULL DEFAULT 50`);
   if (!existingCols.has("canonicity")) db.exec(`ALTER TABLE entities ADD COLUMN canonicity TEXT NOT NULL DEFAULT 'own-work'`);
@@ -183,12 +183,12 @@ export function deleteOrphanedChunks(): number {
 }
 
 export function allChunks(): { id: string; source_file: string; entity_id: string | null; text: string; embedding: number[] }[] {
-  const rows = getDb().prepare(`SELECT * FROM chunks`).all() as any[];
+  const rows = getDb().prepare(`SELECT * FROM chunks`).all() as { id: string; source_file: string; entity_id: string | null; text: string; embedding: string }[];
   return rows.map((r) => ({ ...r, embedding: JSON.parse(r.embedding) }));
 }
 
 export function getFileHash(filePath: string): string | undefined {
-  const row = getDb().prepare(`SELECT hash FROM raw_files WHERE path = ?`).get(filePath) as any;
+  const row = getDb().prepare(`SELECT hash FROM raw_files WHERE path = ?`).get(filePath) as { hash: string } | undefined;
   return row?.hash;
 }
 
@@ -222,7 +222,18 @@ export function listPendingQuestions() {
   return getDb().prepare(`SELECT * FROM questions WHERE status = 'pending' ORDER BY created_at DESC`).all();
 }
 
-export function nextInterviewQuestion() {
+export type QuestionRow = {
+  id: string;
+  question: string;
+  context: string;
+  related_entity_id: string | null;
+  status: string;
+  created_at: string;
+  answered_at: string | null;
+  answer: string | null;
+};
+
+export function nextInterviewQuestion(): QuestionRow | undefined {
   // Prioritize questions tied to the least-confident (most in need of review) entities first.
   return getDb()
     .prepare(
@@ -232,15 +243,15 @@ export function nextInterviewQuestion() {
        ORDER BY COALESCE(e.confidence, 50) ASC, q.created_at ASC
        LIMIT 1`
     )
-    .get();
+    .get() as QuestionRow | undefined;
 }
 
 export function pendingQuestionCount(): number {
-  return (getDb().prepare(`SELECT COUNT(*) c FROM questions WHERE status='pending'`).get() as any).c;
+  return (getDb().prepare(`SELECT COUNT(*) c FROM questions WHERE status='pending'`).get() as { c: number }).c;
 }
 
-export function getQuestion(id: string) {
-  return getDb().prepare(`SELECT * FROM questions WHERE id = ?`).get(id);
+export function getQuestion(id: string): QuestionRow | undefined {
+  return getDb().prepare(`SELECT * FROM questions WHERE id = ?`).get(id) as QuestionRow | undefined;
 }
 
 // Backfills the link once an unlinked question turns out to be about a specific entity (see
@@ -262,7 +273,7 @@ export function deleteEntity(id: string) {
 
 export function remapLinksToEntity(oldId: string, newId: string) {
   const db = getDb();
-  const rows = db.prepare(`SELECT * FROM links WHERE source_id = ? OR target_id = ?`).all(oldId, oldId) as any[];
+  const rows = db.prepare(`SELECT * FROM links WHERE source_id = ? OR target_id = ?`).all(oldId, oldId) as { source_id: string; target_id: string; relation: string }[];
   for (const l of rows) {
     const source_id = l.source_id === oldId ? newId : l.source_id;
     const target_id = l.target_id === oldId ? newId : l.target_id;
